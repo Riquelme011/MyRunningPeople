@@ -1,5 +1,5 @@
 {
- "updated": "28.11.2026.",
+ "updated": "29.11.2026.",
  "races": [
   {
    "date": "2026-12-06",
@@ -346,6 +346,15 @@
    "type": "trail",
    "url": "https://trka.rs/events/916-3-mokra-gora-trail/",
    "source": "trka.rs"
+  },
+  {
+   "date": "2027-06-13",
+   "name": "31. Crnovrški polumaraton",
+   "place": "Crni vrh, Bor",
+   "country": "Srbija",
+   "distances": [],
+   "url": "https://runtrace.net/",
+   "source": "RunTrace"
   },
   {
    "date": "2027-06-26",
