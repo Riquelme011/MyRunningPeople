@@ -1,38 +1,6 @@
 {
- "updated": "06.12.2026.",
+ "updated": "07.12.2026.",
  "races": [
-  {
-   "date": "2026-12-06",
-   "name": "Gučevo Winter Trail",
-   "place": "Gučevo",
-   "country": "Srbija",
-   "distances": [],
-   "type": "trail",
-   "url": "https://runtrace.net/gucevo2026",
-   "source": "RunTrace"
-  },
-  {
-   "date": "2026-12-06",
-   "name": "Valencia Marathon",
-   "place": "Valensija",
-   "country": "Evropa",
-   "distances": [
-    42.2
-   ],
-   "url": "https://marathon-index.com/discover/historic-marathons/",
-   "source": "Marathon Index"
-  },
-  {
-   "date": "2026-12-06",
-   "name": "Shanghai Marathon",
-   "place": "Šangaj",
-   "country": "Svet",
-   "distances": [
-    42.2
-   ],
-   "url": "https://therunningchannel.com/shanghai-passes-first-assessment/",
-   "source": "The Running Channel"
-  },
   {
    "date": "2026-12-13",
    "name": "14. Reciklažni maraton",
