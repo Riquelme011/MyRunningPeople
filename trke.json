@@ -1,5 +1,5 @@
 {
- "updated": "09.12.2026.",
+ "updated": "10.12.2026.",
  "races": [
   {
    "date": "2026-12-13",
@@ -77,6 +77,15 @@
    ],
    "url": "https://www.hdsports.org/running/croatia-marathon-running",
    "source": "HDsports"
+  },
+  {
+   "date": "2027-02-20",
+   "name": "Trka Svetog Trifuna - Radmilovac trail",
+   "place": "Beograd",
+   "country": "Srbija",
+   "distances": [],
+   "url": "https://runtrace.net/",
+   "source": "RunTrace"
   },
   {
    "date": "2027-02-21",
