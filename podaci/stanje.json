@@ -2,7 +2,9 @@
  "osvezeno": "2026-12-26",
  "izvori": {
   "RunTrace": 12,
-  "Utrka.com": 23
+  "Utrka.com": 26
  },
- "upozorenja": []
+ "upozorenja": [
+  "Grad „ul. Ksavera Šandora Đalskog“ nije nađen na mapi; dodaj ga u podaci/gradovi.json."
+ ]
 }

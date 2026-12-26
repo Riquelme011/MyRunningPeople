@@ -584,7 +584,14 @@
   "kod": "rs",
   "lat": 44.3655,
   "lon": 20.9587,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Medvednjak",
+    "naziv_en": "Medvednjak",
+    "osm": "node/2299119338"
+   }
+  ],
+  "osm_provera": "2026-12-26"
  },
  "Bačka Palanka": {
   "en": "Backa Palanka",
@@ -592,8 +599,15 @@
   "kod": "rs",
   "lat": 45.2497,
   "lon": 19.3966,
-  "znamenitosti": [],
-  "prikaz_en": "Bačka Palanka"
+  "znamenitosti": [
+   {
+    "naziv": "Turski šanac",
+    "naziv_en": "Turski šanac",
+    "osm": "node/9798564209"
+   }
+  ],
+  "prikaz_en": "Bačka Palanka",
+  "osm_provera": "2026-12-26"
  },
  "Avala": {
   "en": "Avala",
@@ -618,7 +632,24 @@
   "kod": "rs",
   "lat": 44.8764,
   "lon": 20.1867,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Muzej vazduhoplovstva",
+    "naziv_en": "Museum of Aviation",
+    "osm": "way/23926092"
+   },
+   {
+    "naziv": "Zabran-Petrovčić",
+    "naziv_en": "Zabran-Petrovčić",
+    "osm": "node/11330637598"
+   },
+   {
+    "naziv": "Brestove Međe",
+    "naziv_en": "Brestove Međe",
+    "osm": "node/11330637612"
+   }
+  ],
+  "osm_provera": "2026-12-26"
  },
  "Petrovac na Mlavi": {
   "en": "Petrovac na Mlavi",
@@ -626,7 +657,14 @@
   "kod": "rs",
   "lat": 44.3783,
   "lon": 21.4194,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Lokalitet Belovode kod Petrovca na Mlavi",
+    "naziv_en": "Lokalitet Belovode kod Petrovca na Mlavi",
+    "osm": "node/11330637670"
+   }
+  ],
+  "osm_provera": "2026-12-26"
  },
  "Crni vrh, Bor": {
   "en": "Bor",
@@ -725,7 +763,34 @@
   "kod": "hr",
   "lat": 46.5211,
   "lon": 16.365,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Grad / Vár",
+    "naziv_en": "Grad / Vár",
+    "osm": "way/296086138"
+   },
+   {
+    "naziv": "Fosilni hrast",
+    "naziv_en": "Fosilni hrast",
+    "osm": "node/13926420269"
+   },
+   {
+    "naziv": "Kurija Banfi",
+    "naziv_en": "Kurija Banfi",
+    "osm": "way/180282867"
+   },
+   {
+    "naziv": "Kurija Tkalec",
+    "naziv_en": "Kurija Tkalec",
+    "osm": "way/180284809"
+   },
+   {
+    "naziv": "Vardov dvorec",
+    "naziv_en": "Vardov dvorec",
+    "osm": "way/352734972"
+   }
+  ],
+  "osm_provera": "2026-12-26"
  },
  "Rovinj": {
   "en": "Rovinj",
@@ -842,7 +907,24 @@
   "kod": "hr",
   "lat": 45.4472,
   "lon": 15.4981,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Muzej Domovinskog rata",
+    "naziv_en": "Croatian War of Independence Museum",
+    "osm": "way/446832839"
+   },
+   {
+    "naziv": "Gradski muzej Karlovac",
+    "naziv_en": "Gradski muzej Karlovac",
+    "osm": "node/1588319018"
+   },
+   {
+    "naziv": "Stari grad Dubovac",
+    "naziv_en": "Stari grad Dubovac",
+    "osm": "way/175321711"
+   }
+  ],
+  "osm_provera": "2026-12-26"
  },
  "Pula": {
   "en": "Pula",
@@ -1301,5 +1383,65 @@
     "naziv_en": "Castle Hill"
    }
   ]
+ },
+ "Krapina": {
+  "en": "Krapina",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 46.164,
+  "lon": 15.8701,
+  "znamenitosti": [
+   {
+    "naziv": "Trakošćan",
+    "naziv_en": "Trakošćan",
+    "osm": "way/1560183274"
+   },
+   {
+    "naziv": "Hušnjakovo",
+    "naziv_en": "Hušnjakovo",
+    "osm": "node/2019727499"
+   }
+  ],
+  "osm_provera": "2026-12-26"
+ },
+ "Modrovec": {
+  "en": "Modrovec",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.9997,
+  "lon": 16.0083,
+  "znamenitosti": [
+   {
+    "naziv": "Muzej seljačkih buna",
+    "naziv_en": "Muzej seljačkih buna",
+    "osm": "node/10709781236"
+   },
+   {
+    "naziv": "Dvorac Gredice",
+    "naziv_en": "Dvorac Gredice",
+    "osm": "way/220068063"
+   },
+   {
+    "naziv": "Dvorac Oršić",
+    "naziv_en": "Dvorac Oršić",
+    "osm": "way/220381976"
+   },
+   {
+    "naziv": "Dvorac Hellenbach",
+    "naziv_en": "Dvorac Hellenbach",
+    "osm": "way/240702060"
+   },
+   {
+    "naziv": "Dvorac Gornja Bedekovčina",
+    "naziv_en": "Dvorac Gornja Bedekovčina",
+    "osm": "way/290814667"
+   },
+   {
+    "naziv": "Dvorac Donja Bedekovčina",
+    "naziv_en": "Dvorac Donja Bedekovčina",
+    "osm": "way/290847467"
+   }
+  ],
+  "osm_provera": "2026-12-26"
  }
 }
