@@ -4072,7 +4072,109 @@
   "kod": "au",
   "lat": -33.8688,
   "lon": 151.2093,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Sydney Harbour Bridge",
+    "naziv_en": "Sydney Harbour Bridge",
+    "osm": "relation/3178788",
+    "foto_provera": "2026-12-26",
+    "foto": {
+     "fajl": "znam/sidnej-sydney-harbour-bridge.webp",
+     "autor": "Servite et contribuere",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge-16_October_2025.jpg"
+    }
+   },
+   {
+    "naziv": "Sydney Opera House",
+    "naziv_en": "Sydney Opera House",
+    "osm": "relation/9596872",
+    "foto_provera": "2026-12-26",
+    "foto": {
+     "fajl": "znam/sidnej-sydney-opera-house.webp",
+     "autor": "Mfield , Matthew Field, http://www.photography.mattfield.com",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg"
+    }
+   },
+   {
+    "naziv": "Darling Harbour",
+    "naziv_en": "Darling Harbour",
+    "osm": "node/25843272",
+    "foto_provera": "2026-12-26",
+    "foto": {
+     "fajl": "znam/sidnej-darling-harbour.webp",
+     "autor": "Maksym Kozlenko",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:2019-04-10_Sydney_CBD_view_from_Pyrmont_at_sunset.jpg"
+    }
+   },
+   {
+    "naziv": "Madame Tussauds Sydney",
+    "naziv_en": "Madame Tussauds Sydney",
+    "osm": "node/4799669412",
+    "foto_provera": "2026-12-26",
+    "foto": {
+     "fajl": "znam/sidnej-madame-tussauds-sydney.webp",
+     "autor": "Vanbasten 23",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Madame_Tussauds_Sydney.jpg"
+    }
+   },
+   {
+    "naziv": "Queen Victoria Building",
+    "naziv_en": "Queen Victoria Building",
+    "osm": "way/40717424",
+    "foto_provera": "2026-12-26",
+    "foto": {
+     "fajl": "znam/sidnej-queen-victoria-building.webp",
+     "autor": "Dietmar Rabich",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Queen_Victoria_Building_--_2019_--_3580.jpg"
+    }
+   },
+   {
+    "naziv": "Bondi Beach",
+    "naziv_en": "Bondi Beach",
+    "osm": "way/173244595",
+    "foto_provera": "2026-12-26",
+    "foto": {
+     "fajl": "znam/sidnej-bondi-beach.webp",
+     "autor": "Nick Ang",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bondi_from_above.jpg"
+    }
+   }
+  ],
+  "osm_provera": "2026-12-26",
+  "visina": 41,
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "sidnej.webp",
+   "autor": "Benh LIEU SONG ( Flickr )",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_(2)_2019-06-21.jpg",
+   "w": 1200,
+   "h": 600
+  },
+  "opis_provera": "2026-12-26",
+  "opis": {
+   "en": {
+    "tekst": "Sydney is the capital of the state of New South Wales and the largest city in Australia. The urban area surrounds Sydney Harbour and extends about 60 kilometres from the Pacific Ocean in the east to the escarpment of the Blue Mountains in the west, and at a maximum about 80 kilometres from Palm Beach in the north-east, to Camden in the south-west.",
+    "izvor": "https://en.wikipedia.org/wiki/Sydney"
+   },
+   "sr": {
+    "tekst": "Sidnej je glavni grad australijske države Novi Južni Vels. Sidnej je najveći grad po površini u južnoj hemisferi i najnaseljeniji grad u Australiji. Artur Filip, vođa Prve flote, osnovao je prvu evropsku koloniju 1788. u Sidnejskoj uvali. Sidnej se nalazi u jugoistočnom delu australijske obale. Izgrađen je oko zaliva Port Džekson. Sidnej je najveći finansijski centar Australije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сиднеј"
+   }
+  }
  },
  "Kejptaun": {
   "en": "Cape Town",
@@ -4080,6 +4182,94 @@
   "kod": "za",
   "lat": -33.9249,
   "lon": 18.4241,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "National Council of Provinces",
+    "naziv_en": "National Council of Provinces",
+    "osm": "way/141281524",
+    "foto_provera": "2026-12-26"
+   },
+   {
+    "naziv": "Castle of Good Hope",
+    "naziv_en": "Castle of Good Hope",
+    "osm": "relation/57263",
+    "foto_provera": "2026-12-26",
+    "foto": {
+     "fajl": "znam/kejptaun-castle-of-good-hope.webp",
+     "autor": "Bernard Gagnon",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Castle_of_Good_Hope,_Cape_Town_01.jpg"
+    }
+   },
+   {
+    "naziv": "Greenmarket Square",
+    "naziv_en": "Greenmarket Square",
+    "osm": "way/23893904",
+    "foto_provera": "2026-12-26",
+    "foto": {
+     "fajl": "znam/kejptaun-greenmarket-square.webp",
+     "autor": "Maethordaer",
+     "licenca": "CC BY-SA 3.0 us",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Greenmarket_square1.jpg"
+    }
+   },
+   {
+    "naziv": "Kirstenbosch Botanical Gardens",
+    "naziv_en": "Kirstenbosch Botanical Gardens",
+    "osm": "relation/2034100",
+    "foto_provera": "2026-12-26",
+    "foto": {
+     "fajl": "znam/kejptaun-kirstenbosch-botanical-gardens.webp",
+     "autor": "Discott",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kirstenbosch_National_Botanical_Garden_2024_7th_batch_09.jpg"
+    }
+   },
+   {
+    "naziv": "Rhodes Memorial",
+    "naziv_en": "Rhodes Memorial",
+    "osm": "node/26191560",
+    "foto_provera": "2026-12-26",
+    "foto": {
+     "fajl": "znam/kejptaun-rhodes-memorial.webp",
+     "autor": "Cecil Rhodes Memorial Elevated View 2.jpg : SkyPixels deriva",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cecil_Rhodes_Memorial_Elevated_View_2B_(cropped,_edited).jpg"
+    }
+   },
+   {
+    "naziv": "Bartolomeu Dias",
+    "naziv_en": "Bartolomeu Dias",
+    "osm": "node/1813914374",
+    "foto_provera": "2026-12-26"
+   }
+  ],
+  "osm_provera": "2026-12-26",
+  "visina": 21,
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "kejptaun.webp",
+   "autor": "Der Berzerker from Washington, DC, USA",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Camps_bay_(53460319478)_(cropped).jpg",
+   "w": 1200,
+   "h": 694
+  },
+  "opis_provera": "2026-12-26",
+  "opis": {
+   "en": {
+    "tekst": "Cape Town is the legislative capital of South Africa. It is the country's oldest city and the seat of the Parliament of South Africa. Cape Town is part of the City of Cape Town, one of South Africa's eight metropolitan municipalities. The city is known for its harbour, its natural setting in the Cape Floristic Region, and landmarks such as Table Mountain and Cape Point.",
+    "izvor": "https://en.wikipedia.org/wiki/Cape_Town"
+   },
+   "sr": {
+    "tekst": "Kejptaun je treći glavni grad u Južnoafričkoj Republici, kao i glavni grad pokrajine Zapadni Kejp. Posle Johanezburga i Durbana, Kejptaun je treći najveći grad zemlje. Kejptaun je glavni grad države. Kao sedište državnog parlamenta, takođe je i sedište zakonodavne vlasti, te se pored Pretorije smatra jednim od dva glavna grada. On je deo šire istoimene metropolitanske opštine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кејптаун"
+   }
+  }
  }
 }
