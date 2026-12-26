@@ -4,6 +4,7 @@ import { prijava, odjava, ljudi } from './prijava.js';
 import { novaSlika, novaPrica, odobrenePrice, slikaPrice, priceUprava } from './price.js';
 import { novaTrka, odobrene, trkeUprava } from './trke.js';
 import { novaEkipa, odobreneEkipe, ekipeUprava } from './ekipe.js';
+import { tim, timUprava } from './tim.js';
 import { raspored, mejlUprava, mejlStanje } from './mejl.js';
 import VELICINE from '../dist/velicine.json';   // pravi ga sajt.py: skladište ne kaže koliko je snimak velik
 const STARE = ['myrunningpeople.riquelme011.workers.dev', 'www.myrunningpeople.com'];
@@ -48,6 +49,8 @@ export default {
       if (p === '/api/ekipa' && m === 'POST') return await novaEkipa(request, env);
       if (p === '/api/ekipe' && m === 'GET') return await odobreneEkipe(env);
       if (p === '/api/ekipe-uprava') return await ekipeUprava(request, env);
+      if (p === '/api/tim') return await tim(request, env);
+      if (p === '/api/tim-uprava') return await timUprava(request, env);
       if (p === '/api/mejl-uprava') return await mejlUprava(request, env);
       if (p === '/api/mejl-stanje' && m === 'GET') return await mejlStanje(env);
       if (p === '/api/trke-uprava') return await trkeUprava(request, env);
