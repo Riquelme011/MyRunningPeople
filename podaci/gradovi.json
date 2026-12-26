@@ -2107,7 +2107,17 @@
     "naziv_en": "Santa Cruz quarter"
    }
   ],
-  "foto_clanak": "Santa Bárbara Castle (Alicante)"
+  "foto_clanak": "Santa Bárbara Castle (Alicante)",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "alikante.webp",
+   "autor": "Bfoto.ru",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Alicante,_Spain.jpg",
+   "w": 700,
+   "h": 467
+  }
  },
  "Malta": {
   "en": "Sliema",
@@ -2134,7 +2144,17 @@
    }
   ],
   "foto_clanak": "Valletta",
-  "prikaz_en": "Malta"
+  "prikaz_en": "Malta",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "malta.webp",
+   "autor": "Mandyy88",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:St_Sebastian_Curtain_(cropped).jpg",
+   "w": 1200,
+   "h": 640
+  }
  },
  "Varšava": {
   "en": "Warsaw",
@@ -2160,7 +2180,17 @@
     "naziv_en": "Palace of Culture and Science"
    }
   ],
-  "foto_clanak": "Warsaw Old Town"
+  "foto_clanak": "Warsaw Old Town",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "varsava.webp",
+   "autor": "Emptywords",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Aleja_Niepdleglosci_Warsaw_2022_aerial_(cropped).jpg",
+   "w": 1200,
+   "h": 697
+  }
  },
  "Temišvar": {
   "en": "Timisoara",
@@ -2186,7 +2216,17 @@
     "naziv_en": "Rose Park"
    }
   ],
-  "foto_clanak": "Timișoara"
+  "foto_clanak": "Timișoara",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "temisvar.webp",
+   "autor": "Marius Catalin Boldeanu",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pia%C8%9Ba_Victoriei_Timi%C8%99oara.jpg",
+   "w": 1200,
+   "h": 675
+  }
  },
  "Riga": {
   "en": "Riga",
@@ -2212,7 +2252,17 @@
     "naziv_en": "Central Market"
    }
   ],
-  "foto_clanak": "Riga"
+  "foto_clanak": "Riga",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "riga.webp",
+   "autor": "Jorge Franganillo from Barcelona, Spain",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Riga_(33844464828).jpg",
+   "w": 1200,
+   "h": 720
+  }
  },
  "Rio de Žaneiro": {
   "en": "Rio de Janeiro",
@@ -2238,6 +2288,16 @@
     "naziv_en": "Botanical Garden"
    }
   ],
-  "foto_clanak": "Sugarloaf Mountain"
+  "foto_clanak": "Sugarloaf Mountain",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "rio-de-zaneiro.webp",
+   "autor": "Arne Müseler",
+   "licenca": "CC BY-SA 3.0 de",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg",
+   "w": 1200,
+   "h": 675
+  }
  }
 }
