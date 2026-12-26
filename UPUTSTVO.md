@@ -115,6 +115,12 @@ Pozadine i stikeri su u `static/shop/`, a pravi ih `alat/shop.py`. Novi natpis z
 
 Na `/upravljanje/`, u delu „Dodaj trku ili datum“, stoje sve trke koje čekaju datum. Klikni **Upiši datum**, proveri podatke i dodaj. Istim obrascem dodaješ i potpuno novu trku. Link nije obavezan, a može da bude i objava na Instagramu. Trka je u kalendaru sledećeg jutra i tada nestaje sa spiska „Čekamo datum“.
 
+## Dopuna podataka o trci
+
+Na strani svake trke postoji obrazac „Dopuni podatke“. Ono što ljudi pošalju čeka te na `/upravljanje/`, u delu **Dopuni podatke o trci**. Tu je i spisak trka kojima nešto fali, a pretragom nađeš bilo koju trku da joj promeniš datum, dužine, vreme, start ili link, ili da je skloniš ako je otkazana. Promene su na sajtu sledećeg jutra. Odobrene dopune noćno osvežavanje upisuje u `podaci/dopune.json`.
+
+**Slike za deljenje i za Story** pravi `kartice.py` za svaku trku, sa imenom autora fotografije.
+
 ## Prijavljene trke
 
 Organizatori šalju trke na `/prijavi-trku/`. Čekaju te na `/upravljanje/`, ispod iste lozinke kao spisak za mejl. Tu ispraviš šta treba i klikneš **Odobri** ili **Obriši**. Odobrena trka ulazi u kalendar sledeće noći, a kad je obrišeš, sledeće noći i nestaje. Kad neka trka čeka, stiže poruka „Sajt traži pažnju“.

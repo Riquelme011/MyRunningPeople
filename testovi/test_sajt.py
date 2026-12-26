@@ -156,3 +156,15 @@ def test_drive_samo_na_pocetnoj():
     ima = [str(f.relative_to("dist")) for f in Path("dist").rglob("*.html") if "emrldco" in f.read_text("utf-8")]
     assert ima in ([], ["index.html"])
     if ima: assert 'type="email"' not in Path("dist/index.html").read_text("utf-8")
+
+def test_dopune(monkeypatch):
+    pravi = sajt.js; dop = {"maraton-u-milanu-2027": {"datum": "2027-04-11", "duzine": [10, 21.1], "vreme": "08:30", "link": "https://x.rs/"}, "maraton-u-rimu-2027": {"skloni": True}}
+    monkeypatch.setattr(sajt, "js", lambda p: dop if p.endswith("dopune.json") else pravi(p))
+    t = {x["slug"]: x for x in sajt.ucitaj_trke(date(2027, 1, 7))}; m = t["maraton-u-milanu-2027"]
+    assert (str(m["datum"]), str(m["kraj"]), m["distance"], m["vreme"], m["link"]) == ("2027-04-11", "2027-04-11", ["10 km", "21,1 km"], "08:30", "https://x.rs/") and "maraton-u-rimu-2027" not in t
+
+def test_slike_za_deljenje():
+    import kartice
+    cfg = sajt.yml("podesavanja.yml")
+    for t in sajt.ucitaj_trke(date(2026, 12, 27))[:3]: t = sajt.na_jeziku(t, cfg, True); assert kartice.nacrtaj(t, False).size == (1200, 630) and kartice.nacrtaj(t, True).size == (1080, 1920)
+    assert kartice.latinicom("Ванилица Љубав") == "Vanilica Ljubav"

@@ -7,7 +7,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 from urllib.parse import quote, urlencode
 import markdown, nh3, yaml
-import ideje, mejl
+import ideje, kartice, mejl
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 from markupsafe import Markup
 
@@ -71,7 +71,7 @@ def ucitaj_trke(danas):
         r = next((t for t in trke if (t.get("id") is None or a["izvor"] == "Prijava organizatora") and ista(t, a)), None)
         if r: r.setdefault("vreme", a.get("vreme")); r.setdefault("izvor", a["izvor"]); continue
         trke.append(a)
-    gradovi, zauzeto, out = js("podaci/gradovi.json"), set(), []
+    gradovi, zauzeto, out, dopune = js("podaci/gradovi.json"), set(), [], js("podaci/dopune.json")
     for t in sorted(trke, key=lambda t: (t["datum"], t["naziv"])):
         t["kraj"] = d(t.get("kraj", t["datum"]))
         if t["kraj"] < danas: continue
@@ -80,13 +80,18 @@ def ucitaj_trke(danas):
         if str(t["datum"].year) not in s: s += f"-{t['datum'].year}"
         while s in zauzeto: s += "-2"
         zauzeto.add(s)
+        dop = dopune.get(s) or {}                       # podaci koje je vlasnik odobrio na /upravljanje/
+        if dop.get("skloni"): continue
+        if dop.get("datum"): n = d(dop["datum"]); t["kraj"] += n - t["datum"]; t.update(datum=n, potvrdjeno=True)
+        if dop.get("duzine"): t["distance"] = [f"{k:g} km".replace(".", ",") for k in dop["duzine"]]
+        t.update({k: dop[k] for k in ("vreme", "start", "link") if dop.get(k)})
         dist = t.get("distance") or []
         if not dist and "polumaraton" in s: dist = ["21,1 km"]
         vrsta = t.get("vrsta") or ("trail" if re.search(r"tr[ae]i?j?l|sky|ultra|planin", s) else "ulica")
         t.update(slug=s, g=g, distance=dist, duz=duzine(dist), vrsta=vrsta, potvrdjeno=t.get("potvrdjeno", True),
                  tekst=datum_tekst(t["datum"], t["kraj"]), dan=DANI[t["datum"].weekday()], url=f"trka/{s}/")
         out.append(t)
-    return out
+    return sorted(out, key=lambda t: (t["datum"], t["naziv"]))
 
 def ceka_datum(danas):
     """Trke bez objavljenog datuma. Trka nestaje sa spiska kad joj vlasnik upiše datum ili kad prođe očekivani mesec."""
@@ -351,7 +356,7 @@ def napravi(danas=None, pregled=None):
     vreme = js("podaci/vreme.json"); PUT_CEO.clear(); teme = [] if pregled else tematske(sve_trke); PUT_CEO.update({x["put"]: x["put_en"] for x in teme}); PUT_CEO["trke/ovog-vikenda/"] = "en/races/this-weekend/"
     env = Environment(loader=FileSystemLoader(K / "sabloni"), autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True, undefined=StrictUndefined)
     env.filters["sl"] = slug
-    env.globals.update(cfg=cfg, pregled=bool(pregled), osnova="gola.html" if pregled else "osnova.html", partneri=any((cfg.get("partneri") or {}).values()), vesti=vesti, tema_ime=TEME, agencija=put, paketi=PAKETI, tematske=teme)
+    env.globals.update(cfg=cfg, pregled=bool(pregled), ima_podkast=bool(pregled) or bool(tekstovi["podkast"]), osnova="gola.html" if pregled else "osnova.html", partneri=any((cfg.get("partneri") or {}).values()), vesti=vesti, tema_ime=TEME, agencija=put, paketi=PAKETI, tematske=teme)
     strane, parovi, naz = {}, {}, cfg["naziv"]
     mejlovi = {}
     for i in ideje.IDEJE + [ideje.DVE]: PUT_CEO[f"ideje/{i[0]}/"] = f"en/ideas/{i[1]}/"
@@ -390,7 +395,7 @@ def napravi(danas=None, pregled=None):
             ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku", "napisi-pricu", "ideje", "ekipe", "prijavi-ekipu", "shop") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
             drugi = p if ima else p.split("/")[0] + "/"
             put = adresa_puta(p, en)
-            strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, **k})
+            strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, "slika_deljenja": None, **k})
         serijal = sorted([b for b in T["blog"] if b["serijal"]], key=lambda b: b["epizoda"])
         P = [putovanje_na_jeziku(p, trke, gradovi, en) for p in put["putovanja"]]
         for t in trke: t["ide"] = next((p for p in P if p["trka_strana"] == t["url"] and not p["rasprodato"]), None)
@@ -411,7 +416,7 @@ def napravi(danas=None, pregled=None):
             blizu = sorted((x for x in trke if x is not t and x["drz"] == t["drz"]), key=lambda x: abs((x["datum"] - t["datum"]).days))[:3]
             dodaj(t["url"], "trka.html", f"{t['ime']}: {'date, where to stay and things to do' if en else 'datum, smeštaj i šta obići u okolini'} | {naz}",
                   f"{t['ime']}, {t['mesto']}, {t['tekst']}{'. Entry, places to stay, transport, food and sights.' if en else ' Prijava, smeštaj, prevoz, gde jesti i šta obići.'}",
-                  t=t, blizu=blizu, ld=Markup(json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")) if t["potvrdjeno"] else None)
+                  t=t, blizu=blizu, slika_deljenja=None if pregled else f"/slike/{'race' if en else 'trka'}/{t['slug']}.jpg", ld=Markup(json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")) if t["potvrdjeno"] else None)
         dodaj("blog/", "blog.html", f"Blog | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=[b for b in T["blog"] if not b["serijal"]], niz=serijal)
         dodaj("podkast/", "podkast.html", f"{_('Podkast')} | {naz}", _("Razgovori sa trkačima o trkama, treninzima i putovanjima."), lista=T["podkast"])
         if P: dodaj("putovanja/", "putovanja.html", f"{_('Putovanja na trke')} | {naz}", _("Organizovana putovanja na trke: datumi, cene i link ka agenciji."), lista=P)
@@ -473,6 +478,11 @@ def napravi(danas=None, pregled=None):
         f = dist / put / "index.html"; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(html, "utf-8")
     (dist / "404.html").write_text(nema, "utf-8")
     for t in sve_trke: (dist / t["url"] / "trka.ics").write_text(ics([t], cfg["adresa"]), "utf-8", newline="")
+    for en in (False, True):                             # slika kad se trka podeli, i slika za Story
+        for t in [na_jeziku(t, cfg, en) for t in sve_trke]:
+            kartice.napravi(t, dist / "slike" / ("race" if en else "trka") / f"{t['slug']}.jpg")
+            if not en: kartice.napravi(t, dist / "slike/story" / f"{t['slug']}.jpg", True)
+    (dist / "sve-trke.json").write_text(json.dumps([dict(slug=t["slug"], ime=t["naziv"], mesto=t["grad"], datum=str(t["datum"]), duzine=" / ".join(x.replace(" km", "") for x in t["distance"]), vreme=t.get("vreme") or "", start=t.get("start") or "", link=t.get("link") or "") for t in sve_trke], ensure_ascii=False), "utf-8")
     (dist / "cekamo.json").write_text(json.dumps(cekamo_json(sve_trke, danas), ensure_ascii=False), "utf-8")
     (dist / "kalendar.ics").write_text(ics(sve_trke, cfg["adresa"]), "utf-8", newline="")
     for en in (False, True):

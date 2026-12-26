@@ -4,3 +4,4 @@ __pycache__/
 poruka.md
 .wrangler/
 node_modules/
+.kes/

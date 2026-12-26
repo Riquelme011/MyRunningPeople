@@ -6,6 +6,7 @@
 {% if istaknute %}<nav class="sledece" aria-label="{{ _('Uskoro na startu') }}">{% for t in istaknute %}<a href="{{ u(t.url) }}"{% if loop.first %} class="vidi"{% endif %}><b>{{ t.bib }}</b><span><strong>{{ t.ime }}</strong><small>{{ t.mesto }}, <i data-odbroj="{{ t.datum }}">{{ t.tekst }}</i></small></span></a>{% endfor %}</nav>{% endif %}
 <form class="filteri" role="search">
 <label>{{ _('Traži') }}<input type="search" name="tekst" placeholder="{{ _('Trka ili grad') }}" autocomplete="off"></label>
+<button type="button" class="dugme obris jos-filtera" aria-expanded="false" hidden>{{ _('Još filtera') }}</button>
 <label>{{ _('Dužina') }}<select name="duz"><option value="">{{ _('Sve dužine') }}</option>{% for v, n in [('do10', 'Do 10 km'), ('do20', '11 do 20 km'), ('polu', 'Polumaraton'), ('do42', '22 do 41 km'), ('maraton', 'Maraton'), ('ultra', 'Ultra')] %}<option value="{{ v }}">{{ _(n) }}</option>{% endfor %}</select></label>
 <label>{{ _('Država') }}<select name="zemlja"><option value="">{{ _('Sve države') }}</option>{% for z in zemlje %}<option>{{ z }}</option>{% endfor %}</select></label>
 <label>{{ _('Podloga') }}<select name="vrsta"><option value="">{{ _('Sve podloge') }}</option><option value="ulica">{{ _('Ulica') }}</option><option value="trail">{{ _('Trail') }}</option></select></label>

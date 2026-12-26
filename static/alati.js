@@ -72,4 +72,14 @@ const pt=$('#put');if(pt){const P=JSON.parse(pt.dataset.put),s=$('#polazak'),r=M
   const k=$('[data-kolima]',pt);if(k)k.hidden=isti||P.uvek};
  try{const z=localStorage.getItem(KP);if(z&&[...s.options].some(o=>o.value===z)){s.value=z;crtaj()}}catch{}
  s.addEventListener('change',()=>{crtaj();try{localStorage.setItem(KP,s.value)}catch{}})}
+
+// ---------- podeli trku i dopuni podatke
+const pd=$('#podeli-trku');if(pd){pd.hidden=false;const n=pd.textContent;pd.addEventListener('click',async()=>{const u=$('link[rel=canonical]').href;if(navigator.share&&matchMedia('(pointer:coarse)').matches)try{return await navigator.share({title:$('h1').textContent,url:u})}catch(e){if(e.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(u);pd.textContent=EN?'Link copied':'Link je kopiran'}catch{prompt(EN?'Copy:':'Kopiraj:',u)}setTimeout(()=>pd.textContent=n,2000)})}
+const dp=$('#dopuna');if(dp){const por=$('.poruka',dp),d=$('.dugme',dp);
+ const G=EN?{prazno:'Please fill in at least one field.',vreme:'Please check the start time.',duzine:'Please enter distances as numbers, for example 5 / 10 / 21.1.',link:'Please enter a working link.',mejl:'That email address does not look right.',previse:'Too many attempts. Please wait a minute.',puno:'We have too many submissions right now. Please try again in a few days.',x:'It did not work this time. Please try again.',ok:'Thank you! We will check the details and update the race.'}
+ :{prazno:'Popuni bar jedno polje.',vreme:'Proveri vreme starta.',duzine:'Upiši dužine brojevima, na primer 5 / 10 / 21,1.',link:'Upiši ispravan link.',mejl:'Mejl adresa nije ispravna.',previse:'Previše pokušaja. Sačekaj minut.',puno:'Trenutno imamo previše prijava. Pokušaj ponovo za nekoliko dana.',x:'Nije uspelo. Pokušaj ponovo.',ok:'Hvala! Proverićemo podatke i dopuniti trku.'};
+ dp.addEventListener('submit',async e=>{e.preventDefault();const lose=y=>{por.textContent=G[y]||G.x;por.className='poruka greska';dp[y]?.focus?.()},x={trka:dp.dataset.trka};for(const i of['duzine','vreme','start','link','poruka','mejl','sajt'])x[i]=dp[i].value.trim();
+  if(!x.duzine&&!x.vreme&&!x.start&&!x.link&&!x.poruka)return lose('prazno');
+  d.disabled=true;por.className='poruka';por.textContent='';try{const r=await fetch('/api/dopuna',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(x)}),o=await r.json().catch(()=>({}));if(!r.ok)return lose(o.greska);dp.reset();por.textContent=G.ok}catch{lose('x')}finally{d.disabled=false}})}
 }
