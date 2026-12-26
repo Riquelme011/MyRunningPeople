@@ -73,17 +73,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Hram_svetog_save_beograd_0005_(edited).jpg",
    "w": 1078,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Belgrade is the capital and largest city of Serbia. It is located at the confluence of the Sava and Danube rivers and at the crossroads of the Pannonian Plain and the Balkan Peninsula. According to the 2022 census, the population of Belgrade city proper stands at 1,197,114, its contiguous urban area has 1,298,661 inhabitants, while the population of the city's administrative area (which roughly corresponds to its metro area) totals 1,682,720 people.",
-    "izvor": "https://en.wikipedia.org/wiki/Belgrade"
-   },
-   "sr": {
-    "tekst": "Beograd je glavni i najveći grad Srbije. Leži na ušću Save u Dunav, gde se Panonska nizija spaja sa Balkanskim poluostrvom. Beograd je upravno sedište grada Beograda, posebne teritorijalne jedinice sa svojom mesnom samoupravom.",
-    "izvor": "https://sr.wikipedia.org/wiki/Београд"
-   }
   }
  },
  "Novi Sad": {
@@ -151,17 +140,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Zagreb_Church_of_St._Mark_(34411766366).jpg",
    "w": 1200,
    "h": 800
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Zagreb is the capital and largest city of Croatia. It is in the north of the country, along the Sava River, at the southern slopes of the Medvednica mountain. Zagreb stands near the international border between Croatia and Slovenia at an elevation of approximately 158 m (518 ft) above sea level.",
-    "izvor": "https://en.wikipedia.org/wiki/Zagreb"
-   },
-   "sr": {
-    "tekst": "Zagreb je glavni i najveći grad Hrvatske. Nalazi se na severu zemlje, uz reku Savu, na južnim obroncima planine Medvednice. Zagreb se nalazi u blizini međunarodne granice između Hrvatske i Slovenije.",
-    "izvor": "https://sr.wikipedia.org/wiki/Загреб"
-   }
   }
  },
  "Ljubljana": {
@@ -235,17 +213,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Ljubljanski_grad_in_Grajski_gri%C4%8D.jpg",
    "w": 1200,
    "h": 800
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Ljubljana is the capital and largest city of Slovenia, located along a trade route between the northern Adriatic Sea and the Danube region, north of the country's largest marsh; it has been inhabited since prehistoric times. It is the country's cultural, educational, economic, political and administrative centre and the seat of the Urban Municipality of Ljubljana. During antiquity, a Roman city called Emona stood in the area.",
-    "izvor": "https://en.wikipedia.org/wiki/Ljubljana"
-   },
-   "sr": {
-    "tekst": "Ljubljana je glavni i najveći grad Slovenije.",
-    "izvor": "https://sr.wikipedia.org/wiki/Љубљана"
-   }
   }
  },
  "Skoplje": {
@@ -343,17 +310,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Lisbon_(36831596786)_(cropped).jpg",
    "w": 1200,
    "h": 621
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Lisbon is the capital and most populous city of Portugal, with an estimated population of 658,236 as of 2025, within its administrative limits and 3,353,000 within the metropolis, as of 2025. The city lies in the western part of the Iberian Peninsula, fronting the northern shore of the River Tagus.",
-    "izvor": "https://en.wikipedia.org/wiki/Lisbon"
-   },
-   "sr": {
-    "tekst": "Lisabon glavni je grad Portugalije. Ujedno je i najveći grad u državi i središte portugalske politike, privrede i kulture.",
-    "izvor": "https://sr.wikipedia.org/wiki/Лисабон"
-   }
   }
  },
  "Rim": {
@@ -397,17 +353,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
    "w": 1200,
    "h": 841
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Rome is the capital and largest city of Italy. It is also the administrative centre of the Lazio region and of the Metropolitan City of Rome. A special municipality named Roma Capitale with a population of 2.7 million in an area of 1,287.36 km2 (497.1 mi2), Rome is the third most populous city in the European Union by population within city limits.",
-    "izvor": "https://en.wikipedia.org/wiki/Rome"
-   },
-   "sr": {
-    "tekst": "Rim je glavni grad Italije. Takođe je glavni grad regije Lacio, centar Metropolitanskog grada Rima i posebna opština pod nazivom Comune di Roma Capitale.",
-    "izvor": "https://sr.wikipedia.org/wiki/Рим"
-   }
   }
  },
  "Prag": {
@@ -448,13 +393,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Prague_(6365119737).jpg",
    "w": 1200,
    "h": 713
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Prague is the capital and largest city of the Czech Republic and the historical capital of Bohemia. Located on the Vltava River, the city has a population of about 1.4 million, making it the twelfth-largest city in the European Union. Its metropolitan area is home to approximately 2.3 million people.",
-    "izvor": "https://en.wikipedia.org/wiki/Prague"
-   }
   }
  },
  "Berlin": {
@@ -519,13 +457,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
    "w": 1200,
    "h": 800
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Berlin is the capital and largest city of Germany. With 3.8 million inhabitants, it has the highest population within its city limits of any city in the European Union (EU). The metropolis is also one of the states of Germany, being the third-smallest state in the country by area.",
-    "izvor": "https://en.wikipedia.org/wiki/Berlin"
-   }
   }
  },
  "Beč": {
@@ -590,17 +521,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
    "w": 1200,
    "h": 819
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Vienna is the capital, most populous city, and one of the nine states of Austria. It is Austria's primate city, with just over two million inhabitants. Its larger metropolitan area has a population of nearly 2.9 million, representing nearly one-third of the country's population.",
-    "izvor": "https://en.wikipedia.org/wiki/Vienna"
-   },
-   "sr": {
-    "tekst": "Beč (nem. Wien, bečki dijalekt Wean, mađ. Bécs, arhaično Vijena od ital.",
-    "izvor": "https://sr.wikipedia.org/wiki/Беч"
-   }
   }
  },
  "London": {
@@ -684,17 +604,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
    "w": 1200,
    "h": 800
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "London is the capital and largest city of England and the United Kingdom, with a population of 9.14 million people in 2025. Its wider metropolitan area is the largest in Western Europe, with a population of 15.4 million. London stands on the River Thames in southeast England, at the head of a 50-mile (80 km) tidal estuary down to the North Sea, and has been a major settlement for nearly 2,000 years.",
-    "izvor": "https://en.wikipedia.org/wiki/London"
-   },
-   "sr": {
-    "tekst": "London je glavni i najveći grad Engleske i Ujedinjenog Kraljevstva i središte regije Širi London. Antički Londinium (lat.",
-    "izvor": "https://sr.wikipedia.org/wiki/Лондон"
-   }
   }
  },
  "Madrid": {
@@ -760,17 +669,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg",
    "w": 1191,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Madrid is the capital and largest city of Spain. It has a population of over 3.4 million in the city proper as of 2026, and a metropolitan area population of approximately 6.8 million. Madrid is the second-largest city in the European Union (EU), after Berlin, and its metropolitan area is the second-largest in the EU, after Paris.",
-    "izvor": "https://en.wikipedia.org/wiki/Madrid"
-   },
-   "sr": {
-    "tekst": "Madrid je glavni grad Kraljevine Španije i autonomne zajednice Madrid. Region (Madrid sa okolinom) se sa oko 5 miliona stanovnika ubraja u najveće evropske metropole.",
-    "izvor": "https://sr.wikipedia.org/wiki/Мадрид"
-   }
   }
  },
  "Kopenhagen": {
@@ -828,17 +726,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg",
    "w": 1200,
    "h": 800
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Copenhagen is the capital and most populous city of Denmark, with an urban population of 1.4 million. The city is situated mainly on the island of Zealand (Sjælland), with a smaller part on the island of Amager. Copenhagen is separated from Malmö, Sweden, by the Øresund strait.",
-    "izvor": "https://en.wikipedia.org/wiki/Copenhagen"
-   },
-   "sr": {
-    "tekst": "Kopenhagen je glavni i najmnogoljudniji grad Danske, sa stanovništvom od oko 660.000 u samom gradu i 1,4 miliona u širem području. Grad se nalazi na ostrvima Seland i Amager, odvojen od Malmea, Švedske, moreuzom Eresund.",
-    "izvor": "https://sr.wikipedia.org/wiki/Копенхаген"
-   }
   }
  },
  "Tromse": {
@@ -872,13 +759,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Arctic_Cathedral_in_Tromsoe.jpg",
    "w": 1200,
    "h": 800
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Tromsø is a city in Tromsø Municipality in Troms county, Norway. The city is the administrative centre of the municipality and the county. The city is located on the island of Tromsøya which sits in the Tromsøysundet strait, just off the mainland of Northern Norway.",
-    "izvor": "https://en.wikipedia.org/wiki/Tromsø"
-   }
   }
  },
  "Interlaken": {
@@ -943,17 +823,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Goldswil-Viadukt_Panorama_mit_Interlaken_im_Hintergrund_2.jpg",
    "w": 1200,
    "h": 886
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Interlaken is a Swiss town and municipality in the Interlaken-Oberhasli administrative district in the canton of Bern. It is a tourist destination in the Bernese Oberland region of the Swiss Alps, and the main transport gateway to the mountains and lakes of that region. The town is located on flat alluvial land called Bödeli between two lakes, Brienz to the east and Thun to the west, and alongside the river Aare, which flows between them.",
-    "izvor": "https://en.wikipedia.org/wiki/Interlaken"
-   },
-   "sr": {
-    "tekst": "Interlaken (nem. Interlaken, fr. Interlaken, ital.",
-    "izvor": "https://sr.wikipedia.org/wiki/Интерлакен"
-   }
   }
  },
  "Kardif": {
@@ -1014,17 +883,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Cardiff_Castle_-_2022-08-18_(18).jpg",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Cardiff is the capital and largest city of Wales. Cardiff had a population of 381,516 in 2025 and forms a principal area officially known as the City and County of Cardiff (Welsh: Dinas a Sir Caerdydd). The city is the eleventh largest in the United Kingdom.",
-    "izvor": "https://en.wikipedia.org/wiki/Cardiff"
-   },
-   "sr": {
-    "tekst": "Kardif je grad u Ujedinjenom Kraljevstvu i glavni i najveći grad Velsa.",
-    "izvor": "https://sr.wikipedia.org/wiki/Кардиф"
-   }
   }
  },
  "Budimpešta": {
@@ -1098,17 +956,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg",
    "w": 1200,
    "h": 672
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Budapest is the capital and largest city of Hungary. With 1.7 million inhabitants, it is Hungary's primate city, and the larger metropolitan area it anchors accounts for one-third of the country's population and more than 40% of the country's economic output. Budapest is Hungary's political, economic, and cultural center, among the ten largest cities in the European Union, and the second largest urban area in Central and Eastern Europe.",
-    "izvor": "https://en.wikipedia.org/wiki/Budapest"
-   },
-   "sr": {
-    "tekst": "Budimpešta je glavni i najveći grad Mađarske. Nalazi se na severu zemlje i leži na Panonskoj niziji.",
-    "izvor": "https://sr.wikipedia.org/wiki/Будимпешта"
-   }
   }
  },
  "Valensija": {
@@ -1149,17 +996,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Malvarrosa_Beach,_Valencia,_Spain_(29812271043).jpg",
    "w": 1200,
    "h": 675
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Valencia, known officially in Valencian as València, is the capital and largest city of the Valencian Community and the province of the same name in Spain. It is located on the banks of the Turia, on the east coast of the Iberian Peninsula on the Mediterranean Sea. With a population of 849,682, it is the 3rd most populous city in Spain.",
-    "izvor": "https://en.wikipedia.org/wiki/Valencia"
-   },
-   "sr": {
-    "tekst": "Valensija je glavni grad Valensijske autonomne zajednice, kao i pokrajine Valensija.",
-    "izvor": "https://sr.wikipedia.org/wiki/Валенсија"
-   }
   }
  },
  "Venecija": {
@@ -1198,17 +1034,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Rialto_2025_4.jpg",
    "w": 1200,
    "h": 800
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Venice is a coastal city in northeastern Italy and the capital of the region of Veneto, as well as the Metropolitan City of Venice. It is built on a group of 126 islands that are separated by expanses of open water and by canals; portions of the city are linked by 472 bridges. The islands are in the shallow Venetian Lagoon, an enclosed bay lying between the mouths of the Po and the Piave rivers (more exactly between the Brenta and the Sile).",
-    "izvor": "https://en.wikipedia.org/wiki/Venice"
-   },
-   "sr": {
-    "tekst": "Venecija je grad na severoistoku Italije i glavni grad Veneta.",
-    "izvor": "https://sr.wikipedia.org/wiki/Венеција"
-   }
   }
  },
  "Istanbul": {
@@ -1268,17 +1093,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
    "w": 1200,
    "h": 726
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Istanbul, historically known as Constantinople, is the largest city in Turkey, housing the country's economic, cultural, and historical center. It has a population of over 15 million, being home to about 18% of the population of Turkey. Istanbul is a megacity considered among the largest cities in Europe.",
-    "izvor": "https://en.wikipedia.org/wiki/Istanbul"
-   },
-   "sr": {
-    "tekst": "Istanbul, kroz istoriju poznat kao Vizantion, Konstantinopolj i Carigrad, najnaseljeniji je grad u Turskoj Republici i privredno, kulturno i istorijsko središte zemlje. Istanbul je transkontinentalni grad u Evroaziji, smješten na Bosforskom moreuzu (koji razdvaja Evropu i Aziju) između Mramornog i Crnog mora.",
-    "izvor": "https://sr.wikipedia.org/wiki/Истанбул"
-   }
   }
  },
  "Atina": {
@@ -1344,17 +1158,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
    "w": 1144,
    "h": 804
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Athens is the capital and largest city of Greece. A significant coastal urban area in the Mediterranean, Athens is also the capital of the Attica region and is the southernmost capital on the European mainland. With its urban area's population numbering over 3.6 million, it is the eighth-largest urban area in the European Union (EU).",
-    "izvor": "https://en.wikipedia.org/wiki/Athens"
-   },
-   "sr": {
-    "tekst": "Atina je glavni i najveći grad Grčke periferije Atika. Jedan je od najpoznatijih gradova Evrope.",
-    "izvor": "https://sr.wikipedia.org/wiki/Атина"
-   }
   }
  },
  "Smederevska Palanka": {
@@ -1380,17 +1183,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Smederevska_Palanka_-_pogled.jpg",
    "w": 1024,
    "h": 768
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Smederevska Palanka is a town and municipality located in the Podunavlje District and the geographical region of Šumadija. According to the 2022 census, the town has 20,345 while the municipality has 42,192 inhabitants.",
-    "izvor": "https://en.wikipedia.org/wiki/Smederevska_Palanka"
-   },
-   "sr": {
-    "tekst": "Smederevska Palanka je gradsko naselje u Srbiji i sedište istoimene opštine u Podunavskom upravnom okrugu. Prema popisu iz 2022. bilo je 20.345 stanovnika.",
-    "izvor": "https://sr.wikipedia.org/wiki/Смедеревска_Паланка"
-   }
   }
  },
  "Bačka Palanka": {
@@ -1418,17 +1210,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:RS-BP-Pal%C3%A1nka14.JPG",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Bačka Palanka is a town and municipality located in the South Bačka District of the autonomous province of Vojvodina, Serbia. It is situated on the left bank of the Danube. In 2022 the town had a total population of 25,476, while Bačka Palanka municipality had 48,265 inhabitants.",
-    "izvor": "https://en.wikipedia.org/wiki/Bačka_Palanka"
-   },
-   "sr": {
-    "tekst": "Bačka Palanka je gradsko naselje u Srbiji i sedište istoimene opštine u Južnobačkom upravnom okrugu. Prema popisu iz 2022. bilo je 25.476 stanovnika.",
-    "izvor": "https://sr.wikipedia.org/wiki/Бачка_Паланка"
-   }
   }
  },
  "Avala": {
@@ -1473,17 +1254,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Avala2015.JPG",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Avala is a mountain in central Serbia. It is situated to the southeast of Belgrade and provides a panoramic view of the city as well as of Banat and Šumadija, as the surrounding area on all sides is mostly lowlands. It stands at 511 metres (1,677 ft) above sea level, which means that it enters the locally defined mountain category just by 11 m (36 ft).",
-    "izvor": "https://en.wikipedia.org/wiki/Avala"
-   },
-   "sr": {
-    "tekst": "Avala je niska planina, 16,6 km južno od Beograda. Predstavlja severni kraj šumadijske grede, koja se od Rudnika provlači kroz nisku Šumadiju i predstavlja razvođe između slivova Save i Dunava. Visoka je 511 m (vrh Žrnov) i uzdiže se oko 200 m iznad okolnog talasastog terena.",
-    "izvor": "https://sr.wikipedia.org/wiki/Авала"
-   }
   }
  },
  "Ugrinovci": {
@@ -1510,8 +1280,7 @@
    }
   ],
   "osm_provera": "2026-12-26",
-  "foto_provera": "2026-12-26",
-  "opis_provera": "2026-12-26"
+  "foto_provera": "2026-12-26"
  },
  "Petrovac na Mlavi": {
   "en": "Petrovac na Mlavi",
@@ -1527,18 +1296,7 @@
    }
   ],
   "osm_provera": "2026-12-26",
-  "foto_provera": "2026-12-26",
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Petrovac, also known as Petrovac na Mlavi is a town and municipality located in the Braničevo District of eastern Serbia. In 2022, the population of the town is 6,958, while the population of the municipality is 25,900.",
-    "izvor": "https://en.wikipedia.org/wiki/Petrovac,_Serbia"
-   },
-   "sr": {
-    "tekst": "Petrovac na Mlavi je gradsko naselje u Srbiji i sedište istoimene opštine u Braničevskom okrugu. Prema popisu iz 2022. bilo je 6.958 stanovnika.",
-    "izvor": "https://sr.wikipedia.org/wiki/Петровац_на_Млави"
-   }
-  }
+  "foto_provera": "2026-12-26"
  },
  "Crni vrh, Bor": {
   "en": "Bor",
@@ -1559,8 +1317,7 @@
    }
   ],
   "prikaz_en": "Crni Vrh, Bor",
-  "foto_provera": "2026-12-26",
-  "opis_provera": "2026-12-26"
+  "foto_provera": "2026-12-26"
  },
  "Prijepolje": {
   "en": "Prijepolje",
@@ -1584,17 +1341,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%90%D0%9D%D0%90%D0%A1%D0%A2%D0%98%D0%A0_%D0%9C%D0%98%D0%9B%D0%95%D0%A8%D0%95%D0%92%D0%90,%D0%9F%D0%A0%D0%98%D0%88%D0%95%D0%9F%D0%9E%D0%89%D0%95,%D0%A1%D0%A0%D0%91%D0%98%D0%88%D0%90.........jpg",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Prijepolje is a town and municipality located in the Zlatibor District of southwestern Serbia. As of 2022, the town has 11,928 inhabitants, while the municipality has 32,214 inhabitants.",
-    "izvor": "https://en.wikipedia.org/wiki/Prijepolje"
-   },
-   "sr": {
-    "tekst": "Prijepolje je gradsko naselje u Srbiji i sedište istoimene opštine u Zlatiborskom upravnom okrugu. Smešteno je na ušću Mileševke u Lim, u podnožju planine Jadovnik. U njegovoj neposrednoj blizini je manastir Mileševa i stari grad Mileševac.",
-    "izvor": "https://sr.wikipedia.org/wiki/Пријепоље"
-   }
   }
  },
  "Maslenica": {
@@ -1643,17 +1389,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Maslenica.jpg",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Maslenica is a village in the municipality of Jasenice in Zadar County, Dalmatia, Croatia. It is situated in Novigrad Sea. Waters are quite clear due to the Zrmanja river which flows into this gulf.",
-    "izvor": "https://en.wikipedia.org/wiki/Maslenica"
-   },
-   "sr": {
-    "tekst": "Maslenica je naseljeno mesto u opštini Jasenice, Zadarska županija, Hrvatska.",
-    "izvor": "https://sr.wikipedia.org/wiki/Масленица_(насеље)"
-   }
   }
  },
  "Varaždin": {
@@ -1686,17 +1421,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Vara%C5%BEdin_Center_Croatia_2025.jpg",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Varaždin is a city in Northern Croatia, 81 km north-east of Zagreb. The total population is 46,946, with 38,839 in the city settlement itself (2011). The city is best known for its baroque buildings, music, textile, food, and IT industry.",
-    "izvor": "https://en.wikipedia.org/wiki/Varaždin"
-   },
-   "sr": {
-    "tekst": "Varaždin je grad u Hrvatskoj i administrativno središte Varaždinske županije.",
-    "izvor": "https://sr.wikipedia.org/wiki/Вараждин"
-   }
   }
  },
  "Slavonski Brod": {
@@ -1725,17 +1449,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Tvr%C4%91ava_Brod_(Brod_Fortress,_Slavonski_Brod,_Croatia).jpg",
    "w": 1200,
    "h": 793
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Slavonski Brod is a city in eastern Croatia, near the border with Bosnia and Herzegovina. As one of the principal cities in the historical regions of Slavonia and Posavina, Slavonski Brod is the 7th largest city in the country, with a population of 59,141 as of the 2011 census. It is the centre of Brod-Posavina County and a major river port on the Sava river.",
-    "izvor": "https://en.wikipedia.org/wiki/Slavonski_Brod"
-   },
-   "sr": {
-    "tekst": "Slavonski Brod je grad u Hrvatskoj i administrativno središte Brodsko-posavske županije. Prema rezultatima popisa iz 2021. u gradu je živelo 49.891 stanovnika, a u samom naselju je živelo 45.005 stanovnika.",
-    "izvor": "https://sr.wikipedia.org/wiki/Славонски_Брод"
-   }
   }
  },
  "Sveti Martin na Muri": {
@@ -1781,17 +1494,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Sv.Martin_na_Muri_(Croatia)_-_centar.jpg",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Sveti Martin na Muri is a village and municipality in Međimurje County, in northern Croatia.",
-    "izvor": "https://en.wikipedia.org/wiki/Sveti_Martin_na_Muri"
-   },
-   "sr": {
-    "tekst": "Sveti Martin na Muri je naseljeno mesto i sedište opštine u Međimurskoj županiji, Hrvatska. Do teritorijalne reorganizacije u Hrvatskoj nalazio se u sastavu bivše velike opštine Čakovec.",
-    "izvor": "https://sr.wikipedia.org/wiki/Свети_Мартин_на_Мури"
-   }
   }
  },
  "Rovinj": {
@@ -1823,17 +1525,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Rovinj,_Croatia.jpg",
    "w": 1200,
    "h": 800
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Rovinj is a town in west Croatia situated on the north Adriatic Sea with a population of 12,968 (2021). Located on the western coast of the Istrian peninsula, it is a popular tourist resort and beach destination, in addition to being an active fishing port. Istriot, a Romance language once widely spoken in this part of Istria, is still spoken by some of the residents.",
-    "izvor": "https://en.wikipedia.org/wiki/Rovinj"
-   },
-   "sr": {
-    "tekst": "Rovinj je grad u Hrvatskoj, u Istarskoj županiji. Prema popisu iz 2021.",
-    "izvor": "https://sr.wikipedia.org/wiki/Ровињ"
-   }
   }
  },
  "Osijek": {
@@ -1865,17 +1556,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Osijek-Tvrdja_DSC_0144_999.jpg",
    "w": 1200,
    "h": 535
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Osijek is the largest city and the economic and cultural hub of the eastern Croatian region of Slavonia, as well as the administrative seat of Osijek-Baranja County. It is the fourth-largest city in Croatia, with a population of 96,313 recorded in the 2021 census. The city is situated on the southern bank of the Drava River, 25 km (16 mi) upstream from its confluence with the Danube, at an elevation of 94 m (308 ft).",
-    "izvor": "https://en.wikipedia.org/wiki/Osijek"
-   },
-   "sr": {
-    "tekst": "Osijek je grad u Hrvatskoj i administrativno središte Osječko-baranjske županije.",
-    "izvor": "https://sr.wikipedia.org/wiki/Осијек"
-   }
   }
  },
  "Čakovec": {
@@ -1900,17 +1580,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Stari_grad_Zrinskih,_%C4%8Cakovec_(2021).JPG",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Čakovec is a city in Northern Croatia, located around 90 kilometres (56 miles) north of Zagreb, the Croatian capital, and close to the borders with Slovenia and Hungary. Čakovec is both the county seat and the largest city of Međimurje County, the northernmost, smallest and most densely populated Croatian county. It is situated centrally in the lowland part of the region, along the Trnava river.",
-    "izvor": "https://en.wikipedia.org/wiki/Čakovec"
-   },
-   "sr": {
-    "tekst": "Čakovec je grad u Hrvatskoj i administrativno središte Međimurske županije.",
-    "izvor": "https://sr.wikipedia.org/wiki/Чаковец"
-   }
   }
  },
  "Rijeka": {
@@ -1942,17 +1611,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Trsatski_kastel.jpg",
    "w": 1080,
    "h": 719
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Rijeka is the principal seaport and the third-largest city in Croatia. It is located in Primorje-Gorski Kotar County on Kvarner Bay, an inlet of the Adriatic Sea and in 2021 had a population of 107,964 inhabitants.",
-    "izvor": "https://en.wikipedia.org/wiki/Rijeka"
-   },
-   "sr": {
-    "tekst": "Rijeka je grad u Hrvatskoj i administrativno središte Primorsko-goranske županije.",
-    "izvor": "https://sr.wikipedia.org/wiki/Ријека_(град)"
-   }
   }
  },
  "Virovitica": {
@@ -1976,17 +1634,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Dvorac_Peja%C4%8Devi%C4%87_Virovitica.jpg",
    "w": 1200,
    "h": 803
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Virovitica is a Croatian city near the Hungarian border. It is situated near the Drava river and belongs to the historic region of Slavonia. Virovitica has a population of 14,688, with 21,291 people in the municipality (census 2011).",
-    "izvor": "https://en.wikipedia.org/wiki/Virovitica"
-   },
-   "sr": {
-    "tekst": "Virovitica je grad u Hrvatskoj i administrativno središte Virovitičko-podravske županije.",
-    "izvor": "https://sr.wikipedia.org/wiki/Вировитица"
-   }
   }
  },
  "Karlovac": {
@@ -2022,17 +1669,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Dubovac_Castle_in_Karlovac11,_Croatia.jpg",
    "w": 1200,
    "h": 811
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Karlovac is a city in central Croatia. In the 2021 census, its population was 49,377. Karlovac is the administrative centre of Karlovac County.",
-    "izvor": "https://en.wikipedia.org/wiki/Karlovac"
-   },
-   "sr": {
-    "tekst": "Karlovac je grad u Hrvatskoj i administrativno središte Karlovačke županije.",
-    "izvor": "https://sr.wikipedia.org/wiki/Карловац"
-   }
   }
  },
  "Duga Resa": {
@@ -2071,8 +1707,7 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Duga_Resa-2008-05-11.jpg",
    "w": 1200,
    "h": 833
-  },
-  "opis_provera": "2026-12-26"
+  }
  },
  "Pula": {
   "en": "Pula",
@@ -2104,13 +1739,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Pula_Arena_(2024-10-10_1).jpg",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Pula, also known as Pola, its Italian name, is the largest city in Istria County, western Croatia, and the seventh-largest city in the country, situated at the southern tip of the Istrian peninsula in western Croatia, with a population of 52,220 in 2021. It is known for its multitude of ancient Roman buildings, the most famous of which is the Pula Arena, one of the best preserved Roman amphitheaters.",
-    "izvor": "https://en.wikipedia.org/wiki/Pula"
-   }
   }
  },
  "Šibenik": {
@@ -2144,17 +1772,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:%C5%A0ibenik_BW_2024-09-30_12-11-31.jpg",
    "w": 1116,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Šibenik is a historic city in Croatia, located in central Dalmatia, where the river Krka flows into the Adriatic Sea. Šibenik is one of the oldest Croatian self-governing cities on the Adriatic, the capital and cultural, educational, administrative and economic center of Šibenik-Knin County, and is also the third-largest town in the Dalmatian region.",
-    "izvor": "https://en.wikipedia.org/wiki/Šibenik"
-   },
-   "sr": {
-    "tekst": "Šibenik (lat. Sebenicum ili lat. Sibenicum, ital.",
-    "izvor": "https://sr.wikipedia.org/wiki/Шибеник"
-   }
   }
  },
  "Dubrovnik": {
@@ -2194,17 +1811,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Dubrovnik_s_24.jpg",
    "w": 1200,
    "h": 675
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Dubrovnik, historically also known as Ragusa, is a city in southern Dalmatia, Croatia, by the Adriatic Sea. It is one of the most prominent tourist destinations in the Mediterranean, a seaport and the centre of the Dubrovnik-Neretva County. In 2021, its total population was 41,562.",
-    "izvor": "https://en.wikipedia.org/wiki/Dubrovnik"
-   },
-   "sr": {
-    "tekst": "Dubrovnik je grad u Hrvatskoj i administrativni centar Dubrovačko-neretvanske županije. Dubrovnik je luka i turistička atrakcija smeštena na Jadranskom moru na krajnjem jugu Hrvatske u Dalmaciji.",
-    "izvor": "https://sr.wikipedia.org/wiki/Дубровник"
-   }
   }
  },
  "Plitvička jezera": {
@@ -2292,17 +1898,7 @@
    "w": 1200,
    "h": 800
   },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Novi Sad is the second-largest city in Serbia and the administrative center of the autonomous province of Vojvodina. It is located in the southern portion of the Pannonian Plain on the border of the Bačka and Syrmia geographical regions, lying on the banks of the Danube river, and facing the northern slopes of Fruška gora.",
-    "izvor": "https://en.wikipedia.org/wiki/Novi_Sad"
-   },
-   "sr": {
-    "tekst": "Novi Sad je gradsko naselje i sedište istoimene teritorijalne jedinice u Srbiji. Administrativni je centar Vojvodine i Južnobačkog upravnog okruga. Prema popisu iz 2022.",
-    "izvor": "https://sr.wikipedia.org/wiki/Нови_Сад"
-   }
-  }
+  "opis_clanak": "Fruška Gora"
  },
  "Radenci": {
   "en": "Radenci",
@@ -2325,17 +1921,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Radenci.jpg",
    "w": 690,
    "h": 383
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Radenci is a town on the right bank of the Mura River in the Mura Statistical Region of northeastern Slovenia. It is a well-known spa town and was first mentioned in written documents dating back to 1436. After 1833, when a new source of mineral water was discovered, it developed into a popular resort.",
-    "izvor": "https://en.wikipedia.org/wiki/Radenci"
-   },
-   "sr": {
-    "tekst": "Radenci je gradić i upravno središte istoimene opštine Radenci, koja pripada Pomurskoj regiji u Sloveniji. Po popisu stanovništva iz 2011.",
-    "izvor": "https://sr.wikipedia.org/wiki/Раденци"
-   }
   }
  },
  "Sarajevo": {
@@ -2371,17 +1956,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Sarajevo_Bascarsija_from_Trebevic.JPG",
    "w": 1200,
    "h": 801
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Sarajevo is the capital and largest city of Bosnia and Herzegovina, with a population of 275,524 in its administrative limits. The Sarajevo Canton, containing the city of Sarajevo and nearby municipalities, is home to 413,593 inhabitants. Located within the greater Sarajevo valley of Bosnia, it is surrounded by the Dinaric Alps and situated along the Miljacka River in the heart of the Balkans, a region of Southeastern Europe.",
-    "izvor": "https://en.wikipedia.org/wiki/Sarajevo"
-   },
-   "sr": {
-    "tekst": "Sarajevo je glavni i najveći grad Bosne i Hercegovine. Takođe je glavni grad Federacije Bosne i Hercegovine i sedište Sarajevskog kantona. Grad Sarajevo čine četiri opštine: Centar, Novi grad, Novo Sarajevo i Stari grad.",
-    "izvor": "https://sr.wikipedia.org/wiki/Сарајево"
-   }
   }
  },
  "Žabljak": {
@@ -2415,17 +1989,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:The_Black_Lake_in_Montenegro.jpg",
    "w": 1200,
    "h": 800
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Žabljak is a small town in the northern region of Montenegro. It has a population of 1,723. Žabljak is the seat of Žabljak Municipality (2011 population: 3,569).",
-    "izvor": "https://en.wikipedia.org/wiki/Žabljak"
-   },
-   "sr": {
-    "tekst": "Žabljak je grad i sjedište istoimene opštine u Crnoj Gori. Prema popisu iz 2011. bilo je 1.723 stanovnika.",
-    "izvor": "https://sr.wikipedia.org/wiki/Жабљак"
-   }
   }
  },
  "Podgorica": {
@@ -2481,17 +2044,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Ateneo_Rumano,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_73.jpg",
    "w": 1195,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Bucharest is the capital and largest city of Romania. The metropolis stands on the River Dâmbovița in south-eastern Romania. Its population is officially estimated at 1.71 million residents within a greater metropolitan area of 2.33 million residents, which makes Bucharest the fifteenth-largest city in Europe.",
-    "izvor": "https://en.wikipedia.org/wiki/Bucharest"
-   },
-   "sr": {
-    "tekst": "Bukurešt je glavni i najveći grad Rumunije. Nalazi se u južnom delu zemlje, u istorijskoj pokrajini Vlaška, na reci Dambovici.",
-    "izvor": "https://sr.wikipedia.org/wiki/Букурешт"
-   }
   }
  },
  "Sofija": {
@@ -2548,13 +2100,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
    "w": 1200,
    "h": 750
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Paris is the capital and largest city of France, with an estimated city population of 2.04 million in an area of 105.4 km2 (40.7 sq mi), as of January 2026, and a metropolitan population of 13.3 million (2023). Located on the Seine in the centre of the Île-de-France region, it is the largest metropolitan area and fourth-most populous city in the European Union (EU).",
-    "izvor": "https://en.wikipedia.org/wiki/Paris"
-   }
   }
  },
  "Barselona": {
@@ -2614,17 +2159,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Evening_light_over_Barcelona.jpg",
    "w": 1200,
    "h": 561
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Barcelona is a city on the northeastern coast of Spain. It is the capital and largest city of the autonomous community of Catalonia, as well as the second-most populous municipality of Spain after Madrid.",
-    "izvor": "https://en.wikipedia.org/wiki/Barcelona"
-   },
-   "sr": {
-    "tekst": "Barselona glavni je grad autonomne zajednice Katalonije i istoimene pokrajine Barselona na severoistoku Španije.",
-    "izvor": "https://sr.wikipedia.org/wiki/Барселона"
-   }
   }
  },
  "Milano": {
@@ -2686,13 +2220,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg",
    "w": 1198,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Milan is the capital and largest city of the region of Lombardy, in northern Italy, and the seat of the Metropolitan City of Milan. It is the second-largest city in Italy after the country's capital, Rome, with a population of 1,362,863 in 2026. The city's wider metropolitan area is the largest in Italy, and the fourth-largest in the European Union, with an estimated population of 6.55 million.",
-    "izvor": "https://en.wikipedia.org/wiki/Milan"
-   }
   }
  },
  "Ibica": {
@@ -2723,7 +2250,7 @@
    "w": 1200,
    "h": 900
   },
-  "opis_provera": "2026-12-26"
+  "opis_clanak": "Ibiza"
  },
  "Šamoni": {
   "en": "Chamonix",
@@ -2749,17 +2276,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Chamonix_valley_from_la_Fl%C3%A9g%C3%A8re,2010_07.JPG",
    "w": 1200,
    "h": 800
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Chamonix-Mont-Blanc, more commonly known simply as Chamonix, is a commune in the Haute-Savoie department in the Auvergne-Rhône-Alpes region in southeastern France. It hosted the first Winter Olympics, held in 1924. Chamonix is situated in the French Alps just north of Mont Blanc, the highest mountain in Western Europe.",
-    "izvor": "https://en.wikipedia.org/wiki/Chamonix"
-   },
-   "sr": {
-    "tekst": "Šamoni Mon Blan, ili samo Šamoni, je naselje i opština u istočnoj Francuskoj u regionu Rona-Alpi, u departmanu Gornja Savoja koja pripada prefekturi Bonvil. Sam grad se nalazi na 1.035 m nadmorske visine.",
-    "izvor": "https://sr.wikipedia.org/wiki/Шамони_Мон_Блан"
-   }
   }
  },
  "Kortina d’Ampeco": {
@@ -2802,17 +2318,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:2019_Tre_Cime.jpg",
    "w": 1200,
    "h": 686
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Cortina d'Ampezzo, often abbreviated to Cortina, is a town and comune (municipality) in the province of Belluno, in the Veneto region of Northern Italy. Situated on the Boite river, in an alpine valley in the heart of the southern Dolomitic Alps, it is an upscale summer and winter sport resort known for its skiing trails, scenery, accommodation, shops and its jet-set-dominated après-ski scene. It is part of the linguistic and cultural region of Ladinia.",
-    "izvor": "https://en.wikipedia.org/wiki/Cortina_d'Ampezzo"
-   },
-   "sr": {
-    "tekst": "Kortina d'Ampeco grad je u severnoj italijanskoj provinciji Veneto. Smešten je u Dolomitima na nadmorskoj visini od 1210 m, i predstavlja popularno odmaralište zaljubljenika u zimske sportove.",
-    "izvor": "https://sr.wikipedia.org/wiki/Кортина_д’Ампецо"
-   }
   }
  },
  "Invernes": {
@@ -2857,17 +2362,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Urquhart_Castle_Tower_House_2.jpg",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Inverness is a city in the Scottish Highlands in the north of Scotland. Long regarded as the de facto capital of the Scottish Highlands, it is the administrative centre for The Highland Council region whose headquarters are located close to the city centre.",
-    "izvor": "https://en.wikipedia.org/wiki/Inverness"
-   },
-   "sr": {
-    "tekst": "Invernes je grad u Ujedinjenom Kraljevstvu u Škotskoj.",
-    "izvor": "https://sr.wikipedia.org/wiki/Инвернес_(Шкотска)"
-   }
   }
  },
  "Tokio": {
@@ -2900,17 +2394,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Sensoji_2023.jpg",
    "w": 1200,
    "h": 857
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Tokyo, officially the Tokyo Metropolis, is the capital and most populous city of Japan. The population of the city proper was over 14 million as of 2023. The Greater Tokyo Area, which includes Tokyo and parts of six neighboring prefectures, is the third-most populous metropolitan area in the world, with 33 million residents as of 2025.",
-    "izvor": "https://en.wikipedia.org/wiki/Tokyo"
-   },
-   "sr": {
-    "tekst": "Tokio je glavni i najveći grad Japana. Ima preko 14 miliona stanovnika, što ga čini jednim od najnaseljenih gradova na svetu.",
-    "izvor": "https://sr.wikipedia.org/wiki/Токио"
-   }
   }
  },
  "Boston": {
@@ -2964,17 +2447,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Park_Street_Boston.jpg",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Boston is the capital and most populous city of the U.S. state of Massachusetts. It serves as a cultural and financial center of New England, a region of the Northeastern United States. Boston has an area of 48.4 square miles (125 km2) and a population of 675,647 as of the 2020 census, making it the third-most populous city in the Northeastern United States after New York City and Philadelphia.",
-    "izvor": "https://en.wikipedia.org/wiki/Boston"
-   },
-   "sr": {
-    "tekst": "Boston je glavni i najveći grad države Masačusets u SAD. Kao najveći grad Nove Engleske, Boston se smatra njenim nezvaničnim ekonomskim i kulturnim centrom. Po popisu stanovništva iz 2020.",
-    "izvor": "https://sr.wikipedia.org/wiki/Бостон"
-   }
   }
  },
  "Čikago": {
@@ -3005,17 +2477,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Chicago_Riverwalk_(51556708640).jpg",
    "w": 1200,
    "h": 750
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Chicago is the most populous city in the U.S. state of Illinois and in the Midwestern United States. Located on the western shore of Lake Michigan, it is the third-most populous city in the United States with a population of 2.74 million at the 2020 census. The Chicago metropolitan area has approximately 9.62 million residents according to the 2020 census and is the third-largest metropolitan statistical area in the country.",
-    "izvor": "https://en.wikipedia.org/wiki/Chicago"
-   },
-   "sr": {
-    "tekst": "Čikago treći je grad po veličini i najveći grad u unutrašnjosti SAD. Nalazi se u državi Ilinois na jugozapadnoj obali jezera Mičigen. Po popisu stanovništva iz 2020.",
-    "izvor": "https://sr.wikipedia.org/wiki/Чикаго"
-   }
   }
  },
  "Njujork": {
@@ -3067,7 +2528,7 @@
    "w": 1200,
    "h": 400
   },
-  "opis_provera": "2026-12-26"
+  "opis_clanak": "New York City"
  },
  "Nica": {
   "en": "Nice",
@@ -3101,17 +2562,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_Nice_IMG_1255.jpg",
    "w": 1200,
    "h": 800
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Nice is a city and commune, and the prefecture of the department of Alpes-Maritimes, and the administrative region of Provence-Alpes-Côte d'Azur, France. It is located on the French Riviera, the country's southeastern coast on the Mediterranean Sea, at the foot of the French Alps. It was the capital city of the historical County of Nice (French: Comté de Nice, Niçard: Countèa de Nissa).",
-    "izvor": "https://en.wikipedia.org/wiki/Nice"
-   },
-   "sr": {
-    "tekst": "Nica je lučki grad, smešten nedaleko od italijanske granice, između Kana i Monaka. Po podacima iz 2006.",
-    "izvor": "https://sr.wikipedia.org/wiki/Ница"
-   }
   }
  },
  "Krapina": {
@@ -3151,17 +2601,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Ansicht_Krapina_von_Tr%C5%A1ki_Vrh.JPG",
    "w": 1200,
    "h": 900
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Krapina is a town in northern Croatia and the administrative centre of Krapina-Zagorje County with a population of 4,201 and a total municipality population of 11,530. Krapina is located in the Zagorje region of Croatia, approximately 55 km (34 mi) from both Zagreb and Varaždin.",
-    "izvor": "https://en.wikipedia.org/wiki/Krapina"
-   },
-   "sr": {
-    "tekst": "Krapina je grad u Hrvatskoj, u Krapinsko-zagorskoj županiji. Prema popisu iz 2021. u gradu je živelo 11.530 stanovnika, a u samom naselju je živeo 4.201 stanovnik.",
-    "izvor": "https://sr.wikipedia.org/wiki/Крапина_(град)"
-   }
   }
  },
  "Modrovec": {
@@ -3209,8 +2648,7 @@
    }
   ],
   "osm_provera": "2026-12-26",
-  "foto_provera": "2026-12-26",
-  "opis_provera": "2026-12-26"
+  "foto_provera": "2026-12-26"
  },
  "Zaprešić": {
   "en": "Zaprešić",
@@ -3251,18 +2689,7 @@
    }
   ],
   "osm_provera": "2026-12-26",
-  "foto_provera": "2026-12-26",
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Zaprešić is a town in Zagreb County, in central Croatia. It has a population of 19,644 inhabitants in the town proper, with 25,223 in the administrative area. The town's metropolitan area, which encompasses the seven neighbouring municipalities, has a population of 54,640.",
-    "izvor": "https://en.wikipedia.org/wiki/Zaprešić"
-   },
-   "sr": {
-    "tekst": "Zaprešić je grad u Hrvatskoj, u Zagrebačkoj županiji. Prema prvim rezultatima popisa iz 2011. u gradu je živelo 25.226 stanovnika, a u samom naselju je živelo 19.574 stanovnika.",
-    "izvor": "https://sr.wikipedia.org/wiki/Запрешић"
-   }
-  }
+  "foto_provera": "2026-12-26"
  },
  "Alikante": {
   "en": "Alicante",
@@ -3309,17 +2736,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Alicante,_Spain.jpg",
    "w": 700,
    "h": 467
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Alicante, in Spanish, or Alacant, in Valencian, is a city and municipality in the Valencian Community, Spain. It is the capital of the province of Alicante and a historical Mediterranean port. With a population of 371,896 as of 2026, it is the 2nd-largest city in the Valencian Community (after Valencia) and the 10th-largest in Spain.",
-    "izvor": "https://en.wikipedia.org/wiki/Alicante"
-   },
-   "sr": {
-    "tekst": "Alikante ili Alakant na katalonskom, grad u jugoistočnoj Španiji, smešten u Alikanskom zalivu Sredozemnog mora, lučki grad u autonomnoj zajednici Valensija i glavni grad istoimene provincije Alikante.",
-    "izvor": "https://sr.wikipedia.org/wiki/Аликанте"
-   }
   }
  },
  "Malta": {
@@ -3390,17 +2806,7 @@
    "w": 1200,
    "h": 640
   },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Sliema is a town located on the northeast coast of Malta in the Northern Harbour District. It is a major residential and commercial area and a centre for shopping, bars, dining, and café life. It is also the most densely populated town on the island.",
-    "izvor": "https://en.wikipedia.org/wiki/Sliema"
-   },
-   "sr": {
-    "tekst": "Slima je značajno naselje na Malti. Slima je istovremeno i jedna od 68 opština u državi.",
-    "izvor": "https://sr.wikipedia.org/wiki/Слима"
-   }
-  }
+  "opis_clanak": "Malta"
  },
  "Varšava": {
   "en": "Warsaw",
@@ -3436,17 +2842,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Aleja_Niepdleglosci_Warsaw_2022_aerial_(cropped).jpg",
    "w": 1200,
    "h": 697
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Warsaw, officially the Capital City of Warsaw, is the capital and most populous city of Poland. The metropolis stands on the river Vistula in east-central Poland. Its population is officially estimated at 1.87 million residents within a greater metropolitan area of around 3.5 million residents, which makes Warsaw the 7th most populous city in the European Union.",
-    "izvor": "https://en.wikipedia.org/wiki/Warsaw"
-   },
-   "sr": {
-    "tekst": "Varšava, zvanično Glavni grad Varšava, glavni je i najveći grad Poljske.",
-    "izvor": "https://sr.wikipedia.org/wiki/Варшава"
-   }
   }
  },
  "Temišvar": {
@@ -3483,17 +2878,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Pia%C8%9Ba_Victoriei_Timi%C8%99oara.jpg",
    "w": 1200,
    "h": 675
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Timișoara, officially the Municipality of Timișoara, is the capital city of Timiș County, Banat, and the main economic, social and cultural center in western Romania. Located on the Bega River, Timișoara is considered the informal capital city of the historical Banat region. From 1848 to 1860 it was the capital of the Serbian Vojvodina and the Voivodeship of Serbia and Banat of Temeschwar.",
-    "izvor": "https://en.wikipedia.org/wiki/Timișoara"
-   },
-   "sr": {
-    "tekst": "Temišvar (rum. Timișoara, mađ. Temesvár, nem.",
-    "izvor": "https://sr.wikipedia.org/wiki/Темишвар"
-   }
   }
  },
  "Riga": {
@@ -3530,17 +2914,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Riga_(33844464828).jpg",
    "w": 1200,
    "h": 720
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Riga, officially Riga State City, is the capital, primate, and largest city of Latvia and the second most-populous city in the Baltics. Home to 588,911 inhabitants (as of 2026), the city accounts for a third of Latvia's total population. The population of Riga metropolitan area, which stretches beyond the city limits, is estimated at 1,144,747 (as of 2025).",
-    "izvor": "https://en.wikipedia.org/wiki/Riga"
-   },
-   "sr": {
-    "tekst": "Riga je glavni grad i najveće gradsko naselje Letonije.",
-    "izvor": "https://sr.wikipedia.org/wiki/Рига"
-   }
   }
  },
  "Rio de Žaneiro": {
@@ -3577,17 +2950,6 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg",
    "w": 1200,
    "h": 675
-  },
-  "opis_provera": "2026-12-26",
-  "opis": {
-   "en": {
-    "tekst": "Rio de Janeiro ( REE-oh də jə-NEER-oh, American English: REE-oh day zhə-NAIR-oh; Brazilian Portuguese: [ˈʁi.u d(ʒi) ʒɐˈne(j)ɾu] ), also known simply as Rio, is the capital and largest city of the state of the same name. It is the second-largest city in Brazil after São Paulo, and the largest by number of international tourists. It has a population of 6 million in the city proper, and 13 million in its metropolitan area as of 2025.",
-    "izvor": "https://en.wikipedia.org/wiki/Rio_de_Janeiro"
-   },
-   "sr": {
-    "tekst": "Rio de Žaneiro, ili jednostavno Rio, je grad u istoimenoj državi u jugoistočnom Brazilu. Rio de Žaneiro je bivši glavni grad Brazila (od 1763.",
-    "izvor": "https://sr.wikipedia.org/wiki/Рио_де_Жанеиро"
-   }
   }
  }
 }

@@ -290,15 +290,31 @@ def petodnevni(par):
         out.append([round(sum(x[0] for x in k) / n), round(sum(x[1] for x in k) / n), round(100 * sum(x[2] for x in k) / n)])
     return out
 
-def klima(gradovi, imena, najvise=40):
-    vreme = ucitaj("vreme.json"); god = date.today().year - 1; nove = 0
+def raspon(k): return sum(x[0] - x[1] for x in k) / len(k)
+def power(lat, lon, visina):
+    """Petodnevni proseci za tačku, svedeni na visinu grada (6,5 stepeni na 1000 m)."""
+    god = date.today().year - 1; time.sleep(1.5)
+    r = S.get("https://power.larc.nasa.gov/api/temporal/daily/point", timeout=120, params=dict(parameters="T2M_MAX,T2M_MIN,PRECTOTCORR", community="RE", longitude=round(lon, 2), latitude=round(lat, 2), start=f"{god-9}0101", end=f"{god}1231", format="JSON"))
+    r.raise_for_status(); x = r.json(); razlika = (x["geometry"]["coordinates"][2] - visina) * .0065 if visina is not None else 0
+    return [[round(m + razlika), round(n + razlika), k] for m, n, k in petodnevni(x["properties"]["parameter"])]
+def spoji_obalu(more, kopno):
+    """Ćelija nad morem ima premali dnevni raspon; prosek sa najbližom kopnenom je bliži gradu na obali."""
+    kopno = [k for k in kopno if raspon(k) >= 6]
+    if not kopno: return None
+    k = max(kopno, key=raspon); return [[round((a[i] + b[i]) / 2) for i in range(3)] for a, b in zip(more, k)]
+
+def klima(gradovi, imena, najvise=70):
+    vreme = ucitaj("vreme.json"); nove = 0
     for ime in imena:
         g = gradovi.get(ime)
         if not g or ime in vreme["klima"] or nove >= najvise: continue
         nove += 1
         try:
-            r = S.get("https://power.larc.nasa.gov/api/temporal/daily/point", timeout=120, params=dict(parameters="T2M_MAX,T2M_MIN,PRECTOTCORR", community="RE", longitude=round(g["lon"], 2), latitude=round(g["lat"], 2), start=f"{god-9}0101", end=f"{god}1231", format="JSON"))
-            r.raise_for_status(); vreme["klima"][ime] = petodnevni(r.json()["properties"]["parameter"]); time.sleep(2)
+            if "visina" not in g:
+                r = S.get("https://api.met.no/weatherapi/locationforecast/2.0/compact", timeout=30, params=dict(lat=round(g["lat"], 3), lon=round(g["lon"], 3))); r.raise_for_status(); g["visina"] = round(r.json()["geometry"]["coordinates"][2])
+            k = power(g["lat"], g["lon"], g["visina"])
+            if raspon(k) < 4.6: k = spoji_obalu(k, [power(g["lat"] + a, g["lon"] + b, g["visina"]) for a, b in ((.5, 0), (-.5, 0), (0, .625), (0, -.625))])
+            vreme["klima"][ime] = k          # None: nema pouzdanog podatka, pa se ne prikazuje
         except Exception as e: print("klima", ime, repr(e)[:120])
     sacuvaj("vreme.json", vreme)
 
@@ -330,13 +346,24 @@ def prognoza(gradovi, trke, danas):
 # ---------- vodiči kroz gradove: Vikipedija i Wikimedia Commons
 CIR = dict(zip("абвгдђежзијклмнопрстћуфхцчшАБВГДЂЕЖЗИЈКЛМНОПРСТЋУФХЦЧШ", "abvgdđežzijklmnoprstćufhcčšABVGDĐEŽZIJKLMNOPRSTĆUFHCČŠ")) | {"љ": "lj", "њ": "nj", "џ": "dž", "Љ": "Lj", "Њ": "Nj", "Џ": "Dž"}
 latinica = lambda s: "".join(CIR.get(c, c) for c in s)
-def cist_opis(t):
-    """Bez izgovora i prevoda u prvoj zagradi; samo cele rečenice."""
+SKRACENICE = re.compile(r"(?:^|[\s(])(?:\d{1,4}|[A-ZČĆŽŠĐ]|lat|nem|mađ|rum|ital|it|fr|franc|engl|šp|grč|tur|tal|sv|tzv|npr|god|st|br|dr|km|oko|cca|c|ca|U\.S|e\.g|St|Mt)$")
+def cist_opis(t, najvise=400):
+    """Prve cele rečenice uvoda, bez zagrada (izgovor, prevodi) i rečenica o popisu."""
     t = re.sub(r"\s+", " ", t or "").strip()
-    for _ in range(3): t = re.sub(r"^([^.]{2,60}?)\s*\([^()]*\)", r"\1", t)
-    t = re.sub(r"\s+([,.;])", r"\1", re.sub(r"\s*\(\s*[,;]?\s*\)", "", t))
-    if len(t) > 460: t = t[:460].rsplit(". ", 1)[0] + "."
-    return t if len(t) >= 45 and t.endswith((".", "!")) else ""
+    while True:
+        n = re.sub(r"\s*[(\[][^()\[\]]*[)\]]", "", t)
+        if n == t: break
+        t = n
+    t = re.sub(r"\s+([,.;])", r"\1", t); recenice, od = [], 0
+    for m in re.finditer(r"[.!?](?=\s+[A-ZČĆŽŠĐÀ-Ý]|$)", t):
+        if m.start() < len(t) - 1 and SKRACENICE.search(t[od:m.start()]): continue
+        recenice.append(t[od:m.end()].strip()); od = m.end()
+    out = ""
+    for r in recenice:
+        if re.search(r"[()\[\]]", r) or re.match(r"(Prema|Po) .{0,25}(popis|podaci|rezultat)", r): continue
+        if len(out) + len(r) > najvise: break
+        out = f"{out} {r}".strip()
+    return out if len(out) >= 40 else ""
 
 def viki(jezik, **p):
     time.sleep(.7); r = S.get(f"https://{jezik}/w/api.php", timeout=30, params=dict(p, action="query", format="json", formatversion=2, redirects=1)); r.raise_for_status()
@@ -352,15 +379,16 @@ def opisi(gradovi, imena, najvise=80):
         if not g or g.get("opis_provera", "") > granica or nove >= najvise: continue
         nove += 1
         try:
-            x = viki("en.wikipedia.org", titles=g.get("opis_clanak") or g["en"], prop="extracts|langlinks|coordinates", exintro=1, explaintext=1, exsentences=3, lllang="sr")
+            x = viki("en.wikipedia.org", titles=g.get("opis_clanak") or g["en"], prop="extracts|langlinks|coordinates", exintro=1, explaintext=1, lllang="sr")
             k = (x.get("coordinates") or [None])[0]; g["opis_provera"] = date.today().isoformat()
             if not k or km_izmedju(k["lat"], k["lon"], g["lat"], g["lon"]) > 40: continue      # isto ime, drugo mesto
             novi = {}; en = cist_opis(x.get("extract"))
             if en: novi["en"] = dict(tekst=en, izvor="https://en.wikipedia.org/wiki/" + x["title"].replace(" ", "_"))
             if x.get("langlinks"):
-                ns = x["langlinks"][0]["title"]; y = viki("sr.wikipedia.org", titles=ns, prop="extracts", exintro=1, explaintext=1, exsentences=3); sr = cist_opis(latinica(y.get("extract") or ""))
+                ns = x["langlinks"][0]["title"]; y = viki("sr.wikipedia.org", titles=ns, prop="extracts", exintro=1, explaintext=1); sr = cist_opis(latinica(y.get("extract") or ""))
                 if sr: novi["sr"] = dict(tekst=sr, izvor="https://sr.wikipedia.org/wiki/" + ns.replace(" ", "_"))
             if novi: g["opis"] = novi
+            else: g.pop("opis", None)
         except Exception as e: print("opis", ime, repr(e)[:120])
 
 def slike_znamenitosti(gradovi, imena, najvise=130):

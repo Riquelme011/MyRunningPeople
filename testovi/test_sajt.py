@@ -80,9 +80,14 @@ def test_vreme():
     assert osvezi.dan_prognoze(niz, "2026-12-27", 20.4) == dict(maks=16, min=5, kisa=6.0)
     assert osvezi.dan_prognoze(niz, "2026-12-29", 20.4) is None
 
+def test_obala():
+    more, kopno, ostrvo = [[24, 22, 10]] * 73, [[32, 18, 20]] * 73, [[25, 22, 10]] * 73
+    assert osvezi.spoji_obalu(more, [ostrvo, kopno])[0] == [28, 20, 15] and osvezi.spoji_obalu(more, [ostrvo]) is None
+
 def test_opis():
     assert osvezi.cist_opis(osvezi.latinica("Рига (лет. Rīga, ливон. Rīgõ) је главни град и највеће градско насеље Летоније.")) == "Riga je glavni grad i najveće gradsko naselje Letonije."
     assert osvezi.cist_opis("Kratko.") == ""
+    assert osvezi.cist_opis("Beč (nem. Wien, bečki (dijalekt) Wean) je glavni grad Austrije. Prema popisu iz 2021. ima 2 miliona. Leži na Dunavu od 15. Maja i sv. Petra dalje.") == "Beč je glavni grad Austrije. Leži na Dunavu od 15. Maja i sv. Petra dalje."
 
 def test_mesto():
     assert osvezi.mesto_iz("Zagreb, ispred biblioteke") == "Zagreb"
