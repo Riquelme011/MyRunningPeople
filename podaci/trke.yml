@@ -53,3 +53,5 @@
 - {naziv: Polumaraton u Temišvaru, naziv_en: "Timisoara Half Marathon", datum: 2027-03-21, grad: Temišvar, distance: ["2,5 km", 5 km, 10 km, "21,1 km"], link: "https://timisoara21k.ro/en/"}
 - {naziv: Maraton u Rigi, naziv_en: "Riga Marathon", datum: 2027-05-16, grad: Riga, distance: [6 km, 10 km, "21,1 km", "42,2 km"], link: "https://rimirigamarathon.com/en/"}
 - {naziv: Maraton u Riju, naziv_en: "Rio Marathon", datum: 2027-05-28, kraj: 2027-05-30, grad: Rio de Žaneiro, distance: [10 km, "21,1 km", "42,2 km"], link: "https://www.maratonadorio.com.br/en"}
+- {naziv: Maraton u Kejptaunu, naziv_en: "Cape Town Marathon", datum: 2027-05-23, grad: Kejptaun, distance: ["42,2 km"], vrsta: ulica, link: "https://capetownmarathon.com/", napomena: "Trke na 5 i 10 km su dan ranije, 22. maja.", napomena_en: "The 5 km and 10 km runs are a day earlier, on 22 May."}
+- {naziv: Maraton u Sidneju, naziv_en: "Sydney Marathon", datum: 2027-08-29, grad: Sidnej, distance: ["42,2 km"], vrsta: ulica, link: "https://www.tcssydneymarathon.com/marathon", napomena: "Trka na 5 km je dan ranije, 28. avgusta.", napomena_en: "The 5 km run is a day earlier, on 28 August."}

@@ -79,11 +79,13 @@ Prikazuju se tri poslednje sa Instagrama i tri sa TikToka. Da bi se osvežavale 
 
 Ključ je kao lozinka: ne šalji ga nikome i ne upisuj ga u fajlove. Kad istekne, stiže upozorenje „Sajt traži pažnju“. Ako ne želiš objave na sajtu, u `podesavanja.yml` stavi `objave: false`.
 
-## Putovanja (Run Away Travels)
+## Putovanja (Run Away Travels i Active Traveling)
 
 Ponuda je u `podaci/putovanja.yml`. Prošla putovanja se sama sklanjaju, a posle 21 dan stiže podsetnik da proveriš cene. Kad se putovanje popuni, dodaj `rasprodato: true`. Celu sekciju gasiš sa `putovanja: false` u `podesavanja.yml`.
 
-Agencija „rasprodato“ prikazuje samo kao pečat na slici, pa to ne može pouzdano da se čita automatski. Zamoli ih za spisak (tabela ili kalendar) koji sami osvežavaju.
+Ako obe agencije vode na istu trku, sajt prikazuje samo onu koja je u fajlu upisana prva, a to je Run Away Travels.
+
+Run Away „rasprodato“ prikazuje samo kao pečat na slici, pa to ne može pouzdano da se čita automatski. Zamoli ih za spisak (tabela ili kalendar) koji sami osvežavaju.
 
 ## Nedeljni mejl sa trkama
 

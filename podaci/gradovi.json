@@ -4065,5 +4065,21 @@
     "izvor": "https://sr.wikipedia.org/wiki/Рио_де_Жанеиро"
    }
   }
+ },
+ "Sidnej": {
+  "en": "Sydney",
+  "drzava": "Australija",
+  "kod": "au",
+  "lat": -33.8688,
+  "lon": 151.2093,
+  "znamenitosti": []
+ },
+ "Kejptaun": {
+  "en": "Cape Town",
+  "drzava": "Južna Afrika",
+  "kod": "za",
+  "lat": -33.9249,
+  "lon": 18.4241,
+  "znamenitosti": []
  }
 }

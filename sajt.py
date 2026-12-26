@@ -16,7 +16,7 @@ MONTHS = "January February March April May June July August September October No
 DAYS = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
 DRZAVE_EN = {"Srbija": "Serbia", "Hrvatska": "Croatia", "Slovenija": "Slovenia", "Bosna i Hercegovina": "Bosnia and Herzegovina", "Crna Gora": "Montenegro", "Severna Makedonija": "North Macedonia",
     "Portugal": "Portugal", "Italija": "Italy", "Češka": "Czechia", "Nemačka": "Germany", "Austrija": "Austria", "Velika Britanija": "United Kingdom", "Španija": "Spain", "Danska": "Denmark", "Norveška": "Norway",
-    "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "Malta": "Malta", "Poljska": "Poland", "Letonija": "Latvia", "Brazil": "Brazil", "SAD": "USA"}
+    "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "Malta": "Malta", "Poljska": "Poland", "Letonija": "Latvia", "Brazil": "Brazil", "SAD": "USA", "Australija": "Australia", "Južna Afrika": "South Africa"}
 PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy"}
 PUT_CEO = {}      # srpski put -> engleski put, za strane koje sajt sam pravi
 DANI = "ponedeljak utorak sreda četvrtak petak subota nedelja".split()
@@ -228,12 +228,14 @@ def tekst_na_jeziku(b, en):
     b = dict(b, tekst=datum_tekst(b["datum"], b["datum"], True))
     return dict(b, jezik="en", **b["prevod"]) if b["prevod"] else dict(b, jezik="sr")
 
-PAKETI = {"avion": "sa avionom", "autobus": "sa autobusom", "bez_prevoza": "bez prevoza", "osnovni": "osnovni paket"}
+PAKETI = {"avion": "sa avionom", "autobus": "sa autobusom", "bez_prevoza": "bez prevoza", "osnovni": "osnovni paket", "od": "paket od"}
 def ucitaj_putovanja(cfg, danas):
-    x = yml("podaci/putovanja.yml")
-    if not cfg.get("putovanja"): return dict(x, putovanja=[])
-    svi = [dict(dict(rasprodato=False), **p) for p in x["putovanja"] if p["od"] > danas]
-    return dict(x, putovanja=sorted(svi, key=lambda p: (p["rasprodato"], p["od"])))
+    """Sva buduća putovanja. Za istu trku ostaje samo agencija koja je u fajlu upisana prva."""
+    x = yml("podaci/putovanja.yml")["agencije"] if cfg.get("putovanja") else []; svi, zauzeto = [], set()
+    for a in x:
+        nova = [dict(dict(rasprodato=False), **p, agencija=a["agencija"], procitano=str(a["procitano"])) for p in a["putovanja"] if p["od"] > danas and (p["grad"], p["dan_trke"]) not in zauzeto]
+        zauzeto |= {(p["grad"], p["dan_trke"]) for p in nova}; svi += nova
+    return dict(putovanja=sorted(svi, key=lambda p: (p["rasprodato"], p["od"])), agencije=[a for a in x if any(p["agencija"] == a["agencija"] for p in svi)])
 
 def putovanje_na_jeziku(p, trke, gradovi, en):
     g = gradovi.get(p["grad"]) or dict(en=p["grad"], drzava="")
@@ -285,7 +287,7 @@ def napravi(danas=None, pregled=None):
         T = {v: [tekst_na_jeziku(b, en) for b in lista] for v, lista in tekstovi.items()}
         for t in trke: t["blog"] = [b for b in T["podkast"] + T["blog"] if b["grad"] == t["grad"]]
         ub = lambda b: adr(b["url"], b["jezik"] == "en")   # tekst bez prevoda vodi na srpsku stranu
-        env.globals.update(_=_, en=en, jez=jez, u=lambda p="": adr(p, en), ub=ub, osvezeno=datum_tekst(d(stanje["osvezeno"]), d(stanje["osvezeno"]), en) + ("" if not en else "."),
+        env.globals.update(imena_agencija=(" and " if en else " i ").join(a["agencija"] for a in put["agencije"]), _=_, en=en, jez=jez, u=lambda p="": adr(p, en), ub=ub, osvezeno=datum_tekst(d(stanje["osvezeno"]), d(stanje["osvezeno"]), en) + ("" if not en else "."),
                            kratko=lambda x: x if len(x) < 10 else datum_tekst(d(x), d(x), en))
         def dodaj(p, sablon, naslov, opis, **k):
             ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "trke", "moja-sezona", "prijava", "odjava", "privatnost") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]

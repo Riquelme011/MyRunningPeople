@@ -430,9 +430,9 @@ def main():
     for iz in CFG["izvori"].get("ical") or []:
         trke, brojevi[iz["naziv"]] = osvezi_izvor(iz["naziv"], lambda iz=iz: ical(preuzmi(iz["url"]), iz), trke, danas)
     osvezi_opremu(date.today()); osvezi_objave()
-    put = yaml.safe_load((P / "putovanja.yml").read_text("utf-8"))
-    if CFG.get("putovanja") and (date.today() - put["procitano"]).days > 21 and any(str(x["od"]) > danas for x in put["putovanja"]):
-        upozorenja.append(f"Putovanja: cene i slobodna mesta nisu provereni od {put['procitano']:%d.%m.%Y}. Pogledaj {put['sajt']} i ispravi podaci/putovanja.yml.")
+    for a in yaml.safe_load((P / "putovanja.yml").read_text("utf-8"))["agencije"] if CFG.get("putovanja") else []:
+        if (date.today() - a["procitano"]).days > 21 and any(str(x["od"]) > danas for x in a["putovanja"]):
+            upozorenja.append(f"Putovanja, {a['agencija']}: cene i slobodna mesta nisu provereni od {a['procitano']:%d.%m.%Y}. Pogledaj {a['sajt']} i ispravi podaci/putovanja.yml.")
     granica = (date.today() - timedelta(days=30)).isoformat()
     trke = sorted((t for t in trke if t["datum"] >= granica), key=lambda t: (t["datum"], t["naziv"]))
     sacuvaj("automatski.json", trke)

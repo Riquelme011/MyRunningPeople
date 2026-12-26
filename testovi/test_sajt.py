@@ -93,3 +93,10 @@ def test_mesto():
     assert osvezi.mesto_iz("Zagreb, ispred biblioteke") == "Zagreb"
     assert osvezi.mesto_iz("ul. Ksavera Šandora Đalskog, 49210 Zabok") == "Zabok"
     assert osvezi.mesto_iz("ul. Ksavera Šandora Đalskog") == ""
+
+def test_putovanja_bez_duplikata(monkeypatch):
+    p = lambda grad, dan: dict(trka="T", grad=grad, od=date(2027, 3, 4), do=date(2027, 3, 9), dan_trke=dan, distance=[], paketi={}, link="")
+    lis, ber = p("Lisabon", date(2027, 3, 7)), p("Berlin", date(2027, 4, 4))
+    monkeypatch.setattr(sajt, "yml", lambda f: dict(agencije=[dict(agencija="A", sajt="", procitano=date(2026, 12, 26), putovanja=[lis]), dict(agencija="B", sajt="", procitano=date(2026, 12, 26), putovanja=[lis, ber])]))
+    x = sajt.ucitaj_putovanja(dict(putovanja=True), date(2026, 12, 26))
+    assert [(q["grad"], q["agencija"]) for q in x["putovanja"]] == [("Lisabon", "A"), ("Berlin", "B")]
