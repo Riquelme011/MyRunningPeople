@@ -1,6 +1,6 @@
 """Noćno osvežavanje: čita izvore, dopunjava gradove i znamenitosti, proverava linkove.
 Ako izvor zakaže, stari podaci ostaju, a upozorenje ide u podaci/stanje.json."""
-import json, re, sys, time
+import json, re, sys, time, unicodedata
 from html import unescape
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -149,19 +149,18 @@ def znamenitosti(g):
         vidjeno.add(t["wikidata"]); out.append({"naziv": ime, "naziv_en": t.get("name:en") or ime, "osm": f"{e['type']}/{e['id']}"})
     return out[:6]
 
-NIJE_OPREMA = re.compile(r"\b(bike|bicycle|saddle|cycling|cyclist|tour de france|e-bike|triathlon|swim\w*|roadtrailride|podcast|giveaway|deals?|sale|% off|coupon|cyber monday|black friday|gift guide|transgender|doping|arrest\w*|murder\w*|dies|dead|death)\b", re.I)
+NIJE_OPREMA = re.compile(r"\b(bike|bicycle|saddle|cycling|cyclist|tour de france|e-bike|triathlon|swim\w*|roadtrailride|podcast|giveaway|deals?|sale|% off|coupon|cyber monday|black friday|gift guide|transgender|eligibility|doping|dopers?|hockey|drones?|boxing day|glp-1|weight|arrest\w*|murder\w*|dies|dead|death)\b", re.I)
 TEME = [   # prva tema koja se prepozna u naslovu ili oznakama
-    ("satovi", r"garmin|coros|suunto|polar\b|apple watch|smartwatch|\bwatch(es)?\b|gps|strava|whoop|headphones?|earbuds|headlamp|heart rate|wearable|treadmill|\bapp\b"),
-    ("ishrana", r"nutrition|\bgels?\b|carb\w*|hydrat\w*|fuel\w*|protein|caffeine|coffee|diet\w*|\beat(ing)?\b|foods?|creatine|supplement\w*|electrolyte\w*|sodium|breakfast|ketone\w*|iron\b|beet\w*"),
+    ("satovi", r"garmin|coros|suunto|polar\b|apple watch|smartwatch|\bwatch(es)?\b(?!:)|gps|strava|whoop|headphones?|earbuds|headlamp|heart rate|wearable|treadmill|\bapp\b"),
     ("odeca", r"\bvests?\b|jackets?|socks?|toesocks|shorts\b|tights|apparel|\bpacks?\b|gloves|\bhats?\b|\bcaps?\b|sunglasses|\bbras?\b|\bbelts?\b|poles|shirts?|clothing|layers?"),
+    ("ishrana", r"(nutrition|(?<!-)\bgels?\b(?!-)|carb\w*|hydrat\w*|fuel\w*|protein|caffeine|coffee|diet\w*|\beat(ing)?\b|foods?|creatine|supplement\w*|electrolyte\w*|sodium|breakfast|ketone\w*|iron\b|beet\w*)"),
     ("patike", r"shoes?|sneakers?|spikes|midsole|supershoes?|footwear|(nike|adidas|asics|hoka|saucony|brooks|puma|mizuno|altra|topo|salomon|new balance|on cloud\w*|kiprun|la sportiva|merrell|under armour).*(review|preview|test|launch|release)|multi tester"),
     ("trening", r"training|workouts?|injur\w*|recover\w*|\bpac(e|ing)\b|stretch\w*|strength|mileage|taper\w*|\bsleep|how to|tips|vo2|threshold|\bzone 2|physio\w*|beginners?|coach\w*|intervals?|\bknees?\b|achilles|plan\b"),
 ]
 def tema(naslov, oznake=""):
-    for tekst in (naslov, oznake):
-        for ime, uzorak in TEME:
-            if re.search(uzorak, tekst, re.I): return ime
-    return "price"
+    for ime, uzorak in TEME:
+        if re.search(uzorak, naslov, re.I): return ime
+    return "patike" if re.search(r"shoe|footwear", oznake, re.I) or re.search(r"\breview: \d+ comparisons|nimbus|kayano|daily trainer", naslov, re.I) else "price"
 
 def kratko(html, najvise=150):
     """Najava od najviše 150 znakova; ceo tekst se čita kod autora."""
@@ -223,6 +222,32 @@ def osvezi_opremu(danas):
             except Exception as e: upozorenja.append(f"PubMed, {k}: {e}. Zadržani su stari radovi.")
     sacuvaj("oprema.json", stanje)
 
+def slike_gradova(gradovi, imena, najvise=90):
+    """Glavna fotografija članka na engleskoj Vikipediji, samo slobodne licence, uz autora."""
+    from io import BytesIO
+    from PIL import Image, ImageOps
+    (P / "slike").mkdir(exist_ok=True); nove = 0
+    api = lambda host, **p: S.get(f"https://{host}/w/api.php", timeout=30, params=dict(p, action="query", format="json", formatversion=2, redirects=1)).json()["query"]["pages"][0]
+    for ime in imena:
+        g = gradovi.get(ime)
+        if not g or g.get("foto") or g.get("foto_provera", "") > (date.today() - timedelta(days=60)).isoformat() or nove >= najvise: continue
+        nove += 1; g["foto_provera"] = date.today().isoformat()
+        for clanak in dict.fromkeys([g.get("foto_clanak") or g["en"], g["en"]]):
+            try:
+                time.sleep(1); fajl = api("en.wikipedia.org", titles=clanak, prop="pageimages", piprop="name", pilicense="free").get("pageimage")
+                if not fajl or not re.search(r"\.jpe?g$", fajl, re.I): continue
+                i = api("commons.wikimedia.org", titles="File:" + fajl, prop="imageinfo", iiprop="url|size|extmetadata", iiurlwidth=1280)["imageinfo"][0]; m = i["extmetadata"]
+                lic = m.get("LicenseShortName", {}).get("value", "")
+                if not re.match(r"(CC BY|CC0|Public domain)", lic, re.I) or "NC" in lic or i["width"] < i["height"] * 1.15: continue
+                r = S.get(i["thumburl"], timeout=60); r.raise_for_status()
+                sl = ImageOps.exif_transpose(Image.open(BytesIO(r.content))).convert("RGB"); sl.thumbnail((1200, 900))
+                put = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", ime.lower().replace("đ", "dj")).encode("ascii", "ignore").decode()).strip("-") + ".webp"
+                sl.save(P / "slike" / put, quality=74, method=5)
+                autor = BeautifulSoup(m.get("Artist", {}).get("value", ""), "html.parser").get_text(" ").strip()
+                g["foto"] = dict(fajl=put, autor=re.sub(r"\s+", " ", autor)[:70] or "Wikimedia Commons", licenca=lic, licenca_url=m.get("LicenseUrl", {}).get("value", ""), izvor=i["descriptionurl"], w=sl.width, h=sl.height)
+                break
+            except Exception as e: print("foto", ime, clanak, repr(e)[:120])
+
 def main():
     danas = date.today().isoformat(); trke = ucitaj("automatski.json"); brojevi = {}
     if CFG["izvori"].get("runtrace"):
@@ -251,6 +276,7 @@ def main():
                 g["znamenitosti"] = znamenitosti(g); g["osm_provera"] = danas
         except Exception as e:
             print("grad", ime, e)          # pokušaće ponovo sledeće noći
+    if CFG["izvori"].get("fotografije"): slike_gradova(gradovi, sorted({t["grad"] for t in trke + rucne}))
     sacuvaj("gradovi.json", gradovi)
 
     if date.today().weekday() == 0 or "--linkovi" in sys.argv:      # ponedeljkom

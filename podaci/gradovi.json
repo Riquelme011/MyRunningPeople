@@ -28,7 +28,8 @@
    {
     "naziv": "Ada Ciganlija"
    }
-  ]
+  ],
+  "foto_clanak": "Church of Saint Sava"
  },
  "Novi Sad": {
   "en": "Novi Sad",
@@ -54,7 +55,8 @@
     "naziv_en": "Štrand beach"
    }
   ],
-  "prikaz_en": "Novi Sad"
+  "prikaz_en": "Novi Sad",
+  "foto_clanak": "Petrovaradin Fortress"
  },
  "Zagreb": {
   "en": "Zagreb",
@@ -83,7 +85,8 @@
     "naziv": "Groblje Mirogoj",
     "naziv_en": "Mirogoj Cemetery"
    }
-  ]
+  ],
+  "foto_clanak": "St. Mark's Church, Zagreb"
  },
  "Ljubljana": {
   "en": "Ljubljana",
@@ -112,7 +115,8 @@
     "naziv": "Metelkova",
     "naziv_en": "Metelkova"
    }
-  ]
+  ],
+  "foto_clanak": "Ljubljana Castle"
  },
  "Skoplje": {
   "en": "Skopje",
@@ -165,7 +169,8 @@
     "naziv": "Vidikovac Senhora do Monte",
     "naziv_en": "Senhora do Monte viewpoint"
    }
-  ]
+  ],
+  "foto_clanak": "Belém Tower"
  },
  "Rim": {
   "en": "Rome",
@@ -197,7 +202,8 @@
    {
     "naziv": "Trastevere"
    }
-  ]
+  ],
+  "foto_clanak": "Colosseum"
  },
  "Prag": {
   "en": "Prague",
@@ -226,7 +232,8 @@
     "naziv": "Park Letna",
     "naziv_en": "Letná Park"
    }
-  ]
+  ],
+  "foto_clanak": "Charles Bridge"
  },
  "Berlin": {
   "en": "Berlin",
@@ -253,7 +260,8 @@
    {
     "naziv": "Tempelhofer Feld"
    }
-  ]
+  ],
+  "foto_clanak": "Brandenburg Gate"
  },
  "Beč": {
   "en": "Vienna",
@@ -280,7 +288,8 @@
    {
     "naziv": "Naschmarkt"
    }
-  ]
+  ],
+  "foto_clanak": "Schönbrunn Palace"
  },
  "London": {
   "en": "London",
@@ -311,7 +320,8 @@
    {
     "naziv": "Borough Market"
    }
-  ]
+  ],
+  "foto_clanak": "Tower Bridge"
  },
  "Madrid": {
   "en": "Madrid",
@@ -339,7 +349,8 @@
     "naziv": "Hram Debod",
     "naziv_en": "Temple of Debod"
    }
-  ]
+  ],
+  "foto_clanak": "Royal Palace of Madrid"
  },
  "Kopenhagen": {
   "en": "Copenhagen",
@@ -366,7 +377,8 @@
     "naziv": "Mala sirena",
     "naziv_en": "The Little Mermaid"
    }
-  ]
+  ],
+  "foto_clanak": "Nyhavn"
  },
  "Tromse": {
   "en": "Tromso",
@@ -388,7 +400,8 @@
     "naziv_en": "Polar Museum"
    }
   ],
-  "prikaz_en": "Tromsø"
+  "prikaz_en": "Tromsø",
+  "foto_clanak": "Arctic Cathedral"
  },
  "Interlaken": {
   "en": "Interlaken",
@@ -434,7 +447,8 @@
     "naziv": "Nacionalni muzej",
     "naziv_en": "National Museum Cardiff"
    }
-  ]
+  ],
+  "foto_clanak": "Cardiff Castle"
  },
  "Budimpešta": {
   "en": "Budapest",
@@ -463,7 +477,8 @@
     "naziv": "Brdo Gelert",
     "naziv_en": "Gellért Hill"
    }
-  ]
+  ],
+  "foto_clanak": "Hungarian Parliament Building"
  },
  "Valensija": {
   "en": "Valencia",
@@ -492,7 +507,8 @@
     "naziv": "Plaža Malvarrosa",
     "naziv_en": "Malvarrosa Beach"
    }
-  ]
+  ],
+  "foto_clanak": "City of Arts and Sciences"
  },
  "Venecija": {
   "en": "Venice",
@@ -519,7 +535,8 @@
    {
     "naziv": "Dorsoduro"
    }
-  ]
+  ],
+  "foto_clanak": "Rialto Bridge"
  },
  "Istanbul": {
   "en": "Istanbul",
@@ -548,7 +565,8 @@
     "naziv": "Kula Galata",
     "naziv_en": "Galata Tower"
    }
-  ]
+  ],
+  "foto_clanak": "Hagia Sophia"
  },
  "Atina": {
   "en": "Athens",
@@ -576,7 +594,8 @@
     "naziv": "Nacionalni arheološki muzej",
     "naziv_en": "National Archaeological Museum"
    }
-  ]
+  ],
+  "foto_clanak": "Parthenon"
  },
  "Smederevska Palanka": {
   "en": "Smederevska Palanka",
@@ -624,7 +643,8 @@
     "naziv": "Spomenik Neznanom junaku",
     "naziv_en": "Monument to the Unknown Hero"
    }
-  ]
+  ],
+  "foto_clanak": "Avala Tower"
  },
  "Ugrinovci": {
   "en": "Ugrinovci",
@@ -695,7 +715,8 @@
     "naziv": "Manastir Mileševa",
     "naziv_en": "Mileševa Monastery"
    }
-  ]
+  ],
+  "foto_clanak": "Mileševa Monastery"
  },
  "Maslenica": {
   "en": "Maslenica",
@@ -755,7 +776,8 @@
     "naziv": "Trg Ivane Brlić-Mažuranić",
     "naziv_en": "Ivana Brlić-Mažuranić Square"
    }
-  ]
+  ],
+  "foto_clanak": "Brod Fortress"
  },
  "Sveti Martin na Muri": {
   "en": "Sveti Martin na Muri",
@@ -831,7 +853,8 @@
     "naziv": "Pešački most preko Drave",
     "naziv_en": "Drava pedestrian bridge"
    }
-  ]
+  ],
+  "foto_clanak": "Tvrđa"
  },
  "Čakovec": {
   "en": "Cakovec",
@@ -865,7 +888,8 @@
     "naziv": "Gradska tržnica",
     "naziv_en": "City Market"
    }
-  ]
+  ],
+  "foto_clanak": "Trsat Castle"
  },
  "Virovitica": {
   "en": "Virovitica",
@@ -899,7 +923,8 @@
     "naziv": "Slatkovodni akvarijum Aquatika",
     "naziv_en": "Aquatika freshwater aquarium"
    }
-  ]
+  ],
+  "foto_clanak": "Dubovac Castle"
  },
  "Duga Resa": {
   "en": "Duga Resa",
@@ -945,7 +970,8 @@
     "naziv": "Slavoluk Sergijevaca",
     "naziv_en": "Arch of the Sergii"
    }
-  ]
+  ],
+  "foto_clanak": "Pula Arena"
  },
  "Šibenik": {
   "en": "Sibenik",
@@ -967,7 +993,8 @@
     "naziv_en": "Krka National Park"
    }
   ],
-  "prikaz_en": "Šibenik"
+  "prikaz_en": "Šibenik",
+  "foto_clanak": "Šibenik Cathedral"
  },
  "Dubrovnik": {
   "en": "Dubrovnik",
@@ -991,7 +1018,8 @@
     "naziv": "Ostrvo Lokrum",
     "naziv_en": "Lokrum Island"
    }
-  ]
+  ],
+  "foto_clanak": "Walls of Dubrovnik"
  },
  "Plitvička jezera": {
   "en": "Plitvice Lakes",
@@ -1033,7 +1061,8 @@
     "naziv_en": "Petrovaradin Fortress"
    }
   ],
-  "prikaz_en": "Fruška Gora"
+  "prikaz_en": "Fruška Gora",
+  "foto_clanak": "Fruška Gora"
  },
  "Radenci": {
   "en": "Radenci",
@@ -1070,7 +1099,8 @@
     "naziv": "Trebevićka žičara",
     "naziv_en": "Trebević cable car"
    }
-  ]
+  ],
+  "foto_clanak": "Baščaršija"
  },
  "Žabljak": {
   "en": "Zabljak",
@@ -1092,7 +1122,8 @@
     "naziv_en": "Durmitor National Park"
    }
   ],
-  "prikaz_en": "Žabljak"
+  "prikaz_en": "Žabljak",
+  "foto_clanak": "Black Lake (Montenegro)"
  },
  "Podgorica": {
   "en": "Podgorica",
@@ -1125,7 +1156,8 @@
     "naziv": "Stari grad",
     "naziv_en": "Old Town"
    }
-  ]
+  ],
+  "foto_clanak": "Romanian Athenaeum"
  },
  "Sofija": {
   "en": "Sofia",
@@ -1170,7 +1202,8 @@
     "naziv": "Luksemburški park",
     "naziv_en": "Luxembourg Gardens"
    }
-  ]
+  ],
+  "foto_clanak": "Eiffel Tower"
  },
  "Barselona": {
   "en": "Barcelona",
@@ -1193,7 +1226,8 @@
    {
     "naziv": "Barceloneta"
    }
-  ]
+  ],
+  "foto_clanak": "Sagrada Família"
  },
  "Milano": {
   "en": "Milan",
@@ -1218,7 +1252,8 @@
     "naziv": "Naviglji",
     "naziv_en": "Navigli"
    }
-  ]
+  ],
+  "foto_clanak": "Milan Cathedral"
  },
  "Ibica": {
   "en": "Santa Eulalia del Rio",
@@ -1234,7 +1269,8 @@
     "naziv": "Puig de Missa"
    }
   ],
-  "prikaz_en": "Ibiza"
+  "prikaz_en": "Ibiza",
+  "foto_clanak": "Santa Eulària des Riu"
  },
  "Šamoni": {
   "en": "Chamonix",
@@ -1249,7 +1285,8 @@
    {
     "naziv": "Mer de Glace"
    }
-  ]
+  ],
+  "foto_clanak": "Chamonix"
  },
  "Kortina d’Ampeco": {
   "en": "Cortina d'Ampezzo",
@@ -1264,7 +1301,8 @@
    {
     "naziv": "Cinque Torri"
    }
-  ]
+  ],
+  "foto_clanak": "Tre Cime di Lavaredo"
  },
  "Invernes": {
   "en": "Inverness",
@@ -1281,7 +1319,8 @@
     "naziv": "Zamak Urquhart",
     "naziv_en": "Urquhart Castle"
    }
-  ]
+  ],
+  "foto_clanak": "Urquhart Castle"
  },
  "Tokio": {
   "en": "Tokyo",
@@ -1302,7 +1341,8 @@
     "naziv": "Svetilište Meidži",
     "naziv_en": "Meiji Shrine"
    }
-  ]
+  ],
+  "foto_clanak": "Sensō-ji"
  },
  "Boston": {
   "en": "Boston",
@@ -1320,7 +1360,8 @@
    {
     "naziv": "Boston Common"
    }
-  ]
+  ],
+  "foto_clanak": "Beacon Hill, Boston"
  },
  "Čikago": {
   "en": "Chicago",
@@ -1339,7 +1380,8 @@
    {
     "naziv": "Navy Pier"
    }
-  ]
+  ],
+  "foto_clanak": "Chicago River"
  },
  "Njujork": {
   "en": "New York",
@@ -1362,7 +1404,8 @@
    {
     "naziv": "High Line"
    }
-  ]
+  ],
+  "foto_clanak": "Brooklyn Bridge"
  },
  "Nica": {
   "en": "Nice",
@@ -1382,7 +1425,8 @@
     "naziv": "Colline du Château",
     "naziv_en": "Castle Hill"
    }
-  ]
+  ],
+  "foto_clanak": "Promenade des Anglais"
  },
  "Krapina": {
   "en": "Krapina",
