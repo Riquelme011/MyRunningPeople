@@ -71,6 +71,19 @@ def test_objave():
     x = osvezi.objave([n, dict(n, sentAt=None), dict(n, channelService="instagram", externalLink="https://instagram.com/p/a/"), dict(n, channelService="instagram", externalLink="https://www.instagram.com/stories/x/1")])
     assert len(x) == 2 and x[0]["link"] == "https://www.tiktok.com/@x/video/1" and x[1]["link"].endswith("/p/a/")
 
+def test_vreme():
+    from datetime import timedelta
+    dani = [date(2016, 1, 1) + timedelta(i) for i in range(3653)]; k = lambda f: {x.strftime("%Y%m%d"): f(x) for x in dani}
+    p = osvezi.petodnevni(dict(T2M_MAX=k(lambda x: 30 if x.month == 7 else 10), T2M_MIN=k(lambda x: -999 if x.day == 1 else 5), PRECTOTCORR=k(lambda x: 2 if x.day % 2 else 0)))
+    assert len(p) == 73 and p[38][:2] == [30, 5] and p[0][:2] == [10, 5] and 40 <= p[20][2] <= 60
+    niz = [dict(time=f"2026-12-27T{h:02}:00:00Z", data=dict(instant=dict(details=dict(air_temperature=h)), next_1_hours=dict(details=dict(precipitation_amount=.5)))) for h in range(24)]
+    assert osvezi.dan_prognoze(niz, "2026-12-27", 20.4) == dict(maks=16, min=5, kisa=6.0)
+    assert osvezi.dan_prognoze(niz, "2026-12-29", 20.4) is None
+
+def test_opis():
+    assert osvezi.cist_opis(osvezi.latinica("Рига (лет. Rīga, ливон. Rīgõ) је главни град и највеће градско насеље Летоније.")) == "Riga je glavni grad i najveće gradsko naselje Letonije."
+    assert osvezi.cist_opis("Kratko.") == ""
+
 def test_mesto():
     assert osvezi.mesto_iz("Zagreb, ispred biblioteke") == "Zagreb"
     assert osvezi.mesto_iz("ul. Ksavera Šandora Đalskog, 49210 Zabok") == "Zabok"

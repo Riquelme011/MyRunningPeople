@@ -1,0 +1,5 @@
+{% extends osnova %}{% block glavno %}<section class="staza mala"><div><h1>{{ _('Moja sezona') }}</h1><p>{{ _('Sačuvaj trke, prati koliko je ostalo do starta i pošalji plan ekipi.') }}</p></div><svg class="crtez" aria-hidden="true"><use href="#s-blog"/></svg></section>
+<section class="uzak sezona" data-izvor="{{ '/en/races.json' if en else '/trke.json' }}"><noscript><p>{{ _('Za ovu stranu treba uključen JavaScript.') }}</p></noscript><div class="plan-trka" aria-live="polite"></div>
+<p class="akcije" hidden><button type="button" class="dugme" data-a="podeli">{{ _('Pošalji plan ekipi') }}</button><button type="button" class="dugme obris" data-a="ics">{{ _('Prebaci u kalendar telefona') }}</button></p><p class="poruka" role="status"></p>
+<p class="bez" hidden>{{ _('Još nisi sačuvao nijednu trku. Klikni na srce pored trke u kalendaru.') }}<br><a class="dugme" href="{{ u() }}">{{ _('Otvori kalendar') }}</a></p>
+<p class="tiho">{{ _('Plan se čuva samo u ovom pregledaču. Na drugi uređaj ga prenosiš linkom.') }}</p></section>{% endblock %}

@@ -84,3 +84,15 @@ Ključ je kao lozinka: ne šalji ga nikome i ne upisuj ga u fajlove. Kad istekne
 Ponuda je u `podaci/putovanja.yml`. Prošla putovanja se sama sklanjaju, a posle 21 dan stiže podsetnik da proveriš cene. Kad se putovanje popuni, dodaj `rasprodato: true`. Celu sekciju gasiš sa `putovanja: false` u `podesavanja.yml`.
 
 Agencija „rasprodato“ prikazuje samo kao pečat na slici, pa to ne može pouzdano da se čita automatski. Zamoli ih za spisak (tabela ili kalendar) koji sami osvežavaju.
+
+## Nedeljni mejl sa trkama
+
+Sajt svake nedelje sam sastavi spisak trka na adresi `/trke.xml` (engleski: `/en/races.xml`). Servis za mejlove koji podržava „RSS to email“ može da ga šalje prijavljenima, bez tvog rada:
+
+1. Otvori nalog na servisu po izboru i napravi stranu za prijavu.
+2. Napravi automatsku kampanju tipa RSS i nalepi adresu `https://myrunningpeople.riquelme011.workers.dev/trke.xml`, slanje jednom nedeljno.
+3. Link ka strani za prijavu upiši u `podesavanja.yml`, polje `mejl_prijava`. Dugme „Šalji mi ovo mejlom“ se tada pojavi na strani Trke ovog vikenda.
+
+## Šta se još samo pravi
+
+Strane po zemlji, mesecu i dužini, vodiči kroz gradove i vreme na dan trke prave se od kalendara. Kad dodaš trku, dobijaš ih bez dodatnog posla. Mapa (`static/mapa.svg`) se ne menja; pravi je `alati/napravi_mapu.py`.

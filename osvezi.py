@@ -274,6 +274,123 @@ def osvezi_objave():
         if nove: sacuvaj("objave.json", nove)
     except Exception as e: upozorenja.append(f"Buffer: {e}. Na sajtu ostaju ranije objave.")
 
+# ---------- vreme: prosek za deset godina i prognoza
+def petodnevni(par):
+    """Dnevne vrednosti za više godina -> 73 petodnevna proseka [maks, min, % dana sa kišom], sa prozorom od 11 dana."""
+    zbir = [[0, 0, 0, 0] for _ in range(366)]
+    for dan, mx in par["T2M_MAX"].items():
+        mn, ki = par["T2M_MIN"].get(dan, -999), par["PRECTOTCORR"].get(dan, -999)
+        if min(mx, mn, ki) < -900: continue
+        z = zbir[date(int(dan[:4]), int(dan[4:6]), int(dan[6:])).timetuple().tm_yday - 1]
+        z[0] += mx; z[1] += mn; z[2] += ki >= 1; z[3] += 1
+    out = []
+    for i in range(73):
+        k = [zbir[(i * 5 + 2 + j) % 365] for j in range(-5, 6)]; n = sum(x[3] for x in k)
+        if n < 50: raise RuntimeError("premalo podataka")
+        out.append([round(sum(x[0] for x in k) / n), round(sum(x[1] for x in k) / n), round(100 * sum(x[2] for x in k) / n)])
+    return out
+
+def klima(gradovi, imena, najvise=40):
+    vreme = ucitaj("vreme.json"); god = date.today().year - 1; nove = 0
+    for ime in imena:
+        g = gradovi.get(ime)
+        if not g or ime in vreme["klima"] or nove >= najvise: continue
+        nove += 1
+        try:
+            r = S.get("https://power.larc.nasa.gov/api/temporal/daily/point", timeout=120, params=dict(parameters="T2M_MAX,T2M_MIN,PRECTOTCORR", community="RE", longitude=round(g["lon"], 2), latitude=round(g["lat"], 2), start=f"{god-9}0101", end=f"{god}1231", format="JSON"))
+            r.raise_for_status(); vreme["klima"][ime] = petodnevni(r.json()["properties"]["parameter"]); time.sleep(2)
+        except Exception as e: print("klima", ime, repr(e)[:120])
+    sacuvaj("vreme.json", vreme)
+
+def dan_prognoze(niz, dan, lon):
+    """Iz MET Norway prognoze: maks, min i padavine između 6 i 18 h po mesnom (sunčevom) vremenu."""
+    t, kisa = [], 0
+    for x in niz:
+        kad = datetime.fromisoformat(x["time"].replace("Z", "+00:00")) + timedelta(hours=round(lon / 15))
+        if str(kad.date()) != dan or not 6 <= kad.hour < 18: continue
+        d = x["data"]; t.append(d["instant"]["details"]["air_temperature"])
+        if "next_1_hours" in d: kisa += d["next_1_hours"]["details"].get("precipitation_amount", 0)
+        elif "next_6_hours" in d: kisa += d["next_6_hours"]["details"].get("precipitation_amount", 0)
+    return dict(maks=round(max(t)), min=round(min(t)), kisa=round(kisa, 1)) if len(t) >= 2 else None
+
+def prognoza(gradovi, trke, danas):
+    vreme = ucitaj("vreme.json"); vreme["prognoza"] = {}; kraj = (date.fromisoformat(danas) + timedelta(8)).isoformat(); nizovi = {}
+    for t in trke:
+        dan = str(t["datum"]); g = gradovi.get(t["grad"])
+        if not g or not danas <= dan <= kraj: continue
+        try:
+            if t["grad"] not in nizovi:
+                r = S.get("https://api.met.no/weatherapi/locationforecast/2.0/compact", timeout=30, params=dict(lat=round(g["lat"], 3), lon=round(g["lon"], 3)))
+                r.raise_for_status(); nizovi[t["grad"]] = r.json()["properties"]["timeseries"]; time.sleep(1)
+            p = dan_prognoze(nizovi[t["grad"]], dan, g["lon"])
+            if p: vreme["prognoza"][f"{t['grad']}|{dan}"] = dict(p, od=danas)
+        except Exception as e: print("prognoza", t["grad"], repr(e)[:120])
+    sacuvaj("vreme.json", vreme)
+
+# ---------- vodiči kroz gradove: Vikipedija i Wikimedia Commons
+CIR = dict(zip("абвгдђежзијклмнопрстћуфхцчшАБВГДЂЕЖЗИЈКЛМНОПРСТЋУФХЦЧШ", "abvgdđežzijklmnoprstćufhcčšABVGDĐEŽZIJKLMNOPRSTĆUFHCČŠ")) | {"љ": "lj", "њ": "nj", "џ": "dž", "Љ": "Lj", "Њ": "Nj", "Џ": "Dž"}
+latinica = lambda s: "".join(CIR.get(c, c) for c in s)
+def cist_opis(t):
+    """Bez izgovora i prevoda u prvoj zagradi; samo cele rečenice."""
+    t = re.sub(r"\s+", " ", t or "").strip()
+    for _ in range(3): t = re.sub(r"^([^.]{2,60}?)\s*\([^()]*\)", r"\1", t)
+    t = re.sub(r"\s+([,.;])", r"\1", re.sub(r"\s*\(\s*[,;]?\s*\)", "", t))
+    if len(t) > 460: t = t[:460].rsplit(". ", 1)[0] + "."
+    return t if len(t) >= 45 and t.endswith((".", "!")) else ""
+
+def viki(jezik, **p):
+    time.sleep(.7); r = S.get(f"https://{jezik}/w/api.php", timeout=30, params=dict(p, action="query", format="json", formatversion=2, redirects=1)); r.raise_for_status()
+    return r.json()["query"]["pages"][0]
+def km_izmedju(a, b, c, d):
+    from math import radians, sin, cos, asin, sqrt
+    a, b, c, d = map(radians, (a, b, c, d)); return 12742 * asin(sqrt(sin((c - a) / 2) ** 2 + cos(a) * cos(c) * sin((d - b) / 2) ** 2))
+
+def opisi(gradovi, imena, najvise=80):
+    granica = (date.today() - timedelta(days=90)).isoformat(); nove = 0
+    for ime in imena:
+        g = gradovi.get(ime)
+        if not g or g.get("opis_provera", "") > granica or nove >= najvise: continue
+        nove += 1
+        try:
+            x = viki("en.wikipedia.org", titles=g.get("opis_clanak") or g["en"], prop="extracts|langlinks|coordinates", exintro=1, explaintext=1, exsentences=3, lllang="sr")
+            k = (x.get("coordinates") or [None])[0]; g["opis_provera"] = date.today().isoformat()
+            if not k or km_izmedju(k["lat"], k["lon"], g["lat"], g["lon"]) > 40: continue      # isto ime, drugo mesto
+            novi = {}; en = cist_opis(x.get("extract"))
+            if en: novi["en"] = dict(tekst=en, izvor="https://en.wikipedia.org/wiki/" + x["title"].replace(" ", "_"))
+            if x.get("langlinks"):
+                ns = x["langlinks"][0]["title"]; y = viki("sr.wikipedia.org", titles=ns, prop="extracts", exintro=1, explaintext=1, exsentences=3); sr = cist_opis(latinica(y.get("extract") or ""))
+                if sr: novi["sr"] = dict(tekst=sr, izvor="https://sr.wikipedia.org/wiki/" + ns.replace(" ", "_"))
+            if novi: g["opis"] = novi
+        except Exception as e: print("opis", ime, repr(e)[:120])
+
+def slike_znamenitosti(gradovi, imena, najvise=130):
+    from io import BytesIO
+    from PIL import Image, ImageOps
+    (P / "slike/znam").mkdir(parents=True, exist_ok=True); granica = (date.today() - timedelta(days=90)).isoformat(); nove = 0
+    for ime in imena:
+        g = gradovi.get(ime)
+        for z in (g or {}).get("znamenitosti", []):
+            if z.get("foto") or z.get("foto_provera", "") > granica or nove >= najvise: continue
+            nove += 1
+            try:
+                x = viki("en.wikipedia.org", titles=z.get("naziv_en") or z["naziv"], prop="pageimages|coordinates", piprop="name", pilicense="free")
+                z["foto_provera"] = date.today().isoformat(); k = (x.get("coordinates") or [None])[0]; fajl = x.get("pageimage")
+                if not k or not fajl or km_izmedju(k["lat"], k["lon"], g["lat"], g["lon"]) > 40 or not re.search(r"\.jpe?g$", fajl, re.I): continue
+                i = viki("commons.wikimedia.org", titles="File:" + fajl, prop="imageinfo", iiprop="url|size|extmetadata", iiurlwidth=640)["imageinfo"][0]; m = i["extmetadata"]; lic = m.get("LicenseShortName", {}).get("value", "")
+                if not re.match(r"(CC BY|CC0|Public domain)", lic, re.I) or "NC" in lic: continue
+                r = S.get(i["thumburl"], timeout=60); r.raise_for_status()
+                put = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", f"{ime} {z['naziv']}".lower().replace("đ", "dj")).encode("ascii", "ignore").decode()).strip("-")[:70] + ".webp"
+                ImageOps.fit(ImageOps.exif_transpose(Image.open(BytesIO(r.content))).convert("RGB"), (480, 320)).save(P / "slike/znam" / put, quality=72, method=5)
+                autor = re.sub(r"\s+", " ", BeautifulSoup(m.get("Artist", {}).get("value", ""), "html.parser").get_text(" ")).strip()
+                z["foto"] = dict(fajl="znam/" + put, autor=autor[:60] or "Wikimedia Commons", licenca=lic, licenca_url=m.get("LicenseUrl", {}).get("value", ""), izvor=i["descriptionurl"])
+            except Exception as e: print("znamenitost", ime, z["naziv"], repr(e)[:120])
+
+def male_slike():
+    from PIL import Image, ImageOps
+    (P / "slike/male").mkdir(parents=True, exist_ok=True)
+    for f in (P / "slike").glob("*.webp"):
+        if not (P / "slike/male" / f.name).exists(): ImageOps.fit(Image.open(f).convert("RGB"), (240, 192)).save(P / "slike/male" / f.name, quality=70, method=5)
+
 def main():
     danas = date.today().isoformat(); trke = ucitaj("automatski.json"); brojevi = {}
     if CFG["izvori"].get("runtrace"):
@@ -305,7 +422,10 @@ def main():
                 g["znamenitosti"] = znamenitosti(g); g["osm_provera"] = danas
         except Exception as e:
             print("grad", ime, e)          # pokušaće ponovo sledeće noći
-    if CFG["izvori"].get("fotografije"): slike_gradova(gradovi, sorted({t["grad"] for t in trke + rucne}))
+    imena = sorted({t["grad"] for t in trke + rucne if str(t.get("kraj", t["datum"])) >= danas})
+    if CFG["izvori"].get("vreme"): klima(gradovi, imena); prognoza(gradovi, trke + rucne, danas)
+    if CFG["izvori"].get("fotografije"): slike_gradova(gradovi, imena); slike_znamenitosti(gradovi, imena); male_slike()
+    if CFG["izvori"].get("opisi"): opisi(gradovi, imena)
     sacuvaj("gradovi.json", gradovi)
 
     if date.today().weekday() == 0 or "--linkovi" in sys.argv:      # ponedeljkom

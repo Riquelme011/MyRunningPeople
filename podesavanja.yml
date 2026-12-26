@@ -21,6 +21,7 @@ google_restorani: false
 # Tvoje poslednje objave na početnoj. Osvežavaju se same kad u GitHub dodaš tajni ključ BUFFER_KLJUC (vidi UPUTSTVO.md)
 buffer_organizacija: 6b2fa30d2a13677efdcfb5f2
 objave: true
+mejl_prijava: ""                           # link ka strani za prijavu na nedeljni mejl (vidi UPUTSTVO.md)
 putovanja: true                            # sekcija Putovanja (podaci/putovanja.yml)
 
 izvori:
@@ -29,6 +30,8 @@ izvori:
   # Sekcija Oprema: naslovi iz RSS-a i naučni radovi iz baze PubMed
   # Slobodne fotografije gradova sa Wikimedia Commons, uz potpis autora
   fotografije: true
+  opisi: true        # kratki opisi gradova sa Vikipedije, uz link
+  vreme: true        # prosek za 10 godina (NASA POWER) i prognoza (MET Norway)
   pubmed: true
   vesti:
     - {naziv: RoadTrailRun, url: "https://www.roadtrailrun.com/feeds/posts/default?alt=rss"}
