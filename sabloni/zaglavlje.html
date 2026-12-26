@@ -1,0 +1,2 @@
+<header class="vrh"><a class="znak" href="{{ u() }}">{{ cfg.naziv }}</a><a class="jezik" href="{{ drugi }}" lang="{{ 'sr-Latn' if en else 'en' }}">{{ 'Srpski' if en else 'English' }}</a>
+<nav aria-label="{{ _('Glavni meni') }}">{% for p, n in [('', 'Kalendar'), ('oprema/', 'Oprema'), ('blog/', 'Blog'), ('podkast/', 'Podkast'), ('o-sajtu/', 'O sajtu')] %}<a href="{{ u(p) }}">{{ _(n) }}</a>{% endfor %}</nav></header>

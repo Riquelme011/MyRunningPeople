@@ -1,0 +1,4 @@
+<footer class="dno"><div><b>{{ cfg.naziv }}</b><p>{{ _('Kalendar osvežen %s Datum uvek proveri kod organizatora pre nego što platiš put.', osvezeno)|replace('..', '.') }}</p></div>
+<div>{% if cfg.instagram %}<a href="{{ cfg.instagram }}">Instagram</a>{% endif %}{% for p, n in [('oprema/', 'Oprema'), ('blog/', 'Blog'), ('podkast/', 'Podkast'), ('o-sajtu/', 'O sajtu')] %}<a href="{{ u(p) }}">{{ _(n) }}</a>{% endfor %}
+{% if not pregled %}<a href="/kalendar.ics">{{ _('Ceo kalendar za telefon') }}</a>{% endif %}</div>
+<p class="sitno">{{ _('Mape i deo znamenitosti:') }} © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> {{ _('saradnici') }}.{% if partneri %} {{ _('Neki linkovi za smeštaj i prevoz su partnerski: ako rezervišeš preko njih, sajt dobija proviziju, a tvoja cena ostaje ista.') }}{% endif %}</p></footer>

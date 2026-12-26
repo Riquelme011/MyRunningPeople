@@ -1,0 +1,1305 @@
+{
+ "Beograd": {
+  "en": "Belgrade",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.8176,
+  "lon": 20.4569,
+  "znamenitosti": [
+   {
+    "naziv": "Beogradska tvrđava i Kalemegdan",
+    "naziv_en": "Belgrade Fortress and Kalemegdan"
+   },
+   {
+    "naziv": "Hram Svetog Save",
+    "naziv_en": "Church of Saint Sava"
+   },
+   {
+    "naziv": "Skadarlija"
+   },
+   {
+    "naziv": "Kula Gardoš, Zemun",
+    "naziv_en": "Gardoš Tower, Zemun"
+   },
+   {
+    "naziv": "Muzej Nikole Tesle",
+    "naziv_en": "Nikola Tesla Museum"
+   },
+   {
+    "naziv": "Ada Ciganlija"
+   }
+  ]
+ },
+ "Novi Sad": {
+  "en": "Novi Sad",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 45.2551,
+  "lon": 19.8452,
+  "znamenitosti": [
+   {
+    "naziv": "Petrovaradinska tvrđava",
+    "naziv_en": "Petrovaradin Fortress"
+   },
+   {
+    "naziv": "Trg slobode",
+    "naziv_en": "Liberty Square"
+   },
+   {
+    "naziv": "Dunavski park",
+    "naziv_en": "Danube Park"
+   },
+   {
+    "naziv": "Štrand",
+    "naziv_en": "Štrand beach"
+   }
+  ],
+  "prikaz_en": "Novi Sad"
+ },
+ "Zagreb": {
+  "en": "Zagreb",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.8131,
+  "lon": 15.9775,
+  "znamenitosti": [
+   {
+    "naziv": "Gornji grad i Crkva sv. Marka",
+    "naziv_en": "Upper Town and St Mark's Church"
+   },
+   {
+    "naziv": "Tržnica Dolac",
+    "naziv_en": "Dolac Market"
+   },
+   {
+    "naziv": "Muzej prekinutih veza",
+    "naziv_en": "Museum of Broken Relationships"
+   },
+   {
+    "naziv": "Park Maksimir",
+    "naziv_en": "Maksimir Park"
+   },
+   {
+    "naziv": "Groblje Mirogoj",
+    "naziv_en": "Mirogoj Cemetery"
+   }
+  ]
+ },
+ "Ljubljana": {
+  "en": "Ljubljana",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.0514,
+  "lon": 14.506,
+  "znamenitosti": [
+   {
+    "naziv": "Ljubljanski grad",
+    "naziv_en": "Ljubljana Castle"
+   },
+   {
+    "naziv": "Zmajev most",
+    "naziv_en": "Dragon Bridge"
+   },
+   {
+    "naziv": "Tromostovje",
+    "naziv_en": "Triple Bridge"
+   },
+   {
+    "naziv": "Park Tivoli",
+    "naziv_en": "Tivoli Park"
+   },
+   {
+    "naziv": "Metelkova",
+    "naziv_en": "Metelkova"
+   }
+  ]
+ },
+ "Skoplje": {
+  "en": "Skopje",
+  "drzava": "Severna Makedonija",
+  "kod": "mk",
+  "lat": 41.9965,
+  "lon": 21.4314,
+  "znamenitosti": [
+   {
+    "naziv": "Stara čaršija",
+    "naziv_en": "Old Bazaar"
+   },
+   {
+    "naziv": "Tvrđava Kale",
+    "naziv_en": "Kale Fortress"
+   },
+   {
+    "naziv": "Kameni most",
+    "naziv_en": "Stone Bridge"
+   },
+   {
+    "naziv": "Kanjon Matka",
+    "naziv_en": "Matka Canyon"
+   }
+  ]
+ },
+ "Lisabon": {
+  "en": "Lisbon",
+  "drzava": "Portugal",
+  "kod": "pt",
+  "lat": 38.7223,
+  "lon": -9.1393,
+  "znamenitosti": [
+   {
+    "naziv": "Kula Belem",
+    "naziv_en": "Belém Tower"
+   },
+   {
+    "naziv": "Manastir Žeronimuš",
+    "naziv_en": "Jerónimos Monastery"
+   },
+   {
+    "naziv": "Alfama"
+   },
+   {
+    "naziv": "Zamak Svetog Đorđa",
+    "naziv_en": "São Jorge Castle"
+   },
+   {
+    "naziv": "Vidikovac Senhora do Monte",
+    "naziv_en": "Senhora do Monte viewpoint"
+   }
+  ]
+ },
+ "Rim": {
+  "en": "Rome",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 41.9028,
+  "lon": 12.4964,
+  "znamenitosti": [
+   {
+    "naziv": "Koloseum",
+    "naziv_en": "Colosseum"
+   },
+   {
+    "naziv": "Rimski forum",
+    "naziv_en": "Roman Forum"
+   },
+   {
+    "naziv": "Panteon",
+    "naziv_en": "Pantheon"
+   },
+   {
+    "naziv": "Fontana di Trevi",
+    "naziv_en": "Trevi Fountain"
+   },
+   {
+    "naziv": "Vatikanski muzeji",
+    "naziv_en": "Vatican Museums"
+   },
+   {
+    "naziv": "Trastevere"
+   }
+  ]
+ },
+ "Prag": {
+  "en": "Prague",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 50.0755,
+  "lon": 14.4378,
+  "znamenitosti": [
+   {
+    "naziv": "Karlov most",
+    "naziv_en": "Charles Bridge"
+   },
+   {
+    "naziv": "Praški zamak",
+    "naziv_en": "Prague Castle"
+   },
+   {
+    "naziv": "Staromestski trg i astronomski sat",
+    "naziv_en": "Old Town Square and Astronomical Clock"
+   },
+   {
+    "naziv": "Višehrad",
+    "naziv_en": "Vyšehrad"
+   },
+   {
+    "naziv": "Park Letna",
+    "naziv_en": "Letná Park"
+   }
+  ]
+ },
+ "Berlin": {
+  "en": "Berlin",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 52.52,
+  "lon": 13.405,
+  "znamenitosti": [
+   {
+    "naziv": "Brandenburška kapija",
+    "naziv_en": "Brandenburg Gate"
+   },
+   {
+    "naziv": "Rajhstag",
+    "naziv_en": "Reichstag"
+   },
+   {
+    "naziv": "East Side Gallery"
+   },
+   {
+    "naziv": "Ostrvo muzeja",
+    "naziv_en": "Museum Island"
+   },
+   {
+    "naziv": "Tempelhofer Feld"
+   }
+  ]
+ },
+ "Beč": {
+  "en": "Vienna",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 48.2082,
+  "lon": 16.3738,
+  "znamenitosti": [
+   {
+    "naziv": "Dvorac Šenbrun",
+    "naziv_en": "Schönbrunn Palace"
+   },
+   {
+    "naziv": "Katedrala svetog Stefana",
+    "naziv_en": "St Stephen's Cathedral"
+   },
+   {
+    "naziv": "Belvedere",
+    "naziv_en": "Belvedere"
+   },
+   {
+    "naziv": "Prater"
+   },
+   {
+    "naziv": "Naschmarkt"
+   }
+  ]
+ },
+ "London": {
+  "en": "London",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 51.5074,
+  "lon": -0.1278,
+  "znamenitosti": [
+   {
+    "naziv": "Tauer",
+    "naziv_en": "Tower of London"
+   },
+   {
+    "naziv": "Vestminsterska opatija",
+    "naziv_en": "Westminster Abbey"
+   },
+   {
+    "naziv": "Britanski muzej",
+    "naziv_en": "British Museum"
+   },
+   {
+    "naziv": "Tate Modern"
+   },
+   {
+    "naziv": "Hajd park",
+    "naziv_en": "Hyde Park"
+   },
+   {
+    "naziv": "Borough Market"
+   }
+  ]
+ },
+ "Madrid": {
+  "en": "Madrid",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "znamenitosti": [
+   {
+    "naziv": "Muzej Prado",
+    "naziv_en": "Prado Museum"
+   },
+   {
+    "naziv": "Park Retiro",
+    "naziv_en": "Retiro Park"
+   },
+   {
+    "naziv": "Kraljevska palata",
+    "naziv_en": "Royal Palace"
+   },
+   {
+    "naziv": "Plaza Mayor"
+   },
+   {
+    "naziv": "Hram Debod",
+    "naziv_en": "Temple of Debod"
+   }
+  ]
+ },
+ "Kopenhagen": {
+  "en": "Copenhagen",
+  "drzava": "Danska",
+  "kod": "dk",
+  "lat": 55.6761,
+  "lon": 12.5683,
+  "znamenitosti": [
+   {
+    "naziv": "Nyhavn"
+   },
+   {
+    "naziv": "Tivoli"
+   },
+   {
+    "naziv": "Zamak Rozenborg",
+    "naziv_en": "Rosenborg Castle"
+   },
+   {
+    "naziv": "Kristijanija",
+    "naziv_en": "Christiania"
+   },
+   {
+    "naziv": "Mala sirena",
+    "naziv_en": "The Little Mermaid"
+   }
+  ]
+ },
+ "Tromse": {
+  "en": "Tromso",
+  "drzava": "Norveška",
+  "kod": "no",
+  "lat": 69.6492,
+  "lon": 18.9553,
+  "znamenitosti": [
+   {
+    "naziv": "Arktička katedrala",
+    "naziv_en": "Arctic Cathedral"
+   },
+   {
+    "naziv": "Žičara Fjellheisen",
+    "naziv_en": "Fjellheisen cable car"
+   },
+   {
+    "naziv": "Polarni muzej",
+    "naziv_en": "Polar Museum"
+   }
+  ],
+  "prikaz_en": "Tromsø"
+ },
+ "Interlaken": {
+  "en": "Interlaken",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.6863,
+  "lon": 7.8632,
+  "znamenitosti": [
+   {
+    "naziv": "Harder Kulm"
+   },
+   {
+    "naziv": "Jungfraujoch"
+   },
+   {
+    "naziv": "Lauterbrunnen"
+   },
+   {
+    "naziv": "Jezero Brienz",
+    "naziv_en": "Lake Brienz"
+   }
+  ]
+ },
+ "Kardif": {
+  "en": "Cardiff",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 51.4816,
+  "lon": -3.1791,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Kardif",
+    "naziv_en": "Cardiff Castle"
+   },
+   {
+    "naziv": "Zaliv Kardif",
+    "naziv_en": "Cardiff Bay"
+   },
+   {
+    "naziv": "Bute Park"
+   },
+   {
+    "naziv": "Nacionalni muzej",
+    "naziv_en": "National Museum Cardiff"
+   }
+  ]
+ },
+ "Budimpešta": {
+  "en": "Budapest",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.4979,
+  "lon": 19.0402,
+  "znamenitosti": [
+   {
+    "naziv": "Parlament",
+    "naziv_en": "Parliament"
+   },
+   {
+    "naziv": "Ribarski bastion",
+    "naziv_en": "Fisherman's Bastion"
+   },
+   {
+    "naziv": "Kupatilo Sečenji",
+    "naziv_en": "Széchenyi Baths"
+   },
+   {
+    "naziv": "Ostrvo Margit",
+    "naziv_en": "Margaret Island"
+   },
+   {
+    "naziv": "Brdo Gelert",
+    "naziv_en": "Gellért Hill"
+   }
+  ]
+ },
+ "Valensija": {
+  "en": "Valencia",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 39.4699,
+  "lon": -0.3763,
+  "znamenitosti": [
+   {
+    "naziv": "Grad umetnosti i nauke",
+    "naziv_en": "City of Arts and Sciences"
+   },
+   {
+    "naziv": "Vrtovi Turia",
+    "naziv_en": "Turia Gardens"
+   },
+   {
+    "naziv": "Centralna pijaca",
+    "naziv_en": "Central Market"
+   },
+   {
+    "naziv": "Katedrala",
+    "naziv_en": "Valencia Cathedral"
+   },
+   {
+    "naziv": "Plaža Malvarrosa",
+    "naziv_en": "Malvarrosa Beach"
+   }
+  ]
+ },
+ "Venecija": {
+  "en": "Venice",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.4408,
+  "lon": 12.3155,
+  "znamenitosti": [
+   {
+    "naziv": "Trg svetog Marka",
+    "naziv_en": "St Mark's Square"
+   },
+   {
+    "naziv": "Most Rialto",
+    "naziv_en": "Rialto Bridge"
+   },
+   {
+    "naziv": "Duždeva palata",
+    "naziv_en": "Doge's Palace"
+   },
+   {
+    "naziv": "Burano"
+   },
+   {
+    "naziv": "Dorsoduro"
+   }
+  ]
+ },
+ "Istanbul": {
+  "en": "Istanbul",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 41.0082,
+  "lon": 28.9784,
+  "znamenitosti": [
+   {
+    "naziv": "Aja Sofija",
+    "naziv_en": "Hagia Sophia"
+   },
+   {
+    "naziv": "Plava džamija",
+    "naziv_en": "Blue Mosque"
+   },
+   {
+    "naziv": "Palata Topkapi",
+    "naziv_en": "Topkapı Palace"
+   },
+   {
+    "naziv": "Veliki bazar",
+    "naziv_en": "Grand Bazaar"
+   },
+   {
+    "naziv": "Kula Galata",
+    "naziv_en": "Galata Tower"
+   }
+  ]
+ },
+ "Atina": {
+  "en": "Athens",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 37.9838,
+  "lon": 23.7275,
+  "znamenitosti": [
+   {
+    "naziv": "Akropolj",
+    "naziv_en": "Acropolis"
+   },
+   {
+    "naziv": "Stadion Panatinaiko",
+    "naziv_en": "Panathenaic Stadium"
+   },
+   {
+    "naziv": "Plaka"
+   },
+   {
+    "naziv": "Brdo Likavitos",
+    "naziv_en": "Mount Lycabettus"
+   },
+   {
+    "naziv": "Nacionalni arheološki muzej",
+    "naziv_en": "National Archaeological Museum"
+   }
+  ]
+ },
+ "Smederevska Palanka": {
+  "en": "Smederevska Palanka",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.3655,
+  "lon": 20.9587,
+  "znamenitosti": []
+ },
+ "Bačka Palanka": {
+  "en": "Backa Palanka",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 45.2497,
+  "lon": 19.3966,
+  "znamenitosti": [],
+  "prikaz_en": "Bačka Palanka"
+ },
+ "Avala": {
+  "en": "Avala",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.6886,
+  "lon": 20.5158,
+  "znamenitosti": [
+   {
+    "naziv": "Avalski toranj",
+    "naziv_en": "Avala Tower"
+   },
+   {
+    "naziv": "Spomenik Neznanom junaku",
+    "naziv_en": "Monument to the Unknown Hero"
+   }
+  ]
+ },
+ "Ugrinovci": {
+  "en": "Ugrinovci",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.8764,
+  "lon": 20.1867,
+  "znamenitosti": []
+ },
+ "Petrovac na Mlavi": {
+  "en": "Petrovac na Mlavi",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.3783,
+  "lon": 21.4194,
+  "znamenitosti": []
+ },
+ "Crni vrh, Bor": {
+  "en": "Bor",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.0746,
+  "lon": 22.0959,
+  "znamenitosti": [
+   {
+    "naziv": "Borsko jezero",
+    "naziv_en": "Lake Bor"
+   },
+   {
+    "naziv": "Lazareva pećina",
+    "naziv_en": "Lazar's Cave"
+   }
+  ],
+  "prikaz_en": "Crni Vrh, Bor"
+ },
+ "Prijepolje": {
+  "en": "Prijepolje",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.3903,
+  "lon": 19.6487,
+  "znamenitosti": [
+   {
+    "naziv": "Manastir Mileševa",
+    "naziv_en": "Mileševa Monastery"
+   }
+  ]
+ },
+ "Maslenica": {
+  "en": "Maslenica",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 44.2167,
+  "lon": 15.5333,
+  "znamenitosti": [
+   {
+    "naziv": "Maslenički most",
+    "naziv_en": "Maslenica Bridge"
+   },
+   {
+    "naziv": "Novigradsko more",
+    "naziv_en": "Novigrad Sea"
+   },
+   {
+    "naziv": "Nacionalni park Paklenica",
+    "naziv_en": "Paklenica National Park"
+   }
+  ]
+ },
+ "Varaždin": {
+  "en": "Varazdin",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 46.3057,
+  "lon": 16.3366,
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad Varaždin",
+    "naziv_en": "Varaždin Old Town castle"
+   },
+   {
+    "naziv": "Varaždinsko groblje",
+    "naziv_en": "Varaždin Cemetery"
+   },
+   {
+    "naziv": "Franjevački trg",
+    "naziv_en": "Franciscan Square"
+   }
+  ],
+  "prikaz_en": "Varaždin"
+ },
+ "Slavonski Brod": {
+  "en": "Slavonski Brod",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.1603,
+  "lon": 18.0156,
+  "znamenitosti": [
+   {
+    "naziv": "Tvrđava Brod",
+    "naziv_en": "Brod Fortress"
+   },
+   {
+    "naziv": "Trg Ivane Brlić-Mažuranić",
+    "naziv_en": "Ivana Brlić-Mažuranić Square"
+   }
+  ]
+ },
+ "Sveti Martin na Muri": {
+  "en": "Sveti Martin na Muri",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 46.5211,
+  "lon": 16.365,
+  "znamenitosti": []
+ },
+ "Rovinj": {
+  "en": "Rovinj",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.0812,
+  "lon": 13.6387,
+  "znamenitosti": [
+   {
+    "naziv": "Crkva svete Eufemije",
+    "naziv_en": "Church of St Euphemia"
+   },
+   {
+    "naziv": "Stari grad",
+    "naziv_en": "Old Town"
+   },
+   {
+    "naziv": "Park šuma Punta Corrente",
+    "naziv_en": "Punta Corrente Forest Park"
+   }
+  ]
+ },
+ "Osijek": {
+  "en": "Osijek",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.555,
+  "lon": 18.6955,
+  "znamenitosti": [
+   {
+    "naziv": "Tvrđa"
+   },
+   {
+    "naziv": "Konkatedrala svetog Petra i Pavla",
+    "naziv_en": "Co-cathedral of St Peter and St Paul"
+   },
+   {
+    "naziv": "Pešački most preko Drave",
+    "naziv_en": "Drava pedestrian bridge"
+   }
+  ]
+ },
+ "Čakovec": {
+  "en": "Cakovec",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 46.3844,
+  "lon": 16.4339,
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad Zrinskih",
+    "naziv_en": "Zrinski Castle"
+   }
+  ],
+  "prikaz_en": "Čakovec"
+ },
+ "Rijeka": {
+  "en": "Rijeka",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.3271,
+  "lon": 14.4422,
+  "znamenitosti": [
+   {
+    "naziv": "Trsatska gradina",
+    "naziv_en": "Trsat Castle"
+   },
+   {
+    "naziv": "Korzo"
+   },
+   {
+    "naziv": "Gradska tržnica",
+    "naziv_en": "City Market"
+   }
+  ]
+ },
+ "Virovitica": {
+  "en": "Virovitica",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.8319,
+  "lon": 17.3839,
+  "znamenitosti": [
+   {
+    "naziv": "Dvorac Pejačević",
+    "naziv_en": "Pejačević Castle"
+   }
+  ]
+ },
+ "Karlovac": {
+  "en": "Karlovac",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.4929,
+  "lon": 15.5553,
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad Dubovac",
+    "naziv_en": "Dubovac Castle"
+   },
+   {
+    "naziv": "Karlovačka zvezda",
+    "naziv_en": "Karlovac Star"
+   },
+   {
+    "naziv": "Slatkovodni akvarijum Aquatika",
+    "naziv_en": "Aquatika freshwater aquarium"
+   }
+  ]
+ },
+ "Duga Resa": {
+  "en": "Duga Resa",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.4472,
+  "lon": 15.4981,
+  "znamenitosti": []
+ },
+ "Pula": {
+  "en": "Pula",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 44.8666,
+  "lon": 13.8496,
+  "znamenitosti": [
+   {
+    "naziv": "Arena",
+    "naziv_en": "Pula Arena"
+   },
+   {
+    "naziv": "Augustov hram",
+    "naziv_en": "Temple of Augustus"
+   },
+   {
+    "naziv": "Slavoluk Sergijevaca",
+    "naziv_en": "Arch of the Sergii"
+   }
+  ]
+ },
+ "Šibenik": {
+  "en": "Sibenik",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 43.735,
+  "lon": 15.8952,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala svetog Jakova",
+    "naziv_en": "Cathedral of St James"
+   },
+   {
+    "naziv": "Tvrđava svetog Mihovila",
+    "naziv_en": "St Michael's Fortress"
+   },
+   {
+    "naziv": "Nacionalni park Krka",
+    "naziv_en": "Krka National Park"
+   }
+  ],
+  "prikaz_en": "Šibenik"
+ },
+ "Dubrovnik": {
+  "en": "Dubrovnik",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 42.6507,
+  "lon": 18.0944,
+  "znamenitosti": [
+   {
+    "naziv": "Gradske zidine",
+    "naziv_en": "City Walls"
+   },
+   {
+    "naziv": "Stradun"
+   },
+   {
+    "naziv": "Tvrđava Lovrijenac",
+    "naziv_en": "Fort Lovrijenac"
+   },
+   {
+    "naziv": "Ostrvo Lokrum",
+    "naziv_en": "Lokrum Island"
+   }
+  ]
+ },
+ "Plitvička jezera": {
+  "en": "Plitvice Lakes",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 44.8654,
+  "lon": 15.582,
+  "znamenitosti": [
+   {
+    "naziv": "Veliki slap",
+    "naziv_en": "Great Waterfall"
+   }
+  ]
+ },
+ "Fruška gora": {
+  "en": "Novi Sad",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 45.151,
+  "lon": 19.711,
+  "znamenitosti": [
+   {
+    "naziv": "Manastir Krušedol",
+    "naziv_en": "Krušedol Monastery"
+   },
+   {
+    "naziv": "Manastir Novo Hopovo",
+    "naziv_en": "Novo Hopovo Monastery"
+   },
+   {
+    "naziv": "Vrdnička kula",
+    "naziv_en": "Vrdnik Tower"
+   },
+   {
+    "naziv": "Sremski Karlovci"
+   },
+   {
+    "naziv": "Petrovaradinska tvrđava",
+    "naziv_en": "Petrovaradin Fortress"
+   }
+  ],
+  "prikaz_en": "Fruška Gora"
+ },
+ "Radenci": {
+  "en": "Radenci",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.6475,
+  "lon": 16.0442,
+  "znamenitosti": [
+   {
+    "naziv": "Zdravilišče Radenci",
+    "naziv_en": "Radenci Spa"
+   }
+  ]
+ },
+ "Sarajevo": {
+  "en": "Sarajevo",
+  "drzava": "Bosna i Hercegovina",
+  "kod": "ba",
+  "lat": 43.8563,
+  "lon": 18.4131,
+  "znamenitosti": [
+   {
+    "naziv": "Baščaršija"
+   },
+   {
+    "naziv": "Gradska vijećnica",
+    "naziv_en": "City Hall (Vijećnica)"
+   },
+   {
+    "naziv": "Latinska ćuprija",
+    "naziv_en": "Latin Bridge"
+   },
+   {
+    "naziv": "Trebevićka žičara",
+    "naziv_en": "Trebević cable car"
+   }
+  ]
+ },
+ "Žabljak": {
+  "en": "Zabljak",
+  "drzava": "Crna Gora",
+  "kod": "me",
+  "lat": 43.1555,
+  "lon": 19.1226,
+  "znamenitosti": [
+   {
+    "naziv": "Crno jezero",
+    "naziv_en": "Black Lake"
+   },
+   {
+    "naziv": "Most na Đurđevića Tari",
+    "naziv_en": "Đurđevića Tara Bridge"
+   },
+   {
+    "naziv": "Nacionalni park Durmitor",
+    "naziv_en": "Durmitor National Park"
+   }
+  ],
+  "prikaz_en": "Žabljak"
+ },
+ "Podgorica": {
+  "en": "Podgorica",
+  "drzava": "Crna Gora",
+  "kod": "me",
+  "lat": 42.4304,
+  "lon": 19.2594,
+  "znamenitosti": []
+ },
+ "Bukurešt": {
+  "en": "Bucharest",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 44.4268,
+  "lon": 26.1025,
+  "znamenitosti": [
+   {
+    "naziv": "Palata parlamenta",
+    "naziv_en": "Palace of the Parliament"
+   },
+   {
+    "naziv": "Rumunski ateneum",
+    "naziv_en": "Romanian Athenaeum"
+   },
+   {
+    "naziv": "Park Herastrau",
+    "naziv_en": "Herăstrău Park"
+   },
+   {
+    "naziv": "Stari grad",
+    "naziv_en": "Old Town"
+   }
+  ]
+ },
+ "Sofija": {
+  "en": "Sofia",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 42.6977,
+  "lon": 23.3219,
+  "znamenitosti": []
+ },
+ "Bratislava": {
+  "en": "Bratislava",
+  "drzava": "Slovačka",
+  "kod": "sk",
+  "lat": 48.1486,
+  "lon": 17.1077,
+  "znamenitosti": []
+ },
+ "Pariz": {
+  "en": "Paris",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "znamenitosti": [
+   {
+    "naziv": "Ajfelova kula",
+    "naziv_en": "Eiffel Tower"
+   },
+   {
+    "naziv": "Luvr",
+    "naziv_en": "Louvre"
+   },
+   {
+    "naziv": "Notr Dam",
+    "naziv_en": "Notre-Dame"
+   },
+   {
+    "naziv": "Monmartr",
+    "naziv_en": "Montmartre"
+   },
+   {
+    "naziv": "Luksemburški park",
+    "naziv_en": "Luxembourg Gardens"
+   }
+  ]
+ },
+ "Barselona": {
+  "en": "Barcelona",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 41.3874,
+  "lon": 2.1686,
+  "znamenitosti": [
+   {
+    "naziv": "Sagrada Familia"
+   },
+   {
+    "naziv": "Park Guelj",
+    "naziv_en": "Park Güell"
+   },
+   {
+    "naziv": "Gotička četvrt",
+    "naziv_en": "Gothic Quarter"
+   },
+   {
+    "naziv": "Barceloneta"
+   }
+  ]
+ },
+ "Milano": {
+  "en": "Milan",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.4642,
+  "lon": 9.19,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala Duomo",
+    "naziv_en": "Duomo di Milano"
+   },
+   {
+    "naziv": "Galerija Vittorio Emanuele II",
+    "naziv_en": "Galleria Vittorio Emanuele II"
+   },
+   {
+    "naziv": "Zamak Sforcesko",
+    "naziv_en": "Sforza Castle"
+   },
+   {
+    "naziv": "Naviglji",
+    "naziv_en": "Navigli"
+   }
+  ]
+ },
+ "Ibica": {
+  "en": "Santa Eulalia del Rio",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 38.9847,
+  "lon": 1.534,
+  "znamenitosti": [
+   {
+    "naziv": "Dalt Vila"
+   },
+   {
+    "naziv": "Puig de Missa"
+   }
+  ],
+  "prikaz_en": "Ibiza"
+ },
+ "Šamoni": {
+  "en": "Chamonix",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 45.9237,
+  "lon": 6.8694,
+  "znamenitosti": [
+   {
+    "naziv": "Aiguille du Midi"
+   },
+   {
+    "naziv": "Mer de Glace"
+   }
+  ]
+ },
+ "Kortina d’Ampeco": {
+  "en": "Cortina d'Ampezzo",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 46.5405,
+  "lon": 12.1357,
+  "znamenitosti": [
+   {
+    "naziv": "Tre Cime di Lavaredo"
+   },
+   {
+    "naziv": "Cinque Torri"
+   }
+  ]
+ },
+ "Invernes": {
+  "en": "Inverness",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 57.4778,
+  "lon": -4.2247,
+  "znamenitosti": [
+   {
+    "naziv": "Jezero Loh Nes",
+    "naziv_en": "Loch Ness"
+   },
+   {
+    "naziv": "Zamak Urquhart",
+    "naziv_en": "Urquhart Castle"
+   }
+  ]
+ },
+ "Tokio": {
+  "en": "Tokyo",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "znamenitosti": [
+   {
+    "naziv": "Hram Senso-ji",
+    "naziv_en": "Senso-ji Temple"
+   },
+   {
+    "naziv": "Raskrsnica Šibuja",
+    "naziv_en": "Shibuya Crossing"
+   },
+   {
+    "naziv": "Svetilište Meidži",
+    "naziv_en": "Meiji Shrine"
+   }
+  ]
+ },
+ "Boston": {
+  "en": "Boston",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 42.3601,
+  "lon": -71.0589,
+  "znamenitosti": [
+   {
+    "naziv": "Freedom Trail"
+   },
+   {
+    "naziv": "Fenway Park"
+   },
+   {
+    "naziv": "Boston Common"
+   }
+  ]
+ },
+ "Čikago": {
+  "en": "Chicago",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 41.8781,
+  "lon": -87.6298,
+  "znamenitosti": [
+   {
+    "naziv": "Millennium Park"
+   },
+   {
+    "naziv": "Institut umetnosti",
+    "naziv_en": "Art Institute"
+   },
+   {
+    "naziv": "Navy Pier"
+   }
+  ]
+ },
+ "Njujork": {
+  "en": "New York",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "znamenitosti": [
+   {
+    "naziv": "Central Park"
+   },
+   {
+    "naziv": "Bruklinski most",
+    "naziv_en": "Brooklyn Bridge"
+   },
+   {
+    "naziv": "Metropoliten muzej",
+    "naziv_en": "Metropolitan Museum of Art"
+   },
+   {
+    "naziv": "High Line"
+   }
+  ]
+ },
+ "Nica": {
+  "en": "Nice",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 43.7102,
+  "lon": 7.262,
+  "znamenitosti": [
+   {
+    "naziv": "Promenade des Anglais"
+   },
+   {
+    "naziv": "Vieux Nice",
+    "naziv_en": "Old Nice"
+   },
+   {
+    "naziv": "Colline du Château",
+    "naziv_en": "Castle Hill"
+   }
+  ]
+ }
+}

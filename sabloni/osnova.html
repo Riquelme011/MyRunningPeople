@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="{{ 'en' if en else 'sr-Latn' }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ naslov }}</title><meta name="description" content="{{ opis }}">
+<link rel="canonical" href="{{ cfg.adresa }}/{{ put }}">
+<meta property="og:title" content="{{ naslov }}"><meta property="og:description" content="{{ opis }}"><meta property="og:type" content="website"><meta property="og:url" content="{{ cfg.adresa }}/{{ put }}">
+{% if par %}<link rel="alternate" hreflang="sr" href="{{ cfg.adresa }}/{{ par[0] }}"><link rel="alternate" hreflang="en" href="{{ cfg.adresa }}/{{ par[1] }}">{% endif %}
+{% if b and b.slika %}<meta property="og:image" content="{{ cfg.adresa }}{{ b.slika }}">{% endif %}
+<link rel="icon" href="/ikona.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/stil.css">
+{% if ld %}<script type="application/ld+json">{{ ld }}</script>{% endif %}
+</head><body><a class="preskoci" href="#glavno">{{ _('Preskoči na sadržaj') }}</a>
+{% include "zaglavlje.html" %}
+<main id="glavno">{% block glavno %}{% endblock %}</main>
+{% include "podnozje.html" %}
+<script src="/sajt.js" defer></script></body></html>

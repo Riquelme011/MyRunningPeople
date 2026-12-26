@@ -1,0 +1,62 @@
+# Podešavanje uređivača na app.pagescms.org
+media:
+  input: sadrzaj/slike
+  output: /slike
+content:
+  - name: blog
+    label: Blog
+    type: collection
+    path: sadrzaj/blog
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view: {fields: [naslov, autor, datum], primary: naslov, sort: [datum], default: {sort: datum, order: desc}}
+    fields:
+      - {name: naslov, label: Naslov, type: string, required: true}
+      - {name: autor, label: Autor, type: string}
+      - {name: datum, label: Datum, type: date, required: true}
+      - {name: grad, label: "Grad trke (isto kao u kalendaru, npr. Beograd)", type: string}
+      - {name: slika, label: Glavna slika, type: image}
+      - {name: opis, label: Kratak opis, type: text}
+      - {name: skica, label: Skica (ne objavljuj još), type: boolean}
+      - {name: naslov_en, label: Naslov na engleskom, type: string}
+      - {name: opis_en, label: Opis na engleskom, type: text}
+      - {name: tekst_en, label: Tekst na engleskom, type: text}
+      - {name: body, label: Tekst, type: rich-text}
+  - name: podkast
+    label: Podkast
+    type: collection
+    path: sadrzaj/podkast
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view: {fields: [naslov, gost, datum], primary: naslov, sort: [datum], default: {sort: datum, order: desc}}
+    fields:
+      - {name: naslov, label: Naslov epizode, type: string, required: true}
+      - {name: gost, label: Gost, type: string}
+      - {name: datum, label: Datum, type: date, required: true}
+      - {name: trajanje, label: Trajanje u minutima, type: number}
+      - {name: youtube, label: YouTube link, type: string}
+      - {name: spotify, label: Spotify link, type: string}
+      - {name: grad, label: "Grad trke (isto kao u kalendaru)", type: string}
+      - {name: slika, label: Slika, type: image}
+      - {name: opis, label: Kratak opis, type: text}
+      - {name: skica, label: Skica (ne objavljuj još), type: boolean}
+      - {name: naslov_en, label: Naslov na engleskom, type: string}
+      - {name: opis_en, label: Opis na engleskom, type: text}
+      - {name: tekst_en, label: Tekst na engleskom, type: text}
+      - {name: body, label: O čemu pričate, type: rich-text}
+  - name: oprema
+    label: Oprema i istraživanja
+    type: collection
+    path: sadrzaj/oprema
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view: {fields: [naslov, kategorija, datum], primary: naslov, sort: [datum], default: {sort: datum, order: desc}}
+    fields:
+      - {name: naslov, label: Naslov, type: string, required: true}
+      - {name: kategorija, label: Kategorija, type: select, options: {values: [Patike, Odeća i dodaci, Istraživanja, Ishrana]}}
+      - {name: autor, label: Autor, type: string}
+      - {name: datum, label: Datum, type: date, required: true}
+      - {name: slika, label: Glavna slika, type: image}
+      - {name: opis, label: Kratak opis, type: text}
+      - {name: skica, label: Skica (ne objavljuj još), type: boolean}
+      - {name: naslov_en, label: Naslov na engleskom, type: string}
+      - {name: opis_en, label: Opis na engleskom, type: text}
+      - {name: tekst_en, label: Tekst na engleskom, type: text}
+      - {name: body, label: Tekst, type: rich-text}

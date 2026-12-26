@@ -1,0 +1,65 @@
+import sys, re, json
+from datetime import date
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parents[1]))
+import osvezi, sajt
+
+HTML = """<a href="/aboutus">About</a><div class=x><div class=k><img><div><a href="#">BBKT 2027</a><p>10.01.2027. 12:00</p><p><i>\uf3c5</i> Smederevska Palanka</p><a href="/bbkt2027/reg">Sign up</a><a href="/bbkt2027">Participants</a></div></div>
+<div class=k><div><a href="#">Dragutin Tomašević 2027</a><p>15.05.2027. 18:00</p><p><i>\uf3c5</i>Petrovac</p><a href="/petrovac2027">Participants</a></div></div></div><footer>Last updated: 26.12.2026</footer>"""
+
+def test_runtrace():
+    a, b = osvezi.runtrace(HTML)
+    assert (a["naziv"], a["datum"], a["vreme"], a["grad"], a["link"]) == ("BBKT 2027", "2027-01-10", "12:00", "Smederevska Palanka", "https://runtrace.net/bbkt2027/reg")
+    assert b["grad"] == "Petrovac na Mlavi" and b["link"].endswith("/petrovac2027")
+
+UTRKA = """<table><tr><td><a href="/utrke/slavonskatrka/2027/">14.02.2027.</a></td><td><a href="/utrke/slavonskatrka/2027/">10. Slavonska trka</a></td><td>507</td><td><a href="/utrke/slavonskatrka/2027/">Detalji</a></td></tr>
+<tr><td><a href="/utrke/hyrox/2027/">01.05.2027.</a></td><td><a href="/utrke/hyrox/2027/">HYROX VARAŽDIN</a></td></tr>
+<tr><td><a href="/utrke/stara/2026/">19.12.2026.</a></td><td><a href="/utrke/stara/2026/">Božićna utrka</a></td></tr></table>"""
+INFO = "<b>Organizator:</b> AK<p>Vrijeme održavanja</p><h5>14.02.2027. 10:00</h5><p>Mjesto</p><h5>Slavonski Brod, centar</h5><p>Vrste utrka</p><h5>100m</h5><h5>5km</h5><h5>Polumaraton 21 km</h5><h5>Štafeta 2x2.5km</h5><p>" + "Dug opis trke. " * 9 + "</p>"
+
+def test_utrka():
+    t, = osvezi.utrka(UTRKA, {}, lambda u: INFO, "2026-12-26")
+    assert (t["naziv"], t["grad"], t["vreme"], t["distance"]) == ("10. Slavonska trka", "Slavonski Brod", "10:00", ["5 km", "21,1 km"])
+    def ne(u): raise AssertionError("ne sme ponovo")
+    assert osvezi.utrka(UTRKA, {t["id"]: t}, ne, "2026-12-26")[0]["grad"] == "Slavonski Brod"
+
+def test_plejer():
+    assert "dQw4w9WgXcQ" in sajt.plejer("https://www.youtube.com/watch?v=dQw4w9WgXcQ")["url"]
+    assert sajt.plejer("https://open.spotify.com/episode/abc123?si=1")["vrsta"] == "zvuk"
+    assert sajt.plejer("javascript:alert(1)") is None and sajt.plejer("") is None
+
+def test_ical():
+    t = osvezi.ical("BEGIN:VEVENT\r\nUID:1\r\nDTSTART;VALUE=DATE:20270501\r\nSUMMARY:Trka\\, prva\r\nLOCATION:Niš\\, Srbija\r\nEND:VEVENT", {"naziv": "X"})
+    assert t[0]["naziv"] == "Trka, prva" and t[0]["grad"] == "Niš" and t[0]["datum"] == "2027-05-01"
+
+def test_kvar_ne_brise():
+    stare = [dict(naziv=str(i), datum="2027-05-01", izvor="A") for i in range(6)]
+    def puca(): raise IOError("nema mreže")
+    assert osvezi.osvezi_izvor("A", puca, stare, "2027-01-01")[0] == stare
+    assert osvezi.osvezi_izvor("A", lambda: stare[:1], stare, "2027-01-01")[0] == stare
+    assert len(osvezi.osvezi_izvor("A", lambda: stare[:5], stare, "2027-01-01")[0]) == 5
+
+def test_sajt():
+    trke, strane = sajt.napravi(date(2026, 12, 26))
+    assert sum("avala" in t["slug"] for t in trke) == 1                  # ručna i automatska su spojene
+    assert next(t for t in trke if "avala" in t["slug"])["vreme"] == "09:30"
+    assert sum("zagreb21" in t["slug"] for t in trke) == 1
+    assert "podkast/primer-epizode/" not in strane                       # skica se ne objavljuje
+    for t in trke: assert t["g"]["drzava"], t["grad"]
+    assert sum(p.startswith("en/") for p in strane) == sum(not p.startswith("en/") for p in strane)
+    for p, h in strane.items():                                           # nema srpskih reči u engleskom meniju i dugmadima
+        if p.startswith("en/"): assert not re.search(r">\s*(Smeštaj|Prevoz|Oprema|Doručak|Sve države|Početak meseca|Srbija|Hrvatska)\b", h), p
+    for put, html in strane.items():
+        for h in re.findall(r'href="(/[^"#]*)"', html):
+            f = sajt.K / "dist" / h.lstrip("/"); assert f.is_file() or (f / "index.html").is_file(), (put, h)
+    assert "2026" not in "".join(t["slug"] for t in sajt.ucitaj_trke(date(2027, 1, 1)))
+
+def test_oprema():
+    x = "<rss><channel><item><title>Shoe &amp;amp; Review</title><link>https://a.com/1</link><pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate></item><item><title>Bike Saddle Bag</title><link>https://a.com/2</link></item><item><title>Zlo</title><link>javascript:1</link></item></channel></rss>"
+    assert osvezi.rss(x, "A", date(2026, 12, 26)) == [dict(naslov="Shoe & Review", link="https://a.com/1", datum="2026-12-24", izvor="A")]
+    r = osvezi.radovi({"uids": ["5"], "5": {"title": "Shoes &lt;i&gt;x&lt;/i&gt;.", "sortpubdate": "2026/12/01 00:00", "fulljournalname": "J"}})
+    assert r == [dict(naslov="Shoes x", link="https://pubmed.ncbi.nlm.nih.gov/5/", datum="2026", izvor="J")]
+
+def test_partner():
+    p = sajt.partner({"partneri": {"smestaj": "https://p.rs/?u={url_kodiran}"}}, "smestaj", "https://b.com/?a=1&b=2")
+    assert p == dict(url="https://p.rs/?u=https%3A%2F%2Fb.com%2F%3Fa%3D1%26b%3D2", placen=True)

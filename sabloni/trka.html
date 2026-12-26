@@ -1,0 +1,20 @@
+{% extends osnova %}
+{% macro dugme(p, tekst, klasa='') %}<a class="dugme {{ klasa }}" href="{{ p.url }}" target="_blank" rel="noopener{% if p.placen %} sponsored nofollow{% endif %}">{{ tekst }}</a>{% endmacro %}
+{% macro dm(x) %}{{ x.day }}{% if en %} {{ ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][x.month-1] }}{% else %}.{{ x.month }}.{% endif %}{% endmacro %}
+{% block glavno %}
+<section class="staza mala"><div><a class="nazad" href="{{ u() }}">{{ _('Svi datumi') }}</a><h1>{{ t.ime }}</h1>
+<p>{{ t.dan|capitalize }}, {{ t.tekst }}{% if t.vreme %} {{ _('u') }} {{ t.vreme }}{% endif %}<br>{{ t.mesto }}{% if t.drz %}, {{ t.drz }}{% endif %}</p>
+{% if not t.potvrdjeno %}<p class="paznja">{{ _('Organizator još nije potvrdio datum. Ne rezerviši put koji ne možeš da otkažeš.') }}</p>{% endif %}
+<p><a class="dugme zuto" href="{{ t.l.sajt }}" target="_blank" rel="noopener">{{ _('Prijava i informacije' if t.link else 'Nađi zvanični sajt') }}</a>{% if not pregled %}<a class="dugme obris" href="/{{ t.url }}trka.ics">{{ _('Dodaj u kalendar') }}</a>{% endif %}</p></div>
+<div class="bib"><small data-odbroj="{{ t.datum }}">{{ _('Datum') }}</small><b>{{ t.bib }}</b><span>{{ t.distance|join(' / ')|replace(' km', '\u00a0km') if t.distance else _('Dužine su na sajtu trke') }}</span></div></section>
+<div class="plan">
+{% if t.napomena or t.start %}<section><h2>{{ _('Pre prijave') }}</h2><div>{% if t.napomena %}<p>{{ t.napomena }}</p>{% endif %}{% if t.start %}<p>{{ _('Start:') }} <a href="{{ t.l.start }}" target="_blank" rel="noopener">{{ t.start }}</a></p>{% endif %}</div></section>{% endif %}
+<section><h2>{{ _('Smeštaj') }}</h2><div><p>{{ _('Pretraga je već podešena od %s do %s za dve osobe.', dm(t.l.od), dm(t.l.do)) }}</p>
+<p>{% if t.l.blizu %}{{ dugme(t.l.blizu, _('Blizu starta')) }}{% endif %}{{ dugme(t.l.grad, _('Smeštaj: %s', t.mesto), 'obris' if t.l.blizu else '') }}</p></div></section>
+{% if not t.l.polazak_isti %}<section><h2>{{ _('Prevoz') }}</h2><div><p>{{ _('Polazak iz Beograda. Na sledećoj strani možeš da promeniš grad.') }}</p><p>{% if t.l.letovi %}{{ dugme(t.l.letovi, _('Avio karte')) }}{% endif %}{{ dugme(t.l.prevoz, _('Autobus, voz i auto'), 'obris' if t.l.letovi else '') }}</p></div></section>{% endif %}
+<section><h2>{{ _('Gde jesti') }}</h2><div>{% if cfg.google_restorani %}<p>{{ _('Najbolje ocenjena mesta na Google mapama, učitana ovog trenutka.') }}</p><div class="obroci" data-grad="{{ t.grad|sl }}">{% for n, k, url in t.l.obroci %}<button type="button" class="dugme obris" data-obrok="{{ k }}" data-mapa="{{ url }}">{{ _(n) }}</button>{% endfor %}</div><div class="mesta" aria-live="polite"></div>
+{% else %}<p>{{ _('Otvara Google mape, sa ocenama i recenzijama.') }}</p><p>{% for n, k, url in t.l.obroci %}<a class="dugme obris" href="{{ url }}" target="_blank" rel="noopener">{{ _(n) }}</a>{% endfor %}</p>{% endif %}</div></section>
+<section><h2>{{ _('Šta obići') }}</h2><div>{% if t.l.znam %}<ul class="znam">{% for n, url in t.l.znam %}<li><a href="{{ url }}" target="_blank" rel="noopener">{{ n }}</a></li>{% endfor %}</ul>{% endif %}<p><a href="{{ t.l.mapa }}" target="_blank" rel="noopener">{{ _('Još mesta na Google mapama' if t.l.znam else 'Znamenitosti u okolini na Google mapama') }}</a></p></div></section>
+<section><h2>{{ _('Iskustva') }}</h2><div>{% if t.blog %}<div class="clanci">{% for b in t.blog %}{% include "kartica.html" %}{% endfor %}</div>{% else %}<p>{{ _('Još nema priče iz ovog mesta. Trčao si ovde?') }} <a href="{{ cfg.instagram }}">{{ _('Javi se na Instagramu') }}</a> {{ _('i podeli iskustvo.') }}</p>{% endif %}</div></section>
+{% if blizu %}<section><h2>{{ _('Još trka u zemlji') }}</h2><div class="kal">{% for t in blizu %}{% include "red.html" %}{% endfor %}</div></section>{% endif %}
+</div>{% endblock %}

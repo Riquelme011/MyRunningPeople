@@ -1,0 +1,32 @@
+# Ovde menjaš osnovna podešavanja sajta.
+naziv: My Running People
+opis: Kalendar trka za Srbiju, region i Evropu, sa smeštajem, prevozom i predlozima šta da obiđeš.
+opis_en: Race calendar for Serbia, the region and Europe, with places to stay, transport and things to do.
+adresa: https://tvoj-sajt.pages.dev        # promeni kad dobiješ pravu adresu
+instagram: https://www.instagram.com/myrunningpeople
+email: ""                                  # npr. trke@tvoj-domen.rs (za prijavu trka)
+polazak: Belgrade                          # odakle se traži prevoz
+
+# Partnerski linkovi. Dok je prazno, koristi se običan link (bez zarade).
+# Zalepi šablon iz partnerske mreže i stavi {url_kodiran} ili {url} na mesto ciljne adrese.
+partneri:
+  smestaj: ""
+  letovi: ""
+  prevoz: ""
+
+# true tek kad u Cloudflare dodaš GOOGLE_MAPS_KEY (vidi UPUTSTVO.md)
+google_restorani: false
+
+izvori:
+  runtrace: true
+  utrka: true
+  # Sekcija Oprema: naslovi iz RSS-a i naučni radovi iz baze PubMed
+  pubmed: true
+  vesti:
+    - {naziv: RoadTrailRun, url: "https://www.roadtrailrun.com/feeds/posts/default?alt=rss"}
+    - {naziv: Believe in the Run, url: "https://believeintherun.com/feed/"}
+  # Kalendari koje ti neko dozvoli da koristiš, u iCal (.ics) formatu:
+  ical: []
+  #  - naziv: Primer
+  #    url: https://primer.rs/kalendar.ics
+  #    drzava: Srbija

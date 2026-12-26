@@ -1,0 +1,235 @@
+"""Noćno osvežavanje: čita izvore, dopunjava gradove i znamenitosti, proverava linkove.
+Ako izvor zakaže, stari podaci ostaju, a upozorenje ide u podaci/stanje.json."""
+import json, re, sys, time
+from html import unescape
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+from datetime import date, datetime, timedelta
+from pathlib import Path
+from urllib.parse import urljoin
+from urllib.robotparser import RobotFileParser
+import requests, yaml
+from bs4 import BeautifulSoup
+
+P = Path(__file__).parent / "podaci"
+CFG = yaml.safe_load((P.parent / "podesavanja.yml").read_text("utf-8"))
+UA = f"TrkeKalendar/1.0 (+{CFG['adresa']})"
+S = requests.Session(); S.headers["User-Agent"] = UA
+DATUM = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})\.?(?:\s+(\d{1,2}:\d{2}))?")
+ISPRAVKE = {"Petrovac": "Petrovac na Mlavi"}
+upozorenja = []
+
+def ucitaj(ime): return json.loads((P / ime).read_text("utf-8"))
+def sacuvaj(ime, x): (P / ime).write_text(json.dumps(x, ensure_ascii=False, indent=1) + "\n", "utf-8")
+
+def preuzmi(url):
+    koren = urljoin(url, "/robots.txt")
+    r = S.get(koren, timeout=30)
+    if r.ok:
+        rp = RobotFileParser(); rp.parse(r.text.splitlines())
+        if not rp.can_fetch(UA, url): raise RuntimeError("robots.txt ne dozvoljava preuzimanje")
+    r = S.get(url, timeout=30); r.raise_for_status()
+    r.encoding = "utf-8"
+    return r.text
+
+def runtrace(html, osnova="https://runtrace.net/"):
+    """Ne oslanja se na CSS klase: traži datum, pa najmanji blok oko njega koji ima link trke."""
+    soup, trke = BeautifulSoup(html, "html.parser"), {}
+    for t in soup.find_all(string=DATUM):
+        blok = t.parent
+        while blok and not [a for a in blok.find_all("a", href=True) if re.fullmatch(r"/[\w-]+(/reg)?", a["href"])]:
+            blok = blok.parent
+        if not blok or len(DATUM.findall(blok.get_text(" "))) != 1: continue
+        putanje = [a["href"] for a in blok.find_all("a", href=True) if re.fullmatch(r"/[\w-]+(/reg)?", a["href"])]
+        redovi = [x.strip() for x in blok.stripped_strings]
+        i = next(i for i, x in enumerate(redovi) if DATUM.search(x))
+        ime = next((x for x in reversed(redovi[:i]) if re.search(r"\w{2}", x)), None)
+        grad = next((x for x in redovi[i + 1:] if re.search(r"[^\W\d_]{2}", x)), None)
+        d, m, g, vreme = DATUM.search(redovi[i]).groups()
+        if not ime or not grad: continue
+        sifra = putanje[0].strip("/").split("/")[0]
+        prijava = f"/{sifra}/reg"
+        trke[sifra] = dict(naziv=ime, datum=str(date(int(g), int(m), int(d))), vreme=vreme or "",
+                           grad=ISPRAVKE.get(grad, grad), izvor="RunTrace", id="runtrace:" + sifra,
+                           link=urljoin(osnova, prijava if prijava in putanje else "/" + sifra))
+    return list(trke.values())
+
+NIJE_TRCANJE = re.compile(r"hyrox|hybrid|granfondo|bicikl|triat|tour de|plivan|duatlon|\bmtb\b", re.I)
+def utrka(html, poznate, detalji, danas, osnova="https://www.utrka.com/"):
+    """Tabela trka na utrka.com. Mesto i dužine su na strani trke, pa se nova trka otvara samo jednom."""
+    out = []
+    for red in BeautifulSoup(html, "html.parser").find_all("tr"):
+        a = [(x["href"], x.get_text(" ", strip=True)) for x in red.find_all("a", href=re.compile(r"/utrke/[\w-]+/\d{4}/?$"))]
+        dat = next((DATUM.search(t) for _, t in a if DATUM.search(t)), None)
+        ime = next((t for _, t in a if not DATUM.search(t) and t not in ("Detalji", "Rezultati")), None)
+        if not dat or not ime or NIJE_TRCANJE.search(ime): continue
+        d, m, g, _ = dat.groups(); dan = str(date(int(g), int(m), int(d)))
+        if dan < danas: continue
+        put = a[0][0]; sifra = "utrka:" + put.split("/utrke/")[1].split("/")[0]
+        t = dict(naziv=ime.rstrip("."), datum=dan, izvor="Utrka.com", id=sifra, link=urljoin(osnova, put))
+        stara = poznate.get(sifra)
+        if stara and stara["datum"] == dan: t.update({k: stara.get(k) or "" for k in ("grad", "vreme")}, distance=stara.get("distance") or [])
+        else:
+            try: t.update(utrka_detalji(detalji(t["link"].rstrip("/") + "/info/")))
+            except Exception as e: print("utrka", sifra, e); continue
+        if t.get("grad"): out.append(t)
+    return out
+
+def utrka_detalji(html):
+    r = [x.strip() for x in BeautifulSoup(html, "html.parser").stripped_strings]
+    nadji = lambda ime: next((i for i, x in enumerate(r) if x.lower().startswith(ime)), None)
+    v, m, u = nadji("vrijeme održavanja"), nadji("mjesto"), nadji("vrste utrka")
+    if m is None: raise ValueError("nema mesta na strani trke")
+    sat = DATUM.search(r[v + 1]) if v is not None else None
+    dist = []
+    for x in (r[u + 1:u + 12] if u is not None else []):
+        if len(x) > 45: break
+        k = re.search(r"(\d+(?:[.,]\d+)?)\s*km\b", x, re.I)
+        if re.search(r"štafet|relay", x, re.I): continue
+        if re.search(r"polumaraton", x, re.I): dist.append(21.1)
+        elif re.fullmatch(r"maraton.*", x, re.I): dist.append(42.2)
+        elif k: dist.append(round(float(k[1].replace(",", ".")), 1))
+    f = lambda k: f"{k:g} km".replace(".", ",")
+    return dict(grad=r[m + 1].split(",")[0].strip(), vreme=(sat and sat[4]) or "", distance=[f(k) for k in sorted(set(dist))])
+
+def ical(tekst, izvor):
+    tekst, out = re.sub(r"\r?\n[ \t]", "", tekst), []
+    for blok in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", tekst, re.S):
+        p = {k: v.strip() for k, v in re.findall(r"^([A-Z-]+)[^:\n]*:(.*)$", blok, re.M)}
+        d = re.match(r"(\d{4})(\d\d)(\d\d)", p.get("DTSTART", ""))
+        if not d or not p.get("SUMMARY") or not p.get("LOCATION"): continue
+        cist = lambda s: re.sub(r"\\([,;\\])", r"\1", s)
+        out.append(dict(naziv=cist(p["SUMMARY"]), datum="-".join(d.groups()), vreme="",
+                        grad=cist(p["LOCATION"]).split(",")[0].strip(), izvor=izvor["naziv"],
+                        id=f"{izvor['naziv']}:{p.get('UID', p['SUMMARY'])}", link=p.get("URL", "")))
+    return out
+
+def spoji(stare, nove, naziv, danas):
+    """Nove zamenjuju stare iz istog izvora; ako trka nestane iz izvora, uklanja se."""
+    return [t for t in stare if t["izvor"] != naziv or t["datum"] < danas] + \
+           [t for t in nove if t["datum"] >= danas]
+
+def osvezi_izvor(naziv, fn, trke, danas):
+    ranije = sum(t["izvor"] == naziv and t["datum"] >= danas for t in trke)
+    try:
+        nove = fn(); buduce = [t for t in nove if t["datum"] >= danas]
+        if ranije >= 4 and len(buduce) < ranije / 2:
+            raise RuntimeError(f"našao samo {len(buduce)} trka, a ranije ih je bilo {ranije}")
+        if not nove: raise RuntimeError("nije našao nijednu trku")
+        return spoji(trke, nove, naziv, danas), len(buduce)
+    except Exception as e:
+        upozorenja.append(f"{naziv}: {e}. Zadržani su stari podaci.")
+        return trke, ranije
+
+DRZAVE = {"rs": "Srbija", "hr": "Hrvatska", "si": "Slovenija", "ba": "Bosna i Hercegovina", "me": "Crna Gora", "mk": "Severna Makedonija"}
+def geokodiraj(grad):
+    r = S.get("https://nominatim.openstreetmap.org/search", timeout=30, params=dict(
+        q=grad, format="jsonv2", limit=1, addressdetails=1, countrycodes=",".join(DRZAVE), **{"accept-language": "sr-Latn"}))
+    r.raise_for_status(); time.sleep(1.2)
+    if not r.json(): return None
+    x = r.json()[0]; k = x["address"]["country_code"]
+    return dict(en=grad, drzava=DRZAVE[k], kod=k, lat=round(float(x["lat"]), 4), lon=round(float(x["lon"]), 4), znamenitosti=[])
+
+def znamenitosti(g):
+    """Najpoznatija mesta oko grada iz OpenStreetMap-a; što više prevoda imena, to je mesto poznatije."""
+    o = f"(around:12000,{g['lat']},{g['lon']})"
+    q = f'[out:json][timeout:60];(nwr["tourism"~"^(attraction|museum|viewpoint)$"]["wikidata"]["name"]{o};nwr["historic"~"^(castle|monastery|monument|fort|archaeological_site)$"]["wikidata"]["name"]{o};);out tags center 200;'
+    r = S.post("https://overpass-api.de/api/interpreter", data={"data": q}, timeout=90)
+    r.raise_for_status(); time.sleep(3)
+    vidjeno, out = set(), []
+    for e in sorted(r.json()["elements"], key=lambda e: -sum(k.startswith("name:") for k in e["tags"])):
+        t = e["tags"]; ime = t.get("name:sr-Latn") or t["name"]
+        if t["wikidata"] in vidjeno: continue
+        vidjeno.add(t["wikidata"]); out.append({"naziv": ime, "naziv_en": t.get("name:en") or ime, "osm": f"{e['type']}/{e['id']}"})
+    return out[:6]
+
+NIJE_OPREMA = re.compile(r"\b(bike|bicycle|saddle|cycling|roadtrailride|podcast|giveaway|christmas|deals?|sale|cyber monday|black friday)\b", re.I)
+def rss(xml, izvor, danas, koliko=6):
+    """Iz RSS-a uzima samo naslov, link i datum. Tekst se ne preuzima."""
+    out = []
+    for i in ET.fromstring(xml).iter("item"):
+        n, l, p = ((i.findtext(k) or "").strip() for k in ("title", "link", "pubDate"))
+        if not n or not re.match(r"https?://", l) or NIJE_OPREMA.search(n): continue
+        dan = parsedate_to_datetime(p).date() if p else danas
+        if (danas - dan).days <= 90: out.append(dict(naslov=BeautifulSoup(n, "html.parser").get_text(), link=l, datum=str(dan), izvor=izvor))
+    return out[:koliko]
+
+PUBMED = {
+    "oprema": '("running shoes"[ti] OR "running shoe"[ti] OR "running footwear"[ti] OR "footwear technology"[ti])',
+    "ishrana": '(marathon*[ti] OR runners[ti] OR "endurance athletes"[ti] OR "distance running"[ti]) AND (nutrition*[ti] OR carbohydrate*[ti] OR hydration[ti] OR caffeine[ti] OR protein[ti] OR supplement*[ti] OR fueling[ti] OR diet*[ti])',
+}
+def pubmed(upit, koliko=6):
+    osn = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"; z = dict(db="pubmed", retmode="json", tool="trke-kalendar", **({"email": CFG["email"]} if CFG.get("email") else {}))
+    r = S.get(osn + "esearch.fcgi", timeout=30, params=dict(z, term=upit, sort="pub_date", retmax=koliko)); r.raise_for_status(); time.sleep(1)
+    ids = r.json()["esearchresult"]["idlist"]
+    if not ids: raise RuntimeError("PubMed nije vratio rezultate")
+    r = S.get(osn + "esummary.fcgi", timeout=30, params=dict(z, id=",".join(ids))); r.raise_for_status(); time.sleep(1)
+    return radovi(r.json()["result"])
+def radovi(rez):
+    out = []
+    for i in rez["uids"]:
+        x = rez[i]; g = re.match(r"\d{4}", x.get("sortpubdate") or x.get("pubdate") or "")
+        out.append(dict(naslov=BeautifulSoup(unescape(x["title"]), "html.parser").get_text().rstrip("."), link=f"https://pubmed.ncbi.nlm.nih.gov/{i}/", datum=g[0] if g else "", izvor=x.get("fulljournalname") or "PubMed"))
+    return out
+
+def osvezi_opremu(danas):
+    stanje = ucitaj("oprema.json"); vesti = []
+    for iz in CFG["izvori"].get("vesti") or []:
+        try:
+            nove = rss(preuzmi(iz["url"]), iz["naziv"], danas)
+            if not nove: raise RuntimeError("nema novih naslova")
+        except Exception as e:
+            upozorenja.append(f"Oprema, {iz['naziv']}: {e}. Zadržani su stari naslovi.")
+            nove = [v for v in stanje["vesti"] if v["izvor"] == iz["naziv"]]
+        vesti += nove
+    stanje["vesti"] = sorted(vesti, key=lambda v: v["datum"], reverse=True)
+    if CFG["izvori"].get("pubmed"):
+        for k, upit in PUBMED.items():
+            try: stanje[k] = pubmed(upit)
+            except Exception as e: upozorenja.append(f"PubMed, {k}: {e}. Zadržani su stari radovi.")
+    sacuvaj("oprema.json", stanje)
+
+def main():
+    danas = date.today().isoformat(); trke = ucitaj("automatski.json"); brojevi = {}
+    if CFG["izvori"].get("runtrace"):
+        trke, brojevi["RunTrace"] = osvezi_izvor("RunTrace", lambda: runtrace(preuzmi("https://runtrace.net/")), trke, danas)
+    if CFG["izvori"].get("utrka"):
+        poznate = {t["id"]: t for t in trke}
+        def detalji(url): time.sleep(2); return preuzmi(url)
+        trke, brojevi["Utrka.com"] = osvezi_izvor("Utrka.com", lambda: utrka(preuzmi("https://www.utrka.com/"), poznate, detalji, danas), trke, danas)
+    for iz in CFG["izvori"].get("ical") or []:
+        trke, brojevi[iz["naziv"]] = osvezi_izvor(iz["naziv"], lambda iz=iz: ical(preuzmi(iz["url"]), iz), trke, danas)
+    osvezi_opremu(date.today())
+    granica = (date.today() - timedelta(days=30)).isoformat()
+    trke = sorted((t for t in trke if t["datum"] >= granica), key=lambda t: (t["datum"], t["naziv"]))
+    sacuvaj("automatski.json", trke)
+
+    gradovi = ucitaj("gradovi.json"); rucne = yaml.safe_load((P / "trke.yml").read_text("utf-8")) or []
+    for ime in sorted({t["grad"] for t in trke + rucne}):
+        try:
+            if ime not in gradovi:
+                g = geokodiraj(ime)
+                if not g: upozorenja.append(f"Grad „{ime}“ nije nađen na mapi; dodaj ga u podaci/gradovi.json."); continue
+                gradovi[ime] = g
+            g = gradovi[ime]
+            star = g.get("osm_provera", "")
+            if not g["znamenitosti"] and star < (date.today() - timedelta(days=30)).isoformat():
+                g["znamenitosti"] = znamenitosti(g); g["osm_provera"] = danas
+        except Exception as e:
+            print("grad", ime, e)          # pokušaće ponovo sledeće noći
+    sacuvaj("gradovi.json", gradovi)
+
+    if date.today().weekday() == 0 or "--linkovi" in sys.argv:      # ponedeljkom
+        for t in rucne:
+            if str(t.get("kraj", t["datum"])) < danas or not t.get("link"): continue
+            try:
+                if S.get(t["link"], timeout=30).status_code in (404, 410): upozorenja.append(f"Link ne radi: {t['naziv']} ({t['link']})")
+            except requests.ConnectionError: upozorenja.append(f"Sajt se ne otvara: {t['naziv']} ({t['link']})")
+            except requests.RequestException: pass
+    for t in rucne:
+        if t.get("potvrdjeno") is False and str(t["datum"]) <= (date.today() + timedelta(days=120)).isoformat() and str(t["datum"]) >= danas:
+            upozorenja.append(f"Datum još nije potvrđen, a trka je blizu: {t['naziv']}")
+    sacuvaj("stanje.json", {"osvezeno": danas, "izvori": brojevi, "upozorenja": upozorenja})
+    print("\n".join(upozorenja) or "Sve je u redu.", brojevi)
+
+if __name__ == "__main__": main()

@@ -1,0 +1,47 @@
+# Trke koje se vode ručno. Upis odavde ima prednost nad automatskim izvorima.
+# potvrdjeno: false = datum je očekivan, organizator ga još nije objavio.
+- {naziv: "40. Beogradski maraton i Evropsko prvenstvo u trčanju", naziv_en: "40th Belgrade Marathon and European Running Championships", datum: 2027-04-17, kraj: 2027-04-18, grad: Beograd, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica, link: "https://bgdmarathon.org/", napomena: "Online prijave traju do 31. marta 2027.", napomena_en: "Online entry closes on 31 March 2027."}
+- {naziv: Avala trail 2027, datum: 2027-03-13, grad: Beograd, distance: ["7,5 km", "12 km", "18 km"], vrsta: trail, start: "Planinarski dom Čarapićev brest, Avala", link: "https://runtrace.net/avala2027/reg"}
+- {naziv: Polumaraton u Lisabonu, naziv_en: "Lisbon Half Marathon", datum: 2027-03-07, grad: Lisabon, distance: ["21,1 km"], vrsta: ulica, start: "Ponte 25 de Abril", vreme: "09:20", link: "https://www.maratonaclubedeportugal.com/", napomena: "Cilj je kod manastira Žeronimuš u Belemu.", napomena_en: "The finish is at Jerónimos Monastery in Belém."}
+- {naziv: Maraton u Rimu, naziv_en: "Rome Marathon", datum: 2027-03-14, grad: Rim, distance: ["42,2 km"], vrsta: ulica, link: "https://www.runromethemarathon.com/"}
+- {naziv: "Zagreb21, proljetni polumaraton", naziv_en: "Zagreb21 Spring Half Marathon", datum: 2027-03-20, kraj: 2027-03-21, grad: Zagreb, distance: ["5 km", "21,1 km"], vrsta: ulica, start: "Nacionalna i sveučilišna knjižnica", link: "https://zagreb21.run/", zamenjuje: "utrka:zg21", napomena: "Trka na 5 km je u subotu u 19:00, a polumaraton u nedelju u 8:30. Prijave traju do 12. marta 2027.", napomena_en: "The 5 km is on Saturday at 19:00 and the half marathon on Sunday at 8:30. Entry closes on 12 March 2027."}
+- {naziv: Polumaraton u Pragu, naziv_en: "Prague Half Marathon", datum: 2027-04-03, grad: Prag, distance: ["21,1 km"], vrsta: ulica, link: "https://www.runczech.com/"}
+- {naziv: Polumaraton u Berlinu, naziv_en: "Berlin Half Marathon", datum: 2027-04-04, grad: Berlin, distance: ["21,1 km"], vrsta: ulica, link: "https://www.generali-berliner-halbmarathon.de/"}
+- {naziv: Maraton u Beču, naziv_en: "Vienna City Marathon", datum: 2027-04-17, kraj: 2027-04-18, grad: Beč, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica, link: "https://www.vienna-marathon.com/"}
+- {naziv: Maraton u Londonu, naziv_en: "London Marathon", datum: 2027-04-24, kraj: 2027-04-25, grad: London, distance: ["42,2 km"], vrsta: ulica, link: "https://www.londonmarathonevents.co.uk/"}
+- {naziv: Maraton u Madridu, naziv_en: "Madrid Marathon", datum: 2027-04-25, grad: Madrid, distance: ["42,2 km"], vrsta: ulica, link: ""}
+- {naziv: Maraton u Pragu, naziv_en: "Prague Marathon", datum: 2027-05-02, grad: Prag, distance: ["42,2 km"], vrsta: ulica, link: "https://www.runczech.com/"}
+- {naziv: Maraton u Kopenhagenu, naziv_en: "Copenhagen Marathon", datum: 2027-05-09, grad: Kopenhagen, distance: ["42,2 km"], vrsta: ulica, link: "https://copenhagenmarathon.dk/"}
+- {naziv: Midnight Sun maraton, naziv_en: "Midnight Sun Marathon", datum: 2027-06-19, grad: Tromse, distance: ["42,2 km"], vrsta: ulica, link: "https://www.msm.no/"}
+- {naziv: Jungfrau maraton, naziv_en: "Jungfrau Marathon", datum: 2027-09-10, kraj: 2027-09-11, grad: Interlaken, distance: ["42,2 km"], vrsta: trail, link: "https://www.jungfrau-marathon.ch/"}
+- {naziv: Polumaraton u Kopenhagenu, naziv_en: "Copenhagen Half Marathon", datum: 2027-09-19, grad: Kopenhagen, distance: ["21,1 km"], vrsta: ulica, link: "https://www.cphhalf.dk/"}
+- {naziv: Maraton u Berlinu, naziv_en: "Berlin Marathon", datum: 2027-09-26, grad: Berlin, distance: ["42,2 km"], vrsta: ulica, link: "https://www.scc-events.com/"}
+- {naziv: Polumaraton u Kardifu, naziv_en: "Cardiff Half Marathon", datum: 2027-10-03, grad: Kardif, distance: ["21,1 km"], vrsta: ulica, link: "https://www.cardiffhalfmarathon.co.uk/"}
+- {naziv: Maraton u Budimpešti, naziv_en: "Budapest Marathon", datum: 2027-10-09, kraj: 2027-10-10, grad: Budimpešta, distance: ["5 km", "10 km", "21,1 km", "30 km", "42,2 km"], vrsta: ulica, link: "https://runinbudapest.com/"}
+- {naziv: Ljubljanski maraton, naziv_en: "Ljubljana Marathon", datum: 2027-10-16, kraj: 2027-10-17, grad: Ljubljana, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica, link: "https://ljubljanskimaraton.si/", napomena: "Prijave za maraton traju do 15. septembra 2027. Posle toga prijava nije moguća.", napomena_en: "Marathon entry closes on 15 September 2027. No late entries."}
+- {naziv: Polumaraton u Valensiji, naziv_en: "Valencia Half Marathon", datum: 2027-10-24, grad: Valensija, distance: ["21,1 km"], vrsta: ulica, link: "https://www.valenciaciudaddelrunning.com/"}
+- {naziv: Maraton u Veneciji, naziv_en: "Venice Marathon", datum: 2027-10-24, grad: Venecija, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica, link: "https://www.venicemarathon.it/"}
+- {naziv: Maraton u Istanbulu, naziv_en: "Istanbul Marathon", datum: 2027-11-07, grad: Istanbul, distance: ["15,5 km", "42,2 km"], vrsta: ulica, potvrdjeno: false, link: ""}
+- {naziv: Maraton u Atini, naziv_en: "Athens Marathon", datum: 2027-11-14, grad: Atina, distance: ["5 km", "10 km", "42,2 km"], vrsta: ulica, potvrdjeno: false, link: "https://www.athensauthenticmarathon.gr/"}
+- {naziv: Maraton u Valensiji, naziv_en: "Valencia Marathon", datum: 2027-12-05, grad: Valensija, distance: ["42,2 km"], vrsta: ulica, link: "https://www.valenciaciudaddelrunning.com/"}
+- {naziv: 50. Fruškogorski maraton, naziv_en: "50th Fruška Gora Trail", datum: 2027-04-24, kraj: 2027-04-25, grad: Fruška gora, distance: ["22 km", "42 km", "59 km", "107 km", "134 km"], vrsta: trail, start: "Popovica, Fruška gora", vreme: "09:00", link: "https://www.fruskogorski-maraton.com/", napomena: "Prijave za duže staze zatvaraju se sredinom aprila. Smeštaj tražimo u Novom Sadu, odakle ide organizovan prevoz do starta.", napomena_en: "Entry for the longer courses closes in mid-April. We search for places to stay in Novi Sad, where organised transport to the start leaves from."}
+- {naziv: Vučko trail, naziv_en: "Vučko Trail", datum: 2027-06-18, kraj: 2027-06-19, grad: Sarajevo, vrsta: trail, link: "https://itra.run/Races/RaceDetails/121720"}
+- {naziv: Durmitor trail, naziv_en: "Durmitor Trail", datum: 2027-07-02, kraj: 2027-07-04, grad: Žabljak, distance: ["65 km"], vrsta: trail, potvrdjeno: false, link: ""}
+- {naziv: Dubrovački polumaraton, naziv_en: "Dubrovnik Half Marathon", datum: 2027-04-25, grad: Dubrovnik, distance: ["21,1 km"], vrsta: ulica, link: ""}
+- {naziv: Maraton treh src, naziv_en: "Three Hearts Marathon", datum: 2027-05-15, grad: Radenci, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica, link: ""}
+- {naziv: Internacionalni polumaraton u Bukureštu, naziv_en: "Bucharest International Half Marathon", datum: 2027-04-25, grad: Bukurešt, distance: ["3,5 km", "10 km", "21,1 km"], vrsta: ulica, link: ""}
+- {naziv: Polumaraton u Bukureštu, naziv_en: "Bucharest Half Marathon", datum: 2027-05-08, kraj: 2027-05-09, grad: Bukurešt, distance: ["2,5 km", "10 km", "21,1 km"], vrsta: ulica, link: ""}
+- {naziv: Maraton u Bukureštu, naziv_en: "Bucharest Marathon", datum: 2027-10-10, grad: Bukurešt, distance: ["2,5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica, link: ""}
+- {naziv: Polumaraton u Parizu, naziv_en: "Paris Half Marathon", datum: 2027-03-07, grad: Pariz, distance: ["21,1 km"], vrsta: ulica, link: ""}
+- {naziv: Maraton u Tokiju, naziv_en: "Tokyo Marathon", datum: 2027-03-07, grad: Tokio, distance: ["42,2 km"], vrsta: ulica, link: "https://www.marathon.tokyo/en/"}
+- {naziv: Maraton u Barseloni, naziv_en: "Barcelona Marathon", datum: 2027-03-14, grad: Barselona, distance: ["42,2 km"], vrsta: ulica, start: "Passeig de Gràcia", vreme: "08:30", link: ""}
+- {naziv: Maraton u Parizu, naziv_en: "Paris Marathon", datum: 2027-04-04, grad: Pariz, distance: ["42,2 km"], vrsta: ulica, start: "Avenue des Champs-Élysées", link: "https://www.asicsmarathondeparis.com/"}
+- {naziv: Maraton u Milanu, naziv_en: "Milan Marathon", datum: 2027-04-04, grad: Milano, distance: ["42,2 km"], vrsta: ulica, link: ""}
+- {naziv: "Maraton Santa Eulària, Ibica", naziv_en: "Santa Eulària Ibiza Marathon", datum: 2027-04-10, grad: Ibica, distance: ["12 km", "22 km", "42,2 km"], vrsta: ulica, link: ""}
+- {naziv: Maraton u Bostonu, naziv_en: "Boston Marathon", datum: 2027-04-19, grad: Boston, distance: ["42,2 km"], vrsta: ulica, link: "https://www.baa.org/"}
+- {naziv: Maraton Mont Blan, naziv_en: "Mont-Blanc Marathon", datum: 2027-06-24, kraj: 2027-06-27, grad: Šamoni, distance: ["10 km", "42 km", "88 km"], vrsta: trail, link: "https://www.montblancmarathon.net/"}
+- {naziv: Lavaredo ultra trail, naziv_en: "Lavaredo Ultra Trail", datum: 2027-06-25, grad: Kortina d’Ampeco, distance: ["120 km"], vrsta: trail, link: ""}
+- {naziv: Maraton Loh Nes, naziv_en: "Loch Ness Marathon", datum: 2027-09-26, grad: Invernes, distance: ["42,2 km"], vrsta: ulica, link: "https://www.lochnessmarathon.com/"}
+- {naziv: Maraton u Čikagu, naziv_en: "Chicago Marathon", datum: 2027-10-10, grad: Čikago, distance: ["42,2 km"], vrsta: ulica, link: "https://www.chicagomarathon.com/"}
+- {naziv: Maraton Nica–Kan, naziv_en: "Nice–Cannes Marathon", datum: 2027-11-07, grad: Nica, distance: ["42,2 km"], vrsta: ulica, link: ""}
+- {naziv: Maraton u Njujorku, naziv_en: "New York City Marathon", datum: 2027-11-07, grad: Njujork, distance: ["42,2 km"], vrsta: ulica, link: "https://www.nyrr.org/tcsnycmarathon"}

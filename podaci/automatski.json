@@ -1,0 +1,375 @@
+[
+ {
+  "naziv": "4. Resolution Run Kalemegdan",
+  "datum": "2026-12-26",
+  "vreme": "09:00",
+  "grad": "Beograd",
+  "izvor": "RunTrace",
+  "id": "runtrace:rrun2026",
+  "link": "https://runtrace.net/rrun2026"
+ },
+ {
+  "naziv": "3. Novogodišnji Mrazaton",
+  "datum": "2026-12-27",
+  "vreme": "10:00",
+  "grad": "Beograd",
+  "izvor": "RunTrace",
+  "id": "runtrace:mrazaton2026",
+  "link": "https://runtrace.net/mrazaton2026"
+ },
+ {
+  "naziv": "BBKT 2027",
+  "datum": "2027-01-10",
+  "vreme": "12:00",
+  "grad": "Smederevska Palanka",
+  "izvor": "RunTrace",
+  "id": "runtrace:bbkt2027",
+  "link": "https://runtrace.net/bbkt2027/reg"
+ },
+ {
+  "naziv": "10. Zimski noćni polumaraton",
+  "datum": "2027-02-06",
+  "vreme": "18:00",
+  "grad": "Beograd",
+  "izvor": "RunTrace",
+  "id": "runtrace:10znp",
+  "link": "https://runtrace.net/10znp/reg"
+ },
+ {
+  "naziv": "Trka Svetog Trifuna - Radmilovac trail",
+  "datum": "2027-02-20",
+  "vreme": "10:00",
+  "grad": "Beograd",
+  "izvor": "RunTrace",
+  "id": "runtrace:zimskiradmilovac2027",
+  "link": "https://runtrace.net/zimskiradmilovac2027/reg"
+ },
+ {
+  "naziv": "Love Run Beograd 2027",
+  "datum": "2027-02-21",
+  "vreme": "12:00",
+  "grad": "Beograd",
+  "izvor": "RunTrace",
+  "id": "runtrace:loverun2027",
+  "link": "https://runtrace.net/loverun2027/reg"
+ },
+ {
+  "naziv": "Trka Jezera Tikvara",
+  "datum": "2027-03-07",
+  "vreme": "11:00",
+  "grad": "Bačka Palanka",
+  "izvor": "RunTrace",
+  "id": "runtrace:tikvara2027",
+  "link": "https://runtrace.net/tikvara2027/reg"
+ },
+ {
+  "naziv": "Avala trail 2027",
+  "datum": "2027-03-13",
+  "vreme": "09:30",
+  "grad": "Avala",
+  "izvor": "RunTrace",
+  "id": "runtrace:avala2027",
+  "link": "https://runtrace.net/avala2027/reg"
+ },
+ {
+  "naziv": "Ugrin run 2027",
+  "datum": "2027-05-09",
+  "vreme": "10:00",
+  "grad": "Ugrinovci",
+  "izvor": "RunTrace",
+  "id": "runtrace:ugrin2027",
+  "link": "https://runtrace.net/ugrin2027"
+ },
+ {
+  "naziv": "Dragutin Tomašević 2027",
+  "datum": "2027-05-15",
+  "vreme": "18:00",
+  "grad": "Petrovac na Mlavi",
+  "izvor": "RunTrace",
+  "id": "runtrace:petrovac2027",
+  "link": "https://runtrace.net/petrovac2027"
+ },
+ {
+  "naziv": "31. Crnovrški polumaraton",
+  "datum": "2027-06-13",
+  "vreme": "10:00",
+  "grad": "Crni vrh, Bor",
+  "izvor": "RunTrace",
+  "id": "runtrace:crnivrh2027",
+  "link": "https://runtrace.net/crnivrh2027"
+ },
+ {
+  "naziv": "Jadovnički ultramaraton 2027",
+  "datum": "2027-07-10",
+  "vreme": "07:00",
+  "grad": "Prijepolje",
+  "izvor": "RunTrace",
+  "id": "runtrace:jadovnik2027",
+  "link": "https://runtrace.net/jadovnik2027"
+ },
+ {
+  "naziv": "7. Sylvester Zagreb run",
+  "datum": "2026-12-31",
+  "vreme": "",
+  "grad": "Zagreb",
+  "distance": [],
+  "izvor": "Utrka.com",
+  "id": "utrka:sylvester",
+  "link": "https://www.utrka.com/utrke/sylvester/2026/"
+ },
+ {
+  "naziv": "aiRUN utrka na 1 MILJU",
+  "datum": "2027-01-01",
+  "vreme": "",
+  "grad": "Pula",
+  "distance": [
+   "1,6 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:airunpula",
+  "link": "https://www.utrka.com/utrke/airunpula/2027/"
+ },
+ {
+  "naziv": "23. Atletski polumaraton maslenica 2027",
+  "datum": "2027-01-23",
+  "vreme": "12:00",
+  "grad": "Maslenica",
+  "distance": [
+   "16,1 km",
+   "21,1 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:maslenicanovigrad",
+  "link": "https://www.utrka.com/utrke/maslenicanovigrad/2027/"
+ },
+ {
+  "naziv": "Zagreb Winter Classic 5K & 10K",
+  "datum": "2027-01-31",
+  "vreme": "",
+  "grad": "Zagreb",
+  "distance": [
+   "5 km",
+   "10 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:winterclasicc",
+  "link": "https://www.utrka.com/utrke/winterclasicc/2027/"
+ },
+ {
+  "naziv": "10. Decathlon Zimske varaždinske utrke",
+  "datum": "2027-02-07",
+  "vreme": "",
+  "grad": "Varaždin",
+  "distance": [],
+  "izvor": "Utrka.com",
+  "id": "utrka:zimskavz",
+  "link": "https://www.utrka.com/utrke/zimskavz/2027/"
+ },
+ {
+  "naziv": "10. Slavonska trka",
+  "datum": "2027-02-14",
+  "vreme": "10:00",
+  "grad": "Slavonski Brod",
+  "distance": [
+   "5 km",
+   "10 km",
+   "21,1 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:slavonskatrka",
+  "link": "https://www.utrka.com/utrke/slavonskatrka/2027/"
+ },
+ {
+  "naziv": "10. Polojska ultra",
+  "datum": "2027-03-06",
+  "vreme": "08:00",
+  "grad": "Slavonski Brod",
+  "distance": [
+   "50 km",
+   "100 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:polojskaultra",
+  "link": "https://www.utrka.com/utrke/polojskaultra/2027/"
+ },
+ {
+  "naziv": "10. Zagrebački proljetni cener",
+  "datum": "2027-03-13",
+  "vreme": "",
+  "grad": "Zagreb",
+  "distance": [
+   "10 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:proljetnicener",
+  "link": "https://www.utrka.com/utrke/proljetnicener/2027/"
+ },
+ {
+  "naziv": "HalfYard Ultra Svetomartinska Mura",
+  "datum": "2027-03-20",
+  "vreme": "",
+  "grad": "Sveti Martin na Muri",
+  "distance": [],
+  "izvor": "Utrka.com",
+  "id": "utrka:hlfyardultramura",
+  "link": "https://www.utrka.com/utrke/hlfyardultramura/2027/"
+ },
+ {
+  "naziv": "12. ZAGREB21 – Zagrebački proljetni polumaraton",
+  "datum": "2027-03-21",
+  "vreme": "08:30",
+  "grad": "Zagreb",
+  "distance": [
+   "5 km",
+   "21,1 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:zg21",
+  "link": "https://www.utrka.com/utrke/zg21/2027/"
+ },
+ {
+  "naziv": "Rovinj Run - Popolana",
+  "datum": "2027-04-11",
+  "vreme": "",
+  "grad": "Rovinj",
+  "distance": [],
+  "izvor": "Utrka.com",
+  "id": "utrka:rovinjrunpopolana",
+  "link": "https://www.utrka.com/utrke/rovinjrunpopolana/2027/"
+ },
+ {
+  "naziv": "B2Run Osijek",
+  "datum": "2027-04-22",
+  "vreme": "",
+  "grad": "Osijek",
+  "distance": [],
+  "izvor": "Utrka.com",
+  "id": "utrka:b2bosijek",
+  "link": "https://www.utrka.com/utrke/b2bosijek/2027/"
+ },
+ {
+  "naziv": "10. Polumaraton Zrinskih (KUP Međimurja)",
+  "datum": "2027-04-25",
+  "vreme": "09:00",
+  "grad": "Čakovec",
+  "distance": [
+   "5 km",
+   "21 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:polumaratonzrinskih",
+  "link": "https://www.utrka.com/utrke/polumaratonzrinskih/2027/"
+ },
+ {
+  "naziv": "B2Run Čakovec",
+  "datum": "2027-05-06",
+  "vreme": "",
+  "grad": "Čakovec",
+  "distance": [],
+  "izvor": "Utrka.com",
+  "id": "utrka:b2bcakovec",
+  "link": "https://www.utrka.com/utrke/b2bcakovec/2027/"
+ },
+ {
+  "naziv": "B2Run Rijeka",
+  "datum": "2027-05-20",
+  "vreme": "",
+  "grad": "Rijeka",
+  "distance": [],
+  "izvor": "Utrka.com",
+  "id": "utrka:b2brijeka",
+  "link": "https://www.utrka.com/utrke/b2brijeka/2027/"
+ },
+ {
+  "naziv": "Litice oko Virovitice trail 2027",
+  "datum": "2027-05-22",
+  "vreme": "",
+  "grad": "Virovitica",
+  "distance": [],
+  "izvor": "Utrka.com",
+  "id": "utrka:liticevirovitice",
+  "link": "https://www.utrka.com/utrke/liticevirovitice/2027/"
+ },
+ {
+  "naziv": "15. Karlovački cener",
+  "datum": "2027-06-11",
+  "vreme": "",
+  "grad": "Karlovac",
+  "distance": [
+   "10 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:karlovackicener",
+  "link": "https://www.utrka.com/utrke/karlovackicener/2027/"
+ },
+ {
+  "naziv": "Duga Resa GRIN Run 2027",
+  "datum": "2027-06-18",
+  "vreme": "",
+  "grad": "Duga Resa",
+  "distance": [],
+  "izvor": "Utrka.com",
+  "id": "utrka:grinrun",
+  "link": "https://www.utrka.com/utrke/grinrun/2027/"
+ },
+ {
+  "naziv": "ČK10 - Čakovečki noćni cener 2027",
+  "datum": "2027-06-21",
+  "vreme": "",
+  "grad": "Čakovec",
+  "distance": [
+   "10 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:cakoveccener",
+  "link": "https://www.utrka.com/utrke/cakoveccener/2027/"
+ },
+ {
+  "naziv": "9. Pula Marathon",
+  "datum": "2027-09-18",
+  "vreme": "19:45",
+  "grad": "Pula",
+  "distance": [
+   "6 km",
+   "10 km",
+   "21,1 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:xica",
+  "link": "https://www.utrka.com/utrke/xica/2027/"
+ },
+ {
+  "naziv": "33. Joma Varaždinski polumaraton i utrka građana",
+  "datum": "2027-09-19",
+  "vreme": "",
+  "grad": "Varaždin",
+  "distance": [
+   "21,1 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:varazdinskipm",
+  "link": "https://www.utrka.com/utrke/varazdinskipm/2027/"
+ },
+ {
+  "naziv": "B2Run Zagreb",
+  "datum": "2027-09-30",
+  "vreme": "",
+  "grad": "Zagreb",
+  "distance": [],
+  "izvor": "Utrka.com",
+  "id": "utrka:b2bzagreb",
+  "link": "https://www.utrka.com/utrke/b2bzagreb/2027/"
+ },
+ {
+  "naziv": "12. Šibenskih deset & Draženova četvorka",
+  "datum": "2027-10-23",
+  "vreme": "",
+  "grad": "Šibenik",
+  "distance": [
+   "10 km"
+  ],
+  "izvor": "Utrka.com",
+  "id": "utrka:sibenskadesetka",
+  "link": "https://www.utrka.com/utrke/sibenskadesetka/2027/"
+ }
+]

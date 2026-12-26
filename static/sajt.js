@@ -1,0 +1,34 @@
+{
+const sve=(s,k=document)=>[...k.querySelectorAll(s)];
+const n=new Date(), danas=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;
+const cisto=s=>s.toLowerCase().replace(/đ/g,'dj').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const EN=e=>e.closest('[lang]').lang==='en';
+// odbrojavanje
+for(const e of sve('[data-odbroj]')){const d=Math.round((Date.parse(e.dataset.odbroj)-Date.parse(danas))/864e5),en=EN(e);e.textContent=d>1?(en?`in ${d} days`:`još ${d} ${d%10===1&&d%100!==11?'dan':'dana'}`):d===1?(en?'tomorrow':'sutra'):d===0?(en?'today':'danas'):en?'under way or finished':'u toku ili održana'}
+// filteri
+for(const f of sve('.filteri')){
+ const kut=f.parentElement,en=EN(f),lista=kut.querySelector('.lista'),redovi=sve('.trka',lista),prazno=kut.querySelector('.prazno'),q=f.elements;
+ for(const r of redovi)r.t=cisto(r.dataset.tekst);
+ const primeni=()=>{const t=q.tekst.value,d=q.duz.value,z=q.zemlja.value,v=q.vrsta.value;let k=0;const reci=cisto(t).split(/\s+/).filter(Boolean);
+  for(const r of redovi){const da=r.dataset.kraj>=danas&&reci.every(x=>r.t.includes(x))&&(!d||r.dataset.duz.split(' ').includes(d))&&(!z||r.dataset.zemlja===z)&&(!v||r.dataset.vrsta===v);r.hidden=!da;k+=da}
+  for(const s of sve('.deo,.mesec',lista))s.hidden=!s.querySelector('.trka:not([hidden])');
+  kut.querySelector('.rezultat').textContent=k+(en?(k===1?' race':' races'):k%10>1&&k%10<5&&(k%100<12||k%100>14)?' trke':' trka');prazno.hidden=k>0};
+ f.addEventListener('input',primeni);f.addEventListener('submit',e=>e.preventDefault());
+ prazno.querySelector('button').addEventListener('click',()=>{f.reset();primeni()});primeni();
+}
+// restorani: uživo sa Google mapa, tek na klik
+for(const o of sve('.obroci'))o.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+ for(const x of sve('button',o))x.setAttribute('aria-pressed',x===b);
+ const kut=o.nextElementSibling,el=(t,x,h)=>{const q=document.createElement(t);if(x)q.textContent=x;if(h){q.href=h;q.target='_blank';q.rel='noopener'}return q};
+ const en=EN(o),zahtev=o.z=(o.z||0)+1;kut.replaceChildren(el('p',en?'Loading…':'Učitavam…'));
+ try{const r=await fetch(`/api/mesta?grad=${o.dataset.grad}&obrok=${b.dataset.obrok}&jezik=${en?'en':'sr'}`);if(!r.ok)throw 0;const {mesta}=await r.json();if(zahtev!==o.z)return;if(!mesta.length)throw 0;
+  const l=el('ol');for(const m of mesta){const i=el('li');i.append(el('a',m.naziv,m.mapa),el('span',en?`${m.ocena} out of 5, ${m.broj.toLocaleString('en')} ratings. ${m.adresa}`:`${String(m.ocena).replace('.',',')} od 5, ${m.broj.toLocaleString('sr-Latn')} ocena. ${m.adresa}`));l.append(i)}
+  const g=el('p','Google Maps');g.translate=false;g.style.fontFamily='Roboto,sans-serif';kut.replaceChildren(g,l,el('a',en?'See all on the map':'Pogledaj sve na mapi',b.dataset.mapa))
+ }catch{if(zahtev!==o.z)return;const p=el('p',en?'Suggestions are not available right now. ':'Predlozi trenutno nisu dostupni. ');p.append(el('a',en?'Open in Google Maps':'Otvori na Google mapama',b.dataset.mapa));kut.replaceChildren(p)}
+});
+// podkast: plejer se učitava tek na klik
+for(const b of sve('[data-plejer]'))b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src=b.dataset.plejer;f.title=b.dataset.naslov;f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;f.className=b.dataset.vrsta;b.replaceWith(f)});
+// samo za pregled na jednoj strani
+const strane=sve('.strana');
+if(strane.length){const idi=()=>{const h=location.hash.slice(1),c=strane.find(s=>s.dataset.strana===h)||strane[0];for(const s of strane)s.hidden=s!==c;scrollTo(0,0)};addEventListener('hashchange',idi);idi()}
+}

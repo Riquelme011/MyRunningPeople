@@ -1,0 +1,4 @@
+<a class="trka" href="{{ u(t.url) }}" data-kraj="{{ t.kraj }}" data-duz="{{ t.duz|join(' ') }}" data-zemlja="{{ t.drz }}" data-vrsta="{{ t.vrsta }}" data-tekst="{{ t.trazi }}">
+<span class="broj"><b>{{ t.datum.day }}{% if t.kraj != t.datum and t.kraj.month == t.datum.month %}<i>–{{ t.kraj.day }}</i>{% endif %}</b><small>{{ t.dan[:3] }}</small></span>
+<span class="sta"><strong>{{ t.ime }}</strong><small>{{ t.mesto }}{% if t.drz %}, {{ t.drz }}{% endif %}{% if not t.potvrdjeno %} · {{ _('datum još nije potvrđen') }}{% endif %}</small></span>
+<span class="duz">{% for x in t.distance %}<em>{{ x }}</em>{% endfor %}{% if t.vrsta == 'trail' %}<em class="tr">trail</em>{% endif %}</span></a>

@@ -1,0 +1,2 @@
+{% extends osnova %}{% block glavno %}<section class="staza mala"><div><h1>{{ _('Podkast') }}</h1><p>{{ _('Razgovori sa trkačima o trkama, treninzima i putovanjima.') }}</p></div></section>
+<section class="uzak">{% if lista %}<div class="clanci">{% for b in lista %}{% include "kartica.html" %}{% endfor %}</div>{% else %}<p>{{ _('Prva epizoda stiže uskoro. Najavu prati') }} <a href="{{ cfg.instagram }}">{{ _('na Instagramu') }}</a>.</p>{% endif %}</section>{% endblock %}

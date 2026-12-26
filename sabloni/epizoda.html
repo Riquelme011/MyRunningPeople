@@ -1,0 +1,6 @@
+{% extends osnova %}{% block glavno %}<article class="clanak"><a class="nazad" href="{{ u('podkast/') }}">{{ _('Sve epizode') }}</a>{% if b.skica %}<p class="primer">{{ _('Primer, ne vidi se na pravom sajtu') }}</p>{% endif %}<h1>{{ b.naslov }}</h1><p class="meta">{% if b.gost %}{{ _('Gost:') }} {{ b.gost }}. {% endif %}{{ b.tekst }}{% if en %}.{% endif %}{% if b.trajanje %} {{ _('Trajanje: %s min', b.trajanje) }}{% endif %}</p>
+{% if b.plejer and not pregled %}<button type="button" class="pusti" data-plejer="{{ b.plejer.url }}" data-vrsta="{{ b.plejer.vrsta }}" data-naslov="{{ b.naslov }}"{% if b.slika %} style="background-image:url('{{ b.slika }}')"{% endif %}><span>{{ _('Pusti epizodu') }}</span></button>
+{% elif b.skica %}<div class="pusti"><span>{{ _('Ovde ide plejer sa YouTube-a ili Spotify-a') }}</span></div>{% endif %}
+<p>{% if b.youtube %}<a class="dugme obris" href="{{ b.youtube }}" target="_blank" rel="noopener">{{ _('Otvori na YouTube-u') }}</a>{% endif %}{% if b.spotify %}<a class="dugme obris" href="{{ b.spotify }}" target="_blank" rel="noopener">{{ _('Otvori na Spotify-u') }}</a>{% endif %}</p>
+{{ b.html }}</article>
+{% if trke %}<section class="uzak"><h2>{{ _('Trke u ovom mestu') }}</h2><div class="kal">{% for t in trke %}{% include "red.html" %}{% endfor %}</div></section>{% endif %}{% endblock %}
