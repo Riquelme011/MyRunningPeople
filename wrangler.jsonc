@@ -5,7 +5,9 @@
   "compatibility_date": "2026-10-01",
   // Pravi sajt i kad je polje "Build command" na Cloudflare-u prazno.
   "build": { "command": "python3 sajt.py" },
-  "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "404-page" },
+  "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "404-page",
+    // Strane prvo prolaze kroz worker.js zbog preusmeravanja sa stare adrese; slike i stilovi idu pravo.
+    "run_worker_first": ["/*", "!/gradovi/*", "!/slike/*", "!/*.css", "!/*.js", "!/*.svg", "!/*.png"] },
   // Spisak prijavljenih. Bez id-a: Cloudflare ga sam napravi pri prvoj objavi i posle koristi isti.
   "kv_namespaces": [{ "binding": "LJUDI" }],
   // Sopstveni domen. workers_dev ostaje uključen da bi stara adresa mogla da preusmeri na novu.

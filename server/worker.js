@@ -2,9 +2,11 @@
 import { onRequestGet } from '../functions/api/mesta.js';
 import { prijava, odjava, ljudi } from './prijava.js';
 import { novaTrka, odobrene, trkeUprava } from './trke.js';
+const STARE = ['myrunningpeople.riquelme011.workers.dev', 'www.myrunningpeople.com'];
 export default {
   async fetch(request, env) {
-    const p = new URL(request.url).pathname, m = request.method;
+    const url = new URL(request.url), p = url.pathname, m = request.method;
+    if (STARE.includes(url.hostname) && (m === 'GET' || m === 'HEAD')) return Response.redirect('https://myrunningpeople.com' + p + url.search, 301);
     if (p === '/api/mesta' && m === 'GET') return onRequestGet({ request, env });
     try {
       if (p === '/api/prijava' && m === 'POST') return await prijava(request, env);

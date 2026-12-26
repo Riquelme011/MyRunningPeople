@@ -99,7 +99,7 @@ Run Away „rasprodato“ prikazuje samo kao pečat na slici, pa to ne može pou
 
 **Prijava.** Ljudi se prijavljuju na `/prijava/` (i na početnoj). Spisak je u Cloudflare skladištu na tvom nalogu, nikad na GitHubu, jer je repozitorijum javan.
 
-**Tvoja strana sa spiskom.** `https://myrunningpeople.riquelme011.workers.dev/upravljanje/`. Tu vidiš prijavljene, dodaješ ljude ručno, brišeš i preuzimaš tabelu za Excel. Prvo podesi lozinku:
+**Tvoja strana sa spiskom.** `https://myrunningpeople.com/upravljanje/`. Tu vidiš prijavljene, dodaješ ljude ručno, brišeš i preuzimaš tabelu za Excel. Prvo podesi lozinku:
 
 1. Cloudflare → Workers & Pages → `myrunningpeople` → Settings → Variables and Secrets → Add.
 2. Type: **Secret**. Name: `ADMIN_LOZINKA`. Value: lozinka od bar 12 znakova, koju ne koristiš nigde drugde.
