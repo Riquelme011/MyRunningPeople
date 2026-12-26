@@ -3,5 +3,7 @@
   "name": "myrunningpeople",
   "main": "server/worker.js",
   "compatibility_date": "2026-10-01",
+  // Pravi sajt i kad je polje "Build command" na Cloudflare-u prazno.
+  "build": { "command": "python3 sajt.py" },
   "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "404-page" }
 }
