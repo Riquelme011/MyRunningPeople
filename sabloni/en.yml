@@ -258,7 +258,7 @@ Fotografije gradova su sa Wikimedia Commons, smanjene za prikaz. Ilustracije su 
 "javi se na Instagramu": "message us on Instagram"
 "Možeš i da se žališ organu za zaštitu podataka u svojoj zemlji; u Srbiji je to Poverenik.": "You can also complain to the data protection authority in your country."
 "Moja sezona i praćenje": "My season and tracking"
-"Trke koje sačuvaš i grad iz kog krećeš ostaju samo u tvom pregledaču i ne šalju se nama. Sajt nema reklamne kolačiće ni praćenje. Fontovi se učitavaju sa Google servera, a sličice objava sa servera servisa Buffer, pa oni pri tome vide tvoju IP adresu.": "Races you save and the city you set out from stay in your browser and are not sent to us. The site has no advertising cookies or tracking. Fonts load from Google and post thumbnails from Buffer, so they see your IP address when that happens."
+"Trke koje sačuvaš i grad iz kog krećeš ostaju samo u tvom pregledaču i ne šalju se nama. Mi ne koristimo reklamne kolačiće ni praćenje. Fontovi se učitavaju sa Google servera, a sličice objava sa servera servisa Buffer, pa oni pri tome vide tvoju IP adresu.": "Races you save and the city you set out from stay in your browser and are not sent to us. We do not use advertising cookies or tracking ourselves. Fonts load from Google and post thumbnails from Buffer, so they see your IP address when that happens."
 "Koje podatke čuvamo, zašto i kako da ih obrišeš.": "What data we keep, why, and how to delete it."
 "Fotografije i snimci": "Photos and clips"
 "Gde trčati": "Routes"
@@ -419,3 +419,4 @@ Fotografije gradova su sa Wikimedia Commons, smanjene za prikaz. Ilustracije su 
 "Iznajmi auto": "Rent a car"
 "Ako ideš kolima: za autoput u ovoj zemlji treba ti vinjeta. Kupi je pre polaska, na zvaničnom sajtu, i proveri šta traže zemlje kroz koje prolaziš.": "If you drive: you need a vignette for motorways in this country. Buy it before you leave, on the official site, and check what the countries on your way require."
 "Ako ideš kolima: na autoputevima u ovoj zemlji plaća se putarina. Ako prolaziš kroz druge zemlje, proveri da li tamo treba vinjeta.": "If you drive: motorways in this country charge tolls. If you cross other countries, check whether they require a vignette."
+"Početna strana učitava i kod partnerske mreže Travelpayouts. On potvrđuje da je sajt naš, a može da koristi kolačiće i da meri klikove na linkove za put. Na drugim stranama ga nema, pa ne može da vidi ono što upisuješ u prijave.": "The Serbian home page also loads code from the Travelpayouts affiliate network. It confirms that the site is ours, and it may use cookies and measure clicks on travel links. It is not on any other page, so it cannot see what you type into our forms."

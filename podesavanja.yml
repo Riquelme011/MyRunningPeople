@@ -16,6 +16,9 @@ partneri:
   prevoz: ""
   automobil: ""                            # iznajmljivanje auta; dugme se pojavi tek kad je ovo popunjeno
 
+# Provera vlasništva za Travelpayouts (Drive). Učitava se samo na početnoj strani, a dok je tu, prijava na mejl je na svojoj strani. Prazno = isključeno.
+travelpayouts_drive: "https://emrldco.com/NjI1Nzg3.js?t=625787"
+
 # true tek kad u Cloudflare dodaš GOOGLE_MAPS_KEY (vidi UPUTSTVO.md)
 google_restorani: false
 

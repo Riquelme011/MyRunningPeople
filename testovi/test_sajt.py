@@ -150,3 +150,9 @@ def test_kako_do_trke():
     assert not p("Tokio")["kopno"] and "2027-04-10" in p("Berlin")["letovi"]["url"] and p("Berlin")["automobil"] is None
     x = p("Berlin", {**cfg, "partneri": {"letovi": "https://m.example/k?u={url_kodiran}", "automobil": "https://m.example/a?u={url_kodiran}"}})
     assert x["letovi"]["placen"] and x["letovi"]["url"].startswith("https://m.example/k?u=https%3A") and x["automobil"]["placen"]
+
+def test_drive_samo_na_pocetnoj():
+    from pathlib import Path
+    ima = [str(f.relative_to("dist")) for f in Path("dist").rglob("*.html") if "emrldco" in f.read_text("utf-8")]
+    assert ima in ([], ["index.html"])
+    if ima: assert 'type="email"' not in Path("dist/index.html").read_text("utf-8")
