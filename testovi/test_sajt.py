@@ -68,7 +68,7 @@ def test_partner():
 
 def test_objave():
     n = dict(channelService="tiktok", sentAt="2026-12-26T08:00:00Z", text="Trka", assets=[dict(source="https://www.tiktok.com/@x/video/1?utm=2", thumbnail="https://s/1.webp")])
-    x = osvezi.objave([n, dict(n, sentAt=None), dict(n, channelService="instagram", externalLink="https://instagram.com/p/a/")])
+    x = osvezi.objave([n, dict(n, sentAt=None), dict(n, channelService="instagram", externalLink="https://instagram.com/p/a/"), dict(n, channelService="instagram", externalLink="https://www.instagram.com/stories/x/1")])
     assert len(x) == 2 and x[0]["link"] == "https://www.tiktok.com/@x/video/1" and x[1]["link"].endswith("/p/a/")
 
 def test_mesto():

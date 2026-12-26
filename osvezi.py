@@ -256,6 +256,7 @@ def objave(cvorovi):
         a = next((a for a in n.get("assets") or [] if a.get("thumbnail")), None)
         if n["channelService"] not in ("instagram", "tiktok") or not n.get("sentAt") or not a: continue
         veza = n.get("externalLink") or (a["source"] if "tiktok.com/@" in a.get("source", "") else "")
+        if "/stories/" in veza: continue          # story nestaje posle 24 sata
         out.append(dict(mreza=n["channelService"], datum=n["sentAt"][:10], tekst=n.get("text") or "", link=veza.split("?")[0], slika=a["thumbnail"]))
     return sorted(out, key=lambda x: x["datum"], reverse=True)[:20]
 
