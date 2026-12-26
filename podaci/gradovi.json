@@ -1443,5 +1443,45 @@
    }
   ],
   "osm_provera": "2026-12-26"
+ },
+ "Zaprešić": {
+  "en": "Zaprešić",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.8573,
+  "lon": 15.805,
+  "znamenitosti": [
+   {
+    "naziv": "Susedgrad",
+    "naziv_en": "Susedgrad",
+    "osm": "node/1759417272"
+   },
+   {
+    "naziv": "Stari grad Samobor",
+    "naziv_en": "Samobor Castle",
+    "osm": "way/89111741"
+   },
+   {
+    "naziv": "Medvedgrad",
+    "naziv_en": "Medvedgrad",
+    "osm": "way/105590473"
+   },
+   {
+    "naziv": "Dvorac Lužnica",
+    "naziv_en": "Dvorac Lužnica",
+    "osm": "way/156383723"
+   },
+   {
+    "naziv": "Dvorac Laduč",
+    "naziv_en": "Dvorac Laduč",
+    "osm": "way/180262069"
+   },
+   {
+    "naziv": "Dvorac Oršić",
+    "naziv_en": "Dvorac Oršić",
+    "osm": "way/219564780"
+   }
+  ],
+  "osm_provera": "2026-12-26"
  }
 }
