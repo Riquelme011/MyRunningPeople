@@ -390,6 +390,7 @@ def napravi(danas=None, pregled=None):
     shutil.copytree(K / "static", dist)
     if (K / "sadrzaj/slike").exists(): shutil.copytree(K / "sadrzaj/slike", dist / "slike")
     if (K / "podaci/slike").exists(): shutil.copytree(K / "podaci/slike", dist / "gradovi")
+    (dist / "velicine.json").write_text(json.dumps({"/" + f.relative_to(dist).as_posix(): f.stat().st_size for f in sorted(dist.rglob("*.mp4"))}), "utf-8")
     for put, html in strane.items():
         f = dist / put / "index.html"; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(html, "utf-8")
     (dist / "404.html").write_text(nema, "utf-8")
