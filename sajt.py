@@ -16,8 +16,10 @@ MONTHS = "January February March April May June July August September October No
 DAYS = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
 DRZAVE_EN = {"Srbija": "Serbia", "Hrvatska": "Croatia", "Slovenija": "Slovenia", "Bosna i Hercegovina": "Bosnia and Herzegovina", "Crna Gora": "Montenegro", "Severna Makedonija": "North Macedonia",
     "Portugal": "Portugal", "Italija": "Italy", "Češka": "Czechia", "Nemačka": "Germany", "Austrija": "Austria", "Velika Britanija": "United Kingdom", "Španija": "Spain", "Danska": "Denmark", "Norveška": "Norway",
-    "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "Malta": "Malta", "Poljska": "Poland", "Letonija": "Latvia", "Brazil": "Brazil", "SAD": "USA", "Australija": "Australia", "Južna Afrika": "South Africa"}
-PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy"}
+    "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "Malta": "Malta", "Poljska": "Poland", "Letonija": "Latvia", "Brazil": "Brazil", "SAD": "USA", "Albanija": "Albania", "Australija": "Australia", "Južna Afrika": "South Africa"}
+PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy", "kalkulator": "pace-calculator", "prijavi-trku": "submit-race"}
+DRZAVE_PRIJAVA = dict(rs="Srbija", hr="Hrvatska", si="Slovenija", ba="Bosna i Hercegovina", me="Crna Gora", mk="Severna Makedonija", al="Albanija", at="Austrija", bg="Bugarska", ch="Švajcarska", cz="Češka", de="Nemačka",
+    es="Španija", fr="Francuska", gb="Velika Britanija", gr="Grčka", hu="Mađarska", it="Italija", pl="Poljska", pt="Portugal", ro="Rumunija", sk="Slovačka", tr="Turska")
 PUT_CEO = {}      # srpski put -> engleski put, za strane koje sajt sam pravi
 DANI = "ponedeljak utorak sreda četvrtak petak subota nedelja".split()
 yml = lambda p: yaml.safe_load((K / p).read_text("utf-8")) or []
@@ -58,15 +60,15 @@ def ista(a, b):
 def ucitaj_trke(danas):
     trke, auto = yml("podaci/trke.yml"), js("podaci/automatski.json")
     for t in trke + auto: t["datum"] = d(t["datum"])
-    for a in auto:
-        r = next((t for t in trke if t.get("id") is None and ista(t, a)), None)
+    for a in sorted(auto, key=lambda a: a["izvor"] == "Prijava organizatora"):      # prijavljena trka ustupa mesto istoj iz drugog izvora
+        r = next((t for t in trke if (t.get("id") is None or a["izvor"] == "Prijava organizatora") and ista(t, a)), None)
         if r: r.setdefault("vreme", a.get("vreme")); r.setdefault("izvor", a["izvor"]); continue
         trke.append(a)
     gradovi, zauzeto, out = js("podaci/gradovi.json"), set(), []
     for t in sorted(trke, key=lambda t: (t["datum"], t["naziv"])):
         t["kraj"] = d(t.get("kraj", t["datum"]))
         if t["kraj"] < danas: continue
-        g = gradovi.get(t["grad"]) or dict(en=t["grad"], drzava="", kod="", znamenitosti=[])
+        g = gradovi.get(t["grad"]) or dict(en=t["grad"], drzava=DRZAVE_PRIJAVA.get(t.get("drzava"), ""), kod=t.get("drzava") or "", znamenitosti=[])
         ime = t["naziv"]; s = slug(ime)
         if str(t["datum"].year) not in s: s += f"-{t['datum'].year}"
         while s in zauzeto: s += "-2"
@@ -280,6 +282,9 @@ def napravi(danas=None, pregled=None):
         trke = [na_jeziku(t, cfg, en) for t in sve_trke]
         if pregled:
             for t in trke: t["foto"] = None; t["malo"] = ""
+        for t in trke:                                    # trail nema ravnomeran tempo, pa tu kalkulator ne pomaže
+            km = [(x, float(x.split()[0].replace(",", "."))) for x in t["distance"]] if t["vrsta"] == "ulica" else []
+            t["kalk"] = [(n, {21.1: 21.0975, 42.2: 42.195}.get(k, k)) for n, k in km if k >= 3][:4]
         for t in trke: t["klima"] = vreme_trke(vreme, t, danas); t["vodic"] = t["vodic"] if t["grad"] in vodici else None
         gradovi_foto, istaknute = set(), []
         for t in trke:                                    # četiri sledeće veće trke, svaka iz drugog grada
@@ -293,7 +298,7 @@ def napravi(danas=None, pregled=None):
         env.globals.update(imena_agencija=(" and " if en else " i ").join(a["agencija"] for a in put["agencije"]), _=_, en=en, jez=jez, u=lambda p="": adr(p, en), ub=ub, osvezeno=datum_tekst(d(stanje["osvezeno"]), d(stanje["osvezeno"]), en) + ("" if not en else "."),
                            kratko=lambda x: x if len(x) < 10 else datum_tekst(d(x), d(x), en))
         def dodaj(p, sablon, naslov, opis, **k):
-            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
+            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
             drugi = p if ima else p.split("/")[0] + "/"
             put = adresa_puta(p, en)
             strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, **k})
@@ -321,6 +326,11 @@ def napravi(danas=None, pregled=None):
         dodaj("o-sajtu/", "o-sajtu.html", f"{_('O sajtu')} | {naz}", _("%s skuplja trke na jedno mesto i uz svaku dodaje ono što ti treba za put.", naz), fotke=fotke)
         if not pregled:
             dodaj("moja-sezona/", "sezona.html", f"{_('Moja sezona')} | {naz}", _("Sačuvaj trke, prati koliko je ostalo do starta i pošalji plan ekipi."))
+            vr = lambda s: f"{s // 3600}:{s % 3600 // 60:02}:{s % 60:02}" if s >= 3600 else f"{s // 60}:{s % 60:02}"
+            dodaj("kalkulator/", "kalkulator.html", f"{_('Kalkulator tempa')} | {naz}", _("Izračunaj tempo i prolazna vremena za 5 km, 10 km, polumaraton i maraton."),
+                  tablica=[(vr(p), f"{3600 / p:.1f}" if en else f"{3600 / p:.1f}".replace(".", ","), [vr(int(p * k + .5)) for k in (5, 10, 21.0975, 42.195)]) for p in range(240, 481, 15)])
+            dodaj("prijavi-trku/", "prijavi-trku.html", f"{_('Prijavi trku')} | {naz}", _("Organizuješ trku? Upiši je u kalendar, besplatno je."),
+                  drzave=sorted([(k, DRZAVE_EN.get(v, v) if en else v) for k, v in DRZAVE_PRIJAVA.items()], key=lambda x: (x[0] != "rs", slug(x[1]))))
             if cfg.get("prijava"):
                 dodaj("prijava/", "prijava.html", f"{_('Trke na mejl')} | {naz}", _("Jednom nedeljno: šta se trči ovog i sledećeg vikenda, i za koje trke je vreme da se prijaviš."))
                 dodaj("odjava/", "odjava.html", f"{_('Odjava')} | {naz}", _("Upiši adresu i brišemo je sa spiska, zajedno sa imenom."))

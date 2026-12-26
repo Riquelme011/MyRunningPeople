@@ -83,6 +83,10 @@ Prikazuju se tri poslednje sa Instagrama i tri sa TikToka. Da bi se osvežavale 
 
 Ključ je kao lozinka: ne šalji ga nikome i ne upisuj ga u fajlove. Kad istekne, stiže upozorenje „Sajt traži pažnju“. Ako ne želiš objave na sajtu, u `podesavanja.yml` stavi `objave: false`.
 
+## Prijavljene trke
+
+Organizatori šalju trke na `/prijavi-trku/`. Čekaju te na `/upravljanje/`, ispod iste lozinke kao spisak za mejl. Tu ispraviš šta treba i klikneš **Odobri** ili **Obriši**. Odobrena trka ulazi u kalendar sledeće noći, a kad je obrišeš, sledeće noći i nestaje. Kad neka trka čeka, stiže poruka „Sajt traži pažnju“.
+
 ## Putovanja (Run Away Travels i Active Traveling)
 
 Ponuda je u `podaci/putovanja.yml`. Prošla putovanja se sama sklanjaju, a posle 21 dan stiže podsetnik da proveriš cene. Kad se putovanje popuni, dodaj `rasprodato: true`. Celu sekciju gasiš sa `putovanja: false` u `podesavanja.yml`.

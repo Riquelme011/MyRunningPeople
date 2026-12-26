@@ -1,0 +1,12 @@
+{% extends osnova %}{% block glavno %}<section class="staza mala"><div><h1>{{ _('Prijavi trku') }}</h1><p>{{ _('Organizuješ trku? Upiši je u kalendar, besplatno je.') }}</p></div><svg class="crtez" aria-hidden="true"><use href="#s-mapa"/></svg></section>
+<section class="uzak"><form class="obrazac" id="nova-trka" novalidate>
+<label class="ceo">{{ _('Naziv trke') }}<input name="naziv" required maxlength="100"></label>
+<label>{{ _('Datum') }}<input name="datum" type="date" required></label><label>{{ _('Vreme starta, ako se zna') }}<input name="vreme" type="time"></label>
+<label>{{ _('Grad ili mesto') }}<input name="grad" required maxlength="60"></label><label>{{ _('Država') }}<select name="drzava">{% for k, n in drzave %}<option value="{{ k }}">{{ n }}</option>{% endfor %}</select></label>
+<fieldset class="ceo"><legend>{{ _('Dužine') }}</legend>{% for v, n in [('5', '5 km'), ('10', '10 km'), ('21.1', _('Polumaraton')), ('42.2', _('Maraton'))] %}<label class="kvak"><input type="checkbox" name="d" value="{{ v }}"><span>{{ n }}</span></label>{% endfor %}</fieldset>
+<label>{{ _('Druge dužine u kilometrima') }}<input name="duzine" maxlength="60" placeholder="{{ _('npr. 7,5 i 12') }}"></label><label>{{ _('Podloga') }}<select name="vrsta"><option value="ulica">{{ _('Ulica') }}</option><option value="trail">{{ _('Trail') }}</option></select></label>
+<label class="ceo">{{ _('Link za prijavu ili sajt trke') }}<input name="link" type="url" required maxlength="300" placeholder="https://"></label>
+<label>{{ _('Mesto starta, ako se zna') }}<input name="start" maxlength="100"></label><label>{{ _('Tvoj mejl, ako želiš') }}<input name="mejl" type="email" autocomplete="email" maxlength="160"></label>
+<label class="medeno" aria-hidden="true">Website<input name="sajt" tabindex="-1" autocomplete="off"></label>
+<p class="tiho ceo">{{ _('Mejl vidi samo vlasnik sajta, ako treba nešto da te pita. Brišemo ga kad obradimo prijavu.') }} <a href="{{ u('privatnost/') }}">{{ _('Kako čuvamo podatke') }}</a></p>
+<button class="dugme">{{ _('Pošalji trku') }}</button><p class="poruka" role="status"></p></form><p class="tiho">{{ _('Svaku trku pregledamo pre objave. Kad je odobrimo, u kalendaru je sledećeg jutra.') }}</p></section><script src="/alati.js" defer></script>{% endblock %}

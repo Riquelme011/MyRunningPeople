@@ -128,13 +128,24 @@ def osvezi_izvor(naziv, fn, trke, danas):
         return trke, ranije
 
 DRZAVE = {"rs": "Srbija", "hr": "Hrvatska", "si": "Slovenija", "ba": "Bosna i Hercegovina", "me": "Crna Gora", "mk": "Severna Makedonija"}
-def geokodiraj(grad):
+STRANE = {"al": "Albanija", "at": "Austrija", "bg": "Bugarska", "ch": "Švajcarska", "cz": "Češka", "de": "Nemačka", "es": "Španija", "fr": "Francuska", "gb": "Velika Britanija", "gr": "Grčka",
+    "hu": "Mađarska", "it": "Italija", "pl": "Poljska", "pt": "Portugal", "ro": "Rumunija", "sk": "Slovačka", "tr": "Turska"}
+def prijavljene(x, gradovi):
+    """Trke koje su prijavili organizatori, a vlasnik ih je odobrio na /upravljanje/."""
+    f = lambda k: f"{k:g} km".replace(".", ","); po = {goli(g): g for g in gradovi}; out = []
+    for t in x["trke"]:
+        out.append(dict(naziv=t["naziv"], datum=str(date.fromisoformat(t["datum"])), vreme=t.get("vreme") or "", grad=po.get(goli(t["grad"]), t["grad"]), drzava=t["drzava"], izvor="Prijava organizatora",
+                        id="prijava:" + t["id"], link=t["link"] if re.match(r"https?://", t["link"]) else "", distance=[f(k) for k in t["duzine"]], vrsta=t["vrsta"], start=t.get("start") or ""))
+    return out
+goli = lambda s: unicodedata.normalize("NFKD", s.lower().replace("đ", "dj")).encode("ascii", "ignore").decode().strip()
+
+def geokodiraj(grad, kod=None):
     r = S.get("https://nominatim.openstreetmap.org/search", timeout=30, params=dict(
-        q=grad, format="jsonv2", limit=1, addressdetails=1, countrycodes=",".join(DRZAVE), **{"accept-language": "sr-Latn"}))
+        q=grad, format="jsonv2", limit=1, addressdetails=1, countrycodes=kod or ",".join(DRZAVE), **{"accept-language": "en" if kod in STRANE else "sr-Latn"}))
     r.raise_for_status(); time.sleep(1.2)
     if not r.json(): return None
     x = r.json()[0]; k = x["address"]["country_code"]
-    return dict(en=grad, drzava=DRZAVE[k], kod=k, lat=round(float(x["lat"]), 4), lon=round(float(x["lon"]), 4), znamenitosti=[])
+    return dict(en=x.get("name") or grad if k in STRANE else grad, drzava=(DRZAVE | STRANE)[k], kod=k, lat=round(float(x["lat"]), 4), lon=round(float(x["lon"]), 4), znamenitosti=[])
 
 def znamenitosti(g):
     """Najpoznatija mesta oko grada iz OpenStreetMap-a; što više prevoda imena, to je mesto poznatije."""
@@ -429,6 +440,11 @@ def main():
         trke, brojevi["Utrka.com"] = osvezi_izvor("Utrka.com", lambda: utrka(preuzmi("https://www.utrka.com/"), poznate, detalji, danas), trke, danas)
     for iz in CFG["izvori"].get("ical") or []:
         trke, brojevi[iz["naziv"]] = osvezi_izvor(iz["naziv"], lambda iz=iz: ical(preuzmi(iz["url"]), iz), trke, danas)
+    try:
+        r = S.get(CFG["adresa"].rstrip("/") + "/api/odobrene", timeout=30); r.raise_for_status(); x = r.json()
+        nove = prijavljene(x, ucitaj("gradovi.json")); trke = spoji(trke, nove, "Prijava organizatora", danas)
+        if x["ceka"]: upozorenja.append(f"Broj prijavljenih trka koje čekaju tvoje odobrenje: {x['ceka']}. Otvori {CFG['adresa']}/upravljanje/.")
+    except Exception as e: upozorenja.append(f"Prijavljene trke: {e}. Zadržane su ranije odobrene.")
     osvezi_opremu(date.today()); osvezi_objave()
     for a in yaml.safe_load((P / "putovanja.yml").read_text("utf-8"))["agencije"] if CFG.get("putovanja") else []:
         if (date.today() - a["procitano"]).days > 21 and any(str(x["od"]) > danas for x in a["putovanja"]):
@@ -438,10 +454,11 @@ def main():
     sacuvaj("automatski.json", trke)
 
     gradovi = ucitaj("gradovi.json"); rucne = yaml.safe_load((P / "trke.yml").read_text("utf-8")) or []
+    drz = {t["grad"]: t.get("drzava") for t in trke}
     for ime in sorted({t["grad"] for t in trke + rucne}):
         try:
             if ime not in gradovi:
-                g = geokodiraj(ime)
+                g = geokodiraj(ime, drz.get(ime))
                 if not g: upozorenja.append(f"Grad „{ime}“ nije nađen na mapi; dodaj ga u podaci/gradovi.json."); continue
                 gradovi[ime] = g
             g = gradovi[ime]

@@ -50,7 +50,7 @@ def test_sajt():
     for p, h in strane.items():                                           # nema srpskih reči u engleskom meniju i dugmadima
         if p.startswith("en/"): assert not re.search(r">\s*(Smeštaj|Prevoz|Oprema|Doručak|Sve države|Početak meseca|Srbija|Hrvatska)\b", h), p
     for put, html in strane.items():
-        for h in re.findall(r'href="(/[^"#]*)"', html):
+        for h in re.findall(r'href="(/[^"#?]*)', html):
             f = sajt.K / "dist" / h.lstrip("/"); assert f.is_file() or (f / "index.html").is_file(), (put, h)
     assert "2026" not in "".join(t["slug"] for t in sajt.ucitaj_trke(date(2027, 1, 1)))
 
@@ -104,3 +104,8 @@ def test_putovanja_bez_duplikata(monkeypatch):
 def test_zakazan_tekst():
     ima = lambda dan: "kosutnjak" in [b["slug"] for b in sajt.ucitaj_tekstove("gde-trcati", danas=dan)]
     assert not ima(date(2027, 1, 18)) and ima(date(2027, 1, 19))
+
+def test_prijavljene():
+    x = dict(trke=[dict(id="a", naziv="Trka u Nišu", datum="2027-05-09", vreme="", grad="novi sad", drzava="rs", duzine=[5, 21.1], vrsta="ulica", link="https://x.rs/", start="")], ceka=0)
+    t, = osvezi.prijavljene(x, {"Novi Sad": {}})
+    assert (t["grad"], t["distance"], t["izvor"]) == ("Novi Sad", ["5 km", "21,1 km"], "Prijava organizatora")

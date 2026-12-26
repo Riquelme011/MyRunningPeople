@@ -1,7 +1,7 @@
 // Prijave za nedeljni pregled. Spisak je u Cloudflare KV skladištu LJUDI, na nalogu vlasnika sajta, nikad u javnom repozitorijumu.
-const J = (x, status = 200) => new Response(JSON.stringify(x), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
+export const J = (x, status = 200) => new Response(JSON.stringify(x), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
 const MEJL = /^[^\s@"<>(),;:\\]{1,64}@(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}$/;
-const sredi = s => String(s ?? '').normalize('NFC').replace(/[\u0000-\u001f\u007f<>]/g, ' ').replace(/\s+/g, ' ').trim();
+export const sredi = s => String(s ?? '').normalize('NFC').replace(/[\u0000-\u001f\u007f<>]/g, ' ').replace(/\s+/g, ' ').trim();
 const kljuc = m => 'p:' + m;
 
 function procitaj(x) {
@@ -11,13 +11,13 @@ function procitaj(x) {
   if (x.saglasnost !== true) return { greska: 'saglasnost' };
   return { ime, mejl };
 }
-const isti = r => { const o = r.headers.get('origin'); return o ? o === new URL(r.url).origin : r.headers.get('sec-fetch-site') === 'same-origin'; };
-const telo = async r => {
+export const isti = r => { const o = r.headers.get('origin'); return o ? o === new URL(r.url).origin : r.headers.get('sec-fetch-site') === 'same-origin'; };
+export const telo = async r => {
   if (!(r.headers.get('content-type') || '').startsWith('application/json')) return null;
   const t = await r.text(); if (t.length > 2000) return null;
   try { const x = JSON.parse(t); return x && typeof x === 'object' ? x : null; } catch { return null; }
 };
-const previse = async (env, r, sta) => env.OGRANICENJE ? !(await env.OGRANICENJE.limit({ key: sta + ':' + (r.headers.get('cf-connecting-ip') || '-') })).success : false;
+export const previse = async (env, r, sta) => env.OGRANICENJE ? !(await env.OGRANICENJE.limit({ key: sta + ':' + (r.headers.get('cf-connecting-ip') || '-') })).success : false;
 
 async function upisi(env, { ime, mejl }, izvor, jezik) {
   if (await env.LJUDI.get(kljuc(mejl)) !== null) return false;
@@ -45,17 +45,23 @@ export async function odjava(request, env) {
   await env.LJUDI.delete(kljuc(m)); return J({ ok: true });
 }
 
-async function vlasnik(request, env) {
+export async function vlasnik(request, env) {
   const h = async s => new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)));
   const [a, b] = await Promise.all([h((request.headers.get('authorization') || '').replace(/^Bearer /, '')), h(encodeURIComponent(env.ADMIN_LOZINKA))]);
   let r = 0; for (let i = 0; i < a.length; i++) r |= a[i] ^ b[i]; return r === 0;
 }
 
-export async function ljudi(request, env) {
+// null = prošao je; inače odgovor sa greškom
+export async function brana(request, env) {
   if (!env.LJUDI) return J({ greska: 'nije-podeseno' }, 503);
   if (!env.ADMIN_LOZINKA || env.ADMIN_LOZINKA.length < 12) return J({ greska: 'nema-lozinke' }, 503);
   if (!isti(request)) return J({ greska: 'zabranjeno' }, 403);
   if (!await vlasnik(request, env)) { if (await previse(env, request, 'lozinka')) return J({ greska: 'previse' }, 429); return J({ greska: 'lozinka' }, 401); }
+  return null;
+}
+
+export async function ljudi(request, env) {
+  const ne = await brana(request, env); if (ne) return ne;
   if (request.method === 'GET') {
     const out = []; let cursor;
     do { const l = await env.LJUDI.list({ prefix: 'p:', cursor }); for (const k of l.keys) out.push({ mejl: k.name.slice(2), ...k.metadata }); cursor = l.list_complete ? null : l.cursor; } while (cursor);
