@@ -114,3 +114,11 @@ def test_prica_trkaca():
     b = sajt.prica_u_tekst(dict(id="ab12cd", naslov="Moja <i>prva</i> trka", ime="Ana", trka="", grad="Niš", instagram="ana.run", tekst="Prvi <script>pasus</script>.\nRed.\n\nDrugi.", fotke=["x", "y"], objavljeno="2027-01-05"))
     assert "<script>" not in b["html"] and b["html"].count("<p>") == 2 and "<br>" in b["html"]
     assert b["slika"] == "/prica-slika/x.jpg" and len(b["medija"]) == 1 and b["url"].endswith("-ab12/")
+
+def test_ideje_i_najave():
+    import ideje
+    trke = [sajt.na_jeziku(t, sajt.yml("podesavanja.yml"), False) for t in sajt.ucitaj_trke(date(2026, 12, 26))]
+    for p in ideje.parovi(trke, date(2026, 12, 26)): assert 5 <= p["dana"] <= 9 and p["a"]["grad"] != p["b"]["grad"] and p["km"] <= 900
+    assert len({i[1] for i in ideje.IDEJE}) == len(ideje.IDEJE)
+    n = [x["naziv"] for x in sajt.najave(date(2027, 4, 1), False)]
+    assert "CEP Optaspeed 2.0" not in n and "CEP Optaflow" in n

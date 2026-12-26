@@ -1,0 +1,11 @@
+{% extends osnova %}{% block glavno %}<section class="staza mala"><div><h1>{{ _('Prijavi ekipu') }}</h1><p>{{ _('Trčite zajedno i ima mesta za nove ljude? Upišite se, besplatno je.') }}</p></div><svg class="crtez" aria-hidden="true"><use href="#s-trening"/></svg></section>
+<section class="uzak"><form class="obrazac" id="nova-ekipa" novalidate>
+<label class="ceo">{{ _('Naziv ekipe') }}<input name="naziv" required maxlength="70"></label>
+<label>{{ _('Grad ili mesto') }}<input name="grad" required maxlength="60"></label><label>{{ _('Država') }}<select name="drzava">{% for k, n in drzave %}<option value="{{ k }}">{{ n }}</option>{% endfor %}</select></label>
+<label class="ceo">{{ _('Za koga ste i kako trenirate') }}<textarea name="opis" rows="4" required maxlength="400"></textarea></label>
+<label class="ceo">{{ _('Dani, vreme i mesto treninga') }}<input name="termini" maxlength="160"></label>
+<label class="ceo">{{ _('Sajt, Instagram ili Strava') }}<input name="link" type="url" required maxlength="300" placeholder="https://"></label>
+<label class="ceo">{{ _('Tvoj mejl, ako želiš') }}<input name="mejl" type="email" autocomplete="email" maxlength="160"></label>
+<label class="medeno" aria-hidden="true">Website<input name="sajt" tabindex="-1" autocomplete="off"></label>
+<p class="tiho ceo">{{ _('Mejl vidi samo vlasnik sajta, ako treba nešto da te pita. Brišemo ga kad obradimo prijavu.') }} <a href="{{ u('privatnost/') }}">{{ _('Kako čuvamo podatke') }}</a></p>
+<button class="dugme">{{ _('Pošalji ekipu') }}</button><p class="poruka" role="status"></p></form></section><script src="/alati.js" defer></script>{% endblock %}

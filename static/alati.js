@@ -54,4 +54,12 @@ const p=$('#nova-prica');if(p){const por=$('.poruka',p),d=$('button.dugme',p),ku
   try{for(const s of slike)if(!s.id){const r=await fetch('/api/prica-slika',{method:'POST',headers:{'content-type':'image/jpeg'},body:s.blob}),o=await r.json().catch(()=>({}));if(!r.ok)return lose(o.greska);s.id=o.id}
    x.fotke=slike.map(s=>s.id);const r=await fetch('/api/prica',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(x)}),o=await r.json().catch(()=>({}));if(!r.ok)return lose(o.greska);
    p.reset();slike=[];crtaj();brojZ();por.textContent=G.ok}catch{lose('x')}finally{d.disabled=false}})}
+
+// ---------- prijava ekipe
+const k=$('#nova-ekipa');if(k){const por=$('.poruka',k),d=$('button',k);
+ const G=EN?{naziv:'Please enter the crew name.',grad:'Please enter the town.',drzava:'Please choose a country.',opis:'Please tell us a little more, at least 20 characters.',link:'Please enter a working link, for example your Instagram page.',mejl:'That email address does not look right.',previse:'Too many attempts. Please wait a minute.',puno:'We have too many submissions right now. Please try again in a few days.',x:'It did not work this time. Please try again.',ok:'Thank you! We will check the details and add your crew.'}
+ :{naziv:'Upiši naziv ekipe.',grad:'Upiši grad ili mesto.',drzava:'Izaberi državu.',opis:'Napiši malo više, bar 20 znakova.',link:'Upiši ispravan link, na primer do Instagram strane.',mejl:'Mejl adresa nije ispravna.',previse:'Previše pokušaja. Sačekaj minut.',puno:'Trenutno imamo previše prijava. Pokušaj ponovo za nekoliko dana.',x:'Nije uspelo. Pokušaj ponovo.',ok:'Hvala! Pregledaćemo podatke i dodati ekipu.'};
+ k.addEventListener('submit',async e=>{e.preventDefault();const lose=y=>{por.textContent=G[y]||G.x;por.className='poruka greska';k[y]?.focus?.()},x={};for(const i of['naziv','grad','drzava','opis','termini','link','mejl','sajt'])x[i]=k[i].value.trim();
+  if(x.naziv.length<3)return lose('naziv');if(x.grad.length<2)return lose('grad');if(x.opis.length<20)return lose('opis');if(!/\S\.\S/.test(x.link))return lose('link');
+  d.disabled=true;por.className='poruka';por.textContent='';try{const r=await fetch('/api/ekipa',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(x)}),o=await r.json().catch(()=>({}));if(!r.ok)return lose(o.greska);k.reset();por.textContent=G.ok}catch{lose('x')}finally{d.disabled=false}})}
 }

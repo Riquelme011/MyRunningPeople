@@ -3,6 +3,7 @@ import { onRequestGet } from '../functions/api/mesta.js';
 import { prijava, odjava, ljudi } from './prijava.js';
 import { novaSlika, novaPrica, odobrenePrice, slikaPrice, priceUprava } from './price.js';
 import { novaTrka, odobrene, trkeUprava } from './trke.js';
+import { novaEkipa, odobreneEkipe, ekipeUprava } from './ekipe.js';
 import VELICINE from '../dist/velicine.json';   // pravi ga sajt.py: skladište ne kaže koliko je snimak velik
 const STARE = ['myrunningpeople.riquelme011.workers.dev', 'www.myrunningpeople.com'];
 // iPhone pušta snimak samo ako server ume da pošalje traženi deo (Range), a skladište za sajt šalje samo ceo fajl.
@@ -42,6 +43,9 @@ export default {
       if (p === '/api/price' && m === 'GET') return await odobrenePrice(env);
       if (p === '/api/price-uprava') return await priceUprava(request, env);
       if (p.startsWith('/prica-slika/') && p.endsWith('.jpg')) return await slikaPrice(p, env);
+      if (p === '/api/ekipa' && m === 'POST') return await novaEkipa(request, env);
+      if (p === '/api/ekipe' && m === 'GET') return await odobreneEkipe(env);
+      if (p === '/api/ekipe-uprava') return await ekipeUprava(request, env);
       if (p === '/api/trke-uprava') return await trkeUprava(request, env);
     } catch (e) { console.error(p, e?.message); return new Response('{"greska":"server"}', { status: 500, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } }); }
     if (p.endsWith('.mp4') && (m === 'GET' || m === 'HEAD')) return snimak(request, env);

@@ -449,6 +449,10 @@ def main():
         r = S.get(CFG["adresa"].rstrip("/") + "/api/price", timeout=30); r.raise_for_status()
         if r.json()["ceka"]: upozorenja.append(f"Broj priča koje čekaju tvoje odobrenje: {r.json()['ceka']}. Otvori {CFG['adresa']}/upravljanje/.")
     except Exception as e: upozorenja.append(f"Priče trkača: {e}.")
+    try:
+        r = S.get(CFG["adresa"].rstrip("/") + "/api/ekipe", timeout=30); r.raise_for_status()
+        if r.json()["ceka"]: upozorenja.append(f"Broj ekipa koje čekaju tvoje odobrenje: {r.json()['ceka']}. Otvori {CFG['adresa']}/upravljanje/.")
+    except Exception as e: upozorenja.append(f"Ekipe: {e}.")
     osvezi_opremu(date.today()); osvezi_objave()
     for a in yaml.safe_load((P / "putovanja.yml").read_text("utf-8"))["agencije"] if CFG.get("putovanja") else []:
         if (date.today() - a["procitano"]).days > 21 and any(str(x["od"]) > danas for x in a["putovanja"]):

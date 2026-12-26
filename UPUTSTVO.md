@@ -91,6 +91,12 @@ Epizode su u `sadrzaj/blog/` (imena sa `moja-trkacka-prica`), a snimci u `sadrza
 
 Trkači šalju priče i slike na `/napisi-pricu/`. Čekaju te na `/upravljanje/`. Ispraviš šta treba, izbaciš sliku koja ne valja i klikneš **Odobri i objavi** ili **Obriši**. Objavljena priča je sledećeg jutra na blogu. Tekst i slike stoje samo u Cloudflare skladištu, ne na GitHubu, pa brisanje stvarno briše. Ako ti autor piše da skineš priču, samo klikni **Obriši**.
 
+## Ideje za trku, ekipe i najavljene patike
+
+- **Ideje za trku** sajt piše sam iz kalendara, svake noći. Pravila su u `ideje.py`.
+- **Ekipe za trčanje**: ekipa se prijavi na `/prijavi-ekipu/`, a ti je odobriš na `/upravljanje/`. One koje smo mi upisali su u `podaci/ekipe.yml`.
+- **Patike koje tek izlaze** su u `podaci/najave.yml`. Upisuje se samo ono što je brend javno objavio. Model sam nestaje kad mu prođe mesec izlaska.
+
 ## Prijavljene trke
 
 Organizatori šalju trke na `/prijavi-trku/`. Čekaju te na `/upravljanje/`, ispod iste lozinke kao spisak za mejl. Tu ispraviš šta treba i klikneš **Odobri** ili **Obriši**. Odobrena trka ulazi u kalendar sledeće noći, a kad je obrišeš, sledeće noći i nestaje. Kad neka trka čeka, stiže poruka „Sajt traži pažnju“.
