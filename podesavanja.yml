@@ -25,6 +25,15 @@ izvori:
   vesti:
     - {naziv: RoadTrailRun, url: "https://www.roadtrailrun.com/feeds/posts/default?alt=rss"}
     - {naziv: Believe in the Run, url: "https://believeintherun.com/feed/"}
+    - {naziv: Doctors of Running, url: "https://www.doctorsofrunning.com/feeds/posts/default?alt=rss"}
+    - {naziv: iRunFar, url: "https://www.irunfar.com/feed"}
+    - {naziv: Canadian Running, url: "https://runningmagazine.ca/feed/"}
+    - {naziv: Marathon Handbook, url: "https://marathonhandbook.com/feed/"}
+    - {naziv: DC Rainmaker, url: "https://www.dcrainmaker.com/feed"}
+    - {naziv: Run247, url: "https://run247.com/feed"}
+    - {naziv: UltraRunning Magazine, url: "https://ultrarunning.com/feed/"}
+    - {naziv: Athletics Weekly, url: "https://athleticsweekly.com/feed/"}
+    - {naziv: Mysportscience, url: "https://www.mysportscience.com/blog-feed.xml"}
   # Kalendari koje ti neko dozvoli da koristiš, u iCal (.ics) formatu:
   ical: []
   #  - naziv: Primer

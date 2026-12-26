@@ -10,6 +10,6 @@
 <div class="kal lista">{% for m, delovi in grupe %}<section class="mesec"><h2>{{ m }}</h2><div>{% for deo, lista in delovi %}<div class="deo"><h3>{{ _(deo) }}</h3>{% for t in lista %}{% include "red.html" %}{% endfor %}</div>{% endfor %}</div></section>{% endfor %}
 <p class="prazno" hidden>{{ _('Nema trke za taj izbor.') }} <button type="button">{{ _('Poništi filtere') }}</button></p></div>
 {% if ocekuju %}<section class="uzak"><h2>{{ _('Čekamo datum') }}</h2><ul class="cekamo">{% for o in ocekuju %}<li><strong>{{ o.naziv }}</strong><span>{{ o.grad }}, {{ _('očekuje se %s', o.mesec) }}</span></li>{% endfor %}</ul></section>{% endif %}
-{% if vesti.vesti %}<section class="uzak"><h2>{{ _('Novo u opremi') }}</h2>{% with lista_vesti = vesti.vesti[:4] %}{% include "vesti.html" %}{% endwith %}<p><a class="dugme obris" href="{{ u('oprema/') }}">{{ _('Sve o opremi') }}</a></p></section>{% endif %}
+{% if vesti.vesti %}<section class="uzak"><h2>{{ _('Novo u opremi') }}</h2>{% include "slicice.html" %}<ul class="vesti">{% for v in vesti.vesti[:4] %}{% include "vest.html" %}{% endfor %}</ul><p><a class="dugme obris" href="{{ u('oprema/') }}">{{ _('Sve o opremi') }}</a></p></section>{% endif %}
 {% for v, n in [('podkast', 'Najnovije u podkastu'), ('blog', 'Sa bloga')] %}{% if tekstovi[v] %}<section class="uzak"><h2>{{ _(n) }}</h2><div class="clanci">{% for b in tekstovi[v][:3] %}{% include "kartica.html" %}{% endfor %}</div></section>{% endif %}{% endfor %}
 {% endblock %}

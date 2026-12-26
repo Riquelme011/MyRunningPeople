@@ -16,6 +16,10 @@ for(const f of sve('.filteri')){
  f.addEventListener('input',primeni);f.addEventListener('submit',e=>e.preventDefault());
  prazno.querySelector('button').addEventListener('click',()=>{f.reset();primeni()});primeni();
 }
+// vesti: teme i "prikaži još"
+for(const n of sve('.novosti')){const kart=sve('.vest',n),dug=sve('.teme button',n),jos=n.querySelector('.jos');if(!jos)continue;let t='',k=13;
+ const crtaj=()=>{const m=kart.filter(v=>!t||v.dataset.tema===t);kart.forEach(v=>{v.hidden=true;v.classList.remove('prva')});m.slice(0,k).forEach((v,i)=>{v.hidden=false;v.classList.toggle('prva',!i)});jos.hidden=m.length<=k;for(const d of dug)d.setAttribute('aria-pressed',d.dataset.t===t)};
+ for(const d of dug)d.addEventListener('click',()=>{t=d.dataset.t;k=13;crtaj()});jos.addEventListener('click',()=>{k+=12;crtaj()});crtaj()}
 // restorani: uživo sa Google mapa, tek na klik
 for(const o of sve('.obroci'))o.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
  for(const x of sve('button',o))x.setAttribute('aria-pressed',x===b);

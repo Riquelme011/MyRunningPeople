@@ -1,1 +1,0 @@
-<ul class="vesti">{% for v in lista_vesti %}<li><a href="{{ v.link }}" target="_blank" rel="noopener" lang="en">{{ v.naslov }}</a><small>{{ v.izvor }}{% if v.datum %}, {{ kratko(v.datum) }}{% endif %}</small></li>{% endfor %}</ul>

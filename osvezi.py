@@ -149,20 +149,47 @@ def znamenitosti(g):
         vidjeno.add(t["wikidata"]); out.append({"naziv": ime, "naziv_en": t.get("name:en") or ime, "osm": f"{e['type']}/{e['id']}"})
     return out[:6]
 
-NIJE_OPREMA = re.compile(r"\b(bike|bicycle|saddle|cycling|roadtrailride|podcast|giveaway|christmas|deals?|sale|cyber monday|black friday)\b", re.I)
-def rss(xml, izvor, danas, koliko=6):
-    """Iz RSS-a uzima samo naslov, link i datum. Tekst se ne preuzima."""
+NIJE_OPREMA = re.compile(r"\b(bike|bicycle|saddle|cycling|cyclist|tour de france|e-bike|triathlon|swim\w*|roadtrailride|podcast|giveaway|deals?|sale|% off|coupon|cyber monday|black friday|gift guide|transgender|doping|arrest\w*|murder\w*|dies|dead|death)\b", re.I)
+TEME = [   # prva tema koja se prepozna u naslovu ili oznakama
+    ("satovi", r"garmin|coros|suunto|polar\b|apple watch|smartwatch|\bwatch(es)?\b|gps|strava|whoop|headphones?|earbuds|headlamp|heart rate|wearable|treadmill|\bapp\b"),
+    ("ishrana", r"nutrition|\bgels?\b|carb\w*|hydrat\w*|fuel\w*|protein|caffeine|coffee|diet\w*|\beat(ing)?\b|foods?|creatine|supplement\w*|electrolyte\w*|sodium|breakfast|ketone\w*|iron\b|beet\w*"),
+    ("odeca", r"\bvests?\b|jackets?|socks?|toesocks|shorts\b|tights|apparel|\bpacks?\b|gloves|\bhats?\b|\bcaps?\b|sunglasses|\bbras?\b|\bbelts?\b|poles|shirts?|clothing|layers?"),
+    ("patike", r"shoes?|sneakers?|spikes|midsole|supershoes?|footwear|(nike|adidas|asics|hoka|saucony|brooks|puma|mizuno|altra|topo|salomon|new balance|on cloud\w*|kiprun|la sportiva|merrell|under armour).*(review|preview|test|launch|release)|multi tester"),
+    ("trening", r"training|workouts?|injur\w*|recover\w*|\bpac(e|ing)\b|stretch\w*|strength|mileage|taper\w*|\bsleep|how to|tips|vo2|threshold|\bzone 2|physio\w*|beginners?|coach\w*|intervals?|\bknees?\b|achilles|plan\b"),
+]
+def tema(naslov, oznake=""):
+    for tekst in (naslov, oznake):
+        for ime, uzorak in TEME:
+            if re.search(uzorak, tekst, re.I): return ime
+    return "price"
+
+def kratko(html, najvise=150):
+    """Najava od najviše 150 znakova; ceo tekst se čita kod autora."""
+    t = BeautifulSoup(unescape(html or ""), "html.parser")
+    for x in t(["script", "style", "figure", "table", "h1", "h2", "h3"]): x.decompose()
+    t = re.sub(r"\s+", " ", t.get_text(" ")).strip()
+    t = re.sub(r"\s*(The post .* appeared first on .*|\[…\]|\[\.\.\.\]|Read more.*|Continue reading.*)$", "", t, flags=re.I)
+    if len(t) < 40 or re.match(r"(article by|by [A-Z]|this (article|post) (contains|may)|disclos|photo|image|multi.?tester review by)", t, re.I): return ""
+    if len(t) <= najvise: return t
+    return t[:najvise].rsplit(" ", 1)[0].rstrip(" ,.;:–-") + "…"
+
+def rss(xml, izvor, danas, koliko=8):
+    """Iz RSS-a uzima naslov, link, datum i kratku najavu. Ceo tekst i slike se ne preuzimaju."""
     out = []
-    for i in ET.fromstring(xml).iter("item"):
+    for i in ET.fromstring(xml.encode("utf-8") if isinstance(xml, str) else xml).iter("item"):
         n, l, p = ((i.findtext(k) or "").strip() for k in ("title", "link", "pubDate"))
+        n = BeautifulSoup(unescape(n), "html.parser").get_text().strip()
         if not n or not re.match(r"https?://", l) or NIJE_OPREMA.search(n): continue
         dan = parsedate_to_datetime(p).date() if p else danas
-        if (danas - dan).days <= 90: out.append(dict(naslov=BeautifulSoup(n, "html.parser").get_text(), link=l, datum=str(dan), izvor=izvor))
+        if (danas - dan).days > 120 or dan > danas + timedelta(1): continue
+        oznake = " ".join((c.text or "") for c in i.findall("category"))
+        out.append(dict(naslov=n, link=l, datum=str(dan), izvor=izvor, tema=tema(n, oznake), opis=kratko(i.findtext("description"))))
     return out[:koliko]
 
 PUBMED = {
     "oprema": '("running shoes"[ti] OR "running shoe"[ti] OR "running footwear"[ti] OR "footwear technology"[ti])',
     "ishrana": '(marathon*[ti] OR runners[ti] OR "endurance athletes"[ti] OR "distance running"[ti]) AND (nutrition*[ti] OR carbohydrate*[ti] OR hydration[ti] OR caffeine[ti] OR protein[ti] OR supplement*[ti] OR fueling[ti] OR diet*[ti])',
+    "povrede": '(runners[ti] OR running[ti] OR marathon*[ti]) AND (injur*[ti] OR "training load"[ti] OR overuse[ti] OR recovery[ti] OR "strength training"[ti])',
 }
 def pubmed(upit, koliko=6):
     osn = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"; z = dict(db="pubmed", retmode="json", tool="trke-kalendar", **({"email": CFG["email"]} if CFG.get("email") else {}))
@@ -189,7 +216,7 @@ def osvezi_opremu(danas):
             upozorenja.append(f"Oprema, {iz['naziv']}: {e}. Zadržani su stari naslovi.")
             nove = [v for v in stanje["vesti"] if v["izvor"] == iz["naziv"]]
         vesti += nove
-    stanje["vesti"] = sorted(vesti, key=lambda v: v["datum"], reverse=True)
+    stanje["vesti"] = sorted({v["link"]: v for v in vesti}.values(), key=lambda v: v["datum"], reverse=True)
     if CFG["izvori"].get("pubmed"):
         for k, upit in PUBMED.items():
             try: stanje[k] = pubmed(upit)

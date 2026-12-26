@@ -174,11 +174,11 @@ def tekst_na_jeziku(b, en):
 
 def napravi(danas=None, pregled=None):
     danas = danas or date.today(); cfg = yml("podesavanja.yml"); cfg["adresa"] = cfg["adresa"].rstrip("/")
-    sve_trke = ucitaj_trke(danas); stanje = js("podaci/stanje.json"); vesti = js("podaci/oprema.json"); recnik = yml("sabloni/en.yml")
+    sve_trke = ucitaj_trke(danas); stanje = js("podaci/stanje.json"); vesti = js("podaci/oprema.json"); sredi_vesti(vesti); recnik = yml("sabloni/en.yml")
     tekstovi = {v: ucitaj_tekstove(v, skice=bool(pregled)) for v in ("blog", "podkast", "oprema")}
     env = Environment(loader=FileSystemLoader(K / "sabloni"), autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True, undefined=StrictUndefined)
     env.filters["sl"] = slug
-    env.globals.update(cfg=cfg, pregled=bool(pregled), osnova="gola.html" if pregled else "osnova.html", partneri=any((cfg.get("partneri") or {}).values()), vesti=vesti)
+    env.globals.update(cfg=cfg, pregled=bool(pregled), osnova="gola.html" if pregled else "osnova.html", partneri=any((cfg.get("partneri") or {}).values()), vesti=vesti, tema_ime=TEME)
     strane, parovi, naz = {}, {}, cfg["naziv"]
     adr = (lambda p, en: "#" + (adresa_puta(p, en).strip("/").replace("/", "-") or "kalendar")) if pregled else (lambda p, en: "/" + adresa_puta(p, en))
     kljucevi = {j: set() for j in ("sr", "en")}
@@ -240,6 +240,13 @@ def napravi(danas=None, pregled=None):
     (dist / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: {cfg['adresa']}/sitemap.xml\n", "utf-8")
     print(f"Gotovo: {len(sve_trke)} trka, {sum(map(len, tekstovi.values()))} tekstova i epizoda, {len(strane)} strana na dva jezika u dist/")
     return sve_trke, strane
+
+TEME = {"patike": "Patike", "odeca": "Odeća i dodaci", "satovi": "Satovi i tehnika", "ishrana": "Ishrana", "trening": "Trening i zdravlje", "price": "Priče i trke"}
+def sredi_vesti(v):
+    for k in ("vesti", "oprema", "ishrana", "povrede"):
+        v[k] = [dict(dict(opis="", tema="price", datum=""), **x) for x in v.get(k) or []]
+    for x in v["vesti"]: x["tema"] = x["tema"] if x["tema"] in TEME else "price"
+    v["teme"] = [(k, n) for k, n in TEME.items() if any(x["tema"] == k for x in v["vesti"])]
 
 def js_grad(ime):
     g = js("podaci/gradovi.json").get(ime, {}); return g.get("prikaz_en") or g.get("en") or ime

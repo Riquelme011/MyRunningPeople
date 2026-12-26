@@ -55,8 +55,10 @@ def test_sajt():
     assert "2026" not in "".join(t["slug"] for t in sajt.ucitaj_trke(date(2027, 1, 1)))
 
 def test_oprema():
-    x = "<rss><channel><item><title>Shoe &amp;amp; Review</title><link>https://a.com/1</link><pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate></item><item><title>Bike Saddle Bag</title><link>https://a.com/2</link></item><item><title>Zlo</title><link>javascript:1</link></item></channel></rss>"
-    assert osvezi.rss(x, "A", date(2026, 12, 26)) == [dict(naslov="Shoe & Review", link="https://a.com/1", datum="2026-12-24", izvor="A")]
+    x = """<?xml version="1.0" encoding="UTF-8"?><rss><channel><item><title>Shoe &amp;amp; Review</title><link>https://a.com/1</link><pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate><description>&lt;p&gt;Kratka najava ovog testa je duža od četrdeset znakova.&lt;/p&gt; The post X appeared first on Y.</description></item><item><title>Bike Saddle Bag</title><link>https://a.com/2</link></item><item><title>Zlo</title><link>javascript:1</link></item></channel></rss>"""
+    assert osvezi.rss(x, "A", date(2026, 12, 26)) == [dict(naslov="Shoe & Review", link="https://a.com/1", datum="2026-12-24", izvor="A", tema="patike", opis="Kratka najava ovog testa je duža od četrdeset znakova.")]
+    assert [osvezi.tema(n) for n in ("Garmin Forerunner 975 review", "Best gels for marathon", "Injinji Toesocks Review", "How to pace a 10K", "Kipchoge wins")] == ["satovi", "ishrana", "odeca", "trening", "price"]
+    assert len(osvezi.kratko("reč " * 200)) <= 151
     r = osvezi.radovi({"uids": ["5"], "5": {"title": "Shoes &lt;i&gt;x&lt;/i&gt;.", "sortpubdate": "2026/12/01 00:00", "fulljournalname": "J"}})
     assert r == [dict(naslov="Shoes x", link="https://pubmed.ncbi.nlm.nih.gov/5/", datum="2026", izvor="J")]
 
