@@ -160,3 +160,6 @@ body{position:relative;background:light-dark(#fff,#15110f)}body::before{content:
 @media(max-width:760px){.stikeri{grid-template-columns:1fr 1fr;padding:14px;gap:12px}}
 .alati a:first-child[href*="prijava"],.alati a:first-child[href*="newsletter"]{background:var(--zuto);color:#221512}
 .sta-stize{margin:10px 0 24px;padding-left:20px}.sta-stize li{margin-bottom:4px}
+/* alati moraju da stanu na ekran laptopa dok se skroluje */
+@media(min-width:1080px){.alati{gap:9px;max-height:calc(100vh - 76px);overflow-y:auto;scrollbar-width:thin;padding-bottom:4px}.alati a{padding:10px 14px;gap:2px}.alati strong{font-size:22px}.alati span{font-size:15px;line-height:1.32}}
+@media(min-width:1080px) and (max-height:700px){.sa-alatima:not(:has(.lista[hidden])) .alati span{display:none}.alati{padding-top:20px}}
