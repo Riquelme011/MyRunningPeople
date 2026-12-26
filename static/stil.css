@@ -175,3 +175,11 @@ body{position:relative;background:light-dark(#fff,#15110f)}body::before{content:
 .mreze{display:flex;flex-wrap:wrap;align-items:start;gap:24px 48px}
 .recima{display:block;min-height:22px;font-weight:500}
 #polazak{height:46px;margin-left:6px;padding:0 10px;font:17px Barlow,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--tih);border-radius:6px}.nacini{display:flex;flex-wrap:wrap}.avion-prvi [data-nacin=letovi]{order:-1}
+/* niža zaglavlja: trke i sadržaj treba da se vide odmah */
+h1{font-size:clamp(32px,3.6vw,44px)}
+.staza{padding-block:clamp(26px,3vw,40px)}.staza:not(.sa-fotkom) .crtez{max-height:104px}.staza p{font-size:18px;margin-top:10px}
+.naslovna{min-height:clamp(270px,24vw,330px)}.uvod{padding-block:26px}.uvod p{font-size:18px;margin-top:12px}.uzak{padding-top:32px}
+.sledece a{padding-block:10px}.filteri{padding-top:16px}
+@media(max-width:760px){.staza:not(.sa-fotkom) .crtez{display:none}.slajd{height:170px}.uvod{padding:166px 16px 20px}.traka{height:calc(100% - 128px)}.stani{top:78px}.sledece a{padding-block:8px}}
+.staza.sa-fotkom{padding-block:0;min-height:340px}.sa-fotkom .bib{bottom:32px}
+@media(max-width:760px){.staza.sa-fotkom{min-height:0}.sa-fotkom .bib{bottom:auto}}
