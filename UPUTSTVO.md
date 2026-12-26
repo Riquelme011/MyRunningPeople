@@ -83,6 +83,10 @@ Prikazuju se tri poslednje sa Instagrama i tri sa TikToka. Da bi se osvežavale 
 
 Ključ je kao lozinka: ne šalji ga nikome i ne upisuj ga u fajlove. Kad istekne, stiže upozorenje „Sajt traži pažnju“. Ako ne želiš objave na sajtu, u `podesavanja.yml` stavi `objave: false`.
 
+## Serijal „Moja trkačka priča“
+
+Epizode su u `sadrzaj/blog/` (imena sa `moja-trkacka-prica`), a snimci u `sadrzaj/slike/moja-trkacka-prica/`. Jedan snimak sme da ima najviše 25 MB. Za novu epizodu pošalji snimak Claudeu.
+
 ## Priče trkača
 
 Trkači šalju priče i slike na `/napisi-pricu/`. Čekaju te na `/upravljanje/`. Ispraviš šta treba, izbaciš sliku koja ne valja i klikneš **Odobri i objavi** ili **Obriši**. Objavljena priča je sledećeg jutra na blogu. Tekst i slike stoje samo u Cloudflare skladištu, ne na GitHubu, pa brisanje stvarno briše. Ako ti autor piše da skineš priču, samo klikni **Obriši**.

@@ -134,7 +134,8 @@ def ucitaj_tekstove(vrsta, skice=False, danas=None):
         out.append(dict(naslov=z["naslov"], autor=z.get("autor") or "My Running People", grad=z.get("grad") or "", datum=dat, tekst=datum_tekst(dat, dat),
                         slika=z.get("slika") or (f"/gradovi/{foto['fajl']}" if foto else ""), foto=foto if foto and not z.get("slika") else None, ukratko=z.get("ukratko") or [], mapa=z.get("mapa") or "", slika_opis=z.get("slika_opis") or "", medija=[dict(x, klip=str(x["fajl"]).endswith(".mp4")) for x in z.get("medija") or [] if x.get("fajl")], opis=z.get("opis") or skrati(cist),
                         html=Markup(html), slug=s, skica=bool(z.get("skica")), prevod=en, kategorija=z.get("kategorija") if z.get("kategorija") in ("Patike", "Odeća i dodaci", "Istraživanja", "Ishrana") else "", gost=z.get("gost") or "", trajanje=z.get("trajanje") or "", youtube=z.get("youtube") or "", spotify=z.get("spotify") or "",
-                        plejer=plejer(z.get("youtube")) or plejer(z.get("spotify")), vrsta=vrsta, url=f"{vrsta}/{s}/", minuta=max(1, round(len(cist.split()) / 200)), instagram="", poslata=False))
+                        plejer=plejer(z.get("youtube")) or plejer(z.get("spotify")), vrsta=vrsta, url=f"{vrsta}/{s}/", minuta=max(1, round(len(cist.split()) / 200)), instagram="", poslata=False,
+                        serijal=z.get("serijal") or "", epizoda=z.get("epizoda") or 0, snimak=z.get("snimak") or "", sekundi=int(z.get("snimak_sekundi") or 0)))
     return sorted(out, key=lambda b: b["datum"], reverse=True)
 
 def price_trkaca(cfg):
@@ -158,7 +159,7 @@ def prica_u_tekst(p):
     s = f"{slug(p['naslov'])[:60].strip('-') or 'prica'}-{p['id'][:4]}"; slike = [f"/prica-slika/{f}.jpg" for f in p["fotke"]]
     return dict(naslov=p["naslov"], autor=p["ime"], grad=p.get("grad") or "", datum=dat, tekst=datum_tekst(dat, dat), slika=slike[0] if slike else "", foto=None, ukratko=[dict(ime="Trka", ime_en="Race", v=p["trka"], v_en=p["trka"])] if p.get("trka") else [], mapa="",
                 slika_opis="", medija=[dict(fajl=f, opis="", klip=False) for f in slike[1:]], opis=skrati(cist), html=Markup(html), slug=s, skica=False, prevod=None, kategorija="", gost="", trajanje="", youtube="", spotify="", plejer=None,
-                vrsta="blog", url=f"blog/{s}/", minuta=max(1, round(len(cist.split()) / 200)), instagram=p.get("instagram") or "", poslata=True)
+                vrsta="blog", url=f"blog/{s}/", minuta=max(1, round(len(cist.split()) / 200)), instagram=p.get("instagram") or "", poslata=True, serijal="", epizoda=0, snimak="", sekundi=0)
 
 def grupisi(trke, en=False):
     out = []
@@ -326,6 +327,7 @@ def napravi(danas=None, pregled=None):
             drugi = p if ima else p.split("/")[0] + "/"
             put = adresa_puta(p, en)
             strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, **k})
+        serijal = sorted([b for b in T["blog"] if b["serijal"]], key=lambda b: b["epizoda"])
         P = [putovanje_na_jeziku(p, trke, gradovi, en) for p in put["putovanja"]]
         for t in trke: t["ide"] = next((p for p in P if p["trka_strana"] == t["url"] and not p["rasprodato"]), None)
         zemlje = sorted({t["drz"] for t in trke if t["drz"]}, key=slug)
@@ -338,7 +340,7 @@ def napravi(danas=None, pregled=None):
             dodaj(t["url"], "trka.html", f"{t['ime']}: {'date, where to stay and things to do' if en else 'datum, smeštaj i šta obići u okolini'} | {naz}",
                   f"{t['ime']}, {t['mesto']}, {t['tekst']}{'. Entry, places to stay, transport, food and sights.' if en else ' Prijava, smeštaj, prevoz, gde jesti i šta obići.'}",
                   t=t, blizu=blizu, ld=Markup(json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")) if t["potvrdjeno"] else None)
-        dodaj("blog/", "blog.html", f"Blog | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=T["blog"])
+        dodaj("blog/", "blog.html", f"Blog | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=[b for b in T["blog"] if not b["serijal"]], niz=serijal)
         dodaj("podkast/", "podkast.html", f"{_('Podkast')} | {naz}", _("Razgovori sa trkačima o trkama, treninzima i putovanjima."), lista=T["podkast"])
         if P: dodaj("putovanja/", "putovanja.html", f"{_('Putovanja na trke')} | {naz}", _("Organizovana putovanja na trke: datumi, cene i link ka agenciji."), lista=P)
         dodaj("oprema/", "oprema.html", f"{_('Oprema i istraživanja')} | {naz}", _("Novi modeli, testovi i nauka o trčanju i ishrani."), lista=T["oprema"])
@@ -346,7 +348,10 @@ def napravi(danas=None, pregled=None):
         for v, sab in (("gde-trcati", "clanak.html"), ("blog", "clanak.html"), ("oprema", "clanak.html"), ("podkast", "epizoda.html")):
             for b in T[v]:
                 if en and b["jezik"] != "en": continue
-                dodaj(b["url"], sab, f"{b['naslov']} | {naz}", b["opis"], b=b, trke=[t for t in trke if b["grad"] and t["grad"] == b["grad"]][:3])
+                niz = [x for x in serijal if x["serijal"] == b["serijal"] and x["jezik"] == ("en" if en else "sr")] if b["serijal"] else []
+                ld = {"@context": "https://schema.org", "@type": "VideoObject", "name": f"{_('Moja trkačka priča')} {b['epizoda']}: {b['naslov']}", "description": b["opis"], "thumbnailUrl": cfg["adresa"] + b["slika"], "contentUrl": cfg["adresa"] + b["snimak"],
+                      "uploadDate": f"{b['datum']}T08:00:00+01:00", "duration": f"PT{b['sekundi'] // 60}M{b['sekundi'] % 60}S", "inLanguage": "sr"} if b["snimak"] else None
+                dodaj(b["url"], sab, f"{_('Moja trkačka priča') + ': ' if niz else ''}{b['naslov']} | {naz}", b["opis"], b=b, niz=niz, ld=Markup(json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")) if ld else None, trke=[t for t in trke if b["grad"] and t["grad"] == b["grad"]][:3])
         dodaj("o-sajtu/", "o-sajtu.html", f"{_('O sajtu')} | {naz}", _("%s skuplja trke na jedno mesto i uz svaku dodaje ono što ti treba za put.", naz), fotke=fotke)
         if not pregled:
             dodaj("moja-sezona/", "sezona.html", f"{_('Moja sezona')} | {naz}", _("Sačuvaj trke, prati koliko je ostalo do starta i pošalji plan ekipi."))

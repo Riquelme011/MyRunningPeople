@@ -1,0 +1,1 @@
+<ol class="serijal">{% for x in niz %}<li><a href="{{ ub(x) }}"{% if b and b.url == x.url %} aria-current="page"{% endif %}><img src="{{ x.slika }}" alt="" width="576" height="1024" loading="lazy"><strong>{{ x.epizoda }}. {{ x.naslov }}</strong><small>{{ (x.sekundi / 60)|round|int }} min</small></a></li>{% endfor %}</ol>
