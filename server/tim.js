@@ -2,7 +2,7 @@
 // KV: z:<kod> je ekipa, c:<kod>:<id> je član. Podaci člana su u metadata, da jedan spisak pročita sve odjednom.
 import { J, isti, telo, previse, sredi, brana } from './prijava.js';
 import { danUBeogradu } from './mejl.js';
-const NAJVISE = 300, GODINA = 366 * 86400, UUID = /^[0-9a-f-]{36}$/, SATI = [16, 17, 18, 19], DAN = /^\d{4}-\d\d-\d\d$/;
+const NAJVISE = 300, GODINA = 366 * 86400, UUID = /^[0-9a-f-]{36}$/, SATI = [16, 17, 18, 19], VIKEND = [8, 9, 10, 17], DAN = /^\d{4}-\d\d-\d\d$/;
 const tajna = () => { const b = crypto.getRandomValues(new Uint8Array(15)); return btoa(String.fromCharCode(...b)).replace(/\+/g, '-').replace(/\//g, '_'); };
 const plus = (d, n) => new Date(Date.parse(d) + n * 864e5).toISOString().slice(0, 10);
 export function sledeci(t, danas) {             // prvi datum koji nije prošao; jednokratni posle svog dana nestaje
@@ -11,12 +11,13 @@ export function sledeci(t, danas) {             // prvi datum koji nije prošao;
 }
 export function procitajClana(x, mesta) {
   const niz = (a, da) => [...new Set((Array.isArray(a) ? a : []).map(Number).filter(n => da.includes(n)))].sort((a, b) => a - b);
-  const o = { i: sredi(x.ime).slice(0, 40), m: sredi(x.mesto).slice(0, 40), p: +x.puta, d: niz(x.dani, [1, 2, 3, 4, 5]), s: niz(x.sati, SATI), n: +x.nivo };
+  const o = { i: sredi(x.ime).slice(0, 40), m: sredi(x.mesto).slice(0, 40), p: +x.puta, d: niz(x.dani, [1, 2, 3, 4, 5, 6, 7]), s: niz(x.sati, SATI), v: niz(x.vikend, VIKEND), n: +x.nivo };
   if (o.i.length < 2) return { greska: 'ime' };
   if (mesta.length ? !mesta.includes(o.m) : o.m) return { greska: 'mesto' };
   if (![1, 2, 3].includes(o.p)) return { greska: 'puta' };
   if (!o.d.length) return { greska: 'dani' };
-  if (!o.s.length) return { greska: 'sati' };
+  if (!o.d.some(d => d < 6)) o.s = []; else if (!o.s.length) return { greska: 'sati' };
+  if (!o.d.some(d => d > 5)) o.v = []; else if (!o.v.length) return { greska: 'vikend' };
   if (![1, 2, 3, 4].includes(o.n)) return { greska: 'nivo' };
   return o;
 }
@@ -27,10 +28,10 @@ async function clanovi(env, kod) {
 }
 function slika(e, svi, id, vodja) {              // šta vidi onaj ko pita: brojevi za sve, imena samo za dolaske, ostalo samo organizator
   const danas = danUBeogradu(new Date()), mreza = {}, ja = id && svi.get(id);
-  for (const c of svi.values()) for (const d of c.d) for (const s of c.s) { const m = mreza[c.m] ||= {}; m[d + '-' + s] = (m[d + '-' + s] || 0) + 1; }
+  for (const c of svi.values()) for (const d of c.d) for (const s of d > 5 ? c.v || [] : c.s) { const m = mreza[c.m] ||= {}; m[d + '-' + s] = (m[d + '-' + s] || 0) + 1; }
   const termini = e.termini.map(t => ({ ...t, datum: sledeci(t, danas) })).filter(t => t.datum).sort((a, b) => (a.datum + a.vreme).localeCompare(b.datum + b.vreme))
     .map(t => { const k = t.id + '|' + t.datum; return { ...t, dolaze: [...svi.values()].filter(c => c.k?.includes(k)).map(c => c.i), ja: !!ja?.k?.includes(k) }; });
-  const lep = c => ({ ime: c.i, mesto: c.m, puta: c.p, dani: c.d, sati: c.s, nivo: c.n });
+  const lep = c => ({ ime: c.i, mesto: c.m, puta: c.p, dani: c.d, sati: c.s, vikend: c.v || [], nivo: c.n });
   return J({ naziv: e.naziv, uvod: e.uvod, mesta: e.mesta, cilj: e.cilj, grupa: ja || vodja ? e.grupa : '', broj: svi.size, mreza, termini, ja: ja ? lep(ja) : null, id: ja ? id : null, vodja,
     clanovi: vodja ? [...svi].map(([k, c]) => ({ id: k, ...lep(c), datum: c.u })) : undefined });
 }
