@@ -20,11 +20,11 @@ tekst_en: |
 
   ## Where I stay
 
-  At the Popović apartment, right in the heart of Kotor Old Town. I stay there every time I run this race. It has become an unofficial hub that many of my friends pass through, and after the race we share a beer and a rakija.
+  At the [Popović apartment](https://www.google.com/maps/search/?api=1&query=Popovic+Old+Town+Apartments+Kotor&query_place_id=ChIJy5_7VQMzTBMROuCNyiST91E), right in the heart of Kotor Old Town. I stay there every time I run this race. It has become an unofficial hub that many of my friends pass through, and after the race we share a beer and a rakija.
 
   ## Where I eat
 
-  Tanjga, for grilled meat. A serious recommendation.
+  [Tanjga](https://www.google.com/maps/search/?api=1&query=BBQ+Tanjga+Kotor&query_place_id=ChIJ6yUi4AIzTBMR3km56lmAQnA), for grilled meat. A serious recommendation.
 
   ## About the race
 
@@ -49,11 +49,11 @@ Ovo je trka na kojoj nikada ne jurim vreme, nego zabavu.
 
 ## Gde spavam
 
-U apartmanu Popović, u srcu Starog grada u Kotoru. Tamo sam uvek kada trčim ovu trku. Taj apartman je već postao nezvanični hub kroz koji prođu mnogi moji prijatelji, pa posle trke zajedno popijemo pivo i rakiju.
+U [apartmanu Popović](https://www.google.com/maps/search/?api=1&query=Popovic+Old+Town+Apartments+Kotor&query_place_id=ChIJy5_7VQMzTBMROuCNyiST91E), u srcu Starog grada u Kotoru. Tamo sam uvek kada trčim ovu trku. Taj apartman je već postao nezvanični hub kroz koji prođu mnogi moji prijatelji, pa posle trke zajedno popijemo pivo i rakiju.
 
 ## Gde jedem
 
-Roštilj Tanjga. Ozbiljna preporuka.
+[Roštilj Tanjga](https://www.google.com/maps/search/?api=1&query=BBQ+Tanjga+Kotor&query_place_id=ChIJ6yUi4AIzTBMR3km56lmAQnA). Ozbiljna preporuka.
 
 ## O trci
 
