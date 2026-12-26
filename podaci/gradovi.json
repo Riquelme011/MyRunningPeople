@@ -4271,5 +4271,69 @@
     "izvor": "https://sr.wikipedia.org/wiki/Кејптаун"
    }
   }
+ },
+ "Zasavica": {
+  "en": "Zasavica",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.945,
+  "lon": 19.525,
+  "znamenitosti": []
+ },
+ "Divčibare": {
+  "en": "Divčibare",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.103,
+  "lon": 19.993,
+  "znamenitosti": []
+ },
+ "Rtanj": {
+  "en": "Rtanj",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.776,
+  "lon": 21.893,
+  "znamenitosti": []
+ },
+ "Ovčar Banja": {
+  "en": "Ovčar Banja",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.9,
+  "lon": 20.187,
+  "znamenitosti": []
+ },
+ "Zlatibor": {
+  "en": "Zlatibor",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.729,
+  "lon": 19.701,
+  "znamenitosti": []
+ },
+ "Tara": {
+  "en": "Tara",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.914,
+  "lon": 19.424,
+  "znamenitosti": []
+ },
+ "Stara planina": {
+  "en": "Stara planina",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.38,
+  "lon": 22.6,
+  "znamenitosti": []
+ },
+ "Gledićke planine": {
+  "en": "Gledićke planine",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.83,
+  "lon": 20.93,
+  "znamenitosti": []
  }
 }
