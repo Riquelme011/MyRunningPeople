@@ -1,6 +1,6 @@
 ---
 naslov: "Bokeški polumaraton: trka na koju idem zbog zabave"
-autor: My Running People
+autor: Rista MajPipl
 datum: 2026-12-26
 grad: Tivat
 slika: /slike/bokeski-2026/trka.jpg
@@ -18,6 +18,14 @@ tekst_en: |
 
   This is the race where I never chase a time, only fun.
 
+  ## Where I stay
+
+  At the Popović apartment, right in the heart of Kotor Old Town. I stay there every time I run this race. It has become an unofficial hub that many of my friends pass through, and after the race we share a beer and a rakija.
+
+  ## Where I eat
+
+  Tanjga, for grilled meat. A serious recommendation.
+
   ## About the race
 
   - **Start:** 9:00 at Pine in Tivat
@@ -30,12 +38,22 @@ tekst_en: |
 
   The start and the finish are in different towns, so sort out your transport to the start, or back from the finish, in advance.
 
+  Photos and clips: Rista MajPipl and friends.
+
   Details and entry: [bokamarathon.com](https://bokamarathon.com/). Runner numbers: [Radio Tivat](https://radiotivat.com/2026/12/13/startovao-je-sesti-bokeski-maraton/).
 ---
 
 Uvek dobar city break i trka koja raste iz godine u godinu. A ja se tamo svaki put osećam kao na ekskurziji.
 
 Ovo je trka na kojoj nikada ne jurim vreme, nego zabavu.
+
+## Gde spavam
+
+U apartmanu Popović, u srcu Starog grada u Kotoru. Tamo sam uvek kada trčim ovu trku. Taj apartman je već postao nezvanični hub kroz koji prođu mnogi moji prijatelji, pa posle trke zajedno popijemo pivo i rakiju.
+
+## Gde jedem
+
+Roštilj Tanjga. Ozbiljna preporuka.
 
 ## O trci
 
@@ -48,5 +66,7 @@ Ovo je trka na kojoj nikada ne jurim vreme, nego zabavu.
 Polumaraton i maraton 2026. trčali su se u nedelju, 13. decembra, sa oko 3.800 trkača na polumaratonu i 650 na maratonu. Dan ranije u Tivtu su bile trke na 5 i 10 km i dečja trka.
 
 Start i cilj nisu u istom gradu, pa prevoz do starta ili nazad sa cilja reši unapred.
+
+Fotografije i snimci: Rista MajPipl i prijatelji.
 
 Detalji i prijava: [bokamarathon.com](https://bokamarathon.com/). Broj trkača: [Radio Tivat](https://radiotivat.com/2026/12/13/startovao-je-sesti-bokeski-maraton/).
