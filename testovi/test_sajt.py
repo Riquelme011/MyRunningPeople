@@ -126,5 +126,5 @@ def test_ideje_i_najave():
 def test_mejl():
     import mejl
     trke = [sajt.na_jeziku(t, sajt.yml("podesavanja.yml"), False) for t in sajt.ucitaj_trke(date(2027, 1, 7))]
-    h = mejl.sastavi(trke, [], sajt.yml("podesavanja.yml"), date(2027, 1, 7), sajt.vikendi(date(2027, 1, 7)), lambda p: p, uvod="Zdravo <b>svima</b>")
-    assert "Zdravo &lt;b&gt;" in h and "BBKT 2027" in h and "Maraton u Londonu" not in h and "/odjava/" in h
+    h = mejl.sastavi(trke, [], sajt.yml("podesavanja.yml"), date(2027, 1, 7), sajt.vikendi(date(2027, 1, 7)), lambda p: p)
+    assert "<!--UVOD-->" in h and "data-odjava" in h and 'data-dan="2027-01-07"' in h and "<title>Ovog vikenda: BBKT 2027" in h and "BBKT 2027" in h and "Maraton u Londonu" not in h and "/odjava/" in h

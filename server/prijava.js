@@ -1,4 +1,5 @@
 // Prijave za nedeljni pregled. Spisak je u Cloudflare KV skladištu LJUDI, na nalogu vlasnika sajta, nikad u javnom repozitorijumu.
+import { dodajKontakt, skiniKontakt } from './mejl.js';
 export const J = (x, status = 200) => new Response(JSON.stringify(x), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
 const MEJL = /^[^\s@"<>(),;:\\]{1,64}@(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}$/;
 export const sredi = s => String(s ?? '').normalize('NFC').replace(/[\u0000-\u001f\u007f<>]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -25,24 +26,24 @@ async function upisi(env, { ime, mejl }, izvor, jezik) {
   return true;
 }
 
-export async function prijava(request, env) {
+export async function prijava(request, env, ctx) {
   if (!env.LJUDI) return J({ greska: 'nije-podeseno' }, 503);
   if (!isti(request)) return J({ greska: 'zabranjeno' }, 403);
   if (await previse(env, request, 'prijava')) return J({ greska: 'previse' }, 429);
   const x = await telo(request); if (!x) return J({ greska: 'telo' }, 400);
   if (x.sajt) return J({ ok: true });                       // skriveno polje popunjavaju samo roboti
   const o = procitaj(x); if (o.greska) return J(o, 400);
-  await upisi(env, o, 'sajt', x.jezik === 'en' ? 'en' : 'sr');
+  const jezik = x.jezik === 'en' ? 'en' : 'sr'; if (await upisi(env, o, 'sajt', jezik)) ctx.waitUntil(dodajKontakt(env, o.mejl, jezik));
   return J({ ok: true });                                   // isti odgovor i kad je adresa već upisana
 }
 
-export async function odjava(request, env) {
+export async function odjava(request, env, ctx) {
   if (!env.LJUDI) return J({ greska: 'nije-podeseno' }, 503);
   if (!isti(request)) return J({ greska: 'zabranjeno' }, 403);
   if (await previse(env, request, 'odjava')) return J({ greska: 'previse' }, 429);
   const x = await telo(request), m = sredi(x?.mejl).toLowerCase();
   if (!MEJL.test(m)) return J({ greska: 'mejl' }, 400);
-  await env.LJUDI.delete(kljuc(m)); return J({ ok: true });
+  await env.LJUDI.delete(kljuc(m)); ctx.waitUntil(skiniKontakt(env, m)); return J({ ok: true });
 }
 
 export async function vlasnik(request, env) {
@@ -60,7 +61,7 @@ export async function brana(request, env) {
   return null;
 }
 
-export async function ljudi(request, env) {
+export async function ljudi(request, env, ctx) {
   const ne = await brana(request, env); if (ne) return ne;
   if (request.method === 'GET') {
     const out = []; let cursor;
@@ -68,7 +69,7 @@ export async function ljudi(request, env) {
     return J({ ljudi: out.sort((a, b) => (b.datum || '').localeCompare(a.datum || '') || a.mejl.localeCompare(b.mejl)) });
   }
   const x = await telo(request); if (!x) return J({ greska: 'telo' }, 400);
-  if (request.method === 'POST') { const o = procitaj(x); if (o.greska) return J(o, 400); return J({ ok: true, novo: await upisi(env, o, 'rucno', x.jezik === 'en' ? 'en' : 'sr') }); }
-  if (request.method === 'DELETE') { await env.LJUDI.delete(kljuc(sredi(x.mejl).toLowerCase())); return J({ ok: true }); }
+  if (request.method === 'POST') { const o = procitaj(x); if (o.greska) return J(o, 400); const jezik = x.jezik === 'en' ? 'en' : 'sr', novo = await upisi(env, o, 'rucno', jezik); if (novo) ctx.waitUntil(dodajKontakt(env, o.mejl, jezik)); return J({ ok: true, novo }); }
+  if (request.method === 'DELETE') { const m = sredi(x.mejl).toLowerCase(); await env.LJUDI.delete(kljuc(m)); ctx.waitUntil(skiniKontakt(env, m)); return J({ ok: true }); }
   return J({ greska: 'metod' }, 405);
 }

@@ -4,6 +4,7 @@ import { prijava, odjava, ljudi } from './prijava.js';
 import { novaSlika, novaPrica, odobrenePrice, slikaPrice, priceUprava } from './price.js';
 import { novaTrka, odobrene, trkeUprava } from './trke.js';
 import { novaEkipa, odobreneEkipe, ekipeUprava } from './ekipe.js';
+import { raspored, mejlUprava, mejlStanje } from './mejl.js';
 import VELICINE from '../dist/velicine.json';   // pravi ga sajt.py: skladište ne kaže koliko je snimak velik
 const STARE = ['myrunningpeople.riquelme011.workers.dev', 'www.myrunningpeople.com'];
 // iPhone pušta snimak samo ako server ume da pošalje traženi deo (Range), a skladište za sajt šalje samo ceo fajl.
@@ -28,14 +29,15 @@ async function snimak(request, env) {
 }
 
 export default {
-  async fetch(request, env) {
+  async scheduled(dogadjaj, env, ctx) { ctx.waitUntil(raspored(env, dogadjaj.scheduledTime)); },
+  async fetch(request, env, ctx) {
     const url = new URL(request.url), p = url.pathname, m = request.method;
     if (STARE.includes(url.hostname) && (m === 'GET' || m === 'HEAD')) return Response.redirect('https://myrunningpeople.com' + p + url.search, 301);
     if (p === '/api/mesta' && m === 'GET') return onRequestGet({ request, env });
     try {
-      if (p === '/api/prijava' && m === 'POST') return await prijava(request, env);
-      if (p === '/api/odjava' && m === 'POST') return await odjava(request, env);
-      if (p === '/api/ljudi') return await ljudi(request, env);
+      if (p === '/api/prijava' && m === 'POST') return await prijava(request, env, ctx);
+      if (p === '/api/odjava' && m === 'POST') return await odjava(request, env, ctx);
+      if (p === '/api/ljudi') return await ljudi(request, env, ctx);
       if (p === '/api/trka' && m === 'POST') return await novaTrka(request, env);
       if (p === '/api/odobrene' && m === 'GET') return await odobrene(env);
       if (p === '/api/prica-slika' && m === 'POST') return await novaSlika(request, env);
@@ -46,6 +48,8 @@ export default {
       if (p === '/api/ekipa' && m === 'POST') return await novaEkipa(request, env);
       if (p === '/api/ekipe' && m === 'GET') return await odobreneEkipe(env);
       if (p === '/api/ekipe-uprava') return await ekipeUprava(request, env);
+      if (p === '/api/mejl-uprava') return await mejlUprava(request, env);
+      if (p === '/api/mejl-stanje' && m === 'GET') return await mejlStanje(env);
       if (p === '/api/trke-uprava') return await trkeUprava(request, env);
     } catch (e) { console.error(p, e?.message); return new Response('{"greska":"server"}', { status: 500, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } }); }
     if (p.endsWith('.mp4') && (m === 'GET' || m === 'HEAD')) return snimak(request, env);

@@ -360,7 +360,7 @@ def napravi(danas=None, pregled=None):
             svez = [b for b in T["blog"] if not b["serijal"] and b["jezik"] == jez and 0 <= (danas - b["datum"]).days <= 7]
             red = svez[:1] or [x for p in zip_longest([b for b in reversed(T["blog"]) if b["serijal"] and b["jezik"] == jez][::-1], IDE) for x in p if x]
             mejlovi[jez] = mejl.sastavi(trke, [(f"{_('Moja trkačka priča')}: {x['naslov']}" if x.get("serijal") else x["naslov"], x.get("opis") or x["uvod"], x.get("url") or x["put"], x.get("slika") if "slika" in x and not x.get("serijal") else f"/gradovi/{x['foto']['fajl']}" if x.get("foto") else "") for x in red],
-                                        cfg, danas, vikendi(danas), lambda p, en=en: adresa_puta(p, en), en, "" if en else mejl.procitaj_uvod(K / "sadrzaj/mejl/uvod.md"))
+                                        cfg, danas, vikendi(danas), lambda p, en=en: adresa_puta(p, en), en)
         env.globals.update(ideje=IDE, najave=najave(danas, en), ima_ekipa=bool(ekipe_sve))
         zemlje = sorted({t["drz"] for t in trke if t["drz"]}, key=slug)
         god = trke[-1]["datum"].year if trke else danas.year

@@ -13,5 +13,7 @@
   // Sopstveni domen. workers_dev ostaje uključen da bi stara adresa mogla da preusmeri na novu.
   "routes": [{ "pattern": "myrunningpeople.com", "custom_domain": true }, { "pattern": "www.myrunningpeople.com", "custom_domain": true }],
   "workers_dev": true,
+  // Svako jutro usklađuje spisak za mejl; četvrtkom u 18 h po Beogradu šalje (16 ili 17 h po UTC, zavisno od letnjeg vremena).
+  "triggers": { "crons": ["40 4 * * *", "0,20 16,17 * * THU"] },
   "ratelimits": [{ "name": "OGRANICENJE", "namespace_id": "4201", "simple": { "limit": 6, "period": 60 } }]
 }

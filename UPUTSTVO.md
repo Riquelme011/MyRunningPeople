@@ -99,7 +99,7 @@ Trkači šalju priče i slike na `/napisi-pricu/`. Čekaju te na `/upravljanje/`
 
 ## Nedeljni mejl
 
-Sajt svake noći sam sastavi sledeći mejl. Vidiš ga na `/mejl/sr/`. Svoje dve, tri rečenice za uvod upiši u `sadrzaj/mejl/uvod.md`, ili ih samo pošalji Claudeu. Slanje još nije povezano.
+Sajt svake noći sam sastavi sledeći mejl (`/mejl/sr/` i `/mejl/en/`), a šalje ga četvrtkom u 18 h preko servisa Resend. Na `/upravljanje/` pišeš uvod, šalješ sebi probu i uključuješ ili isključuješ slanje. Ako slanje ne uspe, stiže prijava „Sajt traži pažnju“. Ključ za Resend stoji na Cloudflare-u pod imenom `RESEND_KLJUC`.
 
 ## MRP shop
 
@@ -129,7 +129,7 @@ Run Away „rasprodato“ prikazuje samo kao pečat na slici, pa to ne može pou
 
 Ručno dodaj samo ljude koji su ti rekli da žele mejlove.
 
-**Slanje.** Za slanje treba sopstveni domen i servis za mejlove. Spisak trka se sam sastavlja na `/trke.xml` (engleski `/en/races.xml`), pa servis sa opcijom „RSS to email“ može da ga šalje jednom nedeljno. U svaki mejl ide link za odjavu: `/odjava/?m=ADRESA`.
+**Slanje.** Radi preko servisa Resend, vidi „Nedeljni mejl“.
 
 ## Šta se još samo pravi
 
