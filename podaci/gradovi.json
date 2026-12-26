@@ -29,7 +29,17 @@
     "naziv": "Ada Ciganlija"
    }
   ],
-  "foto_clanak": "Church of Saint Sava"
+  "foto_clanak": "Church of Saint Sava",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "beograd.webp",
+   "autor": "Npps90",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Hram_svetog_save_beograd_0005_(edited).jpg",
+   "w": 1078,
+   "h": 900
+  }
  },
  "Novi Sad": {
   "en": "Novi Sad",
@@ -86,7 +96,17 @@
     "naziv_en": "Mirogoj Cemetery"
    }
   ],
-  "foto_clanak": "St. Mark's Church, Zagreb"
+  "foto_clanak": "St. Mark's Church, Zagreb",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "zagreb.webp",
+   "autor": "Jorge Franganillo",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Zagreb_Church_of_St._Mark_(34411766366).jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Ljubljana": {
   "en": "Ljubljana",
@@ -116,7 +136,17 @@
     "naziv_en": "Metelkova"
    }
   ],
-  "foto_clanak": "Ljubljana Castle"
+  "foto_clanak": "Ljubljana Castle",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "ljubljana.webp",
+   "autor": "LjGrad",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ljubljanski_grad_in_Grajski_gri%C4%8D.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Skoplje": {
   "en": "Skopje",
@@ -170,7 +200,17 @@
     "naziv_en": "Senhora do Monte viewpoint"
    }
   ],
-  "foto_clanak": "Belém Tower"
+  "foto_clanak": "Belém Tower",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "lisabon.webp",
+   "autor": "Deensel",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Lisbon_(36831596786)_(cropped).jpg",
+   "w": 1200,
+   "h": 621
+  }
  },
  "Rim": {
   "en": "Rome",
@@ -203,7 +243,17 @@
     "naziv": "Trastevere"
    }
   ],
-  "foto_clanak": "Colosseum"
+  "foto_clanak": "Colosseum",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "rim.webp",
+   "autor": "FeaturedPics",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+   "w": 1200,
+   "h": 841
+  }
  },
  "Prag": {
   "en": "Prague",
@@ -233,7 +283,17 @@
     "naziv_en": "Letná Park"
    }
   ],
-  "foto_clanak": "Charles Bridge"
+  "foto_clanak": "Charles Bridge",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "prag.webp",
+   "autor": "Moyan Brenn from Italy",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Prague_(6365119737).jpg",
+   "w": 1200,
+   "h": 713
+  }
  },
  "Berlin": {
   "en": "Berlin",
@@ -261,7 +321,17 @@
     "naziv": "Tempelhofer Feld"
    }
   ],
-  "foto_clanak": "Brandenburg Gate"
+  "foto_clanak": "Brandenburg Gate",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "berlin.webp",
+   "autor": "Thomas Wolf , www.foto-tw.de",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Beč": {
   "en": "Vienna",
@@ -289,7 +359,17 @@
     "naziv": "Naschmarkt"
    }
   ],
-  "foto_clanak": "Schönbrunn Palace"
+  "foto_clanak": "Schönbrunn Palace",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "bec.webp",
+   "autor": "C.Stadler/Bwag",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+   "w": 1200,
+   "h": 819
+  }
  },
  "London": {
   "en": "London",
@@ -321,7 +401,17 @@
     "naziv": "Borough Market"
    }
   ],
-  "foto_clanak": "Tower Bridge"
+  "foto_clanak": "Tower Bridge",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "london.webp",
+   "autor": "Fuzzypiggy",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Madrid": {
   "en": "Madrid",
@@ -350,7 +440,17 @@
     "naziv_en": "Temple of Debod"
    }
   ],
-  "foto_clanak": "Royal Palace of Madrid"
+  "foto_clanak": "Royal Palace of Madrid",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "madrid.webp",
+   "autor": "Tim Adams",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg",
+   "w": 1191,
+   "h": 900
+  }
  },
  "Kopenhagen": {
   "en": "Copenhagen",
@@ -378,7 +478,17 @@
     "naziv_en": "The Little Mermaid"
    }
   ],
-  "foto_clanak": "Nyhavn"
+  "foto_clanak": "Nyhavn",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "kopenhagen.webp",
+   "autor": "European Commission",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Tromse": {
   "en": "Tromso",
@@ -401,7 +511,17 @@
    }
   ],
   "prikaz_en": "Tromsø",
-  "foto_clanak": "Arctic Cathedral"
+  "foto_clanak": "Arctic Cathedral",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "tromse.webp",
+   "autor": "Henrik at English Wikipedia",
+   "licenca": "CC BY 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Arctic_Cathedral_in_Tromsoe.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Interlaken": {
   "en": "Interlaken",
@@ -423,7 +543,17 @@
     "naziv": "Jezero Brienz",
     "naziv_en": "Lake Brienz"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "interlaken.webp",
+   "autor": "Rectilinium",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Goldswil-Viadukt_Panorama_mit_Interlaken_im_Hintergrund_2.jpg",
+   "w": 1200,
+   "h": 886
+  }
  },
  "Kardif": {
   "en": "Cardiff",
@@ -448,7 +578,17 @@
     "naziv_en": "National Museum Cardiff"
    }
   ],
-  "foto_clanak": "Cardiff Castle"
+  "foto_clanak": "Cardiff Castle",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "kardif.webp",
+   "autor": "The wub",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cardiff_Castle_-_2022-08-18_(18).jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Budimpešta": {
   "en": "Budapest",
@@ -478,7 +618,17 @@
     "naziv_en": "Gellért Hill"
    }
   ],
-  "foto_clanak": "Hungarian Parliament Building"
+  "foto_clanak": "Hungarian Parliament Building",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "budimpesta.webp",
+   "autor": "Kilyann Le Hen",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg",
+   "w": 1200,
+   "h": 672
+  }
  },
  "Valensija": {
   "en": "Valencia",
@@ -508,7 +658,17 @@
     "naziv_en": "Malvarrosa Beach"
    }
   ],
-  "foto_clanak": "City of Arts and Sciences"
+  "foto_clanak": "City of Arts and Sciences",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "valensija.webp",
+   "autor": "Boris Dzhingarov",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Malvarrosa_Beach,_Valencia,_Spain_(29812271043).jpg",
+   "w": 1200,
+   "h": 675
+  }
  },
  "Venecija": {
   "en": "Venice",
@@ -536,7 +696,17 @@
     "naziv": "Dorsoduro"
    }
   ],
-  "foto_clanak": "Rialto Bridge"
+  "foto_clanak": "Rialto Bridge",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "venecija.webp",
+   "autor": "kallerna",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Rialto_2025_4.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Istanbul": {
   "en": "Istanbul",
@@ -566,7 +736,17 @@
     "naziv_en": "Galata Tower"
    }
   ],
-  "foto_clanak": "Hagia Sophia"
+  "foto_clanak": "Hagia Sophia",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "istanbul.webp",
+   "autor": "Adli Wahid",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+   "w": 1200,
+   "h": 726
+  }
  },
  "Atina": {
   "en": "Athens",
@@ -595,7 +775,17 @@
     "naziv_en": "National Archaeological Museum"
    }
   ],
-  "foto_clanak": "Parthenon"
+  "foto_clanak": "Parthenon",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "atina.webp",
+   "autor": "Steve Swayne",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+   "w": 1144,
+   "h": 804
+  }
  },
  "Smederevska Palanka": {
   "en": "Smederevska Palanka",
@@ -610,7 +800,17 @@
     "osm": "node/2299119338"
    }
   ],
-  "osm_provera": "2026-12-26"
+  "osm_provera": "2026-12-26",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "smederevska-palanka.webp",
+   "autor": "Admin",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Smederevska_Palanka_-_pogled.jpg",
+   "w": 1024,
+   "h": 768
+  }
  },
  "Bačka Palanka": {
   "en": "Backa Palanka",
@@ -626,7 +826,17 @@
    }
   ],
   "prikaz_en": "Bačka Palanka",
-  "osm_provera": "2026-12-26"
+  "osm_provera": "2026-12-26",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "backa-palanka.webp",
+   "autor": "Szeder László",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:RS-BP-Pal%C3%A1nka14.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Avala": {
   "en": "Avala",
@@ -644,7 +854,17 @@
     "naziv_en": "Monument to the Unknown Hero"
    }
   ],
-  "foto_clanak": "Avala Tower"
+  "foto_clanak": "Avala Tower",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "avala.webp",
+   "autor": "Djidash",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Avala2015.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Ugrinovci": {
   "en": "Ugrinovci",
@@ -669,7 +889,8 @@
     "osm": "node/11330637612"
    }
   ],
-  "osm_provera": "2026-12-26"
+  "osm_provera": "2026-12-26",
+  "foto_provera": "2026-12-26"
  },
  "Petrovac na Mlavi": {
   "en": "Petrovac na Mlavi",
@@ -684,7 +905,8 @@
     "osm": "node/11330637670"
    }
   ],
-  "osm_provera": "2026-12-26"
+  "osm_provera": "2026-12-26",
+  "foto_provera": "2026-12-26"
  },
  "Crni vrh, Bor": {
   "en": "Bor",
@@ -702,7 +924,8 @@
     "naziv_en": "Lazar's Cave"
    }
   ],
-  "prikaz_en": "Crni Vrh, Bor"
+  "prikaz_en": "Crni Vrh, Bor",
+  "foto_provera": "2026-12-26"
  },
  "Prijepolje": {
   "en": "Prijepolje",
@@ -716,7 +939,17 @@
     "naziv_en": "Mileševa Monastery"
    }
   ],
-  "foto_clanak": "Mileševa Monastery"
+  "foto_clanak": "Mileševa Monastery",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "prijepolje.webp",
+   "autor": "Novosivacki",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%90%D0%9D%D0%90%D0%A1%D0%A2%D0%98%D0%A0_%D0%9C%D0%98%D0%9B%D0%95%D0%A8%D0%95%D0%92%D0%90,%D0%9F%D0%A0%D0%98%D0%88%D0%95%D0%9F%D0%9E%D0%89%D0%95,%D0%A1%D0%A0%D0%91%D0%98%D0%88%D0%90.........jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Maslenica": {
   "en": "Maslenica",
@@ -737,7 +970,17 @@
     "naziv": "Nacionalni park Paklenica",
     "naziv_en": "Paklenica National Park"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "maslenica.webp",
+   "autor": "Ex13",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Maslenica.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Varaždin": {
   "en": "Varazdin",
@@ -759,7 +1002,17 @@
     "naziv_en": "Franciscan Square"
    }
   ],
-  "prikaz_en": "Varaždin"
+  "prikaz_en": "Varaždin",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "varazdin.webp",
+   "autor": "Ptrnc7965",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Vara%C5%BEdin_Center_Croatia_2025.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Slavonski Brod": {
   "en": "Slavonski Brod",
@@ -777,7 +1030,17 @@
     "naziv_en": "Ivana Brlić-Mažuranić Square"
    }
   ],
-  "foto_clanak": "Brod Fortress"
+  "foto_clanak": "Brod Fortress",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "slavonski-brod.webp",
+   "autor": "Petar Milošević",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Tvr%C4%91ava_Brod_(Brod_Fortress,_Slavonski_Brod,_Croatia).jpg",
+   "w": 1200,
+   "h": 793
+  }
  },
  "Sveti Martin na Muri": {
   "en": "Sveti Martin na Muri",
@@ -812,7 +1075,17 @@
     "osm": "way/352734972"
    }
   ],
-  "osm_provera": "2026-12-26"
+  "osm_provera": "2026-12-26",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "sveti-martin-na-muri.webp",
+   "autor": "Silverije",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sv.Martin_na_Muri_(Croatia)_-_centar.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Rovinj": {
   "en": "Rovinj",
@@ -833,7 +1106,17 @@
     "naziv": "Park šuma Punta Corrente",
     "naziv_en": "Punta Corrente Forest Park"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "rovinj.webp",
+   "autor": "Florian Hirzinger - http://www.fh-ap.com",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Rovinj,_Croatia.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Osijek": {
   "en": "Osijek",
@@ -854,7 +1137,17 @@
     "naziv_en": "Drava pedestrian bridge"
    }
   ],
-  "foto_clanak": "Tvrđa"
+  "foto_clanak": "Tvrđa",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "osijek.webp",
+   "autor": "Predrag Ivankovic Pjer",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Osijek-Tvrdja_DSC_0144_999.jpg",
+   "w": 1200,
+   "h": 535
+  }
  },
  "Čakovec": {
   "en": "Cakovec",
@@ -868,7 +1161,17 @@
     "naziv_en": "Zrinski Castle"
    }
   ],
-  "prikaz_en": "Čakovec"
+  "prikaz_en": "Čakovec",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "cakovec.webp",
+   "autor": "Silverije",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Stari_grad_Zrinskih,_%C4%8Cakovec_(2021).JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Rijeka": {
   "en": "Rijeka",
@@ -889,7 +1192,17 @@
     "naziv_en": "City Market"
    }
   ],
-  "foto_clanak": "Trsat Castle"
+  "foto_clanak": "Trsat Castle",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "rijeka.webp",
+   "autor": "nepoznat",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Trsatski_kastel.jpg",
+   "w": 1080,
+   "h": 719
+  }
  },
  "Virovitica": {
   "en": "Virovitica",
@@ -902,7 +1215,17 @@
     "naziv": "Dvorac Pejačević",
     "naziv_en": "Pejačević Castle"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "virovitica.webp",
+   "autor": "Roko Poljak",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Dvorac_Peja%C4%8Devi%C4%87_Virovitica.jpg",
+   "w": 1200,
+   "h": 803
+  }
  },
  "Karlovac": {
   "en": "Karlovac",
@@ -924,7 +1247,17 @@
     "naziv_en": "Aquatika freshwater aquarium"
    }
   ],
-  "foto_clanak": "Dubovac Castle"
+  "foto_clanak": "Dubovac Castle",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "karlovac.webp",
+   "autor": "Bearcro",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Dubovac_Castle_in_Karlovac11,_Croatia.jpg",
+   "w": 1200,
+   "h": 811
+  }
  },
  "Duga Resa": {
   "en": "Duga Resa",
@@ -949,7 +1282,17 @@
     "osm": "way/175321711"
    }
   ],
-  "osm_provera": "2026-12-26"
+  "osm_provera": "2026-12-26",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "duga-resa.webp",
+   "autor": "Tomica at English Wikipedia",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Duga_Resa-2008-05-11.jpg",
+   "w": 1200,
+   "h": 833
+  }
  },
  "Pula": {
   "en": "Pula",
@@ -971,7 +1314,17 @@
     "naziv_en": "Arch of the Sergii"
    }
   ],
-  "foto_clanak": "Pula Arena"
+  "foto_clanak": "Pula Arena",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "pula.webp",
+   "autor": "Olgierd Rudak",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pula_Arena_(2024-10-10_1).jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Šibenik": {
   "en": "Sibenik",
@@ -994,7 +1347,17 @@
    }
   ],
   "prikaz_en": "Šibenik",
-  "foto_clanak": "Šibenik Cathedral"
+  "foto_clanak": "Šibenik Cathedral",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "sibenik.webp",
+   "autor": "Berthold Werner",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%C5%A0ibenik_BW_2024-09-30_12-11-31.jpg",
+   "w": 1116,
+   "h": 900
+  }
  },
  "Dubrovnik": {
   "en": "Dubrovnik",
@@ -1019,7 +1382,17 @@
     "naziv_en": "Lokrum Island"
    }
   ],
-  "foto_clanak": "Walls of Dubrovnik"
+  "foto_clanak": "Walls of Dubrovnik",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "dubrovnik.webp",
+   "autor": "Miroslav.vajdic",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Dubrovnik_s_24.jpg",
+   "w": 1200,
+   "h": 675
+  }
  },
  "Plitvička jezera": {
   "en": "Plitvice Lakes",
@@ -1062,7 +1435,17 @@
    }
   ],
   "prikaz_en": "Fruška Gora",
-  "foto_clanak": "Fruška Gora"
+  "foto_clanak": "Fruška Gora",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "fruska-gora.webp",
+   "autor": "Ванилица",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Fru%C5%A1ka_gora,_panorama_04.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Radenci": {
   "en": "Radenci",
@@ -1075,7 +1458,17 @@
     "naziv": "Zdravilišče Radenci",
     "naziv_en": "Radenci Spa"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "radenci.webp",
+   "autor": "Aleks Gomboc",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Radenci.jpg",
+   "w": 690,
+   "h": 383
+  }
  },
  "Sarajevo": {
   "en": "Sarajevo",
@@ -1100,7 +1493,17 @@
     "naziv_en": "Trebević cable car"
    }
   ],
-  "foto_clanak": "Baščaršija"
+  "foto_clanak": "Baščaršija",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "sarajevo.webp",
+   "autor": "Julian Nyča",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sarajevo_Bascarsija_from_Trebevic.JPG",
+   "w": 1200,
+   "h": 801
+  }
  },
  "Žabljak": {
   "en": "Zabljak",
@@ -1123,7 +1526,17 @@
    }
   ],
   "prikaz_en": "Žabljak",
-  "foto_clanak": "Black Lake (Montenegro)"
+  "foto_clanak": "Black Lake (Montenegro)",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "zabljak.webp",
+   "autor": "Jshnay",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:The_Black_Lake_in_Montenegro.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Podgorica": {
   "en": "Podgorica",
@@ -1157,7 +1570,17 @@
     "naziv_en": "Old Town"
    }
   ],
-  "foto_clanak": "Romanian Athenaeum"
+  "foto_clanak": "Romanian Athenaeum",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "bukurest.webp",
+   "autor": "Diego Delso",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ateneo_Rumano,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_73.jpg",
+   "w": 1195,
+   "h": 900
+  }
  },
  "Sofija": {
   "en": "Sofia",
@@ -1203,7 +1626,17 @@
     "naziv_en": "Luxembourg Gardens"
    }
   ],
-  "foto_clanak": "Eiffel Tower"
+  "foto_clanak": "Eiffel Tower",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "pariz.webp",
+   "autor": "Yann Caradec from Paris, France",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
+   "w": 1200,
+   "h": 750
+  }
  },
  "Barselona": {
   "en": "Barcelona",
@@ -1227,7 +1660,17 @@
     "naziv": "Barceloneta"
    }
   ],
-  "foto_clanak": "Sagrada Família"
+  "foto_clanak": "Sagrada Família",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "barselona.webp",
+   "autor": "M McBey",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Evening_light_over_Barcelona.jpg",
+   "w": 1200,
+   "h": 561
+  }
  },
  "Milano": {
   "en": "Milan",
@@ -1253,7 +1696,17 @@
     "naziv_en": "Navigli"
    }
   ],
-  "foto_clanak": "Milan Cathedral"
+  "foto_clanak": "Milan Cathedral",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "milano.webp",
+   "autor": "Jiuguang Wang",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg",
+   "w": 1198,
+   "h": 900
+  }
  },
  "Ibica": {
   "en": "Santa Eulalia del Rio",
@@ -1270,7 +1723,17 @@
    }
   ],
   "prikaz_en": "Ibiza",
-  "foto_clanak": "Santa Eulària des Riu"
+  "foto_clanak": "Santa Eulària des Riu",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "ibica.webp",
+   "autor": "Kayman2016",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:DlointheBaleares.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Šamoni": {
   "en": "Chamonix",
@@ -1286,7 +1749,17 @@
     "naziv": "Mer de Glace"
    }
   ],
-  "foto_clanak": "Chamonix"
+  "foto_clanak": "Chamonix",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "samoni.webp",
+   "autor": "Ximonic , Simo Räsänen",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Chamonix_valley_from_la_Fl%C3%A9g%C3%A8re,2010_07.JPG",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Kortina d’Ampeco": {
   "en": "Cortina d'Ampezzo",
@@ -1302,7 +1775,17 @@
     "naziv": "Cinque Torri"
    }
   ],
-  "foto_clanak": "Tre Cime di Lavaredo"
+  "foto_clanak": "Tre Cime di Lavaredo",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "kortina-dampeco.webp",
+   "autor": "Tiia Monto",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:2019_Tre_Cime.jpg",
+   "w": 1200,
+   "h": 686
+  }
  },
  "Invernes": {
   "en": "Inverness",
@@ -1320,7 +1803,17 @@
     "naziv_en": "Urquhart Castle"
    }
   ],
-  "foto_clanak": "Urquhart Castle"
+  "foto_clanak": "Urquhart Castle",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "invernes.webp",
+   "autor": "Wknight94",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Urquhart_Castle_Tower_House_2.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Tokio": {
   "en": "Tokyo",
@@ -1342,7 +1835,17 @@
     "naziv_en": "Meiji Shrine"
    }
   ],
-  "foto_clanak": "Sensō-ji"
+  "foto_clanak": "Sensō-ji",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "tokio.webp",
+   "autor": "Akonnchiroll",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sensoji_2023.jpg",
+   "w": 1200,
+   "h": 857
+  }
  },
  "Boston": {
   "en": "Boston",
@@ -1361,7 +1864,17 @@
     "naziv": "Boston Common"
    }
   ],
-  "foto_clanak": "Beacon Hill, Boston"
+  "foto_clanak": "Beacon Hill, Boston",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "boston.webp",
+   "autor": "Swampyank at English Wikipedia",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Park_Street_Boston.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Čikago": {
   "en": "Chicago",
@@ -1381,7 +1894,17 @@
     "naziv": "Navy Pier"
    }
   ],
-  "foto_clanak": "Chicago River"
+  "foto_clanak": "Chicago River",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "cikago.webp",
+   "autor": "ajay_suresh",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Chicago_Riverwalk_(51556708640).jpg",
+   "w": 1200,
+   "h": 750
+  }
  },
  "Njujork": {
   "en": "New York",
@@ -1405,7 +1928,17 @@
     "naziv": "High Line"
    }
   ],
-  "foto_clanak": "Brooklyn Bridge"
+  "foto_clanak": "Brooklyn Bridge",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "njujork.webp",
+   "autor": "Christian David",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg",
+   "w": 1200,
+   "h": 400
+  }
  },
  "Nica": {
   "en": "Nice",
@@ -1426,7 +1959,17 @@
     "naziv_en": "Castle Hill"
    }
   ],
-  "foto_clanak": "Promenade des Anglais"
+  "foto_clanak": "Promenade des Anglais",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "nica.webp",
+   "autor": "Alexander Migl",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_Nice_IMG_1255.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Krapina": {
   "en": "Krapina",
@@ -1446,7 +1989,17 @@
     "osm": "node/2019727499"
    }
   ],
-  "osm_provera": "2026-12-26"
+  "osm_provera": "2026-12-26",
+  "foto_provera": "2026-12-26",
+  "foto": {
+   "fajl": "krapina.webp",
+   "autor": "Zeitblick",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ansicht_Krapina_von_Tr%C5%A1ki_Vrh.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Modrovec": {
   "en": "Modrovec",
@@ -1486,7 +2039,8 @@
     "osm": "way/290847467"
    }
   ],
-  "osm_provera": "2026-12-26"
+  "osm_provera": "2026-12-26",
+  "foto_provera": "2026-12-26"
  },
  "Zaprešić": {
   "en": "Zaprešić",
@@ -1526,6 +2080,7 @@
     "osm": "way/219564780"
    }
   ],
-  "osm_provera": "2026-12-26"
+  "osm_provera": "2026-12-26",
+  "foto_provera": "2026-12-26"
  }
 }

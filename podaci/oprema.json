@@ -49,14 +49,6 @@
    "opis": ""
   },
   {
-   "naslov": "Should athletes use GLP-1 drugs?",
-   "link": "https://www.mysportscience.com/post/should-athletes-use-glp-1-drugs",
-   "datum": "2026-12-25",
-   "izvor": "Mysportscience",
-   "tema": "ishrana",
-   "opis": "GLP-1 drugs such as semaglutide (Ozempic, Wegovy) and tirzepatide (Mounjaro) were developed for type 2 diabetes and are now widely prescribed for…"
-  },
-  {
    "naslov": "Nike Stride Therma-FIT Winterized Running Vest Review: Visible Warmth, Wind Resistance and Thermo Regulation on the Go!",
    "link": "https://www.roadtrailrun.com/2026/12/nike-stride-therma-fit-winterized.html",
    "datum": "2026-12-24",
@@ -85,7 +77,7 @@
    "link": "https://www.irunfar.com/osprey-dyna-pro-10-run-hydration-vest-review",
    "datum": "2026-12-24",
    "izvor": "iRunFar",
-   "tema": "ishrana",
+   "tema": "odeca",
    "opis": ""
   },
   {
@@ -169,14 +161,6 @@
    "opis": "Two world records in one night in Zurich, a hurdles world record at the NCAA Championships and four European golds"
   },
   {
-   "naslov": "Do we gain weight at Christmas, and does it ever come off?",
-   "link": "https://www.mysportscience.com/post/festive_season_body_weight",
-   "datum": "2026-12-24",
-   "izvor": "Mysportscience",
-   "tema": "price",
-   "opis": "Every year in December we can read that the average person gains 2 to 3 kg over Christmas. But how good is the evidence really?"
-  },
-  {
    "naslov": "Injinji Ultra Run Wool Mini-Crew Toesocks Review",
    "link": "https://www.roadtrailrun.com/2026/12/injinji-ultra-run-wool-mini-crew.html",
    "datum": "2026-12-23",
@@ -245,7 +229,7 @@
    "link": "https://www.dcrainmaker.com/2026/12/massive-2026-sportswatch-year-review-desfit.html",
    "datum": "2026-12-23",
    "izvor": "DC Rainmaker",
-   "tema": "satovi",
+   "tema": "price",
    "opis": "It’s the end of December—and you know what that means: It’s time for the annual (and always sprawling) - Sportswatch Year in Review video! This marks…"
   },
   {
@@ -265,19 +249,11 @@
    "opis": "The British distance runner discusses his 2:09:57 marathon in Valencia, insights into his training block and why he wants to"
   },
   {
-   "naslov": "Kenyan dopers could face up to three years in prison under new law",
-   "link": "https://athleticsweekly.com/news/kenyan-dopers-could-face-up-to-three-years-in-prison-under-new-law-1040014592/",
-   "datum": "2026-12-23",
-   "izvor": "Athletics Weekly",
-   "tema": "price",
-   "opis": "The Kenyan government has introduced new anti-doping laws in an attempt to crack down on athletes who dope and the"
-  },
-  {
    "naslov": "Runsifly Flare Elite Review: 2 Comparisons",
    "link": "https://www.roadtrailrun.com/2026/12/runsifly-flare-elite-review-2.html",
    "datum": "2026-12-22",
    "izvor": "RoadTrailRun",
-   "tema": "price",
+   "tema": "patike",
    "opis": ""
   },
   {
@@ -309,7 +285,7 @@
    "link": "https://believeintherun.com/shoe-reviews/asics-gel-nimbus-29-review/",
    "datum": "2026-12-21",
    "izvor": "Believe in the Run",
-   "tema": "ishrana",
+   "tema": "patike",
    "opis": ""
   },
   {
@@ -333,7 +309,7 @@
    "link": "https://athleticsweekly.com/news/premium-video/watch-england-athletics-and-aw-club-of-the-month-medway-maidstone-ac-1040014585/",
    "datum": "2026-12-21",
    "izvor": "Athletics Weekly",
-   "tema": "satovi",
+   "tema": "price",
    "opis": "Through the voices of athletes, coaches and those who work behind the scenes, get exclusive insight into AW's and England"
   },
   {
@@ -341,7 +317,7 @@
    "link": "https://www.roadtrailrun.com/2026/12/michael-ellenbergers-gel-nimbus-29.html",
    "datum": "2026-12-20",
    "izvor": "RoadTrailRun",
-   "tema": "ishrana",
+   "tema": "patike",
    "opis": ""
   },
   {
@@ -417,14 +393,6 @@
    "opis": "Protein is part of almost every recovery routine. Athletes are told to drink a protein shake within 30 minutes of finishing, to choose a…"
   },
   {
-   "naslov": "Best Action Cam & Drones (2026 Recommendations Guide)",
-   "link": "https://www.dcrainmaker.com/2026/11/best-action-cam-drones-recommendations.html",
-   "datum": "2026-11-26",
-   "izvor": "DC Rainmaker",
-   "tema": "price",
-   "opis": "I use action cams and drones virtually every single day, and I’ve used virtually every mainstream consumer action camera and drone on the market…"
-  },
-  {
    "naslov": "The Best GPS Sport Watches (2026 Recommendations Guide)",
    "link": "https://www.dcrainmaker.com/2026/11/best-gps-watches-sports-running-guide.html",
    "datum": "2026-11-26",
@@ -463,6 +431,22 @@
    "izvor": "Mysportscience",
    "tema": "ishrana",
    "opis": "For many years the guideline for carbohydrate during long endurance exercise has been 90 g/h. Athletes now go well beyond 120 g/h. What does the…"
+  },
+  {
+   "naslov": "Best carbohydrate for performance: does the evidence support the hype?",
+   "link": "https://www.mysportscience.com/post/best-carbohydrates-for-performance",
+   "datum": "2026-10-28",
+   "izvor": "Mysportscience",
+   "tema": "ishrana",
+   "opis": "Carbohydrate ingestion during exercise worksbut what is the best carbohydrate for performance? Whether newer carbohydrate products, such as modified…"
+  },
+  {
+   "naslov": "How is exogenous carbohydrate oxidation measured?",
+   "link": "https://www.mysportscience.com/post/exogenous-carbohydrate-oxidation",
+   "datum": "2026-10-28",
+   "izvor": "Mysportscience",
+   "tema": "ishrana",
+   "opis": "There is more talk about carbon 13 testing to measure exogenous carbohydrate oxidation and personalise the advice. But is it as simple as suggested?…"
   }
  ],
  "oprema": [
