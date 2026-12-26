@@ -4,8 +4,8 @@
 <link rel="canonical" href="{{ cfg.adresa }}/{{ put }}">
 <meta property="og:title" content="{{ naslov }}"><meta property="og:description" content="{{ opis }}"><meta property="og:type" content="website"><meta property="og:url" content="{{ cfg.adresa }}/{{ put }}">
 {% if par %}<link rel="alternate" hreflang="sr" href="{{ cfg.adresa }}/{{ par[0] }}"><link rel="alternate" hreflang="en" href="{{ cfg.adresa }}/{{ par[1] }}">{% endif %}
-{% if b and b.slika %}<meta property="og:image" content="{{ cfg.adresa }}{{ b.slika }}">{% endif %}
-<link rel="icon" href="/ikona.svg" type="image/svg+xml">
+<meta property="og:image" content="{{ cfg.adresa }}{{ b.slika if b and b.slika else '/deljenje.png' }}"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/ikona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/ikona-180.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/stil.css">
