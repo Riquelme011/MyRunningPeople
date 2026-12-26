@@ -1,8 +1,9 @@
-# Trke koje se održavaju svake godine, a datum za narednu još nije objavljen.
-- {naziv: Maraton u Bratislavi, naziv_en: Bratislava Marathon, grad: Bratislava, mesec: početkom aprila 2027., mesec_en: in early April 2027}
-- {naziv: Plitvički maraton, naziv_en: Plitvice Marathon, grad: Plitvička jezera, mesec: krajem maja 2027., mesec_en: in late May 2027}
-- {naziv: Zagrebački maraton, naziv_en: Zagreb Marathon, grad: Zagreb, mesec: u oktobru 2027., mesec_en: in October 2027}
-- {naziv: Novosadski maraton, naziv_en: Novi Sad Marathon, grad: Novi Sad, mesec: u oktobru 2027., mesec_en: in October 2027}
-- {naziv: Skopski maraton, naziv_en: Skopje Marathon, grad: Skoplje, mesec: u oktobru 2027., mesec_en: in October 2027}
-- {naziv: Podgorica Millennium Run, grad: Podgorica, mesec: početkom novembra 2027., mesec_en: in early November 2027}
-- {naziv: Bokeški maraton, naziv_en: Boka Marathon, grad: Tivat, mesec: u decembru 2027., mesec_en: in December 2027}
+# Trke koje se održavaju svake godine, a datum za narednu još nije objavljen. Posle dana u polju "do" trka nestaje sa spiska.
+# Datum upisuješ na /upravljanje/, dugme „Upiši datum“.
+- {naziv: Maraton u Bratislavi, naziv_en: Bratislava Marathon, grad: Bratislava, mesec: početkom aprila 2027., mesec_en: in early April 2027, do: 2027-04-30}
+- {naziv: Plitvički maraton, naziv_en: Plitvice Marathon, grad: Plitvička jezera, mesec: krajem maja 2027., mesec_en: in late May 2027, do: 2027-05-31}
+- {naziv: Zagrebački maraton, naziv_en: Zagreb Marathon, grad: Zagreb, mesec: u oktobru 2027., mesec_en: in October 2027, do: 2027-10-31}
+- {naziv: Novosadski maraton, naziv_en: Novi Sad Marathon, grad: Novi Sad, mesec: u oktobru 2027., mesec_en: in October 2027, do: 2027-10-31}
+- {naziv: Skopski maraton, naziv_en: Skopje Marathon, grad: Skoplje, mesec: u oktobru 2027., mesec_en: in October 2027, do: 2027-10-31}
+- {naziv: Podgorica Millennium Run, grad: Podgorica, mesec: početkom novembra 2027., mesec_en: in early November 2027, do: 2027-11-30}
+- {naziv: Bokeški maraton, naziv_en: Boka Marathon, grad: Tivat, drzava: me, mesec: u decembru 2027., mesec_en: in December 2027, do: 2027-12-31}

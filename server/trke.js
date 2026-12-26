@@ -12,7 +12,7 @@ export function duzine(s) {
   return [...out].sort((a, b) => a - b).slice(0, 8);
 }
 
-export function procitajTrku(x, sada = Date.now()) {
+export function procitajTrku(x, sada = Date.now(), licno = false) {      // licno: upisao je vlasnik, pa dužina i link nisu obavezni
   const o = { naziv: sredi(x.naziv).slice(0, 100), datum: sredi(x.datum), vreme: sredi(x.vreme), grad: sredi(x.grad).slice(0, 60), drzava: sredi(x.drzava), duzine: duzine(x.duzine), vrsta: x.vrsta === 'trail' ? 'trail' : 'ulica', start: sredi(x.start).slice(0, 100), link: sredi(x.link).slice(0, 300) };
   if (o.naziv.length < 4) return { greska: 'naziv' };
   const t = /^\d{4}-\d\d-\d\d$/.test(o.datum) ? Date.parse(o.datum + 'T00:00:00Z') : NaN;
@@ -20,7 +20,9 @@ export function procitajTrku(x, sada = Date.now()) {
   if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(o.vreme)) o.vreme = '';
   if (o.grad.length < 2) return { greska: 'grad' };
   if (!DRZAVE.includes(o.drzava)) return { greska: 'drzava' };
-  if (!o.duzine.length) return { greska: 'duzine' };
+  if (licno) { o.licno = true; o.za = sredi(x.za).slice(0, 100); }                                      // za: naziv trke koja čeka datum
+  if (!o.duzine.length && !licno) return { greska: 'duzine' };
+  if (licno && !o.link) return o;
   if (o.link && !/^https?:\/\//i.test(o.link)) o.link = 'https://' + o.link;
   try { const u = new URL(o.link); if (!/^https?:$/.test(u.protocol) || !u.hostname.includes('.') || u.username) throw 0; o.link = u.href; } catch { return { greska: 'link' }; }
   return o;
@@ -58,11 +60,16 @@ export async function odobrene(env) {
 export async function trkeUprava(request, env) {
   const ne = await brana(request, env); if (ne) return ne;
   if (request.method === 'GET') return J(await sve(env));
-  const x = await telo(request); if (!x || !/^[0-9a-f-]{36}$/.test(x.id)) return J({ greska: 'telo' }, 400);
+  const x = await telo(request); if (!x) return J({ greska: 'telo' }, 400);
+  if (request.method === 'POST' && !x.id) {                       // vlasnik sam dodaje trku, odmah je odobrena
+    const o = procitajTrku(x, Date.now(), true), id = crypto.randomUUID(); if (o.greska) return J(o, 400);
+    await env.LJUDI.put('t:' + id, JSON.stringify(o), { metadata: { s: 'da' }, ...istice(o.datum) }); return J({ ok: true, trka: { ...o, id, odobreno: true } });
+  }
+  if (!/^[0-9a-f-]{36}$/.test(x.id)) return J({ greska: 'telo' }, 400);
   if (request.method === 'DELETE') { await env.LJUDI.delete('t:' + x.id); return J({ ok: true }); }
   if (request.method === 'POST') {
-    if (await env.LJUDI.get('t:' + x.id) === null) return J({ greska: 'nema' }, 404);
-    const o = procitajTrku(x); if (o.greska) return J(o, 400);
+    const pre = await env.LJUDI.get('t:' + x.id, 'json'); if (!pre) return J({ greska: 'nema' }, 404);
+    const o = procitajTrku({ ...x, za: pre.za }, Date.now(), !!pre.licno); if (o.greska) return J(o, 400);
     await env.LJUDI.put('t:' + x.id, JSON.stringify(o), { metadata: { s: 'da' }, ...istice(o.datum) });     // mejl se ovde briše
     return J({ ok: true, trka: o });
   }

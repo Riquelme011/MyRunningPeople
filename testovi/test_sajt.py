@@ -133,3 +133,12 @@ def test_zatvorene_ekipe_nisu_javne():
     from pathlib import Path
     h = Path("static/tim/index.html").read_text("utf-8")
     assert "noindex" in h and "no-referrer" in h and "/tim/" not in Path("sajt.py").read_text("utf-8")
+
+def test_upisan_datum(monkeypatch):
+    auto = osvezi.prijavljene(dict(trke=[dict(id="1111-2222", naziv="Skopski maraton", datum="2027-10-03", grad="Skoplje", drzava="mk", duzine=[42.2], vrsta="ulica", link="", za="Skopski maraton"),
+        dict(id="3333-4444", naziv="Maraton u Atini", datum="2027-11-07", grad="Atina", drzava="gr", duzine=[], vrsta="ulica", link="https://instagram.com/p/x", za="Maraton u Atini")]), {"Skoplje": {}, "Atina": {}})
+    pravi = sajt.js; monkeypatch.setattr(sajt, "js", lambda p: [dict(a) for a in auto] if p.endswith("automatski.json") else pravi(p))
+    t = {x["naziv"]: x for x in sajt.ucitaj_trke(date(2027, 1, 7))}
+    assert str(t["Skopski maraton"]["datum"]) == "2027-10-03" and t["Skopski maraton"]["naziv_en"] == "Skopje Marathon"
+    assert str(t["Maraton u Atini"]["datum"]) == "2027-11-07" and t["Maraton u Atini"]["potvrdjeno"] and "5 km" in t["Maraton u Atini"]["distance"]
+    assert "Skopski maraton" not in [o["naziv"] for o in sajt.ceka_datum(date(2027, 1, 7))] and "Zagrebački maraton" not in [o["naziv"] for o in sajt.ceka_datum(date(2027, 11, 1))]

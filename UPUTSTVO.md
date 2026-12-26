@@ -109,6 +109,10 @@ Sajt svake noći sam sastavi sledeći mejl (`/mejl/sr/` i `/mejl/en/`), a šalje
 
 Pozadine i stikeri su u `static/shop/`, a pravi ih `alat/shop.py`. Novi natpis za stiker dodaje se u spisak `STIKERI` u tom fajlu i u spisak u `sajt.py`.
 
+## Kad znaš datum trke pre organizatora
+
+Na `/upravljanje/`, u delu „Dodaj trku ili datum“, stoje sve trke koje čekaju datum. Klikni **Upiši datum**, proveri podatke i dodaj. Istim obrascem dodaješ i potpuno novu trku. Link nije obavezan, a može da bude i objava na Instagramu. Trka je u kalendaru sledećeg jutra i tada nestaje sa spiska „Čekamo datum“.
+
 ## Prijavljene trke
 
 Organizatori šalju trke na `/prijavi-trku/`. Čekaju te na `/upravljanje/`, ispod iste lozinke kao spisak za mejl. Tu ispraviš šta treba i klikneš **Odobri** ili **Obriši**. Odobrena trka ulazi u kalendar sledeće noći, a kad je obrišeš, sledeće noći i nestaje. Kad neka trka čeka, stiže poruka „Sajt traži pažnju“.

@@ -135,7 +135,7 @@ def prijavljene(x, gradovi):
     f = lambda k: f"{k:g} km".replace(".", ","); po = {goli(g): g for g in gradovi}; out = []
     for t in x["trke"]:
         out.append(dict(naziv=t["naziv"], datum=str(date.fromisoformat(t["datum"])), vreme=t.get("vreme") or "", grad=po.get(goli(t["grad"]), t["grad"]), drzava=t["drzava"], izvor="Prijava organizatora",
-                        id="prijava:" + t["id"], link=t["link"] if re.match(r"https?://", t["link"]) else "", distance=[f(k) for k in t["duzine"]], vrsta=t["vrsta"], start=t.get("start") or ""))
+                        id="prijava:" + t["id"], link=t["link"] if re.match(r"https?://", t["link"]) else "", distance=[f(k) for k in t["duzine"]], vrsta=t["vrsta"], start=t.get("start") or "", **({"za": t["za"]} if t.get("za") else {})))
     return out
 goli = lambda s: unicodedata.normalize("NFKD", s.lower().replace("đ", "dj")).encode("ascii", "ignore").decode().strip()
 
@@ -499,8 +499,9 @@ def main():
                 if S.get(t["link"], timeout=30).status_code in (404, 410): upozorenja.append(f"Link ne radi: {t['naziv']} ({t['link']})")
             except requests.ConnectionError: upozorenja.append(f"Sajt se ne otvara: {t['naziv']} ({t['link']})")
             except requests.RequestException: pass
+    upisani = {t.get("za") for t in trke}
     for t in rucne:
-        if t.get("potvrdjeno") is False and str(t["datum"]) <= (date.today() + timedelta(days=120)).isoformat() and str(t["datum"]) >= danas:
+        if t.get("potvrdjeno") is False and t["naziv"] not in upisani and str(t["datum"]) <= (date.today() + timedelta(days=120)).isoformat() and str(t["datum"]) >= danas:
             upozorenja.append(f"Datum još nije potvrđen, a trka je blizu: {t['naziv']}")
     sacuvaj("stanje.json", {"osvezeno": danas, "izvori": brojevi, "upozorenja": upozorenja})
     print("\n".join(upozorenja) or "Sve je u redu.", brojevi)

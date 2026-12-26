@@ -62,6 +62,11 @@ def ista(a, b):
 def ucitaj_trke(danas):
     trke, auto = yml("podaci/trke.yml"), js("podaci/automatski.json")
     for t in trke + auto: t["datum"] = d(t["datum"])
+    for a in [a for a in auto if a.get("za")]:      # vlasnik je na /upravljanje/ upisao datum za trku koja ga čeka
+        r = next((t for t in trke if t["naziv"] == a["za"] and t.get("potvrdjeno") is False and abs((t["datum"] - a["datum"]).days) < 200), None)
+        o = next((o for o in yml("podaci/ocekuju-se.yml") if o["naziv"] == a["za"]), {})
+        if r: r.update({k: a[k] for k in ("vreme", "start", "distance", "link") if a.get(k)}, datum=a["datum"], kraj=a["datum"] + (d(r.get("kraj", r["datum"])) - r["datum"]), potvrdjeno=True); auto.remove(a)
+        elif o.get("naziv_en") and a["naziv"] == o["naziv"]: a["naziv_en"] = o["naziv_en"]
     for a in sorted(auto, key=lambda a: a["izvor"] == "Prijava organizatora"):      # prijavljena trka ustupa mesto istoj iz drugog izvora
         r = next((t for t in trke if (t.get("id") is None or a["izvor"] == "Prijava organizatora") and ista(t, a)), None)
         if r: r.setdefault("vreme", a.get("vreme")); r.setdefault("izvor", a["izvor"]); continue
@@ -82,6 +87,17 @@ def ucitaj_trke(danas):
                  tekst=datum_tekst(t["datum"], t["kraj"]), dan=DANI[t["datum"].weekday()], url=f"trka/{s}/")
         out.append(t)
     return out
+
+def ceka_datum(danas):
+    """Trke bez objavljenog datuma. Trka nestaje sa spiska kad joj vlasnik upiše datum ili kad prođe očekivani mesec."""
+    upisane = {t.get("za") for t in js("podaci/automatski.json")}
+    return [o for o in yml("podaci/ocekuju-se.yml") if o["naziv"] not in upisane and d(o["do"]) >= danas]
+
+def cekamo_json(trke, danas):
+    """Spisak za stranu /upravljanje/, da datum može da se upiše jednim klikom."""
+    g = js("podaci/gradovi.json"); km = lambda n: "21,1" if "polumaraton" in n.lower() else "42,2" if "maraton" in n.lower() else ""
+    return [dict(naziv=o["naziv"], grad=o["grad"], drzava=o.get("drzava") or g.get(o["grad"], {}).get("kod", ""), kad=o["mesec"], duzine=km(o["naziv"]), vrsta="ulica", link="") for o in ceka_datum(danas)] + \
+           [dict(naziv=t["naziv"], grad=t["grad"], drzava=t["g"]["kod"], kad=f"za sada piše {t['tekst']}", datum=str(t["datum"]), duzine=" / ".join(x.replace(" km", "") for x in t["distance"]), vrsta=t["vrsta"], link=t.get("link") or "") for t in trke if not t["potvrdjeno"]]
 
 def partner(cfg, vrsta, url):
     sab = (cfg.get("partneri") or {}).get(vrsta) or ""
@@ -364,7 +380,7 @@ def napravi(danas=None, pregled=None):
         env.globals.update(ideje=IDE, najave=najave(danas, en), ima_ekipa=bool(ekipe_sve))
         zemlje = sorted({t["drz"] for t in trke if t["drz"]}, key=slug)
         god = trke[-1]["datum"].year if trke else danas.year
-        dodaj("", "kalendar.html", f"{'Running calendar' if en else 'Kalendar trka'} {god} | {naz}", cfg["opis_en"] if en else cfg["opis"], putovanja=P, objave=[dict(x, kad=datum_tekst(d(x["datum"]), d(x["datum"]), en)) for x in mreze], grupe=grupisi(trke, en), istaknute=istaknute, trke=trke, zemlje=zemlje, tekstovi=T, ocekuju=[dict(naziv=en and o.get("naziv_en") or o["naziv"], grad=en and js_grad(o["grad"]) or o["grad"], mesec=o["mesec_en"] if en else o["mesec"]) for o in yml("podaci/ocekuju-se.yml")])
+        dodaj("", "kalendar.html", f"{'Running calendar' if en else 'Kalendar trka'} {god} | {naz}", cfg["opis_en"] if en else cfg["opis"], putovanja=P, objave=[dict(x, kad=datum_tekst(d(x["datum"]), d(x["datum"]), en)) for x in mreze], grupe=grupisi(trke, en), istaknute=istaknute, trke=trke, zemlje=zemlje, tekstovi=T, ocekuju=[dict(naziv=en and o.get("naziv_en") or o["naziv"], grad=en and js_grad(o["grad"]) or o["grad"], mesec=o["mesec_en"] if en else o["mesec"]) for o in ceka_datum(danas)])
         for t in trke:
             ld = {"@context": "https://schema.org", "@type": "SportsEvent", "name": t["ime"], "startDate": str(t["datum"]), "endDate": str(t["kraj"]), "sport": "Running",
                   "location": {"@type": "Place", "name": t.get("start") or t["mesto"], "address": {"@type": "PostalAddress", "addressLocality": t["mesto"], "addressCountry": t["g"]["kod"].upper()}}, "url": t.get("link") or f"{cfg['adresa']}/{adresa_puta(t['url'], en)}"}
@@ -433,6 +449,7 @@ def napravi(danas=None, pregled=None):
         f = dist / put / "index.html"; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(html, "utf-8")
     (dist / "404.html").write_text(nema, "utf-8")
     for t in sve_trke: (dist / t["url"] / "trka.ics").write_text(ics([t], cfg["adresa"]), "utf-8", newline="")
+    (dist / "cekamo.json").write_text(json.dumps(cekamo_json(sve_trke, danas), ensure_ascii=False), "utf-8")
     (dist / "kalendar.ics").write_text(ics(sve_trke, cfg["adresa"]), "utf-8", newline="")
     for en in (False, True):
         T = [na_jeziku(t, cfg, en) for t in sve_trke]; (dist / ("en/races.xml" if en else "trke.xml")).write_text(rss_nedelje(T, cfg, danas, en), "utf-8")
