@@ -445,6 +445,10 @@ def main():
         nove = prijavljene(x, ucitaj("gradovi.json")); trke = spoji(trke, nove, "Prijava organizatora", danas)
         if x["ceka"]: upozorenja.append(f"Broj prijavljenih trka koje čekaju tvoje odobrenje: {x['ceka']}. Otvori {CFG['adresa']}/upravljanje/.")
     except Exception as e: upozorenja.append(f"Prijavljene trke: {e}. Zadržane su ranije odobrene.")
+    try:
+        r = S.get(CFG["adresa"].rstrip("/") + "/api/price", timeout=30); r.raise_for_status()
+        if r.json()["ceka"]: upozorenja.append(f"Broj priča koje čekaju tvoje odobrenje: {r.json()['ceka']}. Otvori {CFG['adresa']}/upravljanje/.")
+    except Exception as e: upozorenja.append(f"Priče trkača: {e}.")
     osvezi_opremu(date.today()); osvezi_objave()
     for a in yaml.safe_load((P / "putovanja.yml").read_text("utf-8"))["agencije"] if CFG.get("putovanja") else []:
         if (date.today() - a["procitano"]).days > 21 and any(str(x["od"]) > danas for x in a["putovanja"]):

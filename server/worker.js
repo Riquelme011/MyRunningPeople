@@ -1,6 +1,7 @@
 // Cloudflare sam šalje strane iz foldera dist; ovde stiže samo ono što nije strana.
 import { onRequestGet } from '../functions/api/mesta.js';
 import { prijava, odjava, ljudi } from './prijava.js';
+import { novaSlika, novaPrica, odobrenePrice, slikaPrice, priceUprava } from './price.js';
 import { novaTrka, odobrene, trkeUprava } from './trke.js';
 const STARE = ['myrunningpeople.riquelme011.workers.dev', 'www.myrunningpeople.com'];
 export default {
@@ -14,6 +15,11 @@ export default {
       if (p === '/api/ljudi') return await ljudi(request, env);
       if (p === '/api/trka' && m === 'POST') return await novaTrka(request, env);
       if (p === '/api/odobrene' && m === 'GET') return await odobrene(env);
+      if (p === '/api/prica-slika' && m === 'POST') return await novaSlika(request, env);
+      if (p === '/api/prica' && m === 'POST') return await novaPrica(request, env);
+      if (p === '/api/price' && m === 'GET') return await odobrenePrice(env);
+      if (p === '/api/price-uprava') return await priceUprava(request, env);
+      if (p.startsWith('/prica-slika/') && p.endsWith('.jpg')) return await slikaPrice(p, env);
       if (p === '/api/trke-uprava') return await trkeUprava(request, env);
     } catch (e) { console.error(p, e?.message); return new Response('{"greska":"server"}', { status: 500, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } }); }
     return env.ASSETS.fetch(request);

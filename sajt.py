@@ -1,6 +1,6 @@
 """Pravi ceo sajt u folder dist/.   python sajt.py
    --pregled <fajl>  pravi jednu HTML stranu za brz pregled."""
-import json, re, shutil, sys, unicodedata
+import os, json, re, shutil, sys, unicodedata
 from datetime import date, datetime, timedelta
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -17,7 +17,7 @@ DAYS = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
 DRZAVE_EN = {"Srbija": "Serbia", "Hrvatska": "Croatia", "Slovenija": "Slovenia", "Bosna i Hercegovina": "Bosnia and Herzegovina", "Crna Gora": "Montenegro", "Severna Makedonija": "North Macedonia",
     "Portugal": "Portugal", "Italija": "Italy", "Češka": "Czechia", "Nemačka": "Germany", "Austrija": "Austria", "Velika Britanija": "United Kingdom", "Španija": "Spain", "Danska": "Denmark", "Norveška": "Norway",
     "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "Malta": "Malta", "Poljska": "Poland", "Letonija": "Latvia", "Brazil": "Brazil", "SAD": "USA", "Albanija": "Albania", "Australija": "Australia", "Južna Afrika": "South Africa"}
-PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy", "kalkulator": "pace-calculator", "prijavi-trku": "submit-race"}
+PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy", "kalkulator": "pace-calculator", "prijavi-trku": "submit-race", "napisi-pricu": "write-a-story"}
 DRZAVE_PRIJAVA = dict(rs="Srbija", hr="Hrvatska", si="Slovenija", ba="Bosna i Hercegovina", me="Crna Gora", mk="Severna Makedonija", al="Albanija", at="Austrija", bg="Bugarska", ch="Švajcarska", cz="Češka", de="Nemačka",
     es="Španija", fr="Francuska", gb="Velika Britanija", gr="Grčka", hu="Mađarska", it="Italija", pl="Poljska", pt="Portugal", ro="Rumunija", sk="Slovačka", tr="Turska")
 PUT_CEO = {}      # srpski put -> engleski put, za strane koje sajt sam pravi
@@ -134,8 +134,31 @@ def ucitaj_tekstove(vrsta, skice=False, danas=None):
         out.append(dict(naslov=z["naslov"], autor=z.get("autor") or "My Running People", grad=z.get("grad") or "", datum=dat, tekst=datum_tekst(dat, dat),
                         slika=z.get("slika") or (f"/gradovi/{foto['fajl']}" if foto else ""), foto=foto if foto and not z.get("slika") else None, ukratko=z.get("ukratko") or [], mapa=z.get("mapa") or "", slika_opis=z.get("slika_opis") or "", medija=[dict(x, klip=str(x["fajl"]).endswith(".mp4")) for x in z.get("medija") or [] if x.get("fajl")], opis=z.get("opis") or skrati(cist),
                         html=Markup(html), slug=s, skica=bool(z.get("skica")), prevod=en, kategorija=z.get("kategorija") if z.get("kategorija") in ("Patike", "Odeća i dodaci", "Istraživanja", "Ishrana") else "", gost=z.get("gost") or "", trajanje=z.get("trajanje") or "", youtube=z.get("youtube") or "", spotify=z.get("spotify") or "",
-                        plejer=plejer(z.get("youtube")) or plejer(z.get("spotify")), vrsta=vrsta, url=f"{vrsta}/{s}/", minuta=max(1, round(len(cist.split()) / 200))))
+                        plejer=plejer(z.get("youtube")) or plejer(z.get("spotify")), vrsta=vrsta, url=f"{vrsta}/{s}/", minuta=max(1, round(len(cist.split()) / 200)), instagram="", poslata=False))
     return sorted(out, key=lambda b: b["datum"], reverse=True)
+
+def price_trkaca(cfg):
+    """Odobrene priče se čitaju sa samog sajta dok ga Cloudflare pravi, da lični tekstovi ne ostanu u istoriji na GitHubu."""
+    if not os.environ.get("WORKERS_CI"): return []
+    import time, urllib.request, urllib.error
+    for i in range(4):
+        try:
+            z = urllib.request.Request(cfg["adresa"] + "/api/price", headers={"User-Agent": "MyRunningPeople/1.0 (izrada sajta)", "Accept": "application/json"})
+            with urllib.request.urlopen(z, timeout=20) as r: return json.load(r)["price"]
+        except urllib.error.HTTPError as e:
+            if e.code == 404: return []
+            greska = e
+        except Exception as e: greska = e
+        time.sleep(5)
+    raise RuntimeError(f"Priče trkača nisu pročitane: {greska}")     # tada na mreži ostaje prethodna verzija sajta
+
+def prica_u_tekst(p):
+    from markupsafe import escape
+    dat = d(p["objavljeno"]); html = "".join(f"<p>{escape(x).replace(chr(10), Markup('<br>'))}</p>" for x in p["tekst"].split("\n\n")); cist = re.sub(r"\s+", " ", p["tekst"])
+    s = f"{slug(p['naslov'])[:60].strip('-') or 'prica'}-{p['id'][:4]}"; slike = [f"/prica-slika/{f}.jpg" for f in p["fotke"]]
+    return dict(naslov=p["naslov"], autor=p["ime"], grad=p.get("grad") or "", datum=dat, tekst=datum_tekst(dat, dat), slika=slike[0] if slike else "", foto=None, ukratko=[dict(ime="Trka", ime_en="Race", v=p["trka"], v_en=p["trka"])] if p.get("trka") else [], mapa="",
+                slika_opis="", medija=[dict(fajl=f, opis="", klip=False) for f in slike[1:]], opis=skrati(cist), html=Markup(html), slug=s, skica=False, prevod=None, kategorija="", gost="", trajanje="", youtube="", spotify="", plejer=None,
+                vrsta="blog", url=f"blog/{s}/", minuta=max(1, round(len(cist.split()) / 200)), instagram=p.get("instagram") or "", poslata=True)
 
 def grupisi(trke, en=False):
     out = []
@@ -260,6 +283,7 @@ def napravi(danas=None, pregled=None):
     danas = danas or date.today(); cfg = yml("podesavanja.yml"); cfg["adresa"] = cfg["adresa"].rstrip("/")
     sve_trke = ucitaj_trke(danas); stanje = js("podaci/stanje.json"); vesti = js("podaci/oprema.json"); sredi_vesti(vesti); recnik = yml("sabloni/en.yml")
     tekstovi = {v: ucitaj_tekstove(v, skice=bool(pregled), danas=danas) for v in ("blog", "podkast", "oprema", "gde-trcati")}
+    if not pregled: tekstovi["blog"] = sorted(tekstovi["blog"] + [prica_u_tekst(p) for p in price_trkaca(cfg)], key=lambda b: b["datum"], reverse=True)
     put = ucitaj_putovanja(cfg, danas); mreze = ucitaj_objave(cfg); gradovi = js("podaci/gradovi.json")
     vreme = js("podaci/vreme.json"); PUT_CEO.clear(); teme = [] if pregled else tematske(sve_trke); PUT_CEO.update({x["put"]: x["put_en"] for x in teme}); PUT_CEO["trke/ovog-vikenda/"] = "en/races/this-weekend/"
     env = Environment(loader=FileSystemLoader(K / "sabloni"), autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True, undefined=StrictUndefined)
@@ -298,7 +322,7 @@ def napravi(danas=None, pregled=None):
         env.globals.update(imena_agencija=(" and " if en else " i ").join(a["agencija"] for a in put["agencije"]), _=_, en=en, jez=jez, u=lambda p="": adr(p, en), ub=ub, osvezeno=datum_tekst(d(stanje["osvezeno"]), d(stanje["osvezeno"]), en) + ("" if not en else "."),
                            kratko=lambda x: x if len(x) < 10 else datum_tekst(d(x), d(x), en))
         def dodaj(p, sablon, naslov, opis, **k):
-            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
+            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku", "napisi-pricu") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
             drugi = p if ima else p.split("/")[0] + "/"
             put = adresa_puta(p, en)
             strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, **k})
@@ -329,6 +353,7 @@ def napravi(danas=None, pregled=None):
             vr = lambda s: f"{s // 3600}:{s % 3600 // 60:02}:{s % 60:02}" if s >= 3600 else f"{s // 60}:{s % 60:02}"
             dodaj("kalkulator/", "kalkulator.html", f"{_('Kalkulator tempa')} | {naz}", _("Izračunaj tempo i prolazna vremena za 5 km, 10 km, polumaraton i maraton."),
                   tablica=[(vr(p), f"{3600 / p:.1f}" if en else f"{3600 / p:.1f}".replace(".", ","), [vr(int(p * k + .5)) for k in (5, 10, 21.0975, 42.195)]) for p in range(240, 481, 15)])
+            dodaj("napisi-pricu/", "napisi-pricu.html", f"{_('Napiši priču')} | {naz}", _("Podeli svoju trkačku priču i slike. Tvoje ime i Instagram stoje uz tekst."))
             dodaj("prijavi-trku/", "prijavi-trku.html", f"{_('Prijavi trku')} | {naz}", _("Organizuješ trku? Upiši je u kalendar, besplatno je."),
                   drzave=sorted([(k, DRZAVE_EN.get(v, v) if en else v) for k, v in DRZAVE_PRIJAVA.items()], key=lambda x: (x[0] != "rs", slug(x[1]))))
             if cfg.get("prijava"):

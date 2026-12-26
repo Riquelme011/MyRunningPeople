@@ -109,3 +109,8 @@ def test_prijavljene():
     x = dict(trke=[dict(id="a", naziv="Trka u Nišu", datum="2027-05-09", vreme="", grad="novi sad", drzava="rs", duzine=[5, 21.1], vrsta="ulica", link="https://x.rs/", start="")], ceka=0)
     t, = osvezi.prijavljene(x, {"Novi Sad": {}})
     assert (t["grad"], t["distance"], t["izvor"]) == ("Novi Sad", ["5 km", "21,1 km"], "Prijava organizatora")
+
+def test_prica_trkaca():
+    b = sajt.prica_u_tekst(dict(id="ab12cd", naslov="Moja <i>prva</i> trka", ime="Ana", trka="", grad="Niš", instagram="ana.run", tekst="Prvi <script>pasus</script>.\nRed.\n\nDrugi.", fotke=["x", "y"], objavljeno="2027-01-05"))
+    assert "<script>" not in b["html"] and b["html"].count("<p>") == 2 and "<br>" in b["html"]
+    assert b["slika"] == "/prica-slika/x.jpg" and len(b["medija"]) == 1 and b["url"].endswith("-ab12/")

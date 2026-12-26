@@ -12,9 +12,9 @@ function procitaj(x) {
   return { ime, mejl };
 }
 export const isti = r => { const o = r.headers.get('origin'); return o ? o === new URL(r.url).origin : r.headers.get('sec-fetch-site') === 'same-origin'; };
-export const telo = async r => {
+export const telo = async (r, najvise = 2000) => {
   if (!(r.headers.get('content-type') || '').startsWith('application/json')) return null;
-  const t = await r.text(); if (t.length > 2000) return null;
+  const t = await r.text(); if (t.length > najvise) return null;
   try { const x = JSON.parse(t); return x && typeof x === 'object' ? x : null; } catch { return null; }
 };
 export const previse = async (env, r, sta) => env.OGRANICENJE ? !(await env.OGRANICENJE.limit({ key: sta + ':' + (r.headers.get('cf-connecting-ip') || '-') })).success : false;

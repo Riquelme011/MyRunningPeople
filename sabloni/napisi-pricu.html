@@ -1,0 +1,12 @@
+{% extends osnova %}{% block glavno %}<section class="staza mala"><div><h1>{{ _('Napiši priču') }}</h1><p>{{ _('Podeli svoju trkačku priču i slike. Tvoje ime i Instagram stoje uz tekst.') }}</p></div><svg class="crtez" aria-hidden="true"><use href="#s-blog"/></svg></section>
+<section class="uzak"><div class="pomoc"><h2>{{ _('Ne znaš odakle da kreneš?') }}</h2><ul>{% for x in ['Zašto baš ta trka?', 'Kakva je staza, gde je bilo najteže?', 'Gde si spavao i gde si jeo?', 'Šta bi sledeći put uradio drugačije?'] %}<li>{{ _(x) }}</li>{% endfor %}</ul><p class="tiho">{{ _('Ne mora da bude savršeno. Piši kao da pričaš drugaru.') }}</p></div>
+<form class="obrazac" id="nova-prica" novalidate>
+<label class="ceo">{{ _('Naslov') }}<input name="naslov" required maxlength="90"></label>
+<label>{{ _('Trka, ako je o trci') }}<input name="trka" maxlength="80"></label><label>{{ _('Grad') }}<input name="grad" maxlength="60"></label>
+<label class="ceo">{{ _('Tvoja priča') }}<textarea name="tekst" rows="14" required maxlength="8000"></textarea><small class="tiho" id="broj-znakova"></small></label>
+<label class="ceo">{{ _('Slike, najviše 4') }}<input name="slike" type="file" accept="image/*" multiple></label><div class="ceo slike-izbor" id="slike-izbor"></div>
+<label>{{ _('Kako da te potpišemo') }}<input name="ime" autocomplete="name" required maxlength="60"></label><label>{{ _('Tvoj Instagram, ako želiš') }}<input name="instagram" maxlength="60" placeholder="@"></label>
+<label class="ceo">{{ _('Tvoj mejl, ne objavljujemo ga') }}<input name="mejl" type="email" autocomplete="email" required maxlength="160"></label>
+<label class="medeno" aria-hidden="true">Website<input name="sajt" tabindex="-1" autocomplete="off"></label>
+<label class="kvak"><input type="checkbox" name="saglasnost" required><span>{{ _('Tekst i slike su moji ili imam dozvolu, ljudi na slikama su saglasni, i pristajem da ih objavite na sajtu uz moj potpis.') }} <a href="{{ u('privatnost/') }}">{{ _('Kako čuvamo podatke') }}</a></span></label>
+<button class="dugme">{{ _('Pošalji priču') }}</button><p class="poruka" role="status"></p></form><p class="tiho">{{ _('Svaku priču pročitamo pre objave i možemo da ispravimo slovne greške. Kad je odobrimo, na sajtu je sledećeg jutra.') }}</p></section><script src="/alati.js" defer></script>{% endblock %}
