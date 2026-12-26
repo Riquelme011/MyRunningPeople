@@ -8,5 +8,8 @@
   "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "404-page" },
   // Spisak prijavljenih. Bez id-a: Cloudflare ga sam napravi pri prvoj objavi i posle koristi isti.
   "kv_namespaces": [{ "binding": "LJUDI" }],
+  // Sopstveni domen. workers_dev ostaje uključen da bi stara adresa mogla da preusmeri na novu.
+  "routes": [{ "pattern": "myrunningpeople.com", "custom_domain": true }, { "pattern": "www.myrunningpeople.com", "custom_domain": true }],
+  "workers_dev": true,
   "ratelimits": [{ "name": "OGRANICENJE", "namespace_id": "4201", "simple": { "limit": 6, "period": 60 } }]
 }
