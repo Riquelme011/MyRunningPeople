@@ -16,9 +16,11 @@ $('#csv').onclick=()=>{const c=x=>{x=String(x??'');if(/^[=+\-@\t\r]/.test(x))x="
 // ---------- prijavljene trke
 const DRZ={rs:'Srbija',hr:'Hrvatska',si:'Slovenija',ba:'Bosna i Hercegovina',me:'Crna Gora',mk:'Severna Makedonija',al:'Albanija',at:'Austrija',bg:'Bugarska',ch:'Švajcarska',cz:'Češka',de:'Nemačka',es:'Španija',fr:'Francuska',gb:'Velika Britanija',gr:'Grčka',hu:'Mađarska',it:'Italija',pl:'Poljska',pt:'Portugal',ro:'Rumunija',sk:'Slovačka',tr:'Turska'};
 const el=(ime,o={},...d)=>{const e=document.createElement(ime);Object.assign(e,o);e.append(...d);return e};
+// pregledač nekad prikazuje mesec pre dana, pa ispod polja piše ceo datum rečima
+const recima=i=>{const m=el('small',{className:'recima'}),f=()=>{const d=i.value&&new Date(i.value+'T12:00:00Z');m.textContent=d&&!isNaN(d)?['nedelja','ponedeljak','utorak','sreda','četvrtak','petak','subota'][d.getUTCDay()]+`, ${d.getUTCDate()}. ${['januar','februar','mart','april','maj','jun','jul','avgust','septembar','oktobar','novembar','decembar'][d.getUTCMonth()]} ${d.getUTCFullYear()}.`:''};m.setAttribute('aria-live','polite');i.addEventListener('input',f);f();return m};
 function crtajTrke(){const c=trke.filter(t=>!t.odobreno).length,m=$('#trke');$('#trke-broj').textContent=trke.length?`Čeka odobrenje: ${c}. Odobreno: ${trke.length-c}.`:'Još nema prijavljenih trka.';m.replaceChildren();
  for(const t of[...trke].sort((a,b)=>a.odobreno-b.odobreno)){const f=el('form',{className:'obrazac',noValidate:true}),P={};
-  const polje=(k,ime,o)=>{P[k]=el('input',{value:t[k]??'',...o});f.append(el('label',{},ime,P[k]))};
+  const polje=(k,ime,o)=>{P[k]=el('input',{value:t[k]??'',...o});f.append(el('label',{},ime,P[k]));if(o?.type==='date')P[k].after(recima(P[k]))};
   polje('naziv','Naziv',{maxLength:100});polje('datum','Datum',{type:'date'});polje('vreme','Start',{type:'time'});polje('grad','Grad (kao u kalendaru, npr. Beograd)',{maxLength:60});
   P.drzava=el('select');for(const k in DRZ)P.drzava.append(el('option',{value:k,selected:k===t.drzava},DRZ[k]));f.append(el('label',{},'Država',P.drzava));
   polje('duzine','Dužine u km',{value:t.duzine.map(x=>String(x).replace('.',',')).join(' / ')});P.vrsta=el('select');for(const[k,n]of[['ulica','Ulica'],['trail','Trail']])P.vrsta.append(el('option',{value:k,selected:k===t.vrsta},n));f.append(el('label',{},'Podloga',P.vrsta));polje('start','Mesto starta',{maxLength:100});polje('link','Link',{maxLength:300});
@@ -33,7 +35,7 @@ function crtajTrke(){const c=trke.filter(t=>!t.odobreno).length,m=$('#trke');$('
 // ---------- vlasnik sam dodaje trku ili datum
 function crtajNovu(p){const m=$('#nova-trka'),ima=new Set(trke.map(t=>t.za)),c=cekamo.filter(o=>!ima.has(o.naziv));
  $('#cekamo').replaceChildren(...c.map(o=>{const b=el('button',{type:'button',className:'ukloni'},'Upiši datum');b.setAttribute('aria-label','Upiši datum: '+o.naziv);b.onclick=()=>{crtajNovu(o);$('#nova-trka').scrollIntoView({behavior:'smooth',block:'center'});$('#nova-trka [type=date]').focus({preventScroll:true})};return el('p',{className:'ceka-datum'},el('strong',{},o.naziv),` ${o.grad}, ${o.kad} `,b)}));
- const f=el('form',{className:'obrazac',noValidate:true}),P={},v=p||{},polje=(k,ime,o={})=>{P[k]=el('input',{value:v[k]||'',autocomplete:'off',...o});f.append(el('label',{},ime,P[k]))};
+ const f=el('form',{className:'obrazac',noValidate:true}),P={},v=p||{},polje=(k,ime,o={})=>{P[k]=el('input',{value:v[k]||'',autocomplete:'off',...o});f.append(el('label',{},ime,P[k]));if(o?.type==='date')P[k].after(recima(P[k]))};
  f.append(el('h3',{className:'ceo'},p?p.naziv:'Nova trka'));polje('naziv','Naziv',{maxLength:100});polje('datum','Datum',{type:'date'});polje('vreme','Start, ako znaš',{type:'time'});polje('grad','Grad',{maxLength:60});
  P.drzava=el('select');for(const k in DRZ)P.drzava.append(el('option',{value:k,selected:k===(v.drzava||'rs')},DRZ[k]));f.append(el('label',{},'Država',P.drzava));polje('duzine','Dužine u km, na primer 10 / 21,1');
  P.vrsta=el('select');for(const[k,n]of[['ulica','Ulica'],['trail','Trail']])P.vrsta.append(el('option',{value:k,selected:k===v.vrsta},n));f.append(el('label',{},'Podloga',P.vrsta));polje('start','Mesto starta, ako znaš',{maxLength:100});polje('link','Link (može i objava na Instagramu)',{maxLength:300});
