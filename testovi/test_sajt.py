@@ -122,3 +122,9 @@ def test_ideje_i_najave():
     assert len({i[1] for i in ideje.IDEJE}) == len(ideje.IDEJE)
     n = [x["naziv"] for x in sajt.najave(date(2027, 4, 1), False)]
     assert "CEP Optaspeed 2.0" not in n and "CEP Optaflow" in n
+
+def test_mejl():
+    import mejl
+    trke = [sajt.na_jeziku(t, sajt.yml("podesavanja.yml"), False) for t in sajt.ucitaj_trke(date(2027, 1, 7))]
+    h = mejl.sastavi(trke, [], sajt.yml("podesavanja.yml"), date(2027, 1, 7), sajt.vikendi(date(2027, 1, 7)), lambda p: p, uvod="Zdravo <b>svima</b>")
+    assert "Zdravo &lt;b&gt;" in h and "BBKT 2027" in h and "Maraton u Londonu" not in h and "/odjava/" in h

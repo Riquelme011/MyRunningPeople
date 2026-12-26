@@ -1,12 +1,13 @@
 """Pravi ceo sajt u folder dist/.   python sajt.py
    --pregled <fajl>  pravi jednu HTML stranu za brz pregled."""
 import os, json, re, shutil, sys, unicodedata
+from itertools import zip_longest
 from datetime import date, datetime, timedelta
 from difflib import SequenceMatcher
 from pathlib import Path
 from urllib.parse import quote, urlencode
 import markdown, nh3, yaml
-import ideje
+import ideje, mejl
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 from markupsafe import Markup
 
@@ -312,6 +313,7 @@ def napravi(danas=None, pregled=None):
     env.filters["sl"] = slug
     env.globals.update(cfg=cfg, pregled=bool(pregled), osnova="gola.html" if pregled else "osnova.html", partneri=any((cfg.get("partneri") or {}).values()), vesti=vesti, tema_ime=TEME, agencija=put, paketi=PAKETI, tematske=teme)
     strane, parovi, naz = {}, {}, cfg["naziv"]
+    mejlovi = {}
     for i in ideje.IDEJE + [ideje.DVE]: PUT_CEO[f"ideje/{i[0]}/"] = f"en/ideas/{i[1]}/"
     adr = (lambda p, en: "#" + (adresa_puta(p, en).strip("/").replace("/", "-") or "kalendar")) if pregled else (lambda p, en: "/" + adresa_puta(p, en))
     kljucevi = {j: set() for j in ("sr", "en")}
@@ -354,6 +356,11 @@ def napravi(danas=None, pregled=None):
         for t in trke: t["ide"] = next((p for p in P if p["trka_strana"] == t["url"] and not p["rasprodato"]), None)
         IDE = [] if pregled else ideje.napravi(trke, danas, en)
         kljucevi[jez] |= {i["put"] for i in IDE}; kljucevi["sr" if en else "en"] |= {i["put"] for i in IDE}
+        if not pregled:                                   # nedeljni mejl: tekstovi se smenjuju, a sveža priča ima prednost
+            svez = [b for b in T["blog"] if not b["serijal"] and b["jezik"] == jez and 0 <= (danas - b["datum"]).days <= 7]
+            red = svez[:1] or [x for p in zip_longest([b for b in reversed(T["blog"]) if b["serijal"] and b["jezik"] == jez][::-1], IDE) for x in p if x]
+            mejlovi[jez] = mejl.sastavi(trke, [(f"{_('Moja trkačka priča')}: {x['naslov']}" if x.get("serijal") else x["naslov"], x.get("opis") or x["uvod"], x.get("url") or x["put"], x.get("slika") if "slika" in x and not x.get("serijal") else f"/gradovi/{x['foto']['fajl']}" if x.get("foto") else "") for x in red],
+                                        cfg, danas, vikendi(danas), lambda p, en=en: adresa_puta(p, en), en, "" if en else mejl.procitaj_uvod(K / "sadrzaj/mejl/uvod.md"))
         env.globals.update(ideje=IDE, najave=najave(danas, en), ima_ekipa=bool(ekipe_sve))
         zemlje = sorted({t["drz"] for t in trke if t["drz"]}, key=slug)
         god = trke[-1]["datum"].year if trke else danas.year
@@ -393,7 +400,7 @@ def napravi(danas=None, pregled=None):
             dodaj("prijavi-trku/", "prijavi-trku.html", f"{_('Prijavi trku')} | {naz}", _("Organizuješ trku? Upiši je u kalendar, besplatno je."),
                   drzave=sorted([(k, DRZAVE_EN.get(v, v) if en else v) for k, v in DRZAVE_PRIJAVA.items()], key=lambda x: (x[0] != "rs", slug(x[1]))))
             if cfg.get("prijava"):
-                dodaj("prijava/", "prijava.html", f"{_('Trke na mejl')} | {naz}", _("Jednom nedeljno: šta se trči ovog i sledećeg vikenda, i za koje trke je vreme da se prijaviš."))
+                dodaj("prijava/", "prijava.html", f"{_('Trke na mejl')} | {naz}", _("Jednom nedeljno: šta se trči ovog i sledećeg vikenda, za koje trke je vreme da se prijaviš, i po jedna priča ili ideja za put."))
                 dodaj("odjava/", "odjava.html", f"{_('Odjava')} | {naz}", _("Upiši adresu i brišemo je sa spiska, zajedno sa imenom."))
                 dodaj("privatnost/", "privatnost.html", f"{_('Privatnost')} | {naz}", _("Koje podatke čuvamo, zašto i kako da ih obrišeš."))
             dodaj("trke/", "teme.html", f"{_('Trke po temama')} | {naz}", _("Trke po zemlji, mesecu i dužini. Spiskovi se osvežavaju svake noći."), trke=trke)
@@ -432,6 +439,7 @@ def napravi(danas=None, pregled=None):
         (dist / ("en/races.json" if en else "trke.json")).write_text(json.dumps({t["slug"]: dict(ime=t["ime"], datum=str(t["datum"]), kraj=str(t["kraj"]), tekst=t["tekst"], mesto=f"{t['mesto']}, {t['drz']}", put="/" + adresa_puta(t["url"], en), slika=t["malo"], duz=t["duz"], km=t["km"]) for t in T}, ensure_ascii=False), "utf-8")
     (dist / "gradovi.json").write_text(json.dumps({slug(t["grad"]): dict(en=t["g"]["en"], drzava=DRZAVE_EN.get(t["g"]["drzava"], t["g"]["drzava"]), lat=t["g"].get("lat"), lon=t["g"].get("lon")) for t in sve_trke}, ensure_ascii=False), "utf-8")
     (dist / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{cfg['adresa']}/{p}</loc></url>" for p in strane) + "</urlset>", "utf-8")
+    for j, h in mejlovi.items(): (dist / "mejl" / j).mkdir(parents=True); (dist / "mejl" / j / "index.html").write_text(h, "utf-8")      # van mape sajta, sa oznakom noindex
     (dist / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: {cfg['adresa']}/sitemap.xml\n", "utf-8")
     print(f"Gotovo: {len(sve_trke)} trka, {sum(map(len, tekstovi.values()))} tekstova i epizoda, {len(strane)} strana na dva jezika u dist/")
     return sve_trke, strane

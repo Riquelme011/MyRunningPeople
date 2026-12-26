@@ -159,3 +159,4 @@ body{position:relative;background:light-dark(#fff,#15110f)}body::before{content:
 .stikeri{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:18px 0 24px;padding:24px;background:light-dark(#ece6da,#2b2420);border-radius:10px}.stikeri img{display:block;border-radius:0}.stikeri a:hover img{outline:3px solid var(--zuto);outline-offset:4px;border-radius:10px}
 @media(max-width:760px){.stikeri{grid-template-columns:1fr 1fr;padding:14px;gap:12px}}
 .alati a:first-child[href*="prijava"],.alati a:first-child[href*="newsletter"]{background:var(--zuto);color:#221512}
+.sta-stize{margin:10px 0 24px;padding-left:20px}.sta-stize li{margin-bottom:4px}

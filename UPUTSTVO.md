@@ -97,6 +97,10 @@ Trkači šalju priče i slike na `/napisi-pricu/`. Čekaju te na `/upravljanje/`
 - **Ekipe za trčanje**: ekipa se prijavi na `/prijavi-ekipu/`, a ti je odobriš na `/upravljanje/`. One koje smo mi upisali su u `podaci/ekipe.yml`.
 - **Patike koje tek izlaze** su u `podaci/najave.yml`. Upisuje se samo ono što je brend javno objavio. Model sam nestaje kad mu prođe mesec izlaska.
 
+## Nedeljni mejl
+
+Sajt svake noći sam sastavi sledeći mejl. Vidiš ga na `/mejl/sr/`. Svoje dve, tri rečenice za uvod upiši u `sadrzaj/mejl/uvod.md`, ili ih samo pošalji Claudeu. Slanje još nije povezano.
+
 ## MRP shop
 
 Pozadine i stikeri su u `static/shop/`, a pravi ih `alat/shop.py`. Novi natpis za stiker dodaje se u spisak `STIKERI` u tom fajlu i u spisak u `sajt.py`.
