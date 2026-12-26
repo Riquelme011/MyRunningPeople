@@ -125,10 +125,10 @@ def ucitaj_tekstove(vrsta, skice=False):
         html = u_html(m[2])
         cist = golo(html); en = None
         if z.get("naslov_en") and z.get("tekst_en"):
-            he = u_html(z["tekst_en"]); en = dict(naslov=z["naslov_en"], opis=z.get("opis_en") or skrati(golo(he)), html=Markup(he))
+            he = u_html(z["tekst_en"]); en = dict(naslov=z["naslov_en"], opis=z.get("opis_en") or skrati(golo(he)), html=Markup(he), slika_opis=z.get("slika_opis_en") or "")
         s = slug(re.sub(r"^\d{4}-\d\d-\d\d-", "", f.stem))
         out.append(dict(naslov=z["naslov"], autor=z.get("autor") or "My Running People", grad=z.get("grad") or "", datum=dat, tekst=datum_tekst(dat, dat),
-                        slika=z.get("slika") or "", opis=z.get("opis") or skrati(cist),
+                        slika=z.get("slika") or "", slika_opis=z.get("slika_opis") or "", medija=[dict(x, klip=str(x["fajl"]).endswith(".mp4")) for x in z.get("medija") or [] if x.get("fajl")], opis=z.get("opis") or skrati(cist),
                         html=Markup(html), slug=s, skica=bool(z.get("skica")), prevod=en, kategorija=z.get("kategorija") if z.get("kategorija") in ("Patike", "Odeća i dodaci", "Istraživanja", "Ishrana") else "", gost=z.get("gost") or "", trajanje=z.get("trajanje") or "", youtube=z.get("youtube") or "", spotify=z.get("spotify") or "",
                         plejer=plejer(z.get("youtube")) or plejer(z.get("spotify")), vrsta=vrsta, url=f"{vrsta}/{s}/", minuta=max(1, round(len(cist.split()) / 200))))
     return sorted(out, key=lambda b: b["datum"], reverse=True)

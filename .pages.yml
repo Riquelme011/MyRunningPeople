@@ -15,6 +15,14 @@ content:
       - {name: datum, label: Datum, type: date, required: true}
       - {name: grad, label: "Grad trke (isto kao u kalendaru, npr. Beograd)", type: string}
       - {name: slika, label: Glavna slika, type: image}
+      - name: medija
+        label: Ostale fotografije i snimci (jpg ili mp4)
+        type: object
+        list: true
+        fields:
+          - {name: fajl, label: "Putanja, npr. /slike/trka/cilj.jpg", type: string}
+          - {name: opis, label: Opis, type: string}
+          - {name: opis_en, label: Opis na engleskom, type: string}
       - {name: opis, label: Kratak opis, type: text}
       - {name: skica, label: Skica (ne objavljuj još), type: boolean}
       - {name: naslov_en, label: Naslov na engleskom, type: string}
