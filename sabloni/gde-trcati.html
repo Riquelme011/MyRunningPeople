@@ -1,0 +1,2 @@
+{% extends osnova %}{% block glavno %}<section class="staza mala"><div><h1>{{ 'Where to run' if en else 'Gde trčati' }}</h1><p>{{ _('Staze i parkovi za trčanje: dužina, podloga i kako da stigneš.') }}</p></div><svg class="crtez" aria-hidden="true"><use href="#s-mapa"/></svg></section>
+<section class="uzak"><div class="clanci">{% for b in lista %}{% include "kartica.html" %}{% endfor %}</div></section>{% endblock %}

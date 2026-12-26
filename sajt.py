@@ -17,7 +17,7 @@ DAYS = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
 DRZAVE_EN = {"Srbija": "Serbia", "Hrvatska": "Croatia", "Slovenija": "Slovenia", "Bosna i Hercegovina": "Bosnia and Herzegovina", "Crna Gora": "Montenegro", "Severna Makedonija": "North Macedonia",
     "Portugal": "Portugal", "Italija": "Italy", "Češka": "Czechia", "Nemačka": "Germany", "Austrija": "Austria", "Velika Britanija": "United Kingdom", "Španija": "Spain", "Danska": "Denmark", "Norveška": "Norway",
     "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "Malta": "Malta", "Poljska": "Poland", "Letonija": "Latvia", "Brazil": "Brazil", "SAD": "USA", "Australija": "Australia", "Južna Afrika": "South Africa"}
-PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy"}
+PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy"}
 PUT_CEO = {}      # srpski put -> engleski put, za strane koje sajt sam pravi
 DANI = "ponedeljak utorak sreda četvrtak petak subota nedelja".split()
 yml = lambda p: yaml.safe_load((K / p).read_text("utf-8")) or []
@@ -114,21 +114,23 @@ u_html = lambda t: nh3.clean(markdown.markdown(t, extensions=["extra", "sane_lis
 golo = lambda h: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h)).strip()
 skrati = lambda t: t[:150].rsplit(" ", 1)[0] + "…" if len(t) > 150 else t
 
-def ucitaj_tekstove(vrsta, skice=False):
-    out = []
+def ucitaj_tekstove(vrsta, skice=False, danas=None):
+    """Tekst sa budućim datumom čeka svoj dan: noćno osvežavanje ga tada samo objavi."""
+    out = []; mesta = js("podaci/mesta.json") if (K / "podaci/mesta.json").exists() else {}
     for f in sorted((K / "sadrzaj" / vrsta).glob("*.md")):
         m = re.match(r"---\s*\n(.*?)\n---\s*\n(.*)", f.read_text("utf-8"), re.S)
         if not m: print(f"PRESKOČEN tekst bez zaglavlja: {f.name}"); continue
         z = yaml.safe_load(m[1]) or {}
         if (z.get("skica") and not skice) or not z.get("naslov"): continue
         dat = d(z.get("datum") or date.today())
-        html = u_html(m[2])
+        if danas and dat > danas and not skice: continue
+        html = u_html(m[2]); foto = (mesta.get(z.get("mesto")) or {}).get("foto")
         cist = golo(html); en = None
         if z.get("naslov_en") and z.get("tekst_en"):
             he = u_html(z["tekst_en"]); en = dict(naslov=z["naslov_en"], opis=z.get("opis_en") or skrati(golo(he)), html=Markup(he), slika_opis=z.get("slika_opis_en") or "")
         s = slug(re.sub(r"^\d{4}-\d\d-\d\d-", "", f.stem))
         out.append(dict(naslov=z["naslov"], autor=z.get("autor") or "My Running People", grad=z.get("grad") or "", datum=dat, tekst=datum_tekst(dat, dat),
-                        slika=z.get("slika") or "", slika_opis=z.get("slika_opis") or "", medija=[dict(x, klip=str(x["fajl"]).endswith(".mp4")) for x in z.get("medija") or [] if x.get("fajl")], opis=z.get("opis") or skrati(cist),
+                        slika=z.get("slika") or (f"/gradovi/{foto['fajl']}" if foto else ""), foto=foto if foto and not z.get("slika") else None, ukratko=z.get("ukratko") or [], mapa=z.get("mapa") or "", slika_opis=z.get("slika_opis") or "", medija=[dict(x, klip=str(x["fajl"]).endswith(".mp4")) for x in z.get("medija") or [] if x.get("fajl")], opis=z.get("opis") or skrati(cist),
                         html=Markup(html), slug=s, skica=bool(z.get("skica")), prevod=en, kategorija=z.get("kategorija") if z.get("kategorija") in ("Patike", "Odeća i dodaci", "Istraživanja", "Ishrana") else "", gost=z.get("gost") or "", trajanje=z.get("trajanje") or "", youtube=z.get("youtube") or "", spotify=z.get("spotify") or "",
                         plejer=plejer(z.get("youtube")) or plejer(z.get("spotify")), vrsta=vrsta, url=f"{vrsta}/{s}/", minuta=max(1, round(len(cist.split()) / 200))))
     return sorted(out, key=lambda b: b["datum"], reverse=True)
@@ -255,7 +257,7 @@ def ucitaj_objave(cfg):
 def napravi(danas=None, pregled=None):
     danas = danas or date.today(); cfg = yml("podesavanja.yml"); cfg["adresa"] = cfg["adresa"].rstrip("/")
     sve_trke = ucitaj_trke(danas); stanje = js("podaci/stanje.json"); vesti = js("podaci/oprema.json"); sredi_vesti(vesti); recnik = yml("sabloni/en.yml")
-    tekstovi = {v: ucitaj_tekstove(v, skice=bool(pregled)) for v in ("blog", "podkast", "oprema")}
+    tekstovi = {v: ucitaj_tekstove(v, skice=bool(pregled), danas=danas) for v in ("blog", "podkast", "oprema", "gde-trcati")}
     put = ucitaj_putovanja(cfg, danas); mreze = ucitaj_objave(cfg); gradovi = js("podaci/gradovi.json")
     vreme = js("podaci/vreme.json"); PUT_CEO.clear(); teme = [] if pregled else tematske(sve_trke); PUT_CEO.update({x["put"]: x["put_en"] for x in teme}); PUT_CEO["trke/ovog-vikenda/"] = "en/races/this-weekend/"
     env = Environment(loader=FileSystemLoader(K / "sabloni"), autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True, undefined=StrictUndefined)
@@ -286,11 +288,12 @@ def napravi(danas=None, pregled=None):
         fotke = sorted({t["mesto"]: t["foto"] for t in trke if t["foto"]}.items())
         T = {v: [tekst_na_jeziku(b, en) for b in lista] for v, lista in tekstovi.items()}
         for t in trke: t["blog"] = [b for b in T["podkast"] + T["blog"] if b["grad"] == t["grad"]]
+        env.globals["gde_trcati"] = bool(T["gde-trcati"])
         ub = lambda b: adr(b["url"], b["jezik"] == "en")   # tekst bez prevoda vodi na srpsku stranu
         env.globals.update(imena_agencija=(" and " if en else " i ").join(a["agencija"] for a in put["agencije"]), _=_, en=en, jez=jez, u=lambda p="": adr(p, en), ub=ub, osvezeno=datum_tekst(d(stanje["osvezeno"]), d(stanje["osvezeno"]), en) + ("" if not en else "."),
                            kratko=lambda x: x if len(x) < 10 else datum_tekst(d(x), d(x), en))
         def dodaj(p, sablon, naslov, opis, **k):
-            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "trke", "moja-sezona", "prijava", "odjava", "privatnost") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
+            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
             drugi = p if ima else p.split("/")[0] + "/"
             put = adresa_puta(p, en)
             strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, **k})
@@ -310,7 +313,8 @@ def napravi(danas=None, pregled=None):
         dodaj("podkast/", "podkast.html", f"{_('Podkast')} | {naz}", _("Razgovori sa trkačima o trkama, treninzima i putovanjima."), lista=T["podkast"])
         if P: dodaj("putovanja/", "putovanja.html", f"{_('Putovanja na trke')} | {naz}", _("Organizovana putovanja na trke: datumi, cene i link ka agenciji."), lista=P)
         dodaj("oprema/", "oprema.html", f"{_('Oprema i istraživanja')} | {naz}", _("Novi modeli, testovi i nauka o trčanju i ishrani."), lista=T["oprema"])
-        for v, sab in (("blog", "clanak.html"), ("oprema", "clanak.html"), ("podkast", "epizoda.html")):
+        if T["gde-trcati"]: dodaj("gde-trcati/", "gde-trcati.html", f"{_('Gde trčati')} | {naz}", _("Staze i parkovi za trčanje: dužina, podloga i kako da stigneš."), lista=T["gde-trcati"])
+        for v, sab in (("gde-trcati", "clanak.html"), ("blog", "clanak.html"), ("oprema", "clanak.html"), ("podkast", "epizoda.html")):
             for b in T[v]:
                 if en and b["jezik"] != "en": continue
                 dodaj(b["url"], sab, f"{b['naslov']} | {naz}", b["opis"], b=b, trke=[t for t in trke if b["grad"] and t["grad"] == b["grad"]][:3])

@@ -455,6 +455,13 @@ def main():
     if CFG["izvori"].get("fotografije"): slike_gradova(gradovi, imena); slike_znamenitosti(gradovi, imena); male_slike()
     if CFG["izvori"].get("opisi"): opisi(gradovi, imena)
     sacuvaj("gradovi.json", gradovi)
+    # fotografije mesta iz sekcije Gde trčati (polje "mesto" je naslov članka na Vikipediji)
+    mesta = ucitaj("mesta.json") if (P / "mesta.json").exists() else {}
+    for f in (P.parent / "sadrzaj/gde-trcati").glob("*.md"):
+        z = yaml.safe_load(f.read_text("utf-8").split("\n---", 1)[0].removeprefix("---")) or {}
+        if z.get("mesto"): mesta.setdefault(z["mesto"], dict(en=z["mesto"]))
+    if CFG["izvori"].get("fotografije"): slike_gradova(mesta, sorted(mesta))
+    sacuvaj("mesta.json", mesta)
 
     if date.today().weekday() == 0 or "--linkovi" in sys.argv:      # ponedeljkom
         for t in rucne:

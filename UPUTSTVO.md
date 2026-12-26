@@ -37,6 +37,10 @@ Izvore dodaješ ili brišeš u `podesavanja.yml` pod `vesti`. Naslovi su na engl
 
 Može i bez uređivača: dodaj `.md` fajl u `sadrzaj/blog` po uzoru na postojeći.
 
+**Gde trčati**: vodiči za staze i parkove su u `sadrzaj/gde-trcati`. Pišu se unapred, uz datum kad izlazi objava „Gde trčati“ na Instagramu.
+
+**Zakazivanje**: svaki tekst sa budućim datumom čeka svoj dan i tada se sam objavi, u noći pre jutra tog datuma.
+
 ## 5. Dodavanje trke ručno
 Kopiraj jedan red u `podaci/trke.yml` i promeni podatke. Nov grad na našem području sajt sam nađe na mapi. Za drugi strani grad dodaj red i u `podaci/gradovi.json`.
 

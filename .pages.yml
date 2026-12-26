@@ -68,3 +68,31 @@ content:
       - {name: opis_en, label: Opis na engleskom, type: text}
       - {name: tekst_en, label: Tekst na engleskom, type: text}
       - {name: body, label: Tekst, type: rich-text}
+  - name: gde-trcati
+    label: Gde trčati
+    type: collection
+    path: sadrzaj/gde-trcati
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view: {fields: [naslov, datum], primary: naslov, sort: [datum], default: {sort: datum, order: desc}}
+    fields:
+      - {name: naslov, label: Naslov, type: string, required: true}
+      - {name: datum, label: "Datum objave (budući datum čeka svoj dan)", type: date, required: true}
+      - {name: grad, label: "Grad (isto kao u kalendaru)", type: string}
+      - {name: mesto, label: "Mesto, za automatsku fotografiju (npr. Košutnjak)", type: string}
+      - {name: slika, label: Tvoja fotografija, type: image}
+      - {name: opis, label: Kratak opis, type: text}
+      - {name: mapa, label: Link ka mapi, type: string}
+      - name: ukratko
+        label: Ukratko
+        type: object
+        list: true
+        fields:
+          - {name: ime, label: Naziv, type: string}
+          - {name: ime_en, label: Naziv na engleskom, type: string}
+          - {name: v, label: Podatak, type: string}
+          - {name: v_en, label: Podatak na engleskom, type: string}
+      - {name: skica, label: Skica (ne objavljuj još), type: boolean}
+      - {name: naslov_en, label: Naslov na engleskom, type: string}
+      - {name: opis_en, label: Opis na engleskom, type: text}
+      - {name: tekst_en, label: Tekst na engleskom, type: text}
+      - {name: body, label: Tekst, type: rich-text}

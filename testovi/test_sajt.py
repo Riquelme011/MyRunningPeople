@@ -100,3 +100,7 @@ def test_putovanja_bez_duplikata(monkeypatch):
     monkeypatch.setattr(sajt, "yml", lambda f: dict(agencije=[dict(agencija="A", sajt="", procitano=date(2026, 12, 26), putovanja=[lis]), dict(agencija="B", sajt="", procitano=date(2026, 12, 26), putovanja=[lis, ber])]))
     x = sajt.ucitaj_putovanja(dict(putovanja=True), date(2026, 12, 26))
     assert [(q["grad"], q["agencija"]) for q in x["putovanja"]] == [("Lisabon", "A"), ("Berlin", "B")]
+
+def test_zakazan_tekst():
+    ima = lambda dan: "kosutnjak" in [b["slug"] for b in sajt.ucitaj_tekstove("gde-trcati", danas=dan)]
+    assert not ima(date(2027, 1, 18)) and ima(date(2027, 1, 19))
