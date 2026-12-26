@@ -91,3 +91,6 @@ iframe{width:100%;border:0;border-radius:8px;margin:20px 0}iframe.video{aspect-r
 .sledece a+a{border-left-color:#ffffff40}.sledece a.vidi{background:var(--zuto);color:#221512}.sledece a.vidi b{color:#221512}
 .t-patike{--c:#ffd91a;--a:#221512;--b:#fff}.t-odeca{--c:#221512;--a:#ffd91a;--b:#fff}.t-satovi{--c:#ece6da;--a:#221512;--b:#ffd91a}.t-ishrana{--c:#ffd91a;--a:#fff;--b:#221512}.t-trening{--c:#ece6da;--a:#221512;--b:#ffd91a}.t-price{--c:#221512;--a:#fff;--b:#ffd91a}
 .t-blog,.t-oprema{--c:#221512;--a:#fff;--b:#ffd91a}.t-podkast{--c:#ffd91a;--a:#221512;--b:#fff}
+.vrh{position:sticky;top:0;z-index:10}.preskoci:focus{z-index:11}html{scroll-padding-top:72px}.mesec h2{top:72px}
+@media(max-width:900px){.vrh{padding-block:4px 0}.vrh nav{flex-wrap:nowrap;gap:0;justify-content:space-between;overflow-x:auto;scrollbar-width:none}.vrh nav::-webkit-scrollbar{display:none}.vrh nav a{white-space:nowrap;font-size:15px;padding-right:9px}.vrh nav a:last-child{padding-right:0}html{scroll-padding-top:104px}.mesec h2{top:108px}}
+@media(min-width:600px) and (max-width:900px){.vrh nav{justify-content:flex-start;gap:18px}}
