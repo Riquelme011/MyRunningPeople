@@ -63,3 +63,8 @@ def test_oprema():
 def test_partner():
     p = sajt.partner({"partneri": {"smestaj": "https://p.rs/?u={url_kodiran}"}}, "smestaj", "https://b.com/?a=1&b=2")
     assert p == dict(url="https://p.rs/?u=https%3A%2F%2Fb.com%2F%3Fa%3D1%26b%3D2", placen=True)
+
+def test_mesto():
+    assert osvezi.mesto_iz("Zagreb, ispred biblioteke") == "Zagreb"
+    assert osvezi.mesto_iz("ul. Ksavera Šandora Đalskog, 49210 Zabok") == "Zabok"
+    assert osvezi.mesto_iz("ul. Ksavera Šandora Đalskog") == ""

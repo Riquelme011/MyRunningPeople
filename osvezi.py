@@ -68,12 +68,18 @@ def utrka(html, poznate, detalji, danas, osnova="https://www.utrka.com/"):
         put = a[0][0]; sifra = "utrka:" + put.split("/utrke/")[1].split("/")[0]
         t = dict(naziv=ime.rstrip("."), datum=dan, izvor="Utrka.com", id=sifra, link=urljoin(osnova, put))
         stara = poznate.get(sifra)
-        if stara and stara["datum"] == dan: t.update({k: stara.get(k) or "" for k in ("grad", "vreme")}, distance=stara.get("distance") or [])
+        if stara and stara["datum"] == dan and not ULICA.search(stara["grad"]): t.update({k: stara.get(k) or "" for k in ("grad", "vreme")}, distance=stara.get("distance") or [])
         else:
             try: t.update(utrka_detalji(detalji(t["link"].rstrip("/") + "/info/")))
             except Exception as e: print("utrka", sifra, e); continue
         if t.get("grad"): out.append(t)
     return out
+
+ULICA = re.compile(r"^(ul\.|ulica|trg|šetalište|avenija|\d)|\d+\w?$", re.I)
+def mesto_iz(tekst):
+    """„Zagreb, ispred biblioteke“ -> Zagreb; „ul. Neka 5, 49210 Zabok“ -> Zabok."""
+    delovi = [re.sub(r"^\d{5}\s+", "", x.strip()) for x in tekst.split(",")]
+    return next((x for x in delovi if x and not ULICA.search(x)), "")
 
 def utrka_detalji(html):
     r = [x.strip() for x in BeautifulSoup(html, "html.parser").stripped_strings]
@@ -90,7 +96,7 @@ def utrka_detalji(html):
         elif re.fullmatch(r"maraton.*", x, re.I): dist.append(42.2)
         elif k: dist.append(round(float(k[1].replace(",", ".")), 1))
     f = lambda k: f"{k:g} km".replace(".", ",")
-    return dict(grad=r[m + 1].split(",")[0].strip(), vreme=(sat and sat[4]) or "", distance=[f(k) for k in sorted(set(dist))])
+    return dict(grad=mesto_iz(r[m + 1]), vreme=(sat and sat[4]) or "", distance=[f(k) for k in sorted(set(dist))])
 
 def ical(tekst, izvor):
     tekst, out = re.sub(r"\r?\n[ \t]", "", tekst), []
@@ -168,6 +174,7 @@ def pubmed(upit, koliko=6):
 def radovi(rez):
     out = []
     for i in rez["uids"]:
+        if re.match(r"(correct|corrig|errat|retract)", rez[i]["title"], re.I): continue
         x = rez[i]; g = re.match(r"\d{4}", x.get("sortpubdate") or x.get("pubdate") or "")
         out.append(dict(naslov=BeautifulSoup(unescape(x["title"]), "html.parser").get_text().rstrip("."), link=f"https://pubmed.ncbi.nlm.nih.gov/{i}/", datum=g[0] if g else "", izvor=x.get("fulljournalname") or "PubMed"))
     return out
