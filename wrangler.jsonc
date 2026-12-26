@@ -1,0 +1,7 @@
+{
+  // Podešavanje za Cloudflare. Sajt se pravi komandom sajt.py u folder dist.
+  "name": "myrunningpeople",
+  "main": "server/worker.js",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "404-page" }
+}

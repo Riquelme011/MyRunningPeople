@@ -9,12 +9,12 @@ Sajt se sam osvežava svake noći. Ti dodaješ samo blogove, epizode podkasta i 
 4. **Settings > Actions > General > Workflow permissions**: izaberi *Read and write permissions* i sačuvaj.
 
 ## 2. Objavi na Cloudflare
-1. Na dash.cloudflare.com napravi besplatan nalog, pa **Workers & Pages > Create > Pages > Connect to Git** i izaberi `trke-sajt`.
+1. Na dash.cloudflare.com otvori **Workers & Pages > Create application > From Git repository > GitHub** i izaberi projekat.
 2. Upiši:
+   - Project name: `myrunningpeople`
    - Build command: `pip install -r requirements.txt && python sajt.py`
-   - Build output directory: `dist`
-   - Environment variable: `PYTHON_VERSION` = `3.12`
-3. Dobijaš adresu oblika `ime.pages.dev`. Upiši je u `podesavanja.yml` u red `adresa`.
+   - Deploy command: `npx wrangler deploy`
+3. Dobijenu adresu upiši u `podesavanja.yml` u red `adresa`.
 
 ## 3. Prvo osvežavanje
 Na GitHubu otvori **Actions > Noćno osvežavanje > Run workflow**. Posle toga radi samo, svake noći oko 3-5 h.
