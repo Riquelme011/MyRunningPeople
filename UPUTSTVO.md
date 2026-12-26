@@ -87,11 +87,17 @@ Agencija „rasprodato“ prikazuje samo kao pečat na slici, pa to ne može pou
 
 ## Nedeljni mejl sa trkama
 
-Sajt svake nedelje sam sastavi spisak trka na adresi `/trke.xml` (engleski: `/en/races.xml`). Servis za mejlove koji podržava „RSS to email“ može da ga šalje prijavljenima, bez tvog rada:
+**Prijava.** Ljudi se prijavljuju na `/prijava/` (i na početnoj). Spisak je u Cloudflare skladištu na tvom nalogu, nikad na GitHubu, jer je repozitorijum javan.
 
-1. Otvori nalog na servisu po izboru i napravi stranu za prijavu.
-2. Napravi automatsku kampanju tipa RSS i nalepi adresu `https://myrunningpeople.riquelme011.workers.dev/trke.xml`, slanje jednom nedeljno.
-3. Link ka strani za prijavu upiši u `podesavanja.yml`, polje `mejl_prijava`. Dugme „Šalji mi ovo mejlom“ se tada pojavi na strani Trke ovog vikenda.
+**Tvoja strana sa spiskom.** `https://myrunningpeople.riquelme011.workers.dev/upravljanje/`. Tu vidiš prijavljene, dodaješ ljude ručno, brišeš i preuzimaš tabelu za Excel. Prvo podesi lozinku:
+
+1. Cloudflare → Workers & Pages → `myrunningpeople` → Settings → Variables and Secrets → Add.
+2. Type: **Secret**. Name: `ADMIN_LOZINKA`. Value: lozinka od bar 12 znakova, koju ne koristiš nigde drugde.
+3. Klikni Deploy.
+
+Ručno dodaj samo ljude koji su ti rekli da žele mejlove.
+
+**Slanje.** Za slanje treba sopstveni domen i servis za mejlove. Spisak trka se sam sastavlja na `/trke.xml` (engleski `/en/races.xml`), pa servis sa opcijom „RSS to email“ može da ga šalje jednom nedeljno. U svaki mejl ide link za odjavu: `/odjava/?m=ADRESA`.
 
 ## Šta se još samo pravi
 

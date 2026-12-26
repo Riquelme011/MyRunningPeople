@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="sr-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Prijavljeni | My Running People</title>
+<link rel="icon" href="/ikona.svg" type="image/svg+xml"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap"><link rel="stylesheet" href="/stil.css"></head><body>
+<header class="vrh"><a class="znak" href="/"><img src="/logo.svg" alt="My Running People" width="234" height="40"></a></header>
+<main class="uzak upr"><h1>Prijavljeni</h1><p class="poruka" role="status"></p>
+<form id="ulaz" class="obrazac"><label>Lozinka<input type="password" name="lozinka" autocomplete="current-password" required></label><button class="dugme">Otvori spisak</button></form>
+<div id="spisak" hidden><p><strong id="broj"></strong></p>
+<form id="dodaj" class="obrazac"><label>Ime i prezime<input name="ime" autocomplete="off" required maxlength="80"></label><label>Mejl<input name="mejl" type="email" autocomplete="off" required maxlength="160"></label><label class="kvak"><input type="checkbox" name="saglasnost" required><span>Osoba mi je rekla da želi da dobija mejlove</span></label><button class="dugme">Dodaj</button></form>
+<p><label>Traži <input type="search" id="trazi" placeholder="Ime ili mejl"></label> <button type="button" class="dugme obris" id="csv">Preuzmi za Excel</button></p>
+<div class="tabela"><table><thead><tr><th>Ime i prezime</th><th>Mejl</th><th>Datum</th><th>Kako</th><th></th></tr></thead><tbody></tbody></table></div></div></main>
+<script src="/upravljanje/upravljanje.js" defer></script></body></html>

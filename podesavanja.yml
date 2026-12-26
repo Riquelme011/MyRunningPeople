@@ -21,7 +21,7 @@ google_restorani: false
 # Tvoje poslednje objave na početnoj. Osvežavaju se same kad u GitHub dodaš tajni ključ BUFFER_KLJUC (vidi UPUTSTVO.md)
 buffer_organizacija: 6b2fa30d2a13677efdcfb5f2
 objave: true
-mejl_prijava: ""                           # link ka strani za prijavu na nedeljni mejl (vidi UPUTSTVO.md)
+prijava: true                              # prijava na nedeljni mejl; spisak je na /upravljanje/
 putovanja: true                            # sekcija Putovanja (podaci/putovanja.yml)
 
 izvori:

@@ -94,4 +94,15 @@ if(mapa&&lista){const NS='http://www.w3.org/2000/svg',plat=jedan('.platno',mapa)
  mapa.addEventListener('click',e=>{const b=e.target.closest('button');if(!svg||!b)return;if(b.dataset.pogled)pogled(b.dataset.pogled);if(b.dataset.zum)zum(+b.dataset.zum)});
  for(const b of dug)b.addEventListener('click',()=>{const m=b.dataset.prikaz==='mapa';mapa.hidden=!m;lista.hidden=m;for(const d of dug)d.setAttribute('aria-pressed',d===b);if(m)otvoriMapu()});
  lista.parentElement.addEventListener('filtrirano',()=>{izabran='';naredne();crtaj()})}
+
+// ---------- prijava i odjava za nedeljni mejl
+const PG=EN?{ime:'Please enter your name.',mejl:'That email address does not look right.',saglasnost:'Please tick the box to agree.',previse:'Too many attempts. Please wait a minute.',x:'It did not work this time. Please try again.'}:{ime:'Upiši ime i prezime.',mejl:'Mejl adresa nije ispravna.',saglasnost:'Štikliraj polje da pristaješ.',previse:'Previše pokušaja. Sačekaj minut.',x:'Nije uspelo. Pokušaj ponovo.'};
+for(const f of sve('form.prijava,form.odjava')){const pr=f.matches('.prijava'),por=jedan('.poruka',f),d=jedan('button',f);
+ if(!pr){const m=new URLSearchParams(location.search).get('m');if(m)f.mejl.value=m}
+ f.addEventListener('submit',async e=>{e.preventDefault();const x=pr?{ime:f.ime.value,mejl:f.mejl.value,sajt:f.sajt.value,saglasnost:f.saglasnost.checked,jezik:EN?'en':'sr'}:{mejl:f.mejl.value};
+  const lose=k=>{por.textContent=PG[k]||PG.x;por.className='poruka greska';f[k]?.focus?.()};
+  if(pr&&x.ime.trim().length<2)return lose('ime');if(!/^\S+@\S+\.\S+$/.test(x.mejl.trim()))return lose('mejl');if(pr&&!x.saglasnost)return lose('saglasnost');
+  d.disabled=true;por.className='poruka';por.textContent='';
+  try{const r=await fetch(pr?'/api/prijava':'/api/odjava',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(x)}),o=await r.json().catch(()=>({}));if(!r.ok)return lose(o.greska);
+   por.textContent=pr?(EN?'You are on the list. See you at the start!':'Na spisku si. Vidimo se na startu!'):(EN?'Done. If the address was on the list, it is now deleted.':'Gotovo. Ako je adresa bila na spisku, sada je obrisana.');f.reset()}catch{lose('x')}finally{d.disabled=false}})}
 }

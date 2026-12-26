@@ -1,0 +1,2 @@
+{% extends osnova %}{% block glavno %}<section class="staza mala"><div><h1>{{ _('Odjava') }}</h1><p>{{ _('Upiši adresu i brišemo je sa spiska, zajedno sa imenom.') }}</p></div></section>
+<section class="uzak"><form class="obrazac odjava" novalidate><label>{{ _('Mejl') }}<input name="mejl" type="email" autocomplete="email" required maxlength="160"></label><button class="dugme">{{ _('Odjavi me') }}</button><p class="poruka" role="status"></p></form></section>{% endblock %}

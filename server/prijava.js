@@ -1,0 +1,68 @@
+// Prijave za nedeljni pregled. Spisak je u Cloudflare KV skladištu LJUDI, na nalogu vlasnika sajta, nikad u javnom repozitorijumu.
+const J = (x, status = 200) => new Response(JSON.stringify(x), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
+const MEJL = /^[^\s@"<>(),;:\\]{1,64}@(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}$/;
+const sredi = s => String(s ?? '').normalize('NFC').replace(/[\u0000-\u001f\u007f<>]/g, ' ').replace(/\s+/g, ' ').trim();
+const kljuc = m => 'p:' + m;
+
+function procitaj(x) {
+  const ime = sredi(x.ime).slice(0, 80), mejl = sredi(x.mejl).toLowerCase();
+  if (ime.length < 2) return { greska: 'ime' };
+  if (mejl.length > 160 || !MEJL.test(mejl)) return { greska: 'mejl' };
+  if (x.saglasnost !== true) return { greska: 'saglasnost' };
+  return { ime, mejl };
+}
+const isti = r => { const o = r.headers.get('origin'); return o ? o === new URL(r.url).origin : r.headers.get('sec-fetch-site') === 'same-origin'; };
+const telo = async r => {
+  if (!(r.headers.get('content-type') || '').startsWith('application/json')) return null;
+  const t = await r.text(); if (t.length > 2000) return null;
+  try { const x = JSON.parse(t); return x && typeof x === 'object' ? x : null; } catch { return null; }
+};
+const previse = async (env, r, sta) => env.OGRANICENJE ? !(await env.OGRANICENJE.limit({ key: sta + ':' + (r.headers.get('cf-connecting-ip') || '-') })).success : false;
+
+async function upisi(env, { ime, mejl }, izvor, jezik) {
+  if (await env.LJUDI.get(kljuc(mejl)) !== null) return false;
+  await env.LJUDI.put(kljuc(mejl), '1', { metadata: { ime, datum: new Date().toISOString().slice(0, 10), izvor, jezik } });
+  return true;
+}
+
+export async function prijava(request, env) {
+  if (!env.LJUDI) return J({ greska: 'nije-podeseno' }, 503);
+  if (!isti(request)) return J({ greska: 'zabranjeno' }, 403);
+  if (await previse(env, request, 'prijava')) return J({ greska: 'previse' }, 429);
+  const x = await telo(request); if (!x) return J({ greska: 'telo' }, 400);
+  if (x.sajt) return J({ ok: true });                       // skriveno polje popunjavaju samo roboti
+  const o = procitaj(x); if (o.greska) return J(o, 400);
+  await upisi(env, o, 'sajt', x.jezik === 'en' ? 'en' : 'sr');
+  return J({ ok: true });                                   // isti odgovor i kad je adresa već upisana
+}
+
+export async function odjava(request, env) {
+  if (!env.LJUDI) return J({ greska: 'nije-podeseno' }, 503);
+  if (!isti(request)) return J({ greska: 'zabranjeno' }, 403);
+  if (await previse(env, request, 'odjava')) return J({ greska: 'previse' }, 429);
+  const x = await telo(request), m = sredi(x?.mejl).toLowerCase();
+  if (!MEJL.test(m)) return J({ greska: 'mejl' }, 400);
+  await env.LJUDI.delete(kljuc(m)); return J({ ok: true });
+}
+
+async function vlasnik(request, env) {
+  const h = async s => new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)));
+  const [a, b] = await Promise.all([h((request.headers.get('authorization') || '').replace(/^Bearer /, '')), h(encodeURIComponent(env.ADMIN_LOZINKA))]);
+  let r = 0; for (let i = 0; i < a.length; i++) r |= a[i] ^ b[i]; return r === 0;
+}
+
+export async function ljudi(request, env) {
+  if (!env.LJUDI) return J({ greska: 'nije-podeseno' }, 503);
+  if (!env.ADMIN_LOZINKA || env.ADMIN_LOZINKA.length < 12) return J({ greska: 'nema-lozinke' }, 503);
+  if (!isti(request)) return J({ greska: 'zabranjeno' }, 403);
+  if (!await vlasnik(request, env)) { if (await previse(env, request, 'lozinka')) return J({ greska: 'previse' }, 429); return J({ greska: 'lozinka' }, 401); }
+  if (request.method === 'GET') {
+    const out = []; let cursor;
+    do { const l = await env.LJUDI.list({ prefix: 'p:', cursor }); for (const k of l.keys) out.push({ mejl: k.name.slice(2), ...k.metadata }); cursor = l.list_complete ? null : l.cursor; } while (cursor);
+    return J({ ljudi: out.sort((a, b) => (b.datum || '').localeCompare(a.datum || '') || a.mejl.localeCompare(b.mejl)) });
+  }
+  const x = await telo(request); if (!x) return J({ greska: 'telo' }, 400);
+  if (request.method === 'POST') { const o = procitaj(x); if (o.greska) return J(o, 400); return J({ ok: true, novo: await upisi(env, o, 'rucno', x.jezik === 'en' ? 'en' : 'sr') }); }
+  if (request.method === 'DELETE') { await env.LJUDI.delete(kljuc(sredi(x.mejl).toLowerCase())); return J({ ok: true }); }
+  return J({ greska: 'metod' }, 405);
+}

@@ -5,5 +5,8 @@
   "compatibility_date": "2026-10-01",
   // Pravi sajt i kad je polje "Build command" na Cloudflare-u prazno.
   "build": { "command": "python3 sajt.py" },
-  "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "404-page" }
+  "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "404-page" },
+  // Spisak prijavljenih. Bez id-a: Cloudflare ga sam napravi pri prvoj objavi i posle koristi isti.
+  "kv_namespaces": [{ "binding": "LJUDI" }],
+  "ratelimits": [{ "name": "OGRANICENJE", "namespace_id": "4201", "simple": { "limit": 6, "period": 60 } }]
 }

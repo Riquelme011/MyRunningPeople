@@ -1,0 +1,4 @@
+<form class="obrazac prijava" novalidate><label>{{ _('Ime i prezime') }}<input name="ime" autocomplete="name" required maxlength="80"></label><label>{{ _('Mejl') }}<input name="mejl" type="email" autocomplete="email" required maxlength="160"></label>
+<label class="medeno" aria-hidden="true">Website<input name="sajt" tabindex="-1" autocomplete="off"></label>
+<label class="kvak"><input type="checkbox" name="saglasnost" required><span>{{ _('Želim da dobijam nedeljni pregled trka na mejl.') }} <a href="{{ u('privatnost/') }}">{{ _('Kako čuvamo podatke') }}</a></span></label>
+<button class="dugme">{{ _('Prijavi me') }}</button><p class="poruka" role="status"></p></form>
