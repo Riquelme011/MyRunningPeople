@@ -97,6 +97,10 @@ Trkači šalju priče i slike na `/napisi-pricu/`. Čekaju te na `/upravljanje/`
 - **Ekipe za trčanje**: ekipa se prijavi na `/prijavi-ekipu/`, a ti je odobriš na `/upravljanje/`. One koje smo mi upisali su u `podaci/ekipe.yml`.
 - **Patike koje tek izlaze** su u `podaci/najave.yml`. Upisuje se samo ono što je brend javno objavio. Model sam nestaje kad mu prođe mesec izlaska.
 
+## MRP shop
+
+Pozadine i stikeri su u `static/shop/`, a pravi ih `alat/shop.py`. Novi natpis za stiker dodaje se u spisak `STIKERI` u tom fajlu i u spisak u `sajt.py`.
+
 ## Prijavljene trke
 
 Organizatori šalju trke na `/prijavi-trku/`. Čekaju te na `/upravljanje/`, ispod iste lozinke kao spisak za mejl. Tu ispraviš šta treba i klikneš **Odobri** ili **Obriši**. Odobrena trka ulazi u kalendar sledeće noći, a kad je obrišeš, sledeće noći i nestaje. Kad neka trka čeka, stiže poruka „Sajt traži pažnju“.
