@@ -1,0 +1,4 @@
+<article class="put{% if p.rasprodato %} puno{% endif %}">{% if p.foto and not pregled %}<img src="/gradovi/{{ p.foto.fajl }}" alt="" width="{{ p.foto.w }}" height="{{ p.foto.h }}" loading="lazy">{% else %}<svg class="plocica t-blog" aria-hidden="true"><use href="#s-mapa"/></svg>{% endif %}
+<h3>{{ p.mesto }}</h3><p>{{ p.trka }}<br>{{ p.tekst }}, {{ _('broj dana: %s', p.dana) }}<br><span class="tiho">{{ p.duz|join(' / ') }}</span></p>
+{% if p.rasprodato %}<p class="nema">{{ _('Rasprodato') }}</p>{% else %}<dl>{% for k, c in p.paketi.items() %}<div><dt>{{ _(paketi[k]) }}</dt><dd>{{ c }} €</dd></div>{% endfor %}</dl>
+<a class="dugme" href="{{ p.link }}" target="_blank" rel="noopener">{{ _('Pogledaj kod agencije') }}</a>{% endif %}{% if p.trka_strana %}<a class="otrci" href="{{ u(p.trka_strana) }}">{{ _('O trci') }}</a>{% endif %}</article>

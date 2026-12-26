@@ -4,6 +4,7 @@ opis: Kalendar trka za Srbiju, region i Evropu, sa smeštajem, prevozom i predlo
 opis_en: Race calendar for Serbia, the region and Europe, with places to stay, transport and things to do.
 adresa: https://myrunningpeople.riquelme011.workers.dev
 instagram: https://www.instagram.com/myrunningpeople
+tiktok: https://www.tiktok.com/@ristamajpipl
 email: ""                                  # npr. trke@tvoj-domen.rs (za prijavu trka)
 polazak: Belgrade                          # odakle se traži prevoz
 
@@ -16,6 +17,11 @@ partneri:
 
 # true tek kad u Cloudflare dodaš GOOGLE_MAPS_KEY (vidi UPUTSTVO.md)
 google_restorani: false
+
+# Tvoje poslednje objave na početnoj. Osvežavaju se same kad u GitHub dodaš tajni ključ BUFFER_KLJUC (vidi UPUTSTVO.md)
+buffer_organizacija: 6b2fa30d2a13677efdcfb5f2
+objave: true
+putovanja: true                            # sekcija Putovanja (podaci/putovanja.yml)
 
 izvori:
   runtrace: true

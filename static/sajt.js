@@ -5,6 +5,14 @@ const cisto=s=>s.toLowerCase().replace(/đ/g,'dj').normalize('NFD').replace(/[\u
 const EN=e=>e.closest('[lang]').lang==='en';
 // odbrojavanje
 for(const e of sve('[data-odbroj]')){const d=Math.round((Date.parse(e.dataset.odbroj)-Date.parse(danas))/864e5),en=EN(e);e.textContent=d>1?(en?`in ${d} days`:`još ${d} ${d%10===1&&d%100!==11?'dan':'dana'}`):d===1?(en?'tomorrow':'sutra'):d===0?(en?'today':'danas'):en?'under way or finished':'u toku ili održana'}
+// naslovna: slike se smenjuju, a prelaz mišem preko trke odmah pokazuje njen grad
+for(const n of sve('.naslovna')){const sl=sve('.slajd',n),tr=sve('a',n.nextElementSibling||n),dug=n.querySelector('.stani');if(!dug||tr.length!==sl.length)continue;
+ let i=0,ide=!matchMedia('(prefers-reduced-motion:reduce)').matches,drzi=false;
+ const idi=k=>{i=k;for(const l of[sl,tr])l.forEach((e,j)=>e.classList.toggle('vidi',j===k));const s=sl[(k+1)%sl.length].querySelector('img');s.loading='eager'};
+ const natpis=()=>dug.textContent=ide?dug.dataset.stani:dug.dataset.pusti;dug.hidden=false;natpis();
+ dug.addEventListener('click',()=>{ide=!ide;natpis()});
+ tr.forEach((a,k)=>{for(const e of['pointerenter','focus'])a.addEventListener(e,()=>{drzi=true;idi(k)});for(const e of['pointerleave','blur'])a.addEventListener(e,()=>{drzi=false})});
+ idi(0);setInterval(()=>{if(ide&&!drzi&&!document.hidden)idi((i+1)%sl.length)},6000)}
 // filteri
 for(const f of sve('.filteri')){
  const kut=f.parentElement,en=EN(f),lista=kut.querySelector('.lista'),redovi=sve('.trka',lista),prazno=kut.querySelector('.prazno'),q=f.elements;

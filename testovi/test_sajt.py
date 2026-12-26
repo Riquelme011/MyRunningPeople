@@ -66,6 +66,11 @@ def test_partner():
     p = sajt.partner({"partneri": {"smestaj": "https://p.rs/?u={url_kodiran}"}}, "smestaj", "https://b.com/?a=1&b=2")
     assert p == dict(url="https://p.rs/?u=https%3A%2F%2Fb.com%2F%3Fa%3D1%26b%3D2", placen=True)
 
+def test_objave():
+    n = dict(channelService="tiktok", sentAt="2026-12-26T08:00:00Z", text="Trka", assets=[dict(source="https://www.tiktok.com/@x/video/1?utm=2", thumbnail="https://s/1.webp")])
+    x = osvezi.objave([n, dict(n, sentAt=None), dict(n, channelService="instagram", externalLink="https://instagram.com/p/a/")])
+    assert len(x) == 2 and x[0]["link"] == "https://www.tiktok.com/@x/video/1" and x[1]["link"].endswith("/p/a/")
+
 def test_mesto():
     assert osvezi.mesto_iz("Zagreb, ispred biblioteke") == "Zagreb"
     assert osvezi.mesto_iz("ul. Ksavera Šandora Đalskog, 49210 Zabok") == "Zabok"

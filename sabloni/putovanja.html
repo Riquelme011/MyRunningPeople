@@ -1,0 +1,5 @@
+{% extends osnova %}{% block glavno %}
+<section class="staza mala"><div><h1>{{ _('Putovanja na trke') }}</h1><p>{{ _('Ne moraš sve sam. Ovo su putovanja agencije %s, koja vodi trkače na trke po svetu.', agencija.agencija) }}</p></div><svg class="crtez" aria-hidden="true"><use href="#s-mapa"/></svg></section>
+<section class="uzak"><p class="napomena">{{ _('Cene i slobodna mesta zapisani su sa sajta agencije %s Prijava i plaćanje idu direktno kod njih, pa pre uplate proveri šta je uključeno.', kratko(agencija.procitano|string)) }}</p>
+<div class="putevi">{% for p in lista %}{% include "putovanje.html" %}{% endfor %}</div>
+<p><a class="dugme obris" href="{{ agencija.sajt }}" target="_blank" rel="noopener">{{ _('Sva putovanja na sajtu agencije') }}</a></p></section>{% endblock %}

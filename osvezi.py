@@ -1,6 +1,6 @@
 """Noćno osvežavanje: čita izvore, dopunjava gradove i znamenitosti, proverava linkove.
 Ako izvor zakaže, stari podaci ostaju, a upozorenje ide u podaci/stanje.json."""
-import json, re, sys, time, unicodedata
+import json, os, re, sys, time, unicodedata
 from html import unescape
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -249,6 +249,30 @@ def slike_gradova(gradovi, imena, najvise=90):
                 break
             except Exception as e: print("foto", ime, clanak, repr(e)[:120])
 
+def objave(cvorovi):
+    """Javni deo poslatih objava: mreža, datum, tekst, link i sličica."""
+    out = []
+    for n in cvorovi:
+        a = next((a for a in n.get("assets") or [] if a.get("thumbnail")), None)
+        if n["channelService"] not in ("instagram", "tiktok") or not n.get("sentAt") or not a: continue
+        veza = n.get("externalLink") or (a["source"] if "tiktok.com/@" in a.get("source", "") else "")
+        out.append(dict(mreza=n["channelService"], datum=n["sentAt"][:10], tekst=n.get("text") or "", link=veza.split("?")[0], slika=a["thumbnail"]))
+    return sorted(out, key=lambda x: x["datum"], reverse=True)[:20]
+
+def osvezi_objave():
+    kljuc = os.environ.get("BUFFER_KLJUC")
+    if not kljuc: return
+    upit = """query($o: OrganizationId!) { posts(first: 40, input: {organizationId: $o, filter: {status: [sent]}, sort: [{field: createdAt, direction: desc}]}) {
+      edges { node { text sentAt channelService externalLink assets { source thumbnail } } } } }"""
+    try:
+        r = requests.post("https://api.buffer.com", timeout=30, headers={"Authorization": f"Bearer {kljuc}"}, json=dict(query=upit, variables={"o": CFG["buffer_organizacija"]}))
+        if r.status_code in (401, 403): raise RuntimeError("ključ ne važi ili je istekao")
+        r.raise_for_status(); x = r.json()
+        if x.get("errors"): raise RuntimeError(x["errors"][0].get("message", "greška")[:120])
+        nove = objave(e["node"] for e in x["data"]["posts"]["edges"])
+        if nove: sacuvaj("objave.json", nove)
+    except Exception as e: upozorenja.append(f"Buffer: {e}. Na sajtu ostaju ranije objave.")
+
 def main():
     danas = date.today().isoformat(); trke = ucitaj("automatski.json"); brojevi = {}
     if CFG["izvori"].get("runtrace"):
@@ -259,7 +283,10 @@ def main():
         trke, brojevi["Utrka.com"] = osvezi_izvor("Utrka.com", lambda: utrka(preuzmi("https://www.utrka.com/"), poznate, detalji, danas), trke, danas)
     for iz in CFG["izvori"].get("ical") or []:
         trke, brojevi[iz["naziv"]] = osvezi_izvor(iz["naziv"], lambda iz=iz: ical(preuzmi(iz["url"]), iz), trke, danas)
-    osvezi_opremu(date.today())
+    osvezi_opremu(date.today()); osvezi_objave()
+    put = yaml.safe_load((P / "putovanja.yml").read_text("utf-8"))
+    if CFG.get("putovanja") and (date.today() - put["procitano"]).days > 21 and any(str(x["od"]) > danas for x in put["putovanja"]):
+        upozorenja.append(f"Putovanja: cene i slobodna mesta nisu provereni od {put['procitano']:%d.%m.%Y}. Pogledaj {put['sajt']} i ispravi podaci/putovanja.yml.")
     granica = (date.today() - timedelta(days=30)).isoformat()
     trke = sorted((t for t in trke if t["datum"] >= granica), key=lambda t: (t["datum"], t["naziv"]))
     sacuvaj("automatski.json", trke)

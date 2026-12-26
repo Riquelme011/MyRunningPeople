@@ -2082,5 +2082,162 @@
   ],
   "osm_provera": "2026-12-26",
   "foto_provera": "2026-12-26"
+ },
+ "Alikante": {
+  "en": "Alicante",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 38.3452,
+  "lon": -0.481,
+  "znamenitosti": [
+   {
+    "naziv": "Tvrđava Santa Barbara",
+    "naziv_en": "Santa Bárbara Castle"
+   },
+   {
+    "naziv": "Esplanada",
+    "naziv_en": "Explanada de España"
+   },
+   {
+    "naziv": "Plaža Postiget",
+    "naziv_en": "Postiguet Beach"
+   },
+   {
+    "naziv": "Četvrt Santa Kruz",
+    "naziv_en": "Santa Cruz quarter"
+   }
+  ],
+  "foto_clanak": "Santa Bárbara Castle (Alicante)"
+ },
+ "Malta": {
+  "en": "Sliema",
+  "drzava": "Malta",
+  "kod": "mt",
+  "lat": 35.9122,
+  "lon": 14.5042,
+  "znamenitosti": [
+   {
+    "naziv": "Valeta",
+    "naziv_en": "Valletta"
+   },
+   {
+    "naziv": "Konkatedrala Svetog Jovana",
+    "naziv_en": "St John's Co-Cathedral"
+   },
+   {
+    "naziv": "Gornji Barakini vrtovi",
+    "naziv_en": "Upper Barrakka Gardens"
+   },
+   {
+    "naziv": "Mdina",
+    "naziv_en": "Mdina"
+   }
+  ],
+  "foto_clanak": "Valletta",
+  "prikaz_en": "Malta"
+ },
+ "Varšava": {
+  "en": "Warsaw",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad",
+    "naziv_en": "Old Town Market Square"
+   },
+   {
+    "naziv": "Kraljevski dvorac",
+    "naziv_en": "Royal Castle"
+   },
+   {
+    "naziv": "Park Lazjenki",
+    "naziv_en": "Łazienki Park"
+   },
+   {
+    "naziv": "Palata kulture i nauke",
+    "naziv_en": "Palace of Culture and Science"
+   }
+  ],
+  "foto_clanak": "Warsaw Old Town"
+ },
+ "Temišvar": {
+  "en": "Timisoara",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 45.7489,
+  "lon": 21.2087,
+  "znamenitosti": [
+   {
+    "naziv": "Trg Ujedinjenja",
+    "naziv_en": "Union Square"
+   },
+   {
+    "naziv": "Trg Pobede",
+    "naziv_en": "Victory Square"
+   },
+   {
+    "naziv": "Saborna crkva",
+    "naziv_en": "Metropolitan Cathedral"
+   },
+   {
+    "naziv": "Park ruža",
+    "naziv_en": "Rose Park"
+   }
+  ],
+  "foto_clanak": "Timișoara"
+ },
+ "Riga": {
+  "en": "Riga",
+  "drzava": "Letonija",
+  "kod": "lv",
+  "lat": 56.9496,
+  "lon": 24.1052,
+  "znamenitosti": [
+   {
+    "naziv": "Kuća Crnoglavih",
+    "naziv_en": "House of the Blackheads"
+   },
+   {
+    "naziv": "Ulica Alberta",
+    "naziv_en": "Alberta Street"
+   },
+   {
+    "naziv": "Crkva Svetog Petra",
+    "naziv_en": "St Peter's Church"
+   },
+   {
+    "naziv": "Centralna pijaca",
+    "naziv_en": "Central Market"
+   }
+  ],
+  "foto_clanak": "Riga"
+ },
+ "Rio de Žaneiro": {
+  "en": "Rio de Janeiro",
+  "drzava": "Brazil",
+  "kod": "br",
+  "lat": -22.9068,
+  "lon": -43.1729,
+  "znamenitosti": [
+   {
+    "naziv": "Hrist Iskupitelj",
+    "naziv_en": "Christ the Redeemer"
+   },
+   {
+    "naziv": "Glava šećera",
+    "naziv_en": "Sugarloaf Mountain"
+   },
+   {
+    "naziv": "Kopakabana",
+    "naziv_en": "Copacabana"
+   },
+   {
+    "naziv": "Botanička bašta",
+    "naziv_en": "Botanical Garden"
+   }
+  ],
+  "foto_clanak": "Sugarloaf Mountain"
  }
 }

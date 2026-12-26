@@ -45,3 +45,11 @@
 - {naziv: Maraton u Čikagu, naziv_en: "Chicago Marathon", datum: 2027-10-10, grad: Čikago, distance: ["42,2 km"], vrsta: ulica, link: "https://www.chicagomarathon.com/"}
 - {naziv: Maraton Nica–Kan, naziv_en: "Nice–Cannes Marathon", datum: 2027-11-07, grad: Nica, distance: ["42,2 km"], vrsta: ulica, link: ""}
 - {naziv: Maraton u Njujorku, naziv_en: "New York City Marathon", datum: 2027-11-07, grad: Njujork, distance: ["42,2 km"], vrsta: ulica, link: "https://www.nyrr.org/tcsnycmarathon"}
+
+# Datumi sa stranica agencije Run Away Travels, prijava kod organizatora
+- {naziv: Polumaraton u Alikanteu, naziv_en: "Alicante Half Marathon", datum: 2027-02-21, grad: Alikante, distance: [10 km, "21,1 km"], link: "https://mediamaratondealicante.com/en/organization/"}
+- {naziv: Maraton na Malti, naziv_en: "Malta Marathon", datum: 2027-02-28, grad: Malta, distance: [5 km, "21,1 km", "42,2 km"], link: "https://www.maltamarathon.com/"}
+- {naziv: Polumaraton u Varšavi, naziv_en: "Warsaw Half Marathon", datum: 2027-03-14, grad: Varšava, distance: ["21,1 km"], link: "https://polmaratonwarszawski.com/en/"}
+- {naziv: Polumaraton u Temišvaru, naziv_en: "Timisoara Half Marathon", datum: 2027-03-21, grad: Temišvar, distance: ["2,5 km", 5 km, 10 km, "21,1 km"], link: "https://timisoara21k.ro/en/"}
+- {naziv: Maraton u Rigi, naziv_en: "Riga Marathon", datum: 2027-05-16, grad: Riga, distance: [6 km, 10 km, "21,1 km", "42,2 km"], link: "https://rimirigamarathon.com/en/"}
+- {naziv: Maraton u Riju, naziv_en: "Rio Marathon", datum: 2027-05-28, kraj: 2027-05-30, grad: Rio de Žaneiro, distance: [10 km, "21,1 km", "42,2 km"], link: "https://www.maratonadorio.com.br/en"}

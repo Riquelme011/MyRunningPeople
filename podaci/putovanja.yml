@@ -1,0 +1,15 @@
+# Putovanja agencije Run Away Travels. Upisuje se ručno sa https://runawaytravels.rs/putovanja/
+# paketi: cena u evrima i vrsta (avion, autobus, bez_prevoza, osnovni). Prošla putovanja se sama sklanjaju.
+agencija: Run Away Travels
+sajt: https://runawaytravels.rs/putovanja/
+procitano: 2026-12-26      # promeni kad proveriš cene; posle 21 dan stiže podsetnik
+putovanja:
+- {trka: Alicante Half Marathon, grad: Alikante, od: 2027-02-20, do: 2027-02-23, dan_trke: 2027-02-21, distance: [10 km, "21,1 km"], paketi: {avion: 399, bez_prevoza: 239}, link: "https://runawaytravels.rs/trip/alicante-half-marathon/"}
+- {trka: Malta Marathon, grad: Malta, od: 2027-02-26, do: 2027-03-01, dan_trke: 2027-02-28, distance: [5 km, "21,1 km", "42,2 km"], paketi: {avion: 379, bez_prevoza: 199}, link: "https://runawaytravels.rs/trip/malta-maraton/"}
+- {trka: Lisbon Half Marathon, grad: Lisabon, od: 2027-03-04, do: 2027-03-09, dan_trke: 2027-03-07, distance: ["21,1 km"], paketi: {avion: 645, bez_prevoza: 349}, link: "https://runawaytravels.rs/trip/edp-lisbon-half-marathon/", rasprodato: true}
+- {trka: Warsaw Half Marathon, grad: Varšava, od: 2027-03-12, do: 2027-03-15, dan_trke: 2027-03-14, distance: ["21,1 km"], paketi: {avion: 549, bez_prevoza: 249}, link: "https://runawaytravels.rs/trip/varsava-polumaraton/"}
+- {trka: Timisoara 21k, grad: Temišvar, od: 2027-03-20, do: 2027-03-21, dan_trke: 2027-03-21, distance: ["2,5 km", 5 km, 10 km, "21,1 km"], paketi: {autobus: 109, bez_prevoza: 69}, link: "https://runawaytravels.rs/trip/temisvar-polumaraton/"}
+- {trka: Prague Half Marathon, grad: Prag, od: 2027-04-02, do: 2027-04-04, dan_trke: 2027-04-03, distance: ["21,1 km"], paketi: {avion: 479, bez_prevoza: 239}, link: "https://runawaytravels.rs/trip/prag-polumaraton/", rasprodato: true}
+- {trka: "Rock 'n' Roll Madrid Marathon", grad: Madrid, od: 2027-04-23, do: 2027-04-26, dan_trke: 2027-04-25, distance: ["21,1 km", "42,2 km"], paketi: {avion: 685, bez_prevoza: 349}, link: "https://runawaytravels.rs/trip/madrid-polumaraton-2024/"}
+- {trka: Riga Marathon, grad: Riga, od: 2027-05-14, do: 2027-05-17, dan_trke: 2027-05-16, distance: [6 km, 10 km, "21,1 km", "42,2 km"], paketi: {avion: 499, bez_prevoza: 259}, link: "https://runawaytravels.rs/trip/riga-maraton-2027/", rasprodato: true}
+- {trka: Maratona do Rio, grad: Rio de Žaneiro, od: 2027-05-24, do: 2027-06-04, dan_trke: 2027-05-28, distance: [10 km, "21,1 km", "42,2 km"], paketi: {osnovni: 1740}, link: "https://runawaytravels.rs/trip/rio-maraton-2027/"}

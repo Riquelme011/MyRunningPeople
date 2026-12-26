@@ -68,3 +68,19 @@ Pošalji ovo na kontakt@trcanje.rs, a istu poruku možeš i ostalima:
 > Hvala vam,
 
 Kad dobiješ iCal adresu, dodaj je u `podesavanja.yml` pod `ical`. Za drugi format treba dopuniti `osvezi.py`.
+
+## Tvoje objave na početnoj
+
+Prikazuju se tri poslednje sa Instagrama i tri sa TikToka. Da bi se osvežavale same, treba jedan ključ:
+
+1. Otvori https://publish.buffer.com/settings/api, kartica **Personal Access**, pa **+ New Key**.
+2. Ostavi štiklirano samo **postsRead**, a za trajanje izaberi 1 godinu. Napravi ključ i kopiraj ga.
+3. Otvori https://github.com/Riquelme011/MyRunningPeople/settings/secrets/actions/new. U Name upiši `BUFFER_KLJUC`, u Secret nalepi ključ i klikni **Add secret**.
+
+Ključ je kao lozinka: ne šalji ga nikome i ne upisuj ga u fajlove. Kad istekne, stiže upozorenje „Sajt traži pažnju“. Ako ne želiš objave na sajtu, u `podesavanja.yml` stavi `objave: false`.
+
+## Putovanja (Run Away Travels)
+
+Ponuda je u `podaci/putovanja.yml`. Prošla putovanja se sama sklanjaju, a posle 21 dan stiže podsetnik da proveriš cene. Kad se putovanje popuni, dodaj `rasprodato: true`. Celu sekciju gasiš sa `putovanja: false` u `podesavanja.yml`.
+
+Agencija „rasprodato“ prikazuje samo kao pečat na slici, pa to ne može pouzdano da se čita automatski. Zamoli ih za spisak (tabela ili kalendar) koji sami osvežavaju.

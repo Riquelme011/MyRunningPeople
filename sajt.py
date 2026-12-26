@@ -16,8 +16,8 @@ MONTHS = "January February March April May June July August September October No
 DAYS = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
 DRZAVE_EN = {"Srbija": "Serbia", "Hrvatska": "Croatia", "Slovenija": "Slovenia", "Bosna i Hercegovina": "Bosnia and Herzegovina", "Crna Gora": "Montenegro", "Severna Makedonija": "North Macedonia",
     "Portugal": "Portugal", "Italija": "Italy", "Češka": "Czechia", "Nemačka": "Germany", "Austrija": "Austria", "Velika Britanija": "United Kingdom", "Španija": "Spain", "Danska": "Denmark", "Norveška": "Norway",
-    "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "SAD": "USA"}
-PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about"}
+    "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "Malta": "Malta", "Poljska": "Poland", "Letonija": "Latvia", "Brazil": "Brazil", "SAD": "USA"}
+PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips"}
 DANI = "ponedeljak utorak sreda četvrtak petak subota nedelja".split()
 yml = lambda p: yaml.safe_load((K / p).read_text("utf-8")) or []
 js = lambda p: json.loads((K / p).read_text("utf-8"))
@@ -173,13 +173,36 @@ def tekst_na_jeziku(b, en):
     b = dict(b, tekst=datum_tekst(b["datum"], b["datum"], True))
     return dict(b, jezik="en", **b["prevod"]) if b["prevod"] else dict(b, jezik="sr")
 
+PAKETI = {"avion": "sa avionom", "autobus": "sa autobusom", "bez_prevoza": "bez prevoza", "osnovni": "osnovni paket"}
+def ucitaj_putovanja(cfg, danas):
+    x = yml("podaci/putovanja.yml")
+    if not cfg.get("putovanja"): return dict(x, putovanja=[])
+    svi = [dict(dict(rasprodato=False), **p) for p in x["putovanja"] if p["od"] > danas]
+    return dict(x, putovanja=sorted(svi, key=lambda p: (p["rasprodato"], p["od"])))
+
+def putovanje_na_jeziku(p, trke, gradovi, en):
+    g = gradovi.get(p["grad"]) or dict(en=p["grad"], drzava="")
+    return dict(p, mesto=(g.get("prikaz_en") or g["en"]) if en else p["grad"], drz=DRZAVE_EN.get(g["drzava"], g["drzava"]) if en else g["drzava"], foto=g.get("foto"), tekst=datum_tekst(p["od"], p["do"], en),
+                dana=(p["do"] - p["od"]).days + 1, duz=[x.replace(",", ".") if en else x for x in p["distance"]], trka_strana=next((t["url"] for t in trke if t["grad"] == p["grad"] and t["datum"] <= p["dan_trke"] <= t["kraj"]), None))
+
+def ucitaj_objave(cfg):
+    if not cfg.get("objave"): return []
+    out = []
+    for x in js("podaci/objave.json"):
+        t = re.sub(r"\s+", " ", re.sub(r"[#@]\w+", "", x["tekst"])).strip(" .@")
+        out.append(dict(x, tekst=t[:80].rsplit(" ", 1)[0] + "…" if len(t) > 80 else t, link=x["link"] or cfg.get(x["mreza"]) or "", ime="TikTok" if x["mreza"] == "tiktok" else "Instagram"))
+    # po tri sa svake mreže, da jedna ne istisne drugu
+    izbor = [y for m in ("instagram", "tiktok") for y in [x for x in out if x["mreza"] == m and x["link"]][:3]]
+    return sorted(izbor, key=lambda x: x["datum"], reverse=True)
+
 def napravi(danas=None, pregled=None):
     danas = danas or date.today(); cfg = yml("podesavanja.yml"); cfg["adresa"] = cfg["adresa"].rstrip("/")
     sve_trke = ucitaj_trke(danas); stanje = js("podaci/stanje.json"); vesti = js("podaci/oprema.json"); sredi_vesti(vesti); recnik = yml("sabloni/en.yml")
     tekstovi = {v: ucitaj_tekstove(v, skice=bool(pregled)) for v in ("blog", "podkast", "oprema")}
+    put = ucitaj_putovanja(cfg, danas); mreze = ucitaj_objave(cfg); gradovi = js("podaci/gradovi.json")
     env = Environment(loader=FileSystemLoader(K / "sabloni"), autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True, undefined=StrictUndefined)
     env.filters["sl"] = slug
-    env.globals.update(cfg=cfg, pregled=bool(pregled), osnova="gola.html" if pregled else "osnova.html", partneri=any((cfg.get("partneri") or {}).values()), vesti=vesti, tema_ime=TEME)
+    env.globals.update(cfg=cfg, pregled=bool(pregled), osnova="gola.html" if pregled else "osnova.html", partneri=any((cfg.get("partneri") or {}).values()), vesti=vesti, tema_ime=TEME, agencija=put, paketi=PAKETI)
     strane, parovi, naz = {}, {}, cfg["naziv"]
     adr = (lambda p, en: "#" + (adresa_puta(p, en).strip("/").replace("/", "-") or "kalendar")) if pregled else (lambda p, en: "/" + adresa_puta(p, en))
     kljucevi = {j: set() for j in ("sr", "en")}
@@ -206,13 +229,15 @@ def napravi(danas=None, pregled=None):
         env.globals.update(_=_, en=en, jez=jez, u=lambda p="": adr(p, en), ub=ub, osvezeno=datum_tekst(d(stanje["osvezeno"]), d(stanje["osvezeno"]), en) + ("" if not en else "."),
                            kratko=lambda x: x if len(x) < 10 else datum_tekst(d(x), d(x), en))
         def dodaj(p, sablon, naslov, opis, **k):
-            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
+            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
             drugi = p if ima else p.split("/")[0] + "/"
             put = adresa_puta(p, en)
             strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, **k})
+        P = [putovanje_na_jeziku(p, trke, gradovi, en) for p in put["putovanja"]]
+        for t in trke: t["ide"] = next((p for p in P if p["trka_strana"] == t["url"] and not p["rasprodato"]), None)
         zemlje = sorted({t["drz"] for t in trke if t["drz"]}, key=slug)
         god = trke[-1]["datum"].year if trke else danas.year
-        dodaj("", "kalendar.html", f"{'Running calendar' if en else 'Kalendar trka'} {god} | {naz}", cfg["opis_en"] if en else cfg["opis"], grupe=grupisi(trke, en), istaknute=istaknute, trke=trke, zemlje=zemlje, tekstovi=T, ocekuju=[dict(naziv=en and o.get("naziv_en") or o["naziv"], grad=en and js_grad(o["grad"]) or o["grad"], mesec=o["mesec_en"] if en else o["mesec"]) for o in yml("podaci/ocekuju-se.yml")])
+        dodaj("", "kalendar.html", f"{'Running calendar' if en else 'Kalendar trka'} {god} | {naz}", cfg["opis_en"] if en else cfg["opis"], putovanja=P, objave=[dict(x, kad=datum_tekst(d(x["datum"]), d(x["datum"]), en)) for x in mreze], grupe=grupisi(trke, en), istaknute=istaknute, trke=trke, zemlje=zemlje, tekstovi=T, ocekuju=[dict(naziv=en and o.get("naziv_en") or o["naziv"], grad=en and js_grad(o["grad"]) or o["grad"], mesec=o["mesec_en"] if en else o["mesec"]) for o in yml("podaci/ocekuju-se.yml")])
         for t in trke:
             ld = {"@context": "https://schema.org", "@type": "SportsEvent", "name": t["ime"], "startDate": str(t["datum"]), "endDate": str(t["kraj"]), "sport": "Running",
                   "location": {"@type": "Place", "name": t.get("start") or t["mesto"], "address": {"@type": "PostalAddress", "addressLocality": t["mesto"], "addressCountry": t["g"]["kod"].upper()}}, "url": t.get("link") or f"{cfg['adresa']}/{adresa_puta(t['url'], en)}"}
@@ -222,6 +247,7 @@ def napravi(danas=None, pregled=None):
                   t=t, blizu=blizu, ld=Markup(json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")) if t["potvrdjeno"] else None)
         dodaj("blog/", "blog.html", f"Blog | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=T["blog"])
         dodaj("podkast/", "podkast.html", f"{_('Podkast')} | {naz}", _("Razgovori sa trkačima o trkama, treninzima i putovanjima."), lista=T["podkast"])
+        if P: dodaj("putovanja/", "putovanja.html", f"{_('Putovanja na trke')} | {naz}", _("Organizovana putovanja na trke: datumi, cene i link ka agenciji."), lista=P)
         dodaj("oprema/", "oprema.html", f"{_('Oprema i istraživanja')} | {naz}", _("Novi modeli, testovi i nauka o trčanju i ishrani."), lista=T["oprema"])
         for v, sab in (("blog", "clanak.html"), ("oprema", "clanak.html"), ("podkast", "epizoda.html")):
             for b in T[v]:
