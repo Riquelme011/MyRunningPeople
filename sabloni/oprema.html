@@ -1,4 +1,4 @@
-{% extends osnova %}{% block glavno %}{% include "slicice.html" %}<section class="staza mala"><div><h1>{{ _('Oprema i istraživanja') }}</h1><p>{{ _('Patike, satovi, ishrana, trening i priče iz sveta trčanja, sveže svake noći.') }}</p></div></section>
+{% extends osnova %}{% block glavno %}<section class="staza mala"><div><h1>{{ _('Oprema i istraživanja') }}</h1><p>{{ _('Patike, satovi, ishrana, trening i priče iz sveta trčanja, sveže svake noći.') }}</p></div><svg class="crtez" aria-hidden="true"><use href="#s-patike"/></svg></section>
 {% if lista %}<section class="uzak"><h2>{{ _('Naši tekstovi') }}</h2><div class="clanci">{% for b in lista %}{% include "kartica.html" %}{% endfor %}</div></section>{% endif %}
 <section class="uzak novosti"><h2>{{ _('Vesti i testovi') }}</h2>{% if vesti.vesti %}
 <div class="teme" role="group" aria-label="{{ _('Tema') }}"><button type="button" data-t="" aria-pressed="true">{{ _('Sve') }}</button>{% for k, n in vesti.teme %}<button type="button" data-t="{{ k }}" aria-pressed="false">{{ _(n) }}</button>{% endfor %}</div>

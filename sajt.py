@@ -161,6 +161,7 @@ def na_jeziku(t, cfg, en):
     g = t["g"]
     t = dict(dict(napomena=None, start=None, vreme=None, link=None), **t)
     t = dict(t, l=linkovi(cfg, t, en), ime=t["naziv"], mesto=t["grad"], drz=g["drzava"], bib=f"{t['datum'].day}.{t['datum'].month}.")
+    t["foto"] = g.get("foto")
     t["trazi"] = " ".join([t["naziv"], t.get("naziv_en") or "", t["grad"], g["en"], g.get("prikaz_en") or "", g["drzava"], DRZAVE_EN.get(g["drzava"], "")]).lower()
     if en:
         t.update(ime=t.get("naziv_en") or t["naziv"], mesto=g.get("prikaz_en") or g["en"], drz=DRZAVE_EN.get(g["drzava"], g["drzava"]), tekst=datum_tekst(t["datum"], t["kraj"], True), dan=DAYS[t["datum"].weekday()],
@@ -192,6 +193,13 @@ def napravi(danas=None, pregled=None):
             s = recnik[s] if en else s                    # nedostaje prevod -> greška, da se ne objavi pola strane
             return s % a if a else s
         trke = [na_jeziku(t, cfg, en) for t in sve_trke]
+        if pregled:
+            for t in trke: t["foto"] = None
+        gradovi_foto, istaknute = set(), []
+        for t in trke:                                    # četiri sledeće veće trke, svaka iz drugog grada
+            if t["foto"] and t["potvrdjeno"] and {"polu", "maraton"} & set(t["duz"]) and (t["datum"] - danas).days >= 10 and t["grad"] not in gradovi_foto and len(istaknute) < 4:
+                gradovi_foto.add(t["grad"]); istaknute.append(t)
+        fotke = sorted({t["mesto"]: t["foto"] for t in trke if t["foto"]}.items())
         T = {v: [tekst_na_jeziku(b, en) for b in lista] for v, lista in tekstovi.items()}
         for t in trke: t["blog"] = [b for b in T["podkast"] + T["blog"] if b["grad"] == t["grad"]]
         ub = lambda b: adr(b["url"], b["jezik"] == "en")   # tekst bez prevoda vodi na srpsku stranu
@@ -204,7 +212,7 @@ def napravi(danas=None, pregled=None):
             strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, **k})
         zemlje = sorted({t["drz"] for t in trke if t["drz"]}, key=slug)
         god = trke[-1]["datum"].year if trke else danas.year
-        dodaj("", "kalendar.html", f"{'Running calendar' if en else 'Kalendar trka'} {god} | {naz}", cfg["opis_en"] if en else cfg["opis"], grupe=grupisi(trke, en), trke=trke, zemlje=zemlje, tekstovi=T, ocekuju=[dict(naziv=en and o.get("naziv_en") or o["naziv"], grad=en and js_grad(o["grad"]) or o["grad"], mesec=o["mesec_en"] if en else o["mesec"]) for o in yml("podaci/ocekuju-se.yml")])
+        dodaj("", "kalendar.html", f"{'Running calendar' if en else 'Kalendar trka'} {god} | {naz}", cfg["opis_en"] if en else cfg["opis"], grupe=grupisi(trke, en), istaknute=istaknute, trke=trke, zemlje=zemlje, tekstovi=T, ocekuju=[dict(naziv=en and o.get("naziv_en") or o["naziv"], grad=en and js_grad(o["grad"]) or o["grad"], mesec=o["mesec_en"] if en else o["mesec"]) for o in yml("podaci/ocekuju-se.yml")])
         for t in trke:
             ld = {"@context": "https://schema.org", "@type": "SportsEvent", "name": t["ime"], "startDate": str(t["datum"]), "endDate": str(t["kraj"]), "sport": "Running",
                   "location": {"@type": "Place", "name": t.get("start") or t["mesto"], "address": {"@type": "PostalAddress", "addressLocality": t["mesto"], "addressCountry": t["g"]["kod"].upper()}}, "url": t.get("link") or f"{cfg['adresa']}/{adresa_puta(t['url'], en)}"}
@@ -219,7 +227,7 @@ def napravi(danas=None, pregled=None):
             for b in T[v]:
                 if en and b["jezik"] != "en": continue
                 dodaj(b["url"], sab, f"{b['naslov']} | {naz}", b["opis"], b=b, trke=[t for t in trke if b["grad"] and t["grad"] == b["grad"]][:3])
-        dodaj("o-sajtu/", "o-sajtu.html", f"{_('O sajtu')} | {naz}", _("%s skuplja trke na jedno mesto i uz svaku dodaje ono što ti treba za put.", naz))
+        dodaj("o-sajtu/", "o-sajtu.html", f"{_('O sajtu')} | {naz}", _("%s skuplja trke na jedno mesto i uz svaku dodaje ono što ti treba za put.", naz), fotke=fotke)
         if not en: dodaj("404", "404.html", "Strana nije nađena", ""); nema = strane.pop("404")
 
     if pregled:
@@ -230,6 +238,7 @@ def napravi(danas=None, pregled=None):
     dist = K / "dist"; shutil.rmtree(dist, ignore_errors=True)
     shutil.copytree(K / "static", dist)
     if (K / "sadrzaj/slike").exists(): shutil.copytree(K / "sadrzaj/slike", dist / "slike")
+    if (K / "podaci/slike").exists(): shutil.copytree(K / "podaci/slike", dist / "gradovi")
     for put, html in strane.items():
         f = dist / put / "index.html"; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(html, "utf-8")
     (dist / "404.html").write_text(nema, "utf-8")

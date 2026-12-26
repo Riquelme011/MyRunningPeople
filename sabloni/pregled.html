@@ -4,5 +4,5 @@
 <meta name="claude:search" content="Sajt sa kalendarom trka za Srbiju, region i Evropu. Posetilac filtrira trke po dužini, državi i podlozi, pa za svaku otvara stranu sa prijavom, smeštajem, prevozom, restoranima i znamenitostima. Sajt je na srpskom i engleskom, sa vestima o opremi, blogom i podkastom. Crvena atletska staza, žuti brojevi. Kalendar trčanja, running race calendar, blog i podkast trkača.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>{{ css }}</style></head><body>
-{% for id, lang, html in strane %}<div class="strana" lang="{{ lang }}" data-strana="{{ id }}"{% if not loop.first %} hidden{% endif %}>{{ html }}</div>
+{% include "slicice.html" %}{% for id, lang, html in strane %}<div class="strana" lang="{{ lang }}" data-strana="{{ id }}"{% if not loop.first %} hidden{% endif %}>{{ html }}</div>
 {% endfor %}<script>{{ skripta }}</script></body></html>

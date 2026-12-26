@@ -151,9 +151,9 @@ def znamenitosti(g):
 
 NIJE_OPREMA = re.compile(r"\b(bike|bicycle|saddle|cycling|cyclist|tour de france|e-bike|triathlon|swim\w*|roadtrailride|podcast|giveaway|deals?|sale|% off|coupon|cyber monday|black friday|gift guide|transgender|eligibility|doping|dopers?|hockey|drones?|boxing day|glp-1|weight|arrest\w*|murder\w*|dies|dead|death)\b", re.I)
 TEME = [   # prva tema koja se prepozna u naslovu ili oznakama
-    ("satovi", r"garmin|coros|suunto|polar\b|apple watch|smartwatch|\bwatch(es)?\b(?!:)|gps|strava|whoop|headphones?|earbuds|headlamp|heart rate|wearable|treadmill|\bapp\b"),
+    ("satovi", r"garmin|coros|suunto|polar\b|apple watch|smartwatch|sports?watch\w*|\bwatch(es)?\b(?!:)|gps|strava|whoop|headphones?|earbuds|headlamp|heart rate|wearable|treadmill|\bapp\b"),
     ("odeca", r"\bvests?\b|jackets?|socks?|toesocks|shorts\b|tights|apparel|\bpacks?\b|gloves|\bhats?\b|\bcaps?\b|sunglasses|\bbras?\b|\bbelts?\b|poles|shirts?|clothing|layers?"),
-    ("ishrana", r"(nutrition|(?<!-)\bgels?\b(?!-)|carb\w*|hydrat\w*|fuel\w*|protein|caffeine|coffee|diet\w*|\beat(ing)?\b|foods?|creatine|supplement\w*|electrolyte\w*|sodium|breakfast|ketone\w*|iron\b|beet\w*)"),
+    ("ishrana", r"(nutrition|(?<!-)\bgels?\b(?!-)|carbs?\b|carbohydrate\w*|hydrat\w*|fuel\w*|protein|caffeine|coffee|diet\w*|\beat(ing)?\b|foods?|creatine|supplement\w*|electrolyte\w*|sodium|breakfast|ketone\w*|iron\b|beet\w*)"),
     ("patike", r"shoes?|sneakers?|spikes|midsole|supershoes?|footwear|(nike|adidas|asics|hoka|saucony|brooks|puma|mizuno|altra|topo|salomon|new balance|on cloud\w*|kiprun|la sportiva|merrell|under armour).*(review|preview|test|launch|release)|multi tester"),
     ("trening", r"training|workouts?|injur\w*|recover\w*|\bpac(e|ing)\b|stretch\w*|strength|mileage|taper\w*|\bsleep|how to|tips|vo2|threshold|\bzone 2|physio\w*|beginners?|coach\w*|intervals?|\bknees?\b|achilles|plan\b"),
 ]
@@ -212,8 +212,9 @@ def osvezi_opremu(danas):
             nove = rss(preuzmi(iz["url"]), iz["naziv"], danas)
             if not nove: raise RuntimeError("nema novih naslova")
         except Exception as e:
-            upozorenja.append(f"Oprema, {iz['naziv']}: {e}. Zadržani su stari naslovi.")
-            nove = [v for v in stanje["vesti"] if v["izvor"] == iz["naziv"]]
+            nove = [dict(v, tema=v.get("tema") or tema(v["naslov"])) for v in stanje["vesti"] if v["izvor"] == iz["naziv"] and not NIJE_OPREMA.search(v["naslov"])]
+            print("oprema", iz["naziv"], e)
+            if not nove or max(v["datum"] for v in nove) < str(danas - timedelta(10)): upozorenja.append(f"Oprema, {iz['naziv']}: {e}. Nema novih naslova duže vreme.")
         vesti += nove
     stanje["vesti"] = sorted({v["link"]: v for v in vesti}.values(), key=lambda v: v["datum"], reverse=True)
     if CFG["izvori"].get("pubmed"):

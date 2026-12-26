@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="/stil.css">
 {% if ld %}<script type="application/ld+json">{{ ld }}</script>{% endif %}
 </head><body><a class="preskoci" href="#glavno">{{ _('Preskoči na sadržaj') }}</a>
-{% include "zaglavlje.html" %}
+{% include "slicice.html" %}{% include "zaglavlje.html" %}
 <main id="glavno">{% block glavno %}{% endblock %}</main>
 {% include "podnozje.html" %}
 <script src="/sajt.js" defer></script></body></html>
