@@ -4,5 +4,9 @@
   "RunTrace": 12,
   "Utrka.com": 26
  },
- "upozorenja": []
+ "upozorenja": [
+  "Oprema, Doctors of Running: 404 Client Error: Not Found for url: https://www.doctorsofrunning.com/feeds/posts/default?alt=rss. Zadržani su stari naslovi.",
+  "Oprema, Run247: 403 Client Error: Forbidden for url: https://run247.com/feed. Zadržani su stari naslovi.",
+  "Oprema, UltraRunning Magazine: 403 Client Error: Forbidden for url: https://ultrarunning.com/feed/. Zadržani su stari naslovi."
+ ]
 }

@@ -1,76 +1,468 @@
 {
  "vesti": [
   {
+   "naslov": "How one runner uses the treadmill to train for marathons, ultras and Hyrox",
+   "link": "https://runningmagazine.ca/the-scene/how-one-runner-uses-the-treadmill-to-train-for-marathons-ultras-and-hyrox/",
+   "datum": "2026-12-26",
+   "izvor": "Canadian Running",
+   "tema": "satovi",
+   "opis": "Rina Atienza used to avoid treadmills—now she uses one to train for everything"
+  },
+  {
+   "naslov": "South Africa’s Government Will Cover the Soweto Marathon Prize Money Owed Since 2025",
+   "link": "https://marathonhandbook.com/soweto-marathon-prize-money-government-pay/",
+   "datum": "2026-12-26",
+   "izvor": "Marathon Handbook",
+   "tema": "price",
+   "opis": "Gerda Steyn and the race's two champions are among the runners owed about R1.2 million ($69,000). Athletics South Africa has accepted the plan, which…"
+  },
+  {
+   "naslov": "A Record 2.7 Million People Took Part in parkrun in 2026",
+   "link": "https://marathonhandbook.com/parkrun-2026-record-participation/",
+   "datum": "2026-12-26",
+   "izvor": "Marathon Handbook",
+   "tema": "price",
+   "opis": "Only about one in five registered parkrunners took part this year, and close to 60 percent of them were in the U.K., where parkrun has 14 times as…"
+  },
+  {
+   "naslov": "2026 review: the best of the throws",
+   "link": "https://athleticsweekly.com/news/2026-review-the-best-of-the-throws-1040014550/",
+   "datum": "2026-12-26",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "A four-metre discus PB in London, a 90-metre championship javelin record in Birmingham and a British discus record in Oklahoma"
+  },
+  {
    "naslov": "2026 TRAIL Running Shoes of the Year: Reviewers' Survey Results and Awards",
    "link": "https://www.roadtrailrun.com/2026/12/2026-trail-running-shoes-of-year.html",
    "datum": "2026-12-25",
-   "izvor": "RoadTrailRun"
+   "izvor": "RoadTrailRun",
+   "tema": "patike",
+   "opis": ""
+  },
+  {
+   "naslov": "‘Pleasurable Void:’ A Film About Presence and Calm",
+   "link": "https://www.irunfar.com/pleasurable-void-film-review",
+   "datum": "2026-12-25",
+   "izvor": "iRunFar",
+   "tema": "price",
+   "opis": ""
+  },
+  {
+   "naslov": "Should athletes use GLP-1 drugs?",
+   "link": "https://www.mysportscience.com/post/should-athletes-use-glp-1-drugs",
+   "datum": "2026-12-25",
+   "izvor": "Mysportscience",
+   "tema": "ishrana",
+   "opis": "GLP-1 drugs such as semaglutide (Ozempic, Wegovy) and tirzepatide (Mounjaro) were developed for type 2 diabetes and are now widely prescribed for…"
   },
   {
    "naslov": "Nike Stride Therma-FIT Winterized Running Vest Review: Visible Warmth, Wind Resistance and Thermo Regulation on the Go!",
    "link": "https://www.roadtrailrun.com/2026/12/nike-stride-therma-fit-winterized.html",
    "datum": "2026-12-24",
-   "izvor": "RoadTrailRun"
+   "izvor": "RoadTrailRun",
+   "tema": "odeca",
+   "opis": ""
   },
   {
    "naslov": "Topo Athletic MTN 5 Multi Tester Review: 2 Comparisons",
    "link": "https://www.roadtrailrun.com/2026/12/topo-athletic-mtn-5-multi-tester-review.html",
    "datum": "2026-12-24",
-   "izvor": "RoadTrailRun"
+   "izvor": "RoadTrailRun",
+   "tema": "patike",
+   "opis": ""
   },
   {
    "naslov": "We like the Mizuno Hyperwarp Pacer, but it has one serious flaw",
    "link": "https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-pacer-review/",
    "datum": "2026-12-24",
-   "izvor": "Believe in the Run"
+   "izvor": "Believe in the Run",
+   "tema": "patike",
+   "opis": ""
+  },
+  {
+   "naslov": "Osprey Dyna Pro 10 Run Hydration Vest Review",
+   "link": "https://www.irunfar.com/osprey-dyna-pro-10-run-hydration-vest-review",
+   "datum": "2026-12-24",
+   "izvor": "iRunFar",
+   "tema": "ishrana",
+   "opis": ""
+  },
+  {
+   "naslov": "How not to be an insufferable runner over the holidays",
+   "link": "https://runningmagazine.ca/sections/training/how-not-to-be-an-insufferable-runner-over-the-holidays/",
+   "datum": "2026-12-24",
+   "izvor": "Canadian Running",
+   "tema": "trening",
+   "opis": "A little festive etiquette goes a long way"
+  },
+  {
+   "naslov": "IOC quietly tightens restrictions on female athlete eligibility",
+   "link": "https://runningmagazine.ca/the-scene/ioc-quietly-tightens-restrictions-on-female-athlete-eligibility/",
+   "datum": "2026-12-24",
+   "izvor": "Canadian Running",
+   "tema": "price",
+   "opis": "The updated guide outlines the sports governing body's revised criteria for female-category events and establishes a framework for biological testing…"
+  },
+  {
+   "naslov": "How to get your Strava Year in Sport for free",
+   "link": "https://runningmagazine.ca/the-scene/how-to-get-your-strava-year-in-sport-for-free/",
+   "datum": "2026-12-24",
+   "izvor": "Canadian Running",
+   "tema": "satovi",
+   "opis": "The platform's recap requires a paid subscription, but no-cost alternatives generate shareable graphics from your existing activity data"
+  },
+  {
+   "naslov": "Spanish Olympian Breaks His Back When Nearly 400 Pounds Fall on Him in the Gym",
+   "link": "https://marathonhandbook.com/adrian-ben-spinal-fracture-gym-accident/",
+   "datum": "2026-12-24",
+   "izvor": "Marathon Handbook",
+   "tema": "price",
+   "opis": "Adrián Ben, the 2023 European indoor 800m champion, expects to be unable to run for two to three months and will miss the whole indoor season…"
+  },
+  {
+   "naslov": "Athletics South Africa Will Put the 100th Comrades Marathon on Its National Calendar",
+   "link": "https://marathonhandbook.com/comrades-marathon-athletics-south-africa/",
+   "datum": "2026-12-24",
+   "izvor": "Marathon Handbook",
+   "tema": "price",
+   "opis": "Four months after refusing to sanction the June 13 centenary, the federation has opened talks with the race and says no runner, club or official will…"
+  },
+  {
+   "naslov": "Taipei Marathon Bans Korean Fitness Influencer Who Claimed a Sub-3 Finish",
+   "link": "https://marathonhandbook.com/taipei-marathon-influencer-sub-3-badge-ban/",
+   "datum": "2026-12-24",
+   "izvor": "Marathon Handbook",
+   "tema": "price",
+   "opis": "His chip registered only at the start and the finish of a run that showed 2:39 on the race clock and 1:59:20 on the timing system. Organizers have…"
+  },
+  {
+   "naslov": "How Deirdre Keane Ran 8 Marathons While Pregnant",
+   "link": "https://marathonhandbook.com/how-deirdre-keane-ran-8-marathons-while-pregnant/",
+   "datum": "2026-12-24",
+   "izvor": "Marathon Handbook",
+   "tema": "price",
+   "opis": "Deirdre Keane ran eight marathons in 2026 while pregnant. That was never the plan. Keane was 37 when she married fellow marathoner Brian Innes in…"
+  },
+  {
+   "naslov": "How Long Should a Marathon Training Plan Be?",
+   "link": "https://marathonhandbook.com/how-long-should-a-marathon-training-plan-be/",
+   "datum": "2026-12-24",
+   "izvor": "Marathon Handbook",
+   "tema": "trening",
+   "opis": "Watch or listen to the latest episode of the Marathon Handbook Podcast below. More From The Marathon Handbook Podcast"
+  },
+  {
+   "naslov": "Ciara Mageean Will Be Honored With a Memorial 1,500m in Boston",
+   "link": "https://marathonhandbook.com/ciara-mageean-memorial-1500m-boston/",
+   "datum": "2026-12-24",
+   "izvor": "Marathon Handbook",
+   "tema": "price",
+   "opis": "The women's 1,500m at the New Balance Indoor Grand Prix on Feb. 6 will carry the name of the Irish runner, who signed with New Balance at 18 and set…"
+  },
+  {
+   "naslov": "2026 review: the best of the speed events",
+   "link": "https://athleticsweekly.com/news/2026-review-the-best-of-the-speed-events-1040014548/",
+   "datum": "2026-12-24",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "Two world records in one night in Zurich, a hurdles world record at the NCAA Championships and four European golds"
+  },
+  {
+   "naslov": "Do we gain weight at Christmas, and does it ever come off?",
+   "link": "https://www.mysportscience.com/post/festive_season_body_weight",
+   "datum": "2026-12-24",
+   "izvor": "Mysportscience",
+   "tema": "price",
+   "opis": "Every year in December we can read that the average person gains 2 to 3 kg over Christmas. But how good is the evidence really?"
   },
   {
    "naslov": "Injinji Ultra Run Wool Mini-Crew Toesocks Review",
    "link": "https://www.roadtrailrun.com/2026/12/injinji-ultra-run-wool-mini-crew.html",
    "datum": "2026-12-23",
-   "izvor": "RoadTrailRun"
+   "izvor": "RoadTrailRun",
+   "tema": "odeca",
+   "opis": ""
   },
   {
    "naslov": "2026 ROAD Running Shoes of the Year: Reviewers' Survey Results and Awards",
    "link": "https://www.roadtrailrun.com/2026/12/2026-road-running-shoes-of-year.html",
    "datum": "2026-12-23",
-   "izvor": "RoadTrailRun"
+   "izvor": "RoadTrailRun",
+   "tema": "patike",
+   "opis": ""
   },
   {
    "naslov": "Topo Athletic MTN 5 Review: New name, same great shoe",
    "link": "https://believeintherun.com/shoe-reviews/topo-athletic-mtn-5-review/",
    "datum": "2026-12-23",
-   "izvor": "Believe in the Run"
+   "izvor": "Believe in the Run",
+   "tema": "patike",
+   "opis": ""
+  },
+  {
+   "naslov": "Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races",
+   "link": "https://www.irunfar.com/mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races",
+   "datum": "2026-12-23",
+   "izvor": "iRunFar",
+   "tema": "ishrana",
+   "opis": ""
+  },
+  {
+   "naslov": "Best Canadian running moments of 2026",
+   "link": "https://runningmagazine.ca/the-scene/best-canadian-running-moments-of-2026/",
+   "datum": "2026-12-23",
+   "izvor": "Canadian Running",
+   "tema": "price",
+   "opis": "It was a year of national records, world leads, World Championship qualification and more for Canadian stars, making it no easy task to narrow down…"
+  },
+  {
+   "naslov": "Hockey Canada selects Ottawa Lions sprinter for its World Championship roster",
+   "link": "https://runningmagazine.ca/the-scene/hockey-canada-selects-ottawa-lions-sprinter-for-its-world-championship-roster/",
+   "datum": "2026-12-23",
+   "izvor": "Canadian Running",
+   "tema": "price",
+   "opis": "Track athlete Chloë Martineau has been selected to represent Canada on ice"
+  },
+  {
+   "naslov": "Prestigious race renamed in honour of the late Ciara Mageean",
+   "link": "https://runningmagazine.ca/the-scene/late-ciara-mageean-honoured-as-race-renamed-in-her-memory/",
+   "datum": "2026-12-23",
+   "izvor": "Canadian Running",
+   "tema": "price",
+   "opis": "Women’s 1,500m race at the New Balance Indoor Grand Prix is paying tribute to the former European Champion"
+  },
+  {
+   "naslov": "Top running picks for Boxing Day",
+   "link": "https://runningmagazine.ca/buyers-guide/top-running-picks-for-boxing-day/",
+   "datum": "2026-12-23",
+   "izvor": "Canadian Running",
+   "tema": "satovi",
+   "opis": "Our favourite finds to help you gear up for the year ahead"
+  },
+  {
+   "naslov": "The Massive 2026 Sportswatch Year in Review with DesFit",
+   "link": "https://www.dcrainmaker.com/2026/12/massive-2026-sportswatch-year-review-desfit.html",
+   "datum": "2026-12-23",
+   "izvor": "DC Rainmaker",
+   "tema": "satovi",
+   "opis": "It’s the end of December—and you know what that means: It’s time for the annual (and always sprawling) - Sportswatch Year in Review video! This marks…"
+  },
+  {
+   "naslov": "National Athletics League returns to Scotland in 2027",
+   "link": "https://athleticsweekly.com/news/meetings/national-athletics-league-returns-to-scotland-in-2027-1040014596/",
+   "datum": "2026-12-23",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "The Premiership heads north of the border for the first time in four years, while the second tier gets under"
+  },
+  {
+   "naslov": "Alfie Manthorpe: \"You've got to live like a 2:04 runner to run 2:04\"",
+   "link": "https://athleticsweekly.com/news/alfie-manthorpe-youve-got-to-live-like-a-204-runner-to-run-204-1040014587/",
+   "datum": "2026-12-23",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "The British distance runner discusses his 2:09:57 marathon in Valencia, insights into his training block and why he wants to"
+  },
+  {
+   "naslov": "Kenyan dopers could face up to three years in prison under new law",
+   "link": "https://athleticsweekly.com/news/kenyan-dopers-could-face-up-to-three-years-in-prison-under-new-law-1040014592/",
+   "datum": "2026-12-23",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "The Kenyan government has introduced new anti-doping laws in an attempt to crack down on athletes who dope and the"
   },
   {
    "naslov": "Runsifly Flare Elite Review: 2 Comparisons",
    "link": "https://www.roadtrailrun.com/2026/12/runsifly-flare-elite-review-2.html",
    "datum": "2026-12-22",
-   "izvor": "RoadTrailRun"
+   "izvor": "RoadTrailRun",
+   "tema": "price",
+   "opis": ""
   },
   {
    "naslov": "Brooks surprised us at TRE 2026 (And we can't wait for 2027)",
    "link": "https://believeintherun.com/brooks-tre-2026-previews/",
    "datum": "2026-12-22",
-   "izvor": "Believe in the Run"
+   "izvor": "Believe in the Run",
+   "tema": "price",
+   "opis": ""
+  },
+  {
+   "naslov": "Hoka Torrent 5 Review",
+   "link": "https://www.irunfar.com/hoka-torrent-5-review",
+   "datum": "2026-12-22",
+   "izvor": "iRunFar",
+   "tema": "patike",
+   "opis": ""
+  },
+  {
+   "naslov": "As Runners, 10 Things We DON'T Want for Christmas",
+   "link": "https://believeintherun.com/articles/as-runners-10-things-we-don-t-want-for-christmas",
+   "datum": "2026-12-21",
+   "izvor": "Believe in the Run",
+   "tema": "price",
+   "opis": ""
   },
   {
    "naslov": "We like the Asics Gel-Nimbus 29, but we're also kind of confused",
    "link": "https://believeintherun.com/shoe-reviews/asics-gel-nimbus-29-review/",
    "datum": "2026-12-21",
-   "izvor": "Believe in the Run"
+   "izvor": "Believe in the Run",
+   "tema": "ishrana",
+   "opis": ""
+  },
+  {
+   "naslov": "‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film",
+   "link": "https://www.irunfar.com/racing-mind-film-review-tara-dower",
+   "datum": "2026-12-21",
+   "izvor": "iRunFar",
+   "tema": "price",
+   "opis": ""
+  },
+  {
+   "naslov": "Hocker to take on Kerr in Wanamaker Mile",
+   "link": "https://athleticsweekly.com/news/meetings/hocker-to-take-on-kerr-in-wanamaker-mile-1040014589/",
+   "datum": "2026-12-21",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "The Olympic 1500m champion will make his debut in the famous New York race on February 13, with the world"
+  },
+  {
+   "naslov": "WATCH: England Athletics and AW club of the month – Medway & Maidstone AC",
+   "link": "https://athleticsweekly.com/news/premium-video/watch-england-athletics-and-aw-club-of-the-month-medway-maidstone-ac-1040014585/",
+   "datum": "2026-12-21",
+   "izvor": "Athletics Weekly",
+   "tema": "satovi",
+   "opis": "Through the voices of athletes, coaches and those who work behind the scenes, get exclusive insight into AW's and England"
+  },
+  {
+   "naslov": "Michael Ellenberger's GEL-Nimbus 29 Review",
+   "link": "https://www.roadtrailrun.com/2026/12/michael-ellenbergers-gel-nimbus-29.html",
+   "datum": "2026-12-20",
+   "izvor": "RoadTrailRun",
+   "tema": "ishrana",
+   "opis": ""
+  },
+  {
+   "naslov": "Brooks Glycerin 24 Multi Tester Review: 4 Comparisons",
+   "link": "https://www.roadtrailrun.com/2026/12/brooks-glycerin-24-multi-tester-review.html",
+   "datum": "2026-12-20",
+   "izvor": "RoadTrailRun",
+   "tema": "patike",
+   "opis": ""
   },
   {
    "naslov": "Here's what Veloci has improved on its Ascent II (and what it hasn't)",
    "link": "https://believeintherun.com/shoe-reviews/veloci-ascent-ii-review/",
    "datum": "2026-12-18",
-   "izvor": "Believe in the Run"
+   "izvor": "Believe in the Run",
+   "tema": "patike",
+   "opis": ""
   },
   {
    "naslov": "The Run Culture Dispatch: Best of 2026 Edition",
    "link": "https://believeintherun.com/articles/run-culture-dispatch-best-2026-edition",
    "datum": "2026-12-17",
-   "izvor": "Believe in the Run"
+   "izvor": "Believe in the Run",
+   "tema": "price",
+   "opis": ""
+  },
+  {
+   "naslov": "Here's how to pick a Diadora daily trainer",
+   "link": "https://believeintherun.com/shoe-reviews/diadora-nucleo-3-vs-diadora-corsa/",
+   "datum": "2026-12-17",
+   "izvor": "Believe in the Run",
+   "tema": "trening",
+   "opis": ""
+  },
+  {
+   "naslov": "Ice baths and heat after training: do they aid recovery or impair adaptation?",
+   "link": "https://www.mysportscience.com/post/ice-baths-and-heat-after-training-do-they-aid-recovery-or-impair-adaptation",
+   "datum": "2026-12-14",
+   "izvor": "Mysportscience",
+   "tema": "trening",
+   "opis": "Cold-water immersion, ice baths and cryosaunas have become part of the routine of many athletes, and heat in the form of hot baths and sauna is…"
+  },
+  {
+   "naslov": "Suunto Launches Site to Import Competitor Files",
+   "link": "https://www.dcrainmaker.com/2026/12/suunto-launches-fit-file-import-tool.html",
+   "datum": "2026-12-09",
+   "izvor": "DC Rainmaker",
+   "tema": "satovi",
+   "opis": "There’s no faster way to my data-driven heart than to announce you’ve launched a tool to import your competitors' files. Over the past decade+, any…"
+  },
+  {
+   "naslov": "Garmin Forerunner 170 In-Depth Review: Worth It?",
+   "link": "https://www.dcrainmaker.com/2026/12/garmin-forerunner-170-music-depth-review-worth.html",
+   "datum": "2026-12-08",
+   "izvor": "DC Rainmaker",
+   "tema": "satovi",
+   "opis": "It’s been some 7 months since the Garmin Forerunner 170 came out alongside the Forerunner 70. Both watches had a near-identical list of core…"
+  },
+  {
+   "naslov": "78% of influencer nutrition messaging classified as misinformation",
+   "link": "https://www.mysportscience.com/post/78-of-influencer-nutrition-messaging-classified-as-misinformation",
+   "datum": "2026-12-08",
+   "izvor": "Mysportscience",
+   "tema": "ishrana",
+   "opis": "This blog explores which tactics influencers use to get their messages across, how a new study compares with earlier work and why ranking algorithms…"
+  },
+  {
+   "naslov": "Protein intake: is it all about recovery or about adaptation?",
+   "link": "https://www.mysportscience.com/post/protein-intake-is-it-all-about-recovery-or-about-adaptation",
+   "datum": "2026-12-03",
+   "izvor": "Mysportscience",
+   "tema": "ishrana",
+   "opis": "Protein is part of almost every recovery routine. Athletes are told to drink a protein shake within 30 minutes of finishing, to choose a…"
+  },
+  {
+   "naslov": "Best Action Cam & Drones (2026 Recommendations Guide)",
+   "link": "https://www.dcrainmaker.com/2026/11/best-action-cam-drones-recommendations.html",
+   "datum": "2026-11-26",
+   "izvor": "DC Rainmaker",
+   "tema": "price",
+   "opis": "I use action cams and drones virtually every single day, and I’ve used virtually every mainstream consumer action camera and drone on the market…"
+  },
+  {
+   "naslov": "The Best GPS Sport Watches (2026 Recommendations Guide)",
+   "link": "https://www.dcrainmaker.com/2026/11/best-gps-watches-sports-running-guide.html",
+   "datum": "2026-11-26",
+   "izvor": "DC Rainmaker",
+   "tema": "satovi",
+   "opis": "Here’s my full GPS watch recommendation guide for winter 2026-2027. This accounts for every model released to date, including ones that just came out…"
+  },
+  {
+   "naslov": "COROS Vertix 4 In-Depth Review: Flashlight & Satellite Maps!",
+   "link": "https://www.dcrainmaker.com/2026/11/coros-vertix-4-in-depth-review-flashlight-satellite.html",
+   "datum": "2026-11-24",
+   "izvor": "DC Rainmaker",
+   "tema": "satovi",
+   "opis": "COROS has just announced the new COROS Vertix 4, which takes all of the hardware innovations that COROS has implemented in various watches over the…"
+  },
+  {
+   "naslov": "How fast do liver and muscle glycogen recover after hard exercise?",
+   "link": "https://www.mysportscience.com/post/how-fast-do-liver-and-muscle-glycogen-recover-after-hard-exercise",
+   "datum": "2026-11-22",
+   "izvor": "Mysportscience",
+   "tema": "trening",
+   "opis": "Recovery is often discussed as if it were one process with one timeline: the session ends, the athlete eats and drinks, and by the next day the tank…"
+  },
+  {
+   "naslov": "Eating before bed: does pre-sleep nutrition help or harm endurance athletes?",
+   "link": "https://www.mysportscience.com/post/eating-before-bed-athletes",
+   "datum": "2026-11-18",
+   "izvor": "Mysportscience",
+   "tema": "ishrana",
+   "opis": "Many athletes finish training late and eat before bed, while social media advises against it. This blog by Dr Mike Ormsbee reviews studies of…"
+  },
+  {
+   "naslov": "Is more carbohydrate better during exercise? What the evidence says about 90, 120 and 150 g/h",
+   "link": "https://www.mysportscience.com/post/2015/05/23/is-more-carbohydrate-better-during-exercise-and-how-much-is-too-much",
+   "datum": "2026-10-28",
+   "izvor": "Mysportscience",
+   "tema": "ishrana",
+   "opis": "For many years the guideline for carbohydrate during long endurance exercise has been 90 g/h. Athletes now go well beyond 120 g/h. What does the…"
   }
  ],
  "oprema": [
@@ -141,6 +533,44 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43174865/",
    "datum": "2026",
    "izvor": "Nutrients"
+  }
+ ],
+ "povrede": [
+  {
+   "naslov": "Monthly record-level identification of running-related injuries in recreational runners using multimodal features and machine learning: A prospective cohort study",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43225566/",
+   "datum": "2027",
+   "izvor": "Journal of exercise science and fitness"
+  },
+  {
+   "naslov": "High-Speed Running and Recovery Dynamics in Professional Soccer Match Play: A Comparison Between Starters and Substitutes",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42716503/",
+   "datum": "2026",
+   "izvor": "International journal of sports physiology and performance"
+  },
+  {
+   "naslov": "Injury risk associated with the transition to minimalist footwear in runners: A systematic review and meta-analysis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42612386/",
+   "datum": "2027",
+   "izvor": "Gait & posture"
+  },
+  {
+   "naslov": "Effects of race distance and probiotics intervention on kidney, muscle, and gut injury and inflammation biomarker responses during running",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41981959/",
+   "datum": "2026",
+   "izvor": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "naslov": "Injury-specific associations between body mass index and running-related injuries: A systematic review and meta-analysis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171368/",
+   "datum": "2026",
+   "izvor": "PloS one"
+  },
+  {
+   "naslov": "A flexible hydrogel triboelectric nanogenerator for self-powered running gait monitoring and injury risk assessment",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170933/",
+   "datum": "2026",
+   "izvor": "Discover nano"
   }
  ]
 }
