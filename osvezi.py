@@ -346,7 +346,7 @@ def prognoza(gradovi, trke, danas):
 # ---------- vodiči kroz gradove: Vikipedija i Wikimedia Commons
 CIR = dict(zip("абвгдђежзијклмнопрстћуфхцчшАБВГДЂЕЖЗИЈКЛМНОПРСТЋУФХЦЧШ", "abvgdđežzijklmnoprstćufhcčšABVGDĐEŽZIJKLMNOPRSTĆUFHCČŠ")) | {"љ": "lj", "њ": "nj", "џ": "dž", "Љ": "Lj", "Њ": "Nj", "Џ": "Dž"}
 latinica = lambda s: "".join(CIR.get(c, c) for c in s)
-SKRACENICE = re.compile(r"(?:^|[\s(])(?:\d{1,4}|[A-ZČĆŽŠĐ]|lat|nem|mađ|rum|ital|it|fr|franc|engl|šp|grč|tur|tal|sv|tzv|npr|god|st|br|dr|km|oko|cca|c|ca|U\.S|e\.g|St|Mt)$")
+SKRACENICE = re.compile(r"(?:^|[\s(])(?:\d{1,4}|[A-Za-zČĆŽŠĐ]|lat|nem|mađ|rum|ital|it|fr|franc|engl|šp|grč|tur|tal|sv|tzv|npr|god|st|br|dr|km|oko|cca|c|ca|U\.S|e\.g|St|Mt)$")
 def cist_opis(t, najvise=400):
     """Prve cele rečenice uvoda, bez zagrada (izgovor, prevodi) i rečenica o popisu."""
     t = re.sub(r"\s+", " ", t or "").strip()
@@ -360,7 +360,7 @@ def cist_opis(t, najvise=400):
         recenice.append(t[od:m.end()].strip()); od = m.end()
     out = ""
     for r in recenice:
-        if re.search(r"[()\[\]]", r) or re.match(r"(Prema|Po) .{0,25}(popis|podaci|rezultat)", r): continue
+        if re.search(r"[()\[\]]", r) or re.match(r"(Prema|Po) .{0,25}(popis|podaci|rezultat|procen)", r) or (out and re.search(r"stanovni|naseljenost|population|inhabitants|populous", r)): continue
         if len(out) + len(r) > najvise: break
         out = f"{out} {r}".strip()
     return out if len(out) >= 40 else ""

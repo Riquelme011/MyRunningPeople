@@ -82,7 +82,7 @@
     "izvor": "https://en.wikipedia.org/wiki/Belgrade"
    },
    "sr": {
-    "tekst": "Beograd je glavni i najveći grad Srbije. Leži na ušću Save u Dunav, gde se Panonska nizija spaja sa Balkanskim poluostrvom. Beograd je upravno sedište grada Beograda, posebne teritorijalne jedinice sa svojom mesnom samoupravom. Jedan je od najvećih gradova jugoistočne Evrope i treći grad po broju stanovnika na Dunavu. Jedan je od starijih gradova u Evropi.",
+    "tekst": "Beograd je glavni i najveći grad Srbije. Leži na ušću Save u Dunav, gde se Panonska nizija spaja sa Balkanskim poluostrvom. Beograd je upravno sedište grada Beograda, posebne teritorijalne jedinice sa svojom mesnom samoupravom. Jedan je od starijih gradova u Evropi.",
     "izvor": "https://sr.wikipedia.org/wiki/Београд"
    }
   }
@@ -381,7 +381,7 @@
     "izvor": "https://en.wikipedia.org/wiki/Lisbon"
    },
    "sr": {
-    "tekst": "Lisabon glavni je grad Portugalije. Ujedno je i najveći grad u državi i središte portugalske politike, privrede i kulture. Lisabon je takođe treće po veličini i značaju središte Iberijskog poluostrva, posle Madrida i Barselone. U samom gradu Lisabonu živi oko 550 hiljada stanovnika, ali Lisabon sa prigradskim naseljima ima čak 2,9 miliona stanovnika, što predstavlja oko 25% stanovništva države.",
+    "tekst": "Lisabon glavni je grad Portugalije. Ujedno je i najveći grad u državi i središte portugalske politike, privrede i kulture. Lisabon je takođe treće po veličini i značaju središte Iberijskog poluostrva, posle Madrida i Barselone.",
     "izvor": "https://sr.wikipedia.org/wiki/Лисабон"
    }
   }
@@ -466,11 +466,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Rome is the capital and largest city of Italy. It is also the administrative centre of the Lazio region and of the Metropolitan City of Rome. A special municipality named Roma Capitale with a population of 2.7 million in an area of 1,287.36 km2, Rome is the third most populous city in the European Union by population within city limits.",
+    "tekst": "Rome is the capital and largest city of Italy. It is also the administrative centre of the Lazio region and of the Metropolitan City of Rome.",
     "izvor": "https://en.wikipedia.org/wiki/Rome"
    },
    "sr": {
-    "tekst": "Rim je glavni grad Italije. Takođe je glavni grad regije Lacio, centar Metropolitanskog grada Rima i posebna opština pod nazivom Comune di Roma Capitale. Sa 2.860.009 stanovnika na 1.285 km², Rim je najnaseljenija opština u zemlji i treći najnaseljeniji grad u Evropskoj uniji po broju stanovnika unutar gradskih granica.",
+    "tekst": "Rim je glavni grad Italije. Takođe je glavni grad regije Lacio, centar Metropolitanskog grada Rima i posebna opština pod nazivom Comune di Roma Capitale.",
     "izvor": "https://sr.wikipedia.org/wiki/Рим"
    }
   }
@@ -544,11 +544,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Prague is the capital and largest city of the Czech Republic and the historical capital of Bohemia. Located on the Vltava River, the city has a population of about 1.4 million, making it the twelfth-largest city in the European Union. Its metropolitan area is home to approximately 2.3 million people. Prague is a historical city with Romanesque, Gothic, Renaissance, and Baroque architecture.",
+    "tekst": "Prague is the capital and largest city of the Czech Republic and the historical capital of Bohemia. Its metropolitan area is home to approximately 2.3 million people. Prague is a historical city with Romanesque, Gothic, Renaissance, and Baroque architecture.",
     "izvor": "https://en.wikipedia.org/wiki/Prague"
    },
    "sr": {
-    "tekst": "Prag, zvanično Glavni grad Prag, je glavni i najveći grad Češke. Nalazi se na reci Vltavi, i ima oko 1,269 miliona stanovnika. Prag spada u najočuvanije velike gradove Evrope, pa je danas njegovo prostrano istorijsko jezgro pod zaštitom UNESKO-a. Grad je zbog svog bogatstva poznat i pod nadimkom „Zlatni Prag”.",
+    "tekst": "Prag, zvanično Glavni grad Prag, je glavni i najveći grad Češke. Prag spada u najočuvanije velike gradove Evrope, pa je danas njegovo prostrano istorijsko jezgro pod zaštitom UNESKO-a. Grad je zbog svog bogatstva poznat i pod nadimkom „Zlatni Prag”.",
     "izvor": "https://sr.wikipedia.org/wiki/Праг"
    }
   }
@@ -620,11 +620,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Berlin is the capital and largest city of Germany. With 3.8 million inhabitants, it has the highest population within its city limits of any city in the European Union. The metropolis is also one of the states of Germany, being the third-smallest state in the country by area. Berlin is surrounded by the state of Brandenburg, bordering Brandenburg's capital Potsdam to the southwest.",
+    "tekst": "Berlin is the capital and largest city of Germany. The metropolis is also one of the states of Germany, being the third-smallest state in the country by area. Berlin is surrounded by the state of Brandenburg, bordering Brandenburg's capital Potsdam to the southwest.",
     "izvor": "https://en.wikipedia.org/wiki/Berlin"
    },
    "sr": {
-    "tekst": "Berlin je glavni i najveći grad Nemačke. Takođe je jedna od njenih šesnaest država. Sa preko 3,5 miliona stanovnika je najmnogoljudniji i sa površinom od 892 km² najveći grad u zemlji. Berlin je najveći grad u Evropskoj uniji i centar šestomilionske metropolitanske regije Berlin/Brandenburg te aglomeracije koja broji 4,6 miliona ljudi. Grad je upravno podeljen na dvanaest gradskih okruga.",
+    "tekst": "Berlin je glavni i najveći grad Nemačke. Takođe je jedna od njenih šesnaest država. Berlin je najveći grad u Evropskoj uniji i centar šestomilionske metropolitanske regije Berlin/Brandenburg te aglomeracije koja broji 4,6 miliona ljudi. Grad je upravno podeljen na dvanaest gradskih okruga.",
     "izvor": "https://sr.wikipedia.org/wiki/Берлин"
    }
   }
@@ -696,11 +696,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Vienna is the capital, most populous city, and one of the nine states of Austria. It is Austria's primate city, with just over two million inhabitants. Its larger metropolitan area has a population of nearly 2.9 million, representing nearly one-third of the country's population.",
+    "tekst": "Vienna is the capital, most populous city, and one of the nine states of Austria.",
     "izvor": "https://en.wikipedia.org/wiki/Vienna"
    },
    "sr": {
-    "tekst": "Beč je glavni grad i ujedno jedna od saveznih država Austrije. Sa oko dva miliona stanovnika Beč je 5. najveći grad Evropske unije, daleko najveći grad Austrije i njeno političko, ekonomsko i kulturno središte.",
+    "tekst": "Beč je glavni grad i ujedno jedna od saveznih država Austrije.",
     "izvor": "https://sr.wikipedia.org/wiki/Беч"
    }
   }
@@ -868,11 +868,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Madrid is the capital and largest city of Spain. It has a population of over 3.4 million in the city proper as of 2026, and a metropolitan area population of approximately 6.8 million. Madrid is the second-largest city in the European Union, after Berlin, and its metropolitan area is the second-largest in the EU, after Paris. The municipality covers an area of 605.77 square kilometres.",
+    "tekst": "Madrid is the capital and largest city of Spain. Madrid is the second-largest city in the European Union, after Berlin, and its metropolitan area is the second-largest in the EU, after Paris. The municipality covers an area of 605.77 square kilometres.",
     "izvor": "https://en.wikipedia.org/wiki/Madrid"
    },
    "sr": {
-    "tekst": "Madrid je glavni grad Kraljevine Španije i autonomne zajednice Madrid. Region se sa oko 5 miliona stanovnika ubraja u najveće evropske metropole. Sam grad Madrid je sa svojih 3,1 milion stanovnika, posle Berlina, drugi najveći grad u Evropskoj uniji. Madrid je, kako od nacionalnog, tako i od internacionalnog značaja za trgovinu i finansije i politički je i kulturni centar Španije.",
+    "tekst": "Madrid je glavni grad Kraljevine Španije i autonomne zajednice Madrid. Madrid je, kako od nacionalnog, tako i od internacionalnog značaja za trgovinu i finansije i politički je i kulturni centar Španije.",
     "izvor": "https://sr.wikipedia.org/wiki/Мадрид"
    }
   }
@@ -1136,11 +1136,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Cardiff is the capital and largest city of Wales. Cardiff had a population of 381,516 in 2025 and forms a principal area officially known as the City and County of Cardiff. The city is the eleventh largest in the United Kingdom.",
+    "tekst": "Cardiff is the capital and largest city of Wales. The city is the eleventh largest in the United Kingdom.",
     "izvor": "https://en.wikipedia.org/wiki/Cardiff"
    },
    "sr": {
-    "tekst": "Kardif je grad u Ujedinjenom Kraljevstvu i glavni i najveći grad Velsa. Grad se nalazi na južnoj obali Velsa na reci Taf. Prema proceni iz 2007. u gradu je živelo 307.364 stanovnika. Luka Kardifa, poznata pod imenom „Tigrov zaliv“, je jedna od većih luka Evrope. Najvažnije industrije u gradu su obrada metala, mašinska i automobilska.",
+    "tekst": "Kardif je grad u Ujedinjenom Kraljevstvu i glavni i najveći grad Velsa. Grad se nalazi na južnoj obali Velsa na reci Taf. Luka Kardifa, poznata pod imenom „Tigrov zaliv“, je jedna od većih luka Evrope. Najvažnije industrije u gradu su obrada metala, mašinska i automobilska.",
     "izvor": "https://sr.wikipedia.org/wiki/Кардиф"
    }
   }
@@ -1221,11 +1221,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Budapest is the capital and largest city of Hungary. With 1.7 million inhabitants, it is Hungary's primate city, and the larger metropolitan area it anchors accounts for one-third of the country's population and more than 40% of the country's economic output.",
+    "tekst": "Budapest is the capital and largest city of Hungary.",
     "izvor": "https://en.wikipedia.org/wiki/Budapest"
    },
    "sr": {
-    "tekst": "Budimpešta je glavni i najveći grad Mađarske. Nalazi se na severu zemlje i leži na Panonskoj niziji. Grad Budimpešta čini posebnu županiju u sklopu županijske podele Mađarske, a sa svih strana okružuje je županija Pešta. Budimpešta je deveti grad po naseljenosti u Evropskoj uniji i drugi najveći grad na Dunavu.",
+    "tekst": "Budimpešta je glavni i najveći grad Mađarske. Nalazi se na severu zemlje i leži na Panonskoj niziji. Grad Budimpešta čini posebnu županiju u sklopu županijske podele Mađarske, a sa svih strana okružuje je županija Pešta.",
     "izvor": "https://sr.wikipedia.org/wiki/Будимпешта"
    }
   }
@@ -1285,11 +1285,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Valencia, known officially in Valencian as València, is the capital and largest city of the Valencian Community and the province of the same name in Spain. It is located on the banks of the Turia, on the east coast of the Iberian Peninsula on the Mediterranean Sea. With a population of 849,682, it is the 3rd most populous city in Spain.",
+    "tekst": "Valencia, known officially in Valencian as València, is the capital and largest city of the Valencian Community and the province of the same name in Spain. It is located on the banks of the Turia, on the east coast of the Iberian Peninsula on the Mediterranean Sea.",
     "izvor": "https://en.wikipedia.org/wiki/Valencia"
    },
    "sr": {
-    "tekst": "Valensija je glavni grad Valensijske autonomne zajednice, kao i pokrajine Valensija. Valensija je treći grad u Španiji po važnosti i po broju stanovnika: 807.396 stanovnika prema popisu iz 2007. Leži na obalama reke Turija, na istočnoj obali Pirinejskog poluostrva. Osnovana je kao Valentia Edetanorum 138. p. n. e.",
+    "tekst": "Valensija je glavni grad Valensijske autonomne zajednice, kao i pokrajine Valensija. Osnovana je kao Valentia Edetanorum 138. p. n. e.",
     "izvor": "https://sr.wikipedia.org/wiki/Валенсија"
    }
   }
@@ -1432,11 +1432,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Istanbul, historically known as Constantinople, is the largest city in Turkey, housing the country's economic, cultural, and historical center. It has a population of over 15 million, being home to about 18% of the population of Turkey. Istanbul is a megacity considered among the largest cities in Europe.",
+    "tekst": "Istanbul, historically known as Constantinople, is the largest city in Turkey, housing the country's economic, cultural, and historical center. Istanbul is a megacity considered among the largest cities in Europe.",
     "izvor": "https://en.wikipedia.org/wiki/Istanbul"
    },
    "sr": {
-    "tekst": "Istanbul, kroz istoriju poznat kao Vizantion, Konstantinopolj i Carigrad, najnaseljeniji je grad u Turskoj Republici i privredno, kulturno i istorijsko središte zemlje. Istanbul je transkontinentalni grad u Evroaziji, smješten na Bosforskom moreuzu između Mramornog i Crnog mora. Privredno i istorijsko središte leži u evropskom dijelu, dok na azijskoj strani živi oko trećine stanovništva grada.",
+    "tekst": "Istanbul, kroz istoriju poznat kao Vizantion, Konstantinopolj i Carigrad, najnaseljeniji je grad u Turskoj Republici i privredno, kulturno i istorijsko središte zemlje. Istanbul je transkontinentalni grad u Evroaziji, smješten na Bosforskom moreuzu između Mramornog i Crnog mora.",
     "izvor": "https://sr.wikipedia.org/wiki/Истанбул"
    }
   }
@@ -1509,7 +1509,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Athens is the capital and largest city of Greece. A significant coastal urban area in the Mediterranean, Athens is also the capital of the Attica region and is the southernmost capital on the European mainland. With its urban area's population numbering over 3.6 million, it is the eighth-largest urban area in the European Union.",
+    "tekst": "Athens is the capital and largest city of Greece. A significant coastal urban area in the Mediterranean, Athens is also the capital of the Attica region and is the southernmost capital on the European mainland.",
     "izvor": "https://en.wikipedia.org/wiki/Athens"
    },
    "sr": {
@@ -1547,11 +1547,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Smederevska Palanka is a town and municipality located in the Podunavlje District and the geographical region of Šumadija. According to the 2022 census, the town has 20,345 while the municipality has 42,192 inhabitants.",
+    "tekst": "Smederevska Palanka is a town and municipality located in the Podunavlje District and the geographical region of Šumadija.",
     "izvor": "https://en.wikipedia.org/wiki/Smederevska_Palanka"
    },
    "sr": {
-    "tekst": "Smederevska Palanka je gradsko naselje u Srbiji i sedište istoimene opštine u Podunavskom upravnom okrugu. Poznata je kao administrativni centar Donje Jasenice, kako zbog svoje veličine tako i zbog institucija koje su smeštene u gradu a imaju nadležnost za veći broj opština. Opština Smederevska Palanka ima 17 sela i ukupno oko 60.000 stanovnika. Sam grad Palanka ima oko 30.000 stanovnika.",
+    "tekst": "Smederevska Palanka je gradsko naselje u Srbiji i sedište istoimene opštine u Podunavskom upravnom okrugu. Poznata je kao administrativni centar Donje Jasenice, kako zbog svoje veličine tako i zbog institucija koje su smeštene u gradu a imaju nadležnost za veći broj opština.",
     "izvor": "https://sr.wikipedia.org/wiki/Смедеревска_Паланка"
    }
   }
@@ -1586,7 +1586,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Bačka Palanka is a town and municipality located in the South Bačka District of the autonomous province of Vojvodina, Serbia. It is situated on the left bank of the Danube. In 2022 the town had a total population of 25,476, while Bačka Palanka municipality had 48,265 inhabitants.",
+    "tekst": "Bačka Palanka is a town and municipality located in the South Bačka District of the autonomous province of Vojvodina, Serbia. It is situated on the left bank of the Danube.",
     "izvor": "https://en.wikipedia.org/wiki/Bačka_Palanka"
    },
    "sr": {
@@ -1702,7 +1702,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Petrovac, also known as Petrovac na Mlavi is a town and municipality located in the Braničevo District of eastern Serbia. In 2022, the population of the town is 6,958, while the population of the municipality is 25,900.",
+    "tekst": "Petrovac, also known as Petrovac na Mlavi is a town and municipality located in the Braničevo District of eastern Serbia.",
     "izvor": "https://en.wikipedia.org/wiki/Petrovac,_Serbia"
    },
    "sr": {
@@ -1769,7 +1769,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Prijepolje is a town and municipality located in the Zlatibor District of southwestern Serbia. As of 2022, the town has 11,928 inhabitants, while the municipality has 32,214 inhabitants.",
+    "tekst": "Prijepolje is a town and municipality located in the Zlatibor District of southwestern Serbia.",
     "izvor": "https://en.wikipedia.org/wiki/Prijepolje"
    },
    "sr": {
@@ -1876,7 +1876,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Varaždin is a city in Northern Croatia, 81 km north-east of Zagreb. The total population is 46,946, with 38,839 in the city settlement itself. The city is best known for its baroque buildings, music, textile, food, and IT industry.",
+    "tekst": "Varaždin is a city in Northern Croatia, 81 km north-east of Zagreb. The city is best known for its baroque buildings, music, textile, food, and IT industry.",
     "izvor": "https://en.wikipedia.org/wiki/Varaždin"
    },
    "sr": {
@@ -1925,7 +1925,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Slavonski Brod is a city in eastern Croatia, near the border with Bosnia and Herzegovina. As one of the principal cities in the historical regions of Slavonia and Posavina, Slavonski Brod is the 7th largest city in the country, with a population of 59,141 as of the 2011 census. It is the centre of Brod-Posavina County and a major river port on the Sava river.",
+    "tekst": "Slavonski Brod is a city in eastern Croatia, near the border with Bosnia and Herzegovina. It is the centre of Brod-Posavina County and a major river port on the Sava river.",
     "izvor": "https://en.wikipedia.org/wiki/Slavonski_Brod"
    },
    "sr": {
@@ -2079,7 +2079,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Osijek is the largest city and the economic and cultural hub of the eastern Croatian region of Slavonia, as well as the administrative seat of Osijek-Baranja County. It is the fourth-largest city in Croatia, with a population of 96,313 recorded in the 2021 census.",
+    "tekst": "Osijek is the largest city and the economic and cultural hub of the eastern Croatian region of Slavonia, as well as the administrative seat of Osijek-Baranja County.",
     "izvor": "https://en.wikipedia.org/wiki/Osijek"
    },
    "sr": {
@@ -2169,7 +2169,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Rijeka is the principal seaport and the third-largest city in Croatia. It is located in Primorje-Gorski Kotar County on Kvarner Bay, an inlet of the Adriatic Sea and in 2021 had a population of 107,964 inhabitants.",
+    "tekst": "Rijeka is the principal seaport and the third-largest city in Croatia.",
     "izvor": "https://en.wikipedia.org/wiki/Rijeka"
    },
    "sr": {
@@ -2205,7 +2205,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Virovitica is a Croatian city near the Hungarian border. It is situated near the Drava river and belongs to the historic region of Slavonia. Virovitica has a population of 14,688, with 21,291 people in the municipality. It is also the capital of Virovitica-Podravina County.",
+    "tekst": "Virovitica is a Croatian city near the Hungarian border. It is situated near the Drava river and belongs to the historic region of Slavonia. It is also the capital of Virovitica-Podravina County.",
     "izvor": "https://en.wikipedia.org/wiki/Virovitica"
    },
    "sr": {
@@ -2252,7 +2252,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Karlovac is a city in central Croatia. In the 2021 census, its population was 49,377. Karlovac is the administrative centre of Karlovac County. The city is located 56 kilometres southwest of Zagreb and 130 km northeast of Rijeka, and is connected to them via the A1 highway and the M202 railway.",
+    "tekst": "Karlovac is a city in central Croatia. Karlovac is the administrative centre of Karlovac County. The city is located 56 kilometres southwest of Zagreb and 130 km northeast of Rijeka, and is connected to them via the A1 highway and the M202 railway.",
     "izvor": "https://en.wikipedia.org/wiki/Karlovac"
    },
    "sr": {
@@ -2455,7 +2455,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Dubrovnik, historically also known as Ragusa, is a city in southern Dalmatia, Croatia, by the Adriatic Sea. It is one of the most prominent tourist destinations in the Mediterranean, a seaport and the centre of the Dubrovnik-Neretva County. In 2021, its total population was 41,562.",
+    "tekst": "Dubrovnik, historically also known as Ragusa, is a city in southern Dalmatia, Croatia, by the Adriatic Sea. It is one of the most prominent tourist destinations in the Mediterranean, a seaport and the centre of the Dubrovnik-Neretva County.",
     "izvor": "https://en.wikipedia.org/wiki/Dubrovnik"
    },
    "sr": {
@@ -2648,7 +2648,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Sarajevo is the capital and largest city of Bosnia and Herzegovina, with a population of 275,524 in its administrative limits. The Sarajevo Canton, containing the city of Sarajevo and nearby municipalities, is home to 413,593 inhabitants.",
+    "tekst": "Sarajevo is the capital and largest city of Bosnia and Herzegovina, with a population of 275,524 in its administrative limits.",
     "izvor": "https://en.wikipedia.org/wiki/Sarajevo"
    },
    "sr": {
@@ -2703,7 +2703,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Žabljak is a small town in the northern region of Montenegro. It has a population of 1,723. Žabljak is the seat of Žabljak Municipality. The town is in the centre of the Durmitor mountain region and with an altitude of 1,456 metres, it is the highest situated Balkan town.",
+    "tekst": "Žabljak is a small town in the northern region of Montenegro. Žabljak is the seat of Žabljak Municipality. The town is in the centre of the Durmitor mountain region and with an altitude of 1,456 metres, it is the highest situated Balkan town.",
     "izvor": "https://en.wikipedia.org/wiki/Žabljak"
    },
    "sr": {
@@ -2770,11 +2770,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Bucharest is the capital and largest city of Romania. The metropolis stands on the River Dâmbovița in south-eastern Romania. Its population is officially estimated at 1.71 million residents within a greater metropolitan area of 2.33 million residents, which makes Bucharest the fifteenth-largest city in Europe. The city has an area of 239 km2, while the metropolitan area covers 1,803 km2.",
+    "tekst": "Bucharest is the capital and largest city of Romania. The metropolis stands on the River Dâmbovița in south-eastern Romania. The city has an area of 239 km2, while the metropolitan area covers 1,803 km2.",
     "izvor": "https://en.wikipedia.org/wiki/Bucharest"
    },
    "sr": {
-    "tekst": "Bukurešt je glavni i najveći grad Rumunije. Nalazi se u južnom delu zemlje, u istorijskoj pokrajini Vlaška, na reci Dambovici. Bukurešt čini istoimeni grad-okrug u Rumuniji, dok ga okružuje u potpunosti okrug Ilfov. Bukurešt nosi epitet „Malog Pariza” ili „Pariza Istoka”. Osnovao ga je Vlad III Cepeš, poznat kao „Vlad Drakula”. Demonim stanovnika ovog grada je „Bukureštanci”.",
+    "tekst": "Bukurešt je glavni i najveći grad Rumunije. Nalazi se u južnom delu zemlje, u istorijskoj pokrajini Vlaška, na reci Dambovici. Bukurešt čini istoimeni grad-okrug u Rumuniji, dok ga okružuje u potpunosti okrug Ilfov. Bukurešt nosi epitet „Malog Pariza” ili „Pariza Istoka”. Osnovao ga je Vlad III Cepeš, poznat kao „Vlad Drakula”.",
     "izvor": "https://sr.wikipedia.org/wiki/Букурешт"
    }
   }
@@ -2871,7 +2871,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Paris is the capital and largest city of France, with an estimated city population of 2.04 million in an area of 105.4 km2, as of January 2026, and a metropolitan population of 13.3 million. Located on the Seine in the centre of the Île-de-France region, it is the largest metropolitan area and fourth-most populous city in the European Union.",
+    "tekst": "Paris is the capital and largest city of France, with an estimated city population of 2.04 million in an area of 105.4 km2, as of January 2026, and a metropolitan population of 13.3 million.",
     "izvor": "https://en.wikipedia.org/wiki/Paris"
    },
    "sr": {
@@ -2942,7 +2942,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Barcelona is a city on the northeastern coast of Spain. It is the capital and largest city of the autonomous community of Catalonia, as well as the second-most populous municipality of Spain after Madrid.",
+    "tekst": "Barcelona is a city on the northeastern coast of Spain.",
     "izvor": "https://en.wikipedia.org/wiki/Barcelona"
    },
    "sr": {
@@ -3015,7 +3015,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Milan is the capital and largest city of the region of Lombardy, in northern Italy, and the seat of the Metropolitan City of Milan. It is the second-largest city in Italy after the country's capital, Rome, with a population of 1,362,863 in 2026. The city's wider metropolitan area is the largest in Italy, and the fourth-largest in the European Union, with an estimated population of 6.55 million.",
+    "tekst": "Milan is the capital and largest city of the region of Lombardy, in northern Italy, and the seat of the Metropolitan City of Milan.",
     "izvor": "https://en.wikipedia.org/wiki/Milan"
    },
    "sr": {
@@ -3215,7 +3215,7 @@
     "izvor": "https://en.wikipedia.org/wiki/Inverness"
    },
    "sr": {
-    "tekst": "Invernes je grad u Ujedinjenom Kraljevstvu u Škotskoj. Najveći je i najvažniji grad Škotskog gorja. Nalazi se na ušću reke Nes u estuara Moraj. Prema proceni iz 2011. u gradu je živelo 62.470 stanovnika. Invernes se nalazi blizu poprišta dve velike bitke: jedne iz 11. veka protiv Norvežana i bitka kod Kalodena iz 18. veka.",
+    "tekst": "Invernes je grad u Ujedinjenom Kraljevstvu u Škotskoj. Najveći je i najvažniji grad Škotskog gorja. Nalazi se na ušću reke Nes u estuara Moraj. Invernes se nalazi blizu poprišta dve velike bitke: jedne iz 11. veka protiv Norvežana i bitka kod Kalodena iz 18. veka.",
     "izvor": "https://sr.wikipedia.org/wiki/Инвернес_(Шкотска)"
    }
   }
@@ -3276,7 +3276,7 @@
     "izvor": "https://en.wikipedia.org/wiki/Tokyo"
    },
    "sr": {
-    "tekst": "Tokio je glavni i najveći grad Japana. Ima preko 14 miliona stanovnika, što ga čini jednim od najnaseljenih gradova na svetu. Šire područje Tokija ima oko 41 milion stanovnika. Tokio je centralno mesto japanske politike, ekonomije, kulture i obrazovanja, kao i grad u kom stoluje japanski car. Tokio je i poslovni i finansijski centar istočne Azije.",
+    "tekst": "Tokio je glavni i najveći grad Japana. Tokio je centralno mesto japanske politike, ekonomije, kulture i obrazovanja, kao i grad u kom stoluje japanski car. Tokio je i poslovni i finansijski centar istočne Azije.",
     "izvor": "https://sr.wikipedia.org/wiki/Токио"
    }
   }
@@ -3337,11 +3337,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Boston is the capital and most populous city of the U.S. state of Massachusetts. It serves as a cultural and financial center of New England, a region of the Northeastern United States. Boston has an area of 48.4 square miles and a population of 675,647 as of the 2020 census, making it the third-most populous city in the Northeastern United States after New York City and Philadelphia.",
+    "tekst": "Boston is the capital and most populous city of the U.S. state of Massachusetts. It serves as a cultural and financial center of New England, a region of the Northeastern United States.",
     "izvor": "https://en.wikipedia.org/wiki/Boston"
    },
    "sr": {
-    "tekst": "Boston je glavni i najveći grad države Masačusets u SAD. Kao najveći grad Nove Engleske, Boston se smatra njenim nezvaničnim ekonomskim i kulturnim centrom. Sa stanovnicima prigradskih naselja, Boston broji 4.899.932 miliona stanovnika. Boston je osnovan 1630. godine dolaskom Engleza na poluostrvo Šomut.",
+    "tekst": "Boston je glavni i najveći grad države Masačusets u SAD. Kao najveći grad Nove Engleske, Boston se smatra njenim nezvaničnim ekonomskim i kulturnim centrom. Boston je osnovan 1630. godine dolaskom Engleza na poluostrvo Šomut.",
     "izvor": "https://sr.wikipedia.org/wiki/Бостон"
    }
   }
@@ -3396,11 +3396,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Chicago is the most populous city in the U.S. state of Illinois and in the Midwestern United States. Located on the western shore of Lake Michigan, it is the third-most populous city in the United States with a population of 2.74 million at the 2020 census.",
+    "tekst": "Chicago is the most populous city in the U.S. state of Illinois and in the Midwestern United States.",
     "izvor": "https://en.wikipedia.org/wiki/Chicago"
    },
    "sr": {
-    "tekst": "Čikago treći je grad po veličini i najveći grad u unutrašnjosti SAD. Nalazi se u državi Ilinois na jugozapadnoj obali jezera Mičigen. Čikago je ukupno četvrti grad po veličini na severnoameričkom kontinentu i sedmi najveći grad u zapadnoj hemisferi. Njegovo šire gradsko područje obično se naziva Čikagolend, a obuhvata osam okruga sa oko 10 miliona stanovnika.",
+    "tekst": "Čikago treći je grad po veličini i najveći grad u unutrašnjosti SAD. Nalazi se u državi Ilinois na jugozapadnoj obali jezera Mičigen. Čikago je ukupno četvrti grad po veličini na severnoameričkom kontinentu i sedmi najveći grad u zapadnoj hemisferi.",
     "izvor": "https://sr.wikipedia.org/wiki/Чикаго"
    }
   }
@@ -3687,7 +3687,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Zaprešić is a town in Zagreb County, in central Croatia. It has a population of 19,644 inhabitants in the town proper, with 25,223 in the administrative area. The town's metropolitan area, which encompasses the seven neighbouring municipalities, has a population of 54,640. Zaprešić is the third-largest, and most densely populated town of the county.",
+    "tekst": "Zaprešić is a town in Zagreb County, in central Croatia. Zaprešić is the third-largest, and most densely populated town of the county.",
     "izvor": "https://en.wikipedia.org/wiki/Zaprešić"
    },
    "sr": {
@@ -3746,7 +3746,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Alicante, in Spanish, or Alacant, in Valencian, is a city and municipality in the Valencian Community, Spain. It is the capital of the province of Alicante and a historical Mediterranean port. With a population of 371,896 as of 2026, it is the 2nd-largest city in the Valencian Community and the 10th-largest in Spain.",
+    "tekst": "Alicante, in Spanish, or Alacant, in Valencian, is a city and municipality in the Valencian Community, Spain. It is the capital of the province of Alicante and a historical Mediterranean port.",
     "izvor": "https://en.wikipedia.org/wiki/Alicante"
    },
    "sr": {
@@ -3894,11 +3894,11 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Warsaw, officially the Capital City of Warsaw, is the capital and most populous city of Poland. The metropolis stands on the river Vistula in east-central Poland. Its population is officially estimated at 1.87 million residents within a greater metropolitan area of around 3.5 million residents, which makes Warsaw the 7th most populous city in the European Union.",
+    "tekst": "Warsaw, officially the Capital City of Warsaw, is the capital and most populous city of Poland. The metropolis stands on the river Vistula in east-central Poland.",
     "izvor": "https://en.wikipedia.org/wiki/Warsaw"
    },
    "sr": {
-    "tekst": "Varšava, zvanično Glavni grad Varšava, glavni je i najveći grad Poljske. Nalazi se na reci Visla, na istoku države. Ima skoro dva miliona stanovnika, odnosno preko tri miliona u širem području, što Varšavu čini sedmim gradom po naseljenosti u Evropskoj uniji. Grad se prostire na površini od 517 km2 i sastoji se od 18 okruga.",
+    "tekst": "Varšava, zvanično Glavni grad Varšava, glavni je i najveći grad Poljske. Nalazi se na reci Visla, na istoku države. Grad se prostire na površini od 517 km2 i sastoji se od 18 okruga.",
     "izvor": "https://sr.wikipedia.org/wiki/Варшава"
    }
   }
@@ -3950,7 +3950,7 @@
     "izvor": "https://en.wikipedia.org/wiki/Timișoara"
    },
    "sr": {
-    "tekst": "Temišvar grad je u Rumuniji. Najveći je grad Banata, leži na reci Begej i sedište je okruga Timiš. Sa 250.849 stanovnika Temišvar je peti grad po veličini u Rumuniji, a takođe je poznat kao i kulturni, obrazovni i trgovački centar zapadne Rumunije. Temišvar je i najveći kulturno-istorijski centar Srba u Rumuniji.",
+    "tekst": "Temišvar grad je u Rumuniji. Najveći je grad Banata, leži na reci Begej i sedište je okruga Timiš. Temišvar je i najveći kulturno-istorijski centar Srba u Rumuniji.",
     "izvor": "https://sr.wikipedia.org/wiki/Темишвар"
    }
   }
@@ -3998,7 +3998,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Riga, officially Riga State City, is the capital, primate, and largest city of Latvia and the second most-populous city in the Baltics. Home to 588,911 inhabitants, the city accounts for a third of Latvia's total population. The population of Riga metropolitan area, which stretches beyond the city limits, is estimated at 1,144,747.",
+    "tekst": "Riga, officially Riga State City, is the capital, primate, and largest city of Latvia and the second most-populous city in the Baltics.",
     "izvor": "https://en.wikipedia.org/wiki/Riga"
    },
    "sr": {
@@ -4057,7 +4057,7 @@
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
-    "tekst": "Rio de Janeiro, also known simply as Rio, is the capital and largest city of the state of the same name. It is the second-largest city in Brazil after São Paulo, and the largest by number of international tourists. It has a population of 6 million in the city proper, and 13 million in its metropolitan area as of 2025. It is also the sixth-most-populous city in the Americas.",
+    "tekst": "Rio de Janeiro, also known simply as Rio, is the capital and largest city of the state of the same name. It is the second-largest city in Brazil after São Paulo, and the largest by number of international tourists.",
     "izvor": "https://en.wikipedia.org/wiki/Rio_de_Janeiro"
    },
    "sr": {

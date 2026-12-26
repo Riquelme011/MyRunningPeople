@@ -327,7 +327,7 @@ def napravi(danas=None, pregled=None):
             for ime, g in vodici.items():
                 ov = [t for t in trke if t["grad"] == ime]; op = (g.get("opis") or {}).get(jez); mesto = ov[0]["mesto"]; k = vreme["klima"].get(ime)
                 mes = [dict(ime=(MONTHS if en else MESECI)[m][:3], maks=round(sum(x[0] for x in r) / len(r)), min=round(sum(x[1] for x in r) / len(r)), kisa=round(sum(x[2] for x in r) / len(r) * .304)) for m in range(12) for r in [k[m * 6:m * 6 + 6]]] if k else None
-                znam = [dict(z, ime=z.get("naziv_en") or z["naziv"] if en else z["naziv"], url=u, foto=z.get("foto")) for z, (_n, u) in zip(g.get("znamenitosti", []), ov[0]["l"]["znam"])]
+                znam = [dict(z, ime=z.get("naziv_en") or z["naziv"] if en else z["naziv"], url=u, foto=z.get("foto"), bez=not z.get("foto")) for z, (_n, u) in zip(g.get("znamenitosti", []), ov[0]["l"]["znam"])]
                 dodaj(f"grad/{slug(ime)}/", "grad.html", f"{mesto}: {'running, sights and where to stay' if en else 'trke, šta obići i gde odsesti'} | {naz}", op["tekst"][:150] if op else _("%s za trkače: trke, vreme, znamenitosti i smeštaj.", mesto), mesto=mesto, drz=ov[0]["drz"], foto=g.get("foto"), op=op, znam=znam, ovde=ov, mes=mes, l=ov[0]["l"], ide=[p for p in P if p["grad"] == ime and not p["rasprodato"]])
         if not en: dodaj("404", "404.html", "Strana nije nađena", ""); nema = strane.pop("404")
 
