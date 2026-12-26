@@ -1,6 +1,6 @@
 """Pravi ceo sajt u folder dist/.   python sajt.py
    --pregled <fajl>  pravi jednu HTML stranu za brz pregled."""
-import os, json, re, shutil, sys, unicodedata
+import os, json, math, re, shutil, sys, unicodedata
 from itertools import zip_longest
 from datetime import date, datetime, timedelta
 from difflib import SequenceMatcher
@@ -103,24 +103,48 @@ def partner(cfg, vrsta, url):
     sab = (cfg.get("partneri") or {}).get(vrsta) or ""
     return dict(url=sab.replace("{url_kodiran}", quote(url, safe="")).replace("{url}", url) if sab else url, placen=bool(sab))
 
+POLASCI = [   # gradovi iz kojih posetilac bira polazak: naziv, engleski naziv, zemlja, širina, dužina
+    ("Beograd", "Belgrade", "rs", 44.8176, 20.4569), ("Novi Sad", "Novi Sad", "rs", 45.2551, 19.8452), ("Niš", "Niš", "rs", 43.3209, 21.8958), ("Kragujevac", "Kragujevac", "rs", 44.0128, 20.9114),
+    ("Zagreb", "Zagreb", "hr", 45.8131, 15.9775), ("Split", "Split", "hr", 43.5081, 16.4402), ("Ljubljana", "Ljubljana", "si", 46.0514, 14.506), ("Sarajevo", "Sarajevo", "ba", 43.8563, 18.4131),
+    ("Banja Luka", "Banja Luka", "ba", 44.7721, 17.1918), ("Podgorica", "Podgorica", "me", 42.4304, 19.2594), ("Skoplje", "Skopje", "mk", 41.9965, 21.4314)]
+VINJETA, PUTARINA = {"si", "hu", "at", "ch", "ro", "bg", "cz", "sk"}, {"rs", "hr", "ba", "mk", "it", "fr", "gr"}
+SAMO_AVION, OSTRVA = {"us", "jp", "au", "za", "br", "mt"}, {"gb", "ie", "is"}      # prvo: samo avionom; drugo: može i kolima, ali je avion prvi
+
+def razdaljina(a, b, c, e):
+    a, b, c, e = map(math.radians, (a, b, c, e)); h = math.sin((c - a) / 2) ** 2 + math.cos(a) * math.cos(c) * math.sin((e - b) / 2) ** 2
+    return round(12742 * math.asin(math.sqrt(h)))
+
+def kako_do_trke(cfg, t, en):
+    """Podaci za deo „Kako do trke“. Isto računa static/alati.js kad posetilac promeni grad polaska."""
+    g, od, do = t["g"], t["datum"] - timedelta(1), t["kraj"] + timedelta(1)
+    if not g.get("lat"): return None
+    p = next(p for p in POLASCI if p[1] == cfg["polazak"])
+    if razdaljina(p[3], p[4], g["lat"], g["lon"]) < 15: p = POLASCI[1]
+    km = razdaljina(p[3], p[4], g["lat"], g["lon"]); cilj = f"{g['en']}, {DRZAVE_EN.get(g['drzava'], g['drzava'])}"
+    uvek = g["kod"] in SAMO_AVION or t["grad"] == "Ibica"; ostrvo = g["kod"] in OSTRVA
+    adrese = dict(auto="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=" + quote(cilj, safe="") + "&origin={A}",
+                  prevoz="https://www.rome2rio.com/map/{A}/" + quote(g["en"], safe=""),
+                  letovi="https://www.google.com/travel/flights?hl=" + ("en" if en else "sr") + "&q=" + quote(f"Flights from |A| to {g['en']} on {od} through {do}", safe="").replace("%7CA%7C", "{A}"))
+    par = {k: (cfg.get("partneri") or {}).get(k) or "" for k in ("letovi", "prevoz", "automobil")}
+    link = lambda k: partner(cfg, k, adrese[k].replace("{A}", quote(p[1], safe="")))
+    return dict(polasci=POLASCI, izabran=p[0], km=f"{km:,}" if en else f"{km:,}".replace(",", "."), avion=uvek or ostrvo or (km >= 400 and p[2] != g["kod"]), kopno=not uvek, prvo_avion=uvek or ostrvo or km >= 700, ostrvo=ostrvo,
+                auto=link("auto"), prevoz=link("prevoz"), letovi=link("letovi"), automobil=partner(cfg, "automobil", "https://www.booking.com/cars/index.html") if par["automobil"] else None,
+                vinjeta=g["kod"] in VINJETA and not uvek, putarina=g["kod"] in PUTARINA,
+                podaci=json.dumps(dict(lat=g["lat"], lon=g["lon"], kod=g["kod"], uvek=uvek, ostrvo=ostrvo, adrese=adrese, partneri=par), ensure_ascii=False))
+
 def linkovi(cfg, t, en=False):
     od, do, g = t["datum"] - timedelta(1), t["kraj"] + timedelta(1), t["g"]
     grad = f"{g['en']}, {DRZAVE_EN.get(g['drzava'], g['drzava'])}"
     mesto = f"{t['start']}, {g['en']}" if t.get("start") else grad
     b = lambda m: "https://www.booking.com/searchresults." + ("en-gb" if en else "sr") + ".html?" + urlencode(dict(ss=m, checkin=od, checkout=do, group_adults=2, no_rooms=1))
     gm = lambda q: "https://www.google.com/maps/search/?" + urlencode(dict(api=1, query=q))
-    pol = cfg["polazak"]
-    x = dict(letovi=None, prevoz=None, od=od, do=do, noci=(do - od).days, blizu=partner(cfg, "smestaj", b(mesto)) if t.get("start") else None,
+    x = dict(od=od, do=do, noci=(do - od).days, blizu=partner(cfg, "smestaj", b(mesto)) if t.get("start") else None,
              grad=partner(cfg, "smestaj", b(grad)),
              obroci=[(n, k, gm(f"{q} {grad}")) for n, k, q in [("Doručak", "dorucak", "breakfast" if en else "doručak"), ("Ručak", "rucak", "lunch restaurant" if en else "restoran za ručak"), ("Večera", "vecera", "dinner restaurant" if en else "restoran za večeru")]],
              mapa=gm(("sights " if en else "znamenitosti ") + grad), start=gm(mesto) if t.get("start") else None,
              znam=[(z.get("naziv_en") or z["naziv"] if en else z["naziv"], gm(f"{z.get('naziv_en') or z['naziv']}, {g['en']}")) for z in g["znamenitosti"]],
              sajt=t.get("link") or "https://www.google.com/search?" + urlencode(dict(q=f"{t.get('naziv_en') or t['naziv']} {t['datum'].year} official site")))
-    x["polazak_isti"] = pol == g["en"]
-    if not x["polazak_isti"]:
-        x["prevoz"] = partner(cfg, "prevoz", f"https://www.rome2rio.com/map/{quote(pol)}/{quote(g['en'])}")
-        if g["kod"] not in ("rs", "ba", "me", ""):
-            x["letovi"] = partner(cfg, "letovi", "https://www.google.com/travel/flights?" + urlencode(dict(hl="en" if en else "sr", q=f"Flights from {pol} to {g['en']} on {od} through {do}")))
+    x["put"] = kako_do_trke(cfg, t, en)
     return x
 
 def plejer(link):

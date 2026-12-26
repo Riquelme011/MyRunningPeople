@@ -142,3 +142,11 @@ def test_upisan_datum(monkeypatch):
     assert str(t["Skopski maraton"]["datum"]) == "2027-10-03" and t["Skopski maraton"]["naziv_en"] == "Skopje Marathon"
     assert str(t["Maraton u Atini"]["datum"]) == "2027-11-07" and t["Maraton u Atini"]["potvrdjeno"] and "5 km" in t["Maraton u Atini"]["distance"]
     assert "Skopski maraton" not in [o["naziv"] for o in sajt.ceka_datum(date(2027, 1, 7))] and "Zagrebački maraton" not in [o["naziv"] for o in sajt.ceka_datum(date(2027, 11, 1))]
+
+def test_kako_do_trke():
+    cfg = sajt.yml("podesavanja.yml"); g = sajt.js("podaci/gradovi.json")
+    p = lambda grad, c=cfg: sajt.kako_do_trke(c, dict(grad=grad, g=g[grad], datum=date(2027, 4, 11), kraj=date(2027, 4, 11)), False)
+    assert not p("Zlatibor")["avion"] and p("Berlin")["prvo_avion"] and p("Bratislava")["vinjeta"] and p("Beograd")["izabran"] == "Novi Sad"
+    assert not p("Tokio")["kopno"] and "2027-04-10" in p("Berlin")["letovi"]["url"] and p("Berlin")["automobil"] is None
+    x = p("Berlin", {**cfg, "partneri": {"letovi": "https://m.example/k?u={url_kodiran}", "automobil": "https://m.example/a?u={url_kodiran}"}})
+    assert x["letovi"]["placen"] and x["letovi"]["url"].startswith("https://m.example/k?u=https%3A") and x["automobil"]["placen"]

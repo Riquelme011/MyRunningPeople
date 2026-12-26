@@ -6,7 +6,7 @@ adresa: https://myrunningpeople.com
 instagram: https://www.instagram.com/myrunningpeople
 tiktok: https://www.tiktok.com/@ristamajpipl
 email: "info@myrunningpeople.com"                                  # npr. trke@tvoj-domen.rs (za prijavu trka)
-polazak: Belgrade                          # odakle se traži prevoz
+polazak: Belgrade                          # odakle se traži prevoz dok posetilac ne izabere svoj grad
 
 # Partnerski linkovi. Dok je prazno, koristi se običan link (bez zarade).
 # Zalepi šablon iz partnerske mreže i stavi {url_kodiran} ili {url} na mesto ciljne adrese.
@@ -14,6 +14,7 @@ partneri:
   smestaj: ""
   letovi: ""
   prevoz: ""
+  automobil: ""                            # iznajmljivanje auta; dugme se pojavi tek kad je ovo popunjeno
 
 # true tek kad u Cloudflare dodaš GOOGLE_MAPS_KEY (vidi UPUTSTVO.md)
 google_restorani: false

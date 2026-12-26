@@ -62,4 +62,14 @@ const k=$('#nova-ekipa');if(k){const por=$('.poruka',k),d=$('button',k);
  k.addEventListener('submit',async e=>{e.preventDefault();const lose=y=>{por.textContent=G[y]||G.x;por.className='poruka greska';k[y]?.focus?.()},x={};for(const i of['naziv','grad','drzava','opis','termini','link','mejl','sajt'])x[i]=k[i].value.trim();
   if(x.naziv.length<3)return lose('naziv');if(x.grad.length<2)return lose('grad');if(x.opis.length<20)return lose('opis');if(!/\S\.\S/.test(x.link))return lose('link');
   d.disabled=true;por.className='poruka';por.textContent='';try{const r=await fetch('/api/ekipa',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(x)}),o=await r.json().catch(()=>({}));if(!r.ok)return lose(o.greska);k.reset();por.textContent=G.ok}catch{lose('x')}finally{d.disabled=false}})}
+
+// ---------- kako do trke (ista pravila kao kako_do_trke u sajt.py)
+const pt=$('#put');if(pt){const P=JSON.parse(pt.dataset.put),s=$('#polazak'),r=Math.PI/180,KP='mrp-polazak';
+ const crtaj=()=>{const o=s.selectedOptions[0].dataset,a=+o.lat*r,b=+o.lon*r,c=P.lat*r,e=P.lon*r,km=Math.round(12742*Math.asin(Math.sqrt(Math.sin((c-a)/2)**2+Math.cos(a)*Math.cos(c)*Math.sin((e-b)/2)**2)));
+  const isti=km<15,prvo=P.uvek||P.ostrvo||km>=700,avion=prvo||km>=400&&o.kod!==P.kod;$('[data-km]',pt).textContent=km.toLocaleString(EN?'en':'sr-Latn');$('#put-savet').hidden=isti;$('#put-isti').hidden=!isti;
+  const v=prvo?'avion':avion?'oba':'kopno';$$('[data-savet]',pt).forEach(x=>x.hidden=x.dataset.savet!==v);$('.nacini',pt).hidden=isti;$('.nacini',pt).classList.toggle('avion-prvi',prvo);
+  $$('[data-nacin]',pt).forEach(x=>{const n=x.dataset.nacin;x.hidden=n==='letovi'||n==='automobil'?!avion:P.uvek;if(!P.adrese[n])return;const u=P.adrese[n].replace('{A}',encodeURIComponent(o.en)),m=P.partneri[n];x.href=m?m.replace('{url_kodiran}',encodeURIComponent(u)).replace('{url}',u):u});
+  const k=$('[data-kolima]',pt);if(k)k.hidden=isti||P.uvek};
+ try{const z=localStorage.getItem(KP);if(z&&[...s.options].some(o=>o.value===z)){s.value=z;crtaj()}}catch{}
+ s.addEventListener('change',()=>{crtaj();try{localStorage.setItem(KP,s.value)}catch{}})}
 }

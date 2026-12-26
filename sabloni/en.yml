@@ -55,9 +55,7 @@ Smeštaj: Where to stay
 Blizu starta: Near the start
 "Smeštaj: %s": "Stay in %s"
 Prevoz: Getting there
-Polazak iz Beograda. Na sledećoj strani možeš da promeniš grad.: The search starts from Belgrade. You can change the city on the next page.
 Avio karte: Flights
-Autobus, voz i auto: Bus, train and car
 Gde jesti: Where to eat
 Najbolje ocenjena mesta na Google mapama, učitana ovog trenutka.: Top-rated places on Google Maps, loaded just now.
 Otvara Google mape, sa ocenama i recenzijama.: Opens Google Maps with ratings and reviews.
@@ -260,7 +258,7 @@ Fotografije gradova su sa Wikimedia Commons, smanjene za prikaz. Ilustracije su 
 "javi se na Instagramu": "message us on Instagram"
 "Možeš i da se žališ organu za zaštitu podataka u svojoj zemlji; u Srbiji je to Poverenik.": "You can also complain to the data protection authority in your country."
 "Moja sezona i praćenje": "My season and tracking"
-"Trke koje sačuvaš ostaju samo u tvom pregledaču i ne šalju se nama. Sajt nema reklamne kolačiće ni praćenje. Fontovi se učitavaju sa Google servera, a sličice objava sa servera servisa Buffer, pa oni pri tome vide tvoju IP adresu.": "Races you save stay in your browser and are not sent to us. The site has no advertising cookies or tracking. Fonts load from Google and post thumbnails from Buffer, so they see your IP address when that happens."
+"Trke koje sačuvaš i grad iz kog krećeš ostaju samo u tvom pregledaču i ne šalju se nama. Sajt nema reklamne kolačiće ni praćenje. Fontovi se učitavaju sa Google servera, a sličice objava sa servera servisa Buffer, pa oni pri tome vide tvoju IP adresu.": "Races you save and the city you set out from stay in your browser and are not sent to us. The site has no advertising cookies or tracking. Fonts load from Google and post thumbnails from Buffer, so they see your IP address when that happens."
 "Koje podatke čuvamo, zašto i kako da ih obrišeš.": "What data we keep, why, and how to delete it."
 "Fotografije i snimci": "Photos and clips"
 "Gde trčati": "Routes"
@@ -409,3 +407,15 @@ Fotografije gradova su sa Wikimedia Commons, smanjene za prikaz. Ilustracije su 
 "Jedna stvar za čitanje: priča, epizoda ili ideja za put": "One thing to read: a story, an episode or a trip idea"
 "Zatvorene ekipe": "Private crews"
 "Ime ili nadimak, dane, vreme i nivo trčanja vide organizator ekipe i vlasnik sajta. Kolege sa linkom vide zbir, a ime tek kad potvrdiš dolazak. Podaci se brišu kad izađeš iz ekipe, a najkasnije godinu dana posle poslednje izmene.": "Your name or nickname, days, times and running level are visible to the crew organiser and the site owner. Colleagues with the link see totals, and your name only when you confirm you are coming. The data is deleted when you leave the crew, and at the latest one year after your last change."
+"Kako do trke": "Getting there"
+"Krećem iz": "Setting out from"
+"km vazdušnom linijom.": "km in a straight line."
+"Najpraktičnije je avionom.": "Flying is the easiest option."
+"Uporedi let i put kolima ili autobusom.": "Compare flying with going by car or bus."
+"Najpraktičnije je kolima ili autobusom.": "Car or bus is the easiest option."
+"Trka je u tvom gradu, ne treba ti prevoz.": "The race is in your own city, so you have no travel to plan."
+"Kolima: put i vreme": "By car: route and time"
+"Autobus i voz": "Bus and train"
+"Iznajmi auto": "Rent a car"
+"Ako ideš kolima: za autoput u ovoj zemlji treba ti vinjeta. Kupi je pre polaska, na zvaničnom sajtu, i proveri šta traže zemlje kroz koje prolaziš.": "If you drive: you need a vignette for motorways in this country. Buy it before you leave, on the official site, and check what the countries on your way require."
+"Ako ideš kolima: na autoputevima u ovoj zemlji plaća se putarina. Ako prolaziš kroz druge zemlje, proveri da li tamo treba vinjeta.": "If you drive: motorways in this country charge tolls. If you cross other countries, check whether they require a vignette."

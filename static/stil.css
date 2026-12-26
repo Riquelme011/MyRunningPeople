@@ -174,3 +174,4 @@ body{position:relative;background:light-dark(#fff,#15110f)}body::before{content:
 .ceka-datum{margin:0;padding:4px 0;border-bottom:1px solid var(--lin)}#cekamo{margin-bottom:22px}
 .mreze{display:flex;flex-wrap:wrap;align-items:start;gap:24px 48px}
 .recima{display:block;min-height:22px;font-weight:500}
+#polazak{height:46px;margin-left:6px;padding:0 10px;font:17px Barlow,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--tih);border-radius:6px}.nacini{display:flex;flex-wrap:wrap}.avion-prvi [data-nacin=letovi]{order:-1}
