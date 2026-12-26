@@ -191,3 +191,4 @@ h1{font-size:clamp(32px,3.6vw,44px)}
 @media(max-width:760px){.filteri .jos-filtera:not([hidden]){display:inline-flex;align-self:end;justify-content:center;margin:0;grid-column:1/-1}.filteri.skupljeni label:nth-of-type(n+2){display:none}.brzo{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.brzo::-webkit-scrollbar{display:none}.brzo button{flex:none}}
 @media(max-width:599px){.vrh nav a[href$="/o-sajtu/"],.vrh nav a[href$="/about/"]{display:none}.vrh nav{justify-content:space-between;gap:9px}.vrh nav a{font-size:14.5px}.vrh nav a[href$="/shop/"]{padding-right:0}}
 .strava{background:var(--staza);color:#fff}.strava .dugme{margin:0}
+.traka-prijave.strava .dugme,.traka-prijave.strava .dugme:hover{background:var(--zuto);border-color:var(--zuto);color:#221512}
