@@ -17,7 +17,7 @@ opis: "Devet kilometara koji su postali dvanaest, i dva postolja za našu ekipu.
 naslov_en: "Inđija trail: when the course carries you past the turn"
 opis_en: "Nine kilometres that became twelve, and two podiums for our group."
 tekst_en: |
-  When our group talks about Inđija, you would think it was a Major. There are more of us every year. The course keeps changing, and their race names are the most original I know.
+  When our group talks about Inđija, you would think it was a Major. There are more of us every year. The course keeps changing, and their race names are the most original I know. This one was called “Mečki na rupu”, “Into the bear's den”, which is what Serbs say when you walk straight into trouble. Hence the bear on the medal.
 
   For me it is a check of how my legs handle soft ground, because I mostly train on concrete.
 
@@ -44,7 +44,7 @@ tekst_en: |
   A mostly flat, pleasant course for opening the trail season. Just watch the markings, not the back in front of you.
 ---
 
-Kad naša ekipa priča o Inđiji, pomislio bi da je u pitanju Major. Svake godine nas je sve više. Trasa se stalno menja, a imena trka su im najoriginalnija koja znam.
+Kad naša ekipa priča o Inđiji, pomislio bi da je u pitanju Major. Svake godine nas je sve više. Trasa se stalno menja, a imena trka su im najoriginalnija koja znam. Ova se zvala „Mečki na rupu“, otud i medved na medalji.
 
 Meni je ovo provera kako noge podnose zemlju, jer uglavnom treniram na betonu.
 
