@@ -474,7 +474,7 @@ def napravi(danas=None, pregled=None):
             ld = {"@context": "https://schema.org", "@type": "SportsEvent", "name": t["ime"], "startDate": str(t["datum"]), "endDate": str(t["kraj"]), "sport": "Running",
                   "location": {"@type": "Place", "name": t.get("start") or t["mesto"], "address": {"@type": "PostalAddress", "addressLocality": t["mesto"], "addressCountry": t["g"]["kod"].upper()}}, "url": t.get("link") or f"{cfg['adresa']}/{adresa_puta(t['url'], en)}"}
             blizu = sorted((x for x in trke if x is not t and x["drz"] == t["drz"]), key=lambda x: abs((x["datum"] - t["datum"]).days))[:3]
-            dodaj(t["url"], "trka.html", f"{t['ime']}: {'date, where to stay and things to do' if en else 'datum, smeštaj i šta obići u okolini'} | {naz}",
+            dodaj(t["url"], "trka.html", next(x for x in (f"{t['ime']}{d} | {naz}" for d in ((': date, entry and where to stay', ': date and entry', '') if en else (': datum, prijava i smeštaj', ': datum i prijava', ''))) if len(x) <= 65 or ':' not in x[len(t['ime']):]),
                   f"{t['ime']}, {t['mesto']}, {t['tekst']}{'. Entry, places to stay, transport, food and sights.' if en else ' Prijava, smeštaj, prevoz, gde jesti i šta obići.'}",
                   t=t, blizu=blizu, slika_deljenja=None if pregled else f"/slike/{'race' if en else 'trka'}/{t['slug']}.jpg", ld=Markup(json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")) if t["potvrdjeno"] else None)
         dodaj("blog/", "blog.html", f"Blog | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=[b for b in T["blog"] if not b["serijal"]], niz=serijal)
