@@ -1,6 +1,7 @@
 # Srpski naslovi i kratke najave za Opremu (vesti i naučni radovi). Ključ je link, isti kao u podaci/oprema.json.
 # Na srpskoj strani se prikazuje samo ono što je ovde prevedeno; na engleskoj sve, u originalu.
 # Pravila: svojim rečima, kratko (naslov do oko 90 znakova, najava jedna rečenica), bez podataka kojih nema u originalu. Nazivi modela ostaju isti.
+# „Review“ je „Testiranje: ...“, a „in-depth review“ „detaljno testiranje“; ne „test“ ni „tester“.
 # Dovoljan je naslov (n); najava (o) samo ako je original ima ili je korisna. Šta čeka prevod: python3 alat/neprevedeno.py
 "https://athleticsweekly.com/news/2026-review-the-best-of-endurance-running-on-the-track-1040014551/": {n: "Pregled 2026: najbolje na srednjim i dugim prugama", o: "Svetski rekord Džoša Kera na milju, savršena sezona Odri Vero na 800 m i istorijski rezultat sa 17 godina u Torunju."}
 "https://athleticsweekly.com/news/meetings/resolutions-at-the-double-the-rich-tradition-of-new-year-footraces-1040014266/": {n: "Novogodišnje trke: stara i bogata tradicija", o: "Velški pastir, rudari sa podešenim satovima i trka u Kornvolu kao lek za mamurluk."}
@@ -9,12 +10,12 @@
 "https://marathonhandbook.com/parkrun-2026-record-participation/": {n: "Parkrun: rekordnih 2,7 miliona ljudi u 2026.", o: "Ove godine je trčao tek svaki peti prijavljeni, a skoro 60 odsto njih je iz Velike Britanije."}
 "https://athleticsweekly.com/news/opinion/cross-countrys-fixture-shuffle-leaves-athletes-out-in-the-cold-1040014605/": {n: "Novi raspored krosa: takmičari izvukli deblji kraj", o: "Županijska prvenstva u Engleskoj sada su podeljena, deo pre i deo posle Božića."}
 "https://athleticsweekly.com/news/2026-review-the-best-of-the-throws-1040014550/": {n: "Pregled 2026: najbolje u bacačkim disciplinama", o: "Lični rekord u disku bolji za četiri metra, koplje preko 90 metara i britanski rekord u disku."}
-"https://www.roadtrailrun.com/2026/12/2026-trail-running-shoes-of-year.html": {n: "Patike godine za trejl 2026: izbor testera i nagrade"}
+"https://www.roadtrailrun.com/2026/12/2026-trail-running-shoes-of-year.html": {n: "Patike godine za trejl 2026: rezultati testiranja i nagrade"}
 "https://www.irunfar.com/pleasurable-void-film-review": {n: "„Pleasurable Void“: film o prisutnosti i miru"}
-"https://www.roadtrailrun.com/2026/12/nike-stride-therma-fit-winterized.html": {n: "Test: Nike Stride Therma-FIT, zimski prsluk za trčanje", o: "Vidljivost, toplota i zaštita od vetra."}
-"https://www.roadtrailrun.com/2026/12/topo-athletic-mtn-5-multi-tester-review.html": {n: "Test: Topo Athletic MTN 5, više testera i dva poređenja"}
+"https://www.roadtrailrun.com/2026/12/nike-stride-therma-fit-winterized.html": {n: "Testiranje: Nike Stride Therma-FIT, zimski prsluk za trčanje", o: "Vidljivost, toplota i zaštita od vetra."}
+"https://www.roadtrailrun.com/2026/12/topo-athletic-mtn-5-multi-tester-review.html": {n: "Testiranje: Topo Athletic MTN 5 i dva poređenja"}
 "https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-pacer-review/": {n: "Mizuno Hyperwarp Pacer nam se sviđa, ali ima jednu ozbiljnu manu"}
-"https://www.irunfar.com/osprey-dyna-pro-10-run-hydration-vest-review": {n: "Test: Osprey Dyna Pro 10, prsluk za vodu"}
+"https://www.irunfar.com/osprey-dyna-pro-10-run-hydration-vest-review": {n: "Testiranje: Osprey Dyna Pro 10, prsluk za vodu"}
 "https://runningmagazine.ca/sections/training/how-not-to-be-an-insufferable-runner-over-the-holidays/": {n: "Kako da ne budeš naporan trkač za praznike", o: "Malo prazničnog bontona znači mnogo."}
 "https://runningmagazine.ca/the-scene/how-to-get-your-strava-year-in-sport-for-free/": {n: "Kako do godišnjeg pregleda sa Strave besplatno", o: "Stravin pregled traži pretplatu, ali postoje besplatne zamene koje prave slike od tvojih aktivnosti."}
 "https://marathonhandbook.com/adrian-ben-spinal-fracture-gym-accident/": {n: "Španski olimpijac slomio kičmu u teretani: na njega palo skoro 180 kg", o: "Adrijan Ben, prvak Evrope u dvorani na 800 m iz 2023, neće trčati dva do tri meseca i propušta celu dvoransku sezonu."}
@@ -24,9 +25,9 @@
 "https://marathonhandbook.com/how-long-should-a-marathon-training-plan-be/": {n: "Koliko dugo treba da traje priprema za maraton?", o: "Nova epizoda podkasta Marathon Handbook."}
 "https://marathonhandbook.com/ciara-mageean-memorial-1500m-boston/": {n: "Trka na 1.500 m u Bostonu nosiće ime Kijare Megin", o: "Ženska trka na mitingu New Balance Indoor Grand Prix, 6. februara, u čast irske trkačice."}
 "https://athleticsweekly.com/news/2026-review-the-best-of-the-speed-events-1040014548/": {n: "Pregled 2026: najbolje u sprintu i preponama", o: "Dva svetska rekorda za jedno veče u Cirihu, svetski rekord na preponama i četiri evropska zlata."}
-"https://www.roadtrailrun.com/2026/12/injinji-ultra-run-wool-mini-crew.html": {n: "Test: Injinji Ultra Run Wool, vunene čarape sa prstima"}
-"https://www.roadtrailrun.com/2026/12/2026-road-running-shoes-of-year.html": {n: "Patike godine za asfalt 2026: izbor testera i nagrade"}
-"https://believeintherun.com/shoe-reviews/topo-athletic-mtn-5-review/": {n: "Test: Topo Athletic MTN 5, novo ime, ista odlična patika"}
+"https://www.roadtrailrun.com/2026/12/injinji-ultra-run-wool-mini-crew.html": {n: "Testiranje: Injinji Ultra Run Wool, vunene čarape sa prstima"}
+"https://www.roadtrailrun.com/2026/12/2026-road-running-shoes-of-year.html": {n: "Patike godine za asfalt 2026: rezultati testiranja i nagrade"}
+"https://believeintherun.com/shoe-reviews/topo-athletic-mtn-5-review/": {n: "Testiranje: Topo Athletic MTN 5, novo ime, ista odlična patika"}
 "https://www.irunfar.com/mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races": {n: "Mentalna snaga, povrede uz karbonsku ploču i oporavak posle dve trke zaredom"}
 "https://runningmagazine.ca/the-scene/best-canadian-running-moments-of-2026/": {n: "Najbolji kanadski trkački trenuci 2026.", o: "Godina nacionalnih rekorda i plasmana na svetska prvenstva."}
 "https://runningmagazine.ca/the-scene/late-ciara-mageean-honoured-as-race-renamed-in-her-memory/": {n: "Ugledna trka nosi ime preminule Kijare Megin", o: "Ženska trka na 1.500 m u Bostonu, u čast nekadašnje prvakinje Evrope."}
@@ -34,24 +35,24 @@
 "https://www.dcrainmaker.com/2026/12/massive-2026-sportswatch-year-review-desfit.html": {n: "Veliki pregled sportskih satova u 2026, sa DesFitom", o: "Godišnji video u kojem se prolazi kroz sve što je izašlo."}
 "https://athleticsweekly.com/news/meetings/national-athletics-league-returns-to-scotland-in-2027-1040014596/": {n: "Britanska atletska liga se 2027. vraća u Škotsku", o: "Najviši rang ide na sever prvi put posle četiri godine."}
 "https://athleticsweekly.com/news/alfie-manthorpe-youve-got-to-live-like-a-204-runner-to-run-204-1040014587/": {n: "Alfi Mentorp: „Da bi trčao 2:04, moraš tako i da živiš“", o: "Britanac o maratonu u Valensiji za 2:09:57 i o tome kako je trenirao."}
-"https://www.roadtrailrun.com/2026/12/runsifly-flare-elite-review-2.html": {n: "Test: Runsifly Flare Elite, dva poređenja"}
+"https://www.roadtrailrun.com/2026/12/runsifly-flare-elite-review-2.html": {n: "Testiranje: Runsifly Flare Elite, dva poređenja"}
 "https://believeintherun.com/brooks-tre-2026-previews/": {n: "Brooks nas je iznenadio na sajmu TRE 2026: šta stiže 2027."}
-"https://www.irunfar.com/hoka-torrent-5-review": {n: "Test: Hoka Torrent 5"}
+"https://www.irunfar.com/hoka-torrent-5-review": {n: "Testiranje: Hoka Torrent 5"}
 "https://believeintherun.com/articles/as-runners-10-things-we-don-t-want-for-christmas": {n: "Deset stvari koje trkači NE žele za Božić"}
 "https://believeintherun.com/shoe-reviews/asics-gel-nimbus-29-review/": {n: "Asics Gel-Nimbus 29 nam se sviđa, ali smo i malo zbunjeni"}
 "https://www.irunfar.com/racing-mind-film-review-tara-dower": {n: "„Racing Mind“: film o Tari Dauer, Western States i Hardrock iste godine"}
-"https://www.roadtrailrun.com/2026/12/michael-ellenbergers-gel-nimbus-29.html": {n: "Test: Asics Gel-Nimbus 29, utisci Majkla Elenbergera"}
-"https://www.roadtrailrun.com/2026/12/brooks-glycerin-24-multi-tester-review.html": {n: "Test: Brooks Glycerin 24, više testera i četiri poređenja"}
+"https://www.roadtrailrun.com/2026/12/michael-ellenbergers-gel-nimbus-29.html": {n: "Testiranje: Asics Gel-Nimbus 29, utisci Majkla Elenbergera"}
+"https://www.roadtrailrun.com/2026/12/brooks-glycerin-24-multi-tester-review.html": {n: "Testiranje: Brooks Glycerin 24 i četiri poređenja"}
 "https://believeintherun.com/shoe-reviews/veloci-ascent-ii-review/": {n: "Veloci Ascent II: šta je bolje, a šta nije"}
 "https://believeintherun.com/articles/run-culture-dispatch-best-2026-edition": {n: "Trkačka kultura: najbolje iz 2026."}
 "https://believeintherun.com/shoe-reviews/diadora-nucleo-3-vs-diadora-corsa/": {n: "Kako da izabereš Diadoru za svaki dan", o: "Poređenje modela Nucleo 3 i Corsa."}
 "https://www.mysportscience.com/post/ice-baths-and-heat-after-training-do-they-aid-recovery-or-impair-adaptation": {n: "Led i toplota posle treninga: pomažu ili smetaju?", o: "Pomažu li ledene kupke i sauna oporavku, ili koče napredak."}
 "https://www.dcrainmaker.com/2026/12/suunto-launches-fit-file-import-tool.html": {n: "Suunto ima sajt za uvoz podataka sa satova drugih marki", o: "Novi alat prebacuje snimljene treninge konkurencije."}
-"https://www.dcrainmaker.com/2026/12/garmin-forerunner-170-music-depth-review-worth.html": {n: "Garmin Forerunner 170, detaljan test: da li vredi?", o: "Sat je izašao pre oko sedam meseci, zajedno sa modelom Forerunner 70."}
+"https://www.dcrainmaker.com/2026/12/garmin-forerunner-170-music-depth-review-worth.html": {n: "Garmin Forerunner 170, detaljno testiranje: da li vredi?", o: "Sat je izašao pre oko sedam meseci, zajedno sa modelom Forerunner 70."}
 "https://www.mysportscience.com/post/78-of-influencer-nutrition-messaging-classified-as-misinformation": {n: "Čak 78% saveta influensera o ishrani ocenjeno kao netačno", o: "Kojim trikovima se služe i šta kaže nova studija."}
 "https://www.mysportscience.com/post/protein-intake-is-it-all-about-recovery-or-about-adaptation": {n: "Proteini: zbog oporavka ili zbog napretka?", o: "Da li je šejk u prvih 30 minuta zaista važan."}
 "https://www.dcrainmaker.com/2026/11/best-gps-watches-sports-running-guide.html": {n: "Najbolji GPS satovi za sport: vodič za 2026.", o: "Preporuke za zimu 2026/27, sa svim modelima koji su do sada izašli."}
-"https://www.dcrainmaker.com/2026/11/coros-vertix-4-in-depth-review-flashlight-satellite.html": {n: "COROS Vertix 4, detaljan test: lampa i satelitske mape"}
+"https://www.dcrainmaker.com/2026/11/coros-vertix-4-in-depth-review-flashlight-satellite.html": {n: "COROS Vertix 4, detaljno testiranje: lampa i satelitske mape"}
 "https://www.mysportscience.com/post/how-fast-do-liver-and-muscle-glycogen-recover-after-hard-exercise": {n: "Koliko brzo se posle teškog treninga obnavlja glikogen u jetri i mišićima?", o: "Oporavak nije jedan proces i ne traje svuda isto."}
 "https://www.mysportscience.com/post/eating-before-bed-athletes": {n: "Jelo pred spavanje: pomaže ili šteti?", o: "Mnogi završe trening kasno i jedu pred spavanje. Pregled studija o tome."}
 "https://www.mysportscience.com/post/2015/05/23/is-more-carbohydrate-better-during-exercise-and-how-much-is-too-much": {n: "Da li je više ugljenih hidrata bolje? Šta se zna o 90, 120 i 150 g na sat", o: "Stara preporuka je 90 g na sat, a neki danas uzimaju i preko 120."}
