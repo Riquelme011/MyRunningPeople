@@ -6319,10 +6319,36 @@
   "kod": "hr",
   "lat": 43.5116,
   "lon": 16.44,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Dioklecijanova palata",
+    "naziv_en": "Diocletian's Palace"
+   },
+   {
+    "naziv": "Peristil i katedrala Svetog Duje",
+    "naziv_en": "Peristyle and Cathedral of Saint Domnius"
+   },
+   {
+    "naziv": "Splitska riva",
+    "naziv_en": "Split Riva"
+   },
+   {
+    "naziv": "Park-šuma Marjan",
+    "naziv_en": "Marjan Forest Park"
+   },
+   {
+    "naziv": "Plaža Bačvice",
+    "naziv_en": "Bačvice Beach"
+   },
+   {
+    "naziv": "Galerija Meštrović",
+    "naziv_en": "Meštrović Gallery"
+   }
+  ],
   "visina": 9,
-  "foto_provera": "2026-12-27",
-  "opis_provera": "2026-12-27"
+  "prikaz_en": "Split",
+  "foto_clanak": "Split, Croatia",
+  "opis_clanak": "Split, Croatia"
  },
  "Umag": {
   "en": "Umag",
@@ -6332,22 +6358,12 @@
   "lon": 13.5224,
   "znamenitosti": [
    {
-    "naziv": "Pomorski muzej Piran - Palača Gabrielli",
-    "naziv_en": "Pomorski muzej Piran - Palača Gabrielli",
-    "osm": "node/1041154432",
-    "foto_provera": "2026-12-27"
+    "naziv": "Stari grad Umag",
+    "naziv_en": "Umag Old Town"
    },
    {
-    "naziv": "Muzej solinarstva / Museo dei Salinai",
-    "naziv_en": "Muzej solinarstva / Museo dei Salinai",
-    "osm": "node/707125411",
-    "foto_provera": "2026-12-27"
-   },
-   {
-    "naziv": "Vila Piranesi",
-    "naziv_en": "Vila Piranesi",
-    "osm": "way/263964411",
-    "foto_provera": "2026-12-27"
+    "naziv": "Svetionik Savudrija",
+    "naziv_en": "Savudrija Lighthouse"
    }
   ],
   "osm_provera": "2026-12-27",
