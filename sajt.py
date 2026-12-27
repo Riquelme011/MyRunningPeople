@@ -395,7 +395,7 @@ def napravi(danas=None, pregled=None):
             ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku", "napisi-pricu", "ideje", "ekipe", "prijavi-ekipu", "shop") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
             drugi = p if ima else p.split("/")[0] + "/"
             put = adresa_puta(p, en)
-            strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, "slika_deljenja": None, **k})
+            strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, "slika_deljenja": None, "statistika_ovde": sablon != "odjava.html", **k})
         serijal = sorted([b for b in T["blog"] if b["serijal"]], key=lambda b: b["epizoda"])
         P = [putovanje_na_jeziku(p, trke, gradovi, en) for p in put["putovanja"]]
         for t in trke: t["ide"] = next((p for p in P if p["trka_strana"] == t["url"] and not p["rasprodato"]), None)

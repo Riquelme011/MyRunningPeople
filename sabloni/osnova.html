@@ -23,4 +23,4 @@
 {% include "slicice.html" %}{% include "zaglavlje.html" %}
 <main id="glavno">{% block glavno %}{% endblock %}</main>
 {% include "podnozje.html" %}
-<script src="/sajt.js" defer></script><script src="/plus.js" defer></script></body></html>
+<script src="/sajt.js" defer></script><script src="/plus.js" defer></script>{% if cfg.statistika and not pregled and statistika_ovde %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ cfg.statistika }}"}'></script>{% endif %}</body></html>

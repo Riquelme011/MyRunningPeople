@@ -168,3 +168,9 @@ def test_slike_za_deljenje():
     cfg = sajt.yml("podesavanja.yml")
     for t in sajt.ucitaj_trke(date(2026, 12, 27))[:3]: t = sajt.na_jeziku(t, cfg, True); assert kartice.nacrtaj(t, False).size == (1200, 630) and kartice.nacrtaj(t, True).size == (1080, 1920)
     assert kartice.latinicom("Ванилица Љубав") == "Vanilica Ljubav"
+
+def test_statistika_samo_na_javnim_stranama():
+    from pathlib import Path
+    bez = {str(f.relative_to("dist")) for f in Path("dist").rglob("*.html") if "cloudflareinsights" not in f.read_text("utf-8")}
+    assert "index.html" not in bez and "en/index.html" not in bez and {"odjava/index.html", "upravljanje/index.html", "tim/index.html", "mejl/sr/index.html"} <= bez
+    assert all("cloudflareinsights" not in f.read_text("utf-8") for f in Path("dist").rglob("*.html") if "data-odjava" in f.read_text("utf-8"))
