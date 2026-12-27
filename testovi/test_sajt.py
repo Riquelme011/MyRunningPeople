@@ -232,6 +232,12 @@ def test_40_za_40():
     for p in ("blog/vezirac-trail/", "en/blog/vezirac-trail/", "blog/becej-moja-prica/", "en/blog/becej-moja-prica/"): assert p in b
     assert "/blog/malta-moja-prica/" in b["40-za-40/"] and "/blog/becej-moja-prica/" in b[""]
 
+def test_od_hip_hopa():
+    """Priča o My People izlazi 18. februara, na oba jezika, sa slikama u tekstu."""
+    _, a = sajt.napravi(date(2027, 2, 17)); _, b = sajt.napravi(date(2027, 2, 18)); p = "blog/od-hip-hopa-do-trcanja/"
+    assert p not in a and p not in "".join(a.values())
+    for k in (p, "en/" + p): assert b[k].count("<figure>") == 2 and all((sajt.K / "sadrzaj/slike/od-hip-hopa" / f).exists() and f in b[k] for f in ("broj-07-08.jpg", "broj-22.jpg", "hronike.jpg")) and "ove trke" not in b[k]
+
 def test_vodic_u_shopu():
     """Vodič se u Shopu pojavljuje tek od datuma iz podešavanja, na oba jezika."""
     _, a = sajt.napravi(date(2027, 1, 3)); _, b = sajt.napravi(date(2027, 1, 4))
