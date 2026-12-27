@@ -14,6 +14,7 @@ polazak: Belgrade                          # odakle se traži prevoz dok posetil
 partneri:
   smestaj: ""
   letovi: ""
+  kiwi: "https://kiwi.tpk.lu/sDXzTgMb"     # gotov link (Travelpayouts): vodi na početnu Kiwija, bez grada i datuma
   prevoz: ""
   automobil: ""                            # iznajmljivanje auta; dugme se pojavi tek kad je ovo popunjeno
 

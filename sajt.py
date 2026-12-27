@@ -168,7 +168,7 @@ def kako_do_trke(cfg, t, en):
     link = lambda k: partner(cfg, k, adrese[k].replace("{A}", quote(p[1], safe="")))
     return dict(polasci=POLASCI, izabran=p[0], km=f"{km:,}" if en else f"{km:,}".replace(",", "."), avion=uvek or ostrvo or (km >= 400 and p[2] != g["kod"]), kopno=not uvek, prvo_avion=uvek or ostrvo or km >= 700, ostrvo=ostrvo,
                 auto=link("auto"), prevoz=link("prevoz"), letovi=link("letovi"), automobil=partner(cfg, "automobil", "https://www.booking.com/cars/index.html") if par["automobil"] else None,
-                vinjeta=g["kod"] in VINJETA and not uvek, putarina=g["kod"] in PUTARINA,
+                kiwi=(cfg.get("partneri") or {}).get("kiwi") or None, cilj=g["en"], od=od, do=do, vinjeta=g["kod"] in VINJETA and not uvek, putarina=g["kod"] in PUTARINA,
                 podaci=json.dumps(dict(lat=g["lat"], lon=g["lon"], kod=g["kod"], uvek=uvek, ostrvo=ostrvo, adrese=adrese, partneri=par), ensure_ascii=False))
 
 def linkovi(cfg, t, en=False):

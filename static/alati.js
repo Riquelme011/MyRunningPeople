@@ -81,7 +81,7 @@ const pt=$('#put');if(pt){const P=JSON.parse(pt.dataset.put),s=$('#polazak'),r=M
  const crtaj=()=>{const o=s.selectedOptions[0].dataset,a=+o.lat*r,b=+o.lon*r,c=P.lat*r,e=P.lon*r,km=Math.round(12742*Math.asin(Math.sqrt(Math.sin((c-a)/2)**2+Math.cos(a)*Math.cos(c)*Math.sin((e-b)/2)**2)));
   const isti=km<15,prvo=P.uvek||P.ostrvo||km>=700,avion=prvo||km>=400&&o.kod!==P.kod;$('[data-km]',pt).textContent=km.toLocaleString(EN?'en':'sr-Latn');$('#put-savet').hidden=isti;$('#put-isti').hidden=!isti;
   const v=prvo?'avion':avion?'oba':'kopno';$$('[data-savet]',pt).forEach(x=>x.hidden=x.dataset.savet!==v);$('.nacini',pt).hidden=isti;$('.nacini',pt).classList.toggle('avion-prvi',prvo);
-  $$('[data-nacin]',pt).forEach(x=>{const n=x.dataset.nacin;x.hidden=n==='letovi'||n==='automobil'?!avion:P.uvek;if(!P.adrese[n])return;const u=P.adrese[n].replace('{A}',encodeURIComponent(o.en)),m=P.partneri[n];x.href=m?m.replace('{url_kodiran}',encodeURIComponent(u)).replace('{url}',u):u});
+  $$('[data-nacin]',pt).forEach(x=>{const n=x.dataset.nacin;x.hidden=n==='letovi'||n==='kiwi'||n==='automobil'?!avion||isti:P.uvek;if(!P.adrese[n])return;const u=P.adrese[n].replace('{A}',encodeURIComponent(o.en)),m=P.partneri[n];x.href=m?m.replace('{url_kodiran}',encodeURIComponent(u)).replace('{url}',u):u});
   const k=$('[data-kolima]',pt);if(k)k.hidden=isti||P.uvek};
  try{const z=localStorage.getItem(KP);if(z&&[...s.options].some(o=>o.value===z)){s.value=z;crtaj()}}catch{}
  s.addEventListener('change',()=>{crtaj();try{localStorage.setItem(KP,s.value)}catch{}})}
