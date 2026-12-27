@@ -27,7 +27,7 @@ tekst_en: |
 
   Branka and I used to struggle to match our time off. So at the start of the year we picked a few cities and booked the races, tickets and leave straight away. Since 2023 there has been no trip abroad that is not either a summer holiday or a race.
 
-  To date I have run 32 half marathons. Six or seven were in Serbia, the rest in the region and abroad.
+  To date I have run 35 half marathons in 20 countries. Five were in Serbia, the rest in the region and abroad.
 
   Running 40 races in a year is not that hard, really. Where it takes you is more interesting. Maybe it will be a good idea for someone. Travel, people.
 ---
@@ -48,6 +48,6 @@ I danas imam evidenciju za svaku trku: gde je bila, kako sam trčao i ko je bio 
 
 Branka i ja ranije nismo uspevali da uskladimo odmore. Onda smo na početku godine izabrali nekoliko gradova i odmah rezervisali trke, karte i odmor. Od te 2023. ne postoji putovanje u inostranstvo koje nije ili letnji odmor ili trka.
 
-Do danas imam 32 istrčana polumaratona. Šest ili sedam je u Srbiji, a ostali su u regionu i inostranstvu.
+Do danas imam 35 istrčanih polumaratona u 20 zemalja. Pet je u Srbiji, a ostali su u regionu i inostranstvu.
 
 Istrčati 40 trka za godinu nije toliko teško, zaista. Zanimljivije je gde se sve putovalo. Možda nekom bude dobra ideja. Putujte, ljudi.

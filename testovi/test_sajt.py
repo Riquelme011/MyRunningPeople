@@ -229,3 +229,10 @@ def test_40_za_40():
     assert "blog/vezirac-trail/" not in a and a["40-za-40/"].count("<li") >= 40
     for p in ("blog/vezirac-trail/", "en/blog/vezirac-trail/", "blog/becej-moja-prica/", "en/blog/becej-moja-prica/"): assert p in b
     assert "/blog/malta-moja-prica/" in b["40-za-40/"] and "/blog/becej-moja-prica/" in b[""]
+
+def test_vodic_u_shopu():
+    """Vodič se u Shopu pojavljuje tek od datuma iz podešavanja, na oba jezika."""
+    _, a = sajt.napravi(date(2027, 1, 3)); _, b = sajt.napravi(date(2027, 1, 4))
+    assert "trci-i-putuj" not in a["shop/"] and "trci-i-putuj" not in a["en/shop/"]
+    for p in ("shop/", "en/shop/"): assert "data-vodic" in b[p] and "/vodici/trci-i-putuj-2027.pdf" in b[p]
+    assert "data-vodic" not in b["prijava/"]

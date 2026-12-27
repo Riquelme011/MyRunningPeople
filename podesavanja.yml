@@ -30,6 +30,7 @@ google_restorani: false
 buffer_organizacija: 6b2fa30d2a13677efdcfb5f2
 objave: true
 prijava: true                              # prijava na nedeljni mejl; spisak je na /upravljanje/
+vodic_od: 2027-01-04                       # od kog dana je vodič „Trči i putuj 2027“ u Shopu
 putovanja: true                            # sekcija Putovanja (podaci/putovanja.yml)
 
 izvori:

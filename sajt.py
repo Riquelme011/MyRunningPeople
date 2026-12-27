@@ -522,7 +522,8 @@ def napravi(danas=None, pregled=None):
             for x in IDE: dodaj(x["put"], "ideja.html", f"{x['naslov']} | {naz}", x["uvod"][:155], i=x, jos=[y for y in IDE[IDE.index(x) + 1:] + IDE[:IDE.index(x)]][:3])
             dodaj("ekipe/", "ekipe.html", f"{_('Ekipe za trčanje')} | {naz}", _("Klubovi i ekipe u Srbiji i regionu kojima možeš da se priključiš."), grupe=ekipe_na_jeziku(ekipe_sve, en))
             dodaj("prijavi-ekipu/", "prijavi-ekipu.html", f"{_('Prijavi ekipu')} | {naz}", _("Trčite zajedno i ima mesta za nove ljude? Upišite se, besplatno je."), drzave=[(k, DRZAVE_EN.get(n, n) if en else n) for k, n in EKIPE_DRZAVE.items()])
-            dodaj("shop/", "shop.html", f"{_('MRP shop: besplatne pozadine i stikeri')} | {naz}", _("Ponesi My Running People sa sobom. Za početak besplatno: pozadine za telefon i laptop, i stikeri."),
+            ima_vodic = danas >= d(cfg["vodic_od"])
+            dodaj("shop/", "shop.html", f"{_('MRP shop: vodič, pozadine i stikeri') if ima_vodic else _('MRP shop: besplatne pozadine i stikeri')} | {naz}", _("Vodič „Trči i putuj 2027“, pozadine za telefon i laptop, i stikeri. Sve besplatno.") if ima_vodic else _("Ponesi My Running People sa sobom. Za početak besplatno: pozadine za telefon i laptop, i stikeri."), ima_vodic=ima_vodic,
                   stikeri=[("broj", "MRP"), ("broj-crni", "MRP"), ("21", "21,1"), ("42", "42,2"), ("umirem", "800 metara i umirem."), ("ponovi", "Trči. Putuj. Ponovi."), ("jos-malo", "Još malo. Lažu te."), ("druzenje", "Trka je izgovor za druženje")])
             dodaj("napisi-pricu/", "napisi-pricu.html", f"{_('Napiši priču')} | {naz}", _("Podeli svoju trkačku priču i slike. Tvoje ime i Instagram stoje uz tekst."),
                   drzave=sorted([(k, DRZAVE_EN.get(v, v) if en else v) for k, v in DRZAVE_PRIJAVA.items()], key=lambda x: (x[0] != "rs", slug(x[1]))), meseci=MONTHS if en else [m.capitalize() for m in MESECI], godine=range(danas.year, danas.year - 11, -1), kategorije=iskustva.KATEGORIJE)
@@ -556,6 +557,7 @@ def napravi(danas=None, pregled=None):
     dist = K / "dist"; shutil.rmtree(dist, ignore_errors=True)
     shutil.copytree(K / "static", dist)
     if (K / "sadrzaj/slike").exists(): shutil.copytree(K / "sadrzaj/slike", dist / "slike")
+    if danas >= d(cfg["vodic_od"]): shutil.copytree(K / "sadrzaj/vodici", dist / "vodici")
     if (K / "podaci/slike").exists(): shutil.copytree(K / "podaci/slike", dist / "gradovi")
     (dist / "velicine.json").write_text(json.dumps({"/" + f.relative_to(dist).as_posix(): f.stat().st_size for f in sorted(dist.rglob("*.mp4"))}), "utf-8")
     for put, html in strane.items():
