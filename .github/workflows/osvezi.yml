@@ -1,6 +1,7 @@
 name: Noćno osvežavanje
 on:
-  schedule: [{cron: "17 3 * * *"}]
+  # GitHub zakazana pokretanja ume da kasni i po šest sati, zato dva termina: prvi da podaci stignu do jutra, drugi kao rezerva
+  schedule: [{cron: "11 0 * * *"}, {cron: "17 3 * * *"}]
   workflow_dispatch:
 permissions: {contents: write, issues: write}
 concurrency: osvezavanje
