@@ -10,6 +10,8 @@
     "run_worker_first": ["/*", "!/gradovi/*", "!/slike/*.jpg", "!/*.css", "!/*.js", "!/*.svg", "!/*.png"] },
   // Spisak prijavljenih. Bez id-a: Cloudflare ga sam napravi pri prvoj objavi i posle koristi isti.
   "kv_namespaces": [{ "binding": "LJUDI" }],
+  // Broj Cloudflare naloga (nije tajna), za čitanje statistike poseta.
+  "vars": { "NALOG": "4f97f3ca4e7026585ca348237054aa35" },
   // Sopstveni domen. workers_dev ostaje uključen da bi stara adresa mogla da preusmeri na novu.
   "routes": [{ "pattern": "myrunningpeople.com", "custom_domain": true }, { "pattern": "www.myrunningpeople.com", "custom_domain": true }],
   "workers_dev": true,

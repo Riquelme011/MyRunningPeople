@@ -19,13 +19,15 @@ export async function posete(env, danas) {
   const r = await fetch((env.STATISTIKA_ADRESA || 'https://api.cloudflare.com') + '/client/v4/graphql', { method: 'POST', headers: { authorization: 'Bearer ' + env.STATISTIKA_KLJUC.trim(), 'content-type': 'application/json' }, body: JSON.stringify({ query: `query { viewer { accounts(filter: { accountTag: "${env.NALOG}" }) { ${delovi.join('\n')} } } }` }) });
   const o = await r.json().catch(() => ({})), a = o.data?.viewer?.accounts?.[0];
   if (!r.ok || o.errors?.length || !a) return { stanje: 'greska', poruka: String(o.errors?.[0]?.message || 'Cloudflare ' + r.status).slice(0, 300) };
-  const red = (x, k) => ({ ime: x.dimensions[k] || '(direktno)', pregledi: x.count, posete: x.sum.visits });
-  const poDanu = Object.fromEntries(a.dani.map(x => [x.dimensions.date, x])), out = { stanje: 'ok', juce, dani: [] };
-  for (let i = 30; i >= 1; i--) { const d = pomeri(danas, -i), x = poDanu[d]; out.dani.push({ dan: d, pregledi: x?.count || 0, posete: x?.sum.visits || 0 }); }
-  for (const [ime, k] of [['strane', 'requestPath'], ['izvori', 'refererHost'], ['zemlje', 'countryName'], ['uredjaji', 'deviceType']]) out[ime] = { juce: a[ime + 'Juce'].map(x => red(x, k)), sedam: a[ime + '7'].map(x => red(x, k)), pre: a[ime + 'Pre'].map(x => red(x, k)) };
-  const zbir = l => { const z = {}; for (const x of l) { const v = vrsta(x.ime), q = z[v] ||= { ime: v, pregledi: 0, posete: 0 }; q.pregledi += x.pregledi; q.posete += x.posete; } return Object.values(z).sort((x, y) => y.pregledi - x.pregledi); };
-  out.vrste = { juce: zbir(out.strane.juce), sedam: zbir(out.strane.sedam), pre: zbir(out.strane.pre) };
-  return out;
+  const poDanu = Object.fromEntries(a.dani.map(x => [x.dimensions.date, x])), dani = [];
+  for (let i = 30; i >= 1; i--) { const d = pomeri(danas, -i), x = poDanu[d]; dani.push([d, x?.count || 0, x?.sum.visits || 0]); }
+  // red: [ime, pregledi juče, pregledi 7 dana, posete 7 dana, pregledi prethodnih 7 dana]
+  const spoji = (ime, k, najvise, preimenuj) => {
+    const z = {}, uzmi = (l, f) => { for (const x of l) { const v = preimenuj ? preimenuj(x.dimensions[k]) : x.dimensions[k] || '(direktno)'; f(z[v] ||= [v, 0, 0, 0, 0], x); } };
+    uzmi(a[ime + 'Juce'], (r, x) => { r[1] += x.count; }); uzmi(a[ime + '7'], (r, x) => { r[2] += x.count; r[3] += x.sum.visits; }); uzmi(a[ime + 'Pre'], (r, x) => { r[4] += x.count; });
+    return Object.values(z).sort((x, y) => y[2] - x[2] || y[4] - x[4]).slice(0, najvise);
+  };
+  return { stanje: 'ok', dani, strane: spoji('strane', 'requestPath', 15), izvori: spoji('izvori', 'refererHost', 10), zemlje: spoji('zemlje', 'countryName', 8), uredjaji: spoji('uredjaji', 'deviceType', 4), delovi: spoji('strane', 'requestPath', 12, vrsta) };
 }
 async function kljucevi(env, prefiks) { const k = []; let cursor; do { const l = await env.LJUDI.list({ prefix: prefiks, cursor }); k.push(...l.keys); cursor = l.list_complete ? null : l.cursor; } while (cursor); return k; }
 export async function izvestaj(put, request, env) {
@@ -35,5 +37,6 @@ export async function izvestaj(put, request, env) {
   for (const [ime, pre] of [['trke', 't:'], ['price', 's:'], ['ekipe', 'e:']]) ceka[ime] = (await kljucevi(env, pre)).filter(k => k.metadata?.s !== 'da').length;
   ceka.dopune = (await kljucevi(env, 'd:')).length;
   const m = await env.LJUDI.get('m:stanje', 'json');
-  return J({ danas, mejl: { ukupno: ljudi.length, engleski: ljudi.filter(k => k.metadata?.jezik === 'en').length, poDanu: Object.entries(po).filter(([d]) => d >= pomeri(danas, -30)).sort().map(([dan, novih]) => ({ dan, novih })), slanjeUkljuceno: !!m?.ukljuceno }, ceka, posete: await posete(env, danas).catch(e => ({ stanje: 'greska', poruka: e.message })) });
+  const o = { danas, mejl: { ukupno: ljudi.length, engleski: ljudi.filter(k => k.metadata?.jezik === 'en').length, poDanu: Object.entries(po).filter(([d]) => d >= pomeri(danas, -30)).sort(), slanjeUkljuceno: !!m?.ukljuceno }, ceka, posete: await posete(env, danas).catch(e => ({ stanje: 'greska', poruka: e.message })) };
+  return J({ ...o, kontrola: (await otisak(JSON.stringify(o))).slice(0, 12) });   // po ovome izveštaj proverava da je sve dobro prepisano
 }
