@@ -2,7 +2,7 @@
 // Posete čita iz Cloudflare Web Analytics; za to na Cloudflare-u treba tajna STATISTIKA_KLJUC (samo čitanje) i promenljiva NALOG u wrangler.jsonc.
 import { J, previse } from './prijava.js';
 import { danUBeogradu } from './mejl.js';
-const OTISAK = 'cf9ce796ef50cc9b1180300b1e8b409a5813ec3c5f03d74efabac8dd16a9b7d4', SAJT = 'myrunningpeople.com';
+const OTISAK = 'cf9ce796ef50cc9b1180300b1e8b409a5813ec3c5f03d74efabac8dd16a9b7d4', SAJT = 'myrunningpeople.com', OD = '2026-12-27';   // pre toga su posete uglavnom iz pravljenja sajta
 const pomeri = (d, n) => new Date(Date.parse(d) + n * 864e5).toISOString().slice(0, 10);
 const otisak = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
 const G = 'rumPageloadEventsAdaptiveGroups', P = 'count sum { visits }';
@@ -13,7 +13,7 @@ export function vrsta(p) {
 }
 export async function posete(env, danas) {
   if (!env.STATISTIKA_KLJUC || !env.NALOG) return { stanje: 'nije-povezano', fali: ['STATISTIKA_KLJUC', 'NALOG'].filter(k => !env[k]), slicno: Object.keys(env).filter(k => /stat|klju|analit/i.test(k)) };   // samo imena, nikad vrednosti
-  const juce = pomeri(danas, -1), n = pomeri(danas, -7), p1 = pomeri(danas, -14), p2 = pomeri(danas, -8), delovi = [deo('dani', pomeri(danas, -30), juce, 'date', 40), deo('daniPre', p1, p2, 'date', 10), deo('dani7', n, juce, 'date', 10)];   // za duži period Cloudflare zaokružuje, pa se poslednje dve nedelje čitaju posebno
+  const juce = pomeri(danas, -1), n = [pomeri(danas, -7), juce < OD ? juce : OD].sort()[1], p1 = pomeri(danas, -14), p2 = pomeri(danas, -8), delovi = [deo('dani', pomeri(danas, -30), juce, 'date', 40), deo('daniPre', p1, p2, 'date', 10), deo('dani7', n, juce, 'date', 10)];   // za duži period Cloudflare zaokružuje, pa se poslednje dve nedelje čitaju posebno
   for (const [ime, sta, k] of [['strane', 'requestPath', 60], ['izvori', 'refererHost', 25], ['zemlje', 'countryName', 15], ['uredjaji', 'deviceType', 6]])
     delovi.push(deo(ime + 'Juce', juce, juce, sta, k), deo(ime + '7', n, juce, sta, k), deo(ime + 'Pre', p1, p2, sta, k));
   const r = await fetch((env.STATISTIKA_ADRESA || 'https://api.cloudflare.com') + '/client/v4/graphql', { method: 'POST', headers: { authorization: 'Bearer ' + env.STATISTIKA_KLJUC.trim(), 'content-type': 'application/json' }, body: JSON.stringify({ query: `query { viewer { accounts(filter: { accountTag: "${env.NALOG}" }) { ${delovi.join('\n')} } } }` }) });
