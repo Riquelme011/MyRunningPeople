@@ -120,7 +120,9 @@ def cena_trke(t, danas, en):
 # kako se grad piše kod kuće, da ga nađe i onaj ko u pretragu ukuca Napoli ili Monza
 DOMACA = {"Rim": "Roma", "Napulj": "Napoli", "Torino": "Turin", "Venecija": "Venezia", "Firenca": "Firenze Florence", "Bolonja": "Bologna", "Monca": "Monza", "Breša": "Brescia", "Đenova": "Genova Genoa", "Trst": "Trieste", "Luka": "Lucca",
           "Jezolo": "Jesolo", "Trevizo": "Treviso", "Piza": "Pisa", "Komo": "Como", "Katanija": "Catania", "Ređo Emilija": "Reggio Emilia", "Ravena": "Ravenna", "Udine": "Udine", "Kortina d’Ampeco": "Cortina", "Milano": "Milan",
-          "Beč": "Wien", "Prag": "Praha", "Minhen": "München", "Keln": "Köln", "Varšava": "Warszawa", "Lisabon": "Lisboa", "Solun": "Thessaloniki", "Atina": "Athina", "Kopenhagen": "København", "Bukurešt": "București", "Valensija": "Valencia", "Barselona": "Barcelona", "Sevilja": "Sevilla", "Ženeva": "Genève", "Cirih": "Zürich"}
+          "Beč": "Wien", "Prag": "Praha", "Minhen": "München", "Keln": "Köln", "Varšava": "Warszawa", "Lisabon": "Lisboa", "Solun": "Thessaloniki", "Atina": "Athina", "Kopenhagen": "København", "Bukurešt": "București", "Valensija": "Valencia", "Barselona": "Barcelona", "Sevilja": "Sevilla", "Ženeva": "Genève", "Cirih": "Zürich",
+          "Mursija": "Murcia", "Kasteljon": "Castellon Castelló", "Toremolinos": "Torremolinos", "Saragosa": "Zaragoza", "San Sebastijan": "Donostia San Sebastian", "Elče": "Elche Elx", "Almerija": "Almeria", "Đirona": "Girona Gerona", "Santjago de Kompostela": "Santiago de Compostela",
+          "Vitorija": "Vitoria Gasteiz", "Palma": "Mallorca Majorka", "Magaluf": "Mallorca", "Granoljers": "Granollers", "Hanja": "Chania Crete Krit", "Iraklion": "Heraklion Crete Krit", "Krf": "Corfu Kerkyra", "Janjina": "Ioannina", "Patra": "Patras", "Rodos": "Rhodes Rhodos", "Aja Napa": "Agia Napa", "Valeta": "Valletta"}
 
 def ceka_datum(danas, jos=()):
     """Trke bez objavljenog datuma. Trka nestaje sa spiska kad joj vlasnik upiše datum ili kad prođe očekivani mesec."""

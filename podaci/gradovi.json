@@ -9702,7 +9702,16 @@
   "kod": "cy",
   "lat": 34.68,
   "lon": 33.04,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Zamak u Limasolu",
+    "naziv_en": "Limassol Castle"
+   },
+   {
+    "naziv": "Drevni Kurion",
+    "naziv_en": "Kourion"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "limasol.webp",
@@ -9732,7 +9741,24 @@
   "kod": "gr",
   "lat": 40.64,
   "lon": 22.94,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Bela kula",
+    "naziv_en": "White Tower of Thessaloniki"
+   },
+   {
+    "naziv": "Srpsko vojničko groblje Zejtinlik",
+    "naziv_en": "Zeitenlik"
+   },
+   {
+    "naziv": "Gornji grad",
+    "naziv_en": "Ano Poli"
+   },
+   {
+    "naziv": "Trg Aristotel",
+    "naziv_en": "Aristotelous Square"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "solun.webp",
@@ -10032,7 +10058,20 @@
   "kod": "gr",
   "lat": 35.51,
   "lon": 24.02,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Stara venecijanska luka",
+    "naziv_en": "Old Venetian Harbour of Chania"
+   },
+   {
+    "naziv": "Klisura Samarija",
+    "naziv_en": "Samaria Gorge"
+   },
+   {
+    "naziv": "Laguna Balos",
+    "naziv_en": "Balos"
+   }
+  ],
   "visina": 13,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10062,7 +10101,16 @@
   "kod": "gr",
   "lat": 38.25,
   "lon": 21.73,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Most Rio–Antirio",
+    "naziv_en": "Rio–Antirrio Bridge"
+   },
+   {
+    "naziv": "Crkva Svetog Andreja",
+    "naziv_en": "Cathedral of Saint Andrew, Patras"
+   }
+  ],
   "visina": 24,
   "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
@@ -10341,7 +10389,20 @@
   "kod": "gr",
   "lat": 36.44,
   "lon": 28.22,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad Rodos",
+    "naziv_en": "Medieval City of Rhodes"
+   },
+   {
+    "naziv": "Palata velikog majstora",
+    "naziv_en": "Palace of the Grand Master of the Knights of Rhodes"
+   },
+   {
+    "naziv": "Lindos",
+    "naziv_en": "Lindos"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "visina": 40
@@ -12903,7 +12964,16 @@
   "kod": "es",
   "lat": 39.57,
   "lon": 2.65,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala La Seu",
+    "naziv_en": "Palma Cathedral"
+   },
+   {
+    "naziv": "Zamak Belver",
+    "naziv_en": "Bellver Castle"
+   }
+  ],
   "visina": 0,
   "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27"
@@ -13251,7 +13321,20 @@
   "kod": "cy",
   "lat": 34.92,
   "lon": 33.63,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Crkva Svetog Lazara",
+    "naziv_en": "Church of Saint Lazarus, Larnaca"
+   },
+   {
+    "naziv": "Šetalište Finikudes",
+    "naziv_en": "Finikoudes"
+   },
+   {
+    "naziv": "Slano jezero i Hala Sultan Teke",
+    "naziv_en": "Hala Sultan Tekke"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "visina": 4,
   "opis_provera": "2026-12-27",
@@ -14807,5 +14890,597 @@
     "izvor": "https://sr.wikipedia.org/wiki/Ређо_Емилија"
    }
   }
+ },
+ "Santa Pola": {
+  "en": "Santa Pola",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 38.1917,
+  "lon": -0.5558,
+  "znamenitosti": [
+   {
+    "naziv": "Ostrvo Tabarka",
+    "naziv_en": "Tabarca Island"
+   },
+   {
+    "naziv": "Solane u Santa Poli",
+    "naziv_en": "Santa Pola Salt Flats"
+   }
+  ]
+ },
+ "Granoljers": {
+  "en": "Granollers",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 41.608,
+  "lon": 2.2876,
+  "znamenitosti": [
+   {
+    "naziv": "La Porsada",
+    "naziv_en": "La Porxada"
+   }
+  ]
+ },
+ "Las Palmas": {
+  "en": "Las Palmas de Gran Canaria",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 28.1235,
+  "lon": -15.4363,
+  "znamenitosti": [
+   {
+    "naziv": "Plaža Las Kanteras",
+    "naziv_en": "Las Canteras Beach"
+   },
+   {
+    "naziv": "Stara četvrt Vegeta",
+    "naziv_en": "Vegueta"
+   },
+   {
+    "naziv": "Dine Maspalomas",
+    "naziv_en": "Maspalomas Dunes"
+   }
+  ]
+ },
+ "Kasteljon": {
+  "en": "Castellón de la Plana",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 39.9864,
+  "lon": -0.0513,
+  "znamenitosti": [
+   {
+    "naziv": "Kula El Fadri",
+    "naziv_en": "El Fadrí"
+   },
+   {
+    "naziv": "Plaža Gurugu",
+    "naziv_en": "Gurugú Beach"
+   }
+  ]
+ },
+ "Mursija": {
+  "en": "Murcia",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 37.9922,
+  "lon": -1.1307,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Mursiji",
+    "naziv_en": "Murcia Cathedral"
+   },
+   {
+    "naziv": "Kazino u Mursiji",
+    "naziv_en": "Real Casino de Murcia"
+   }
+  ]
+ },
+ "Toremolinos": {
+  "en": "Torremolinos",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 36.6218,
+  "lon": -4.4998,
+  "znamenitosti": [
+   {
+    "naziv": "Plaža La Karihuela",
+    "naziv_en": "La Carihuela"
+   }
+  ]
+ },
+ "Malaga": {
+  "en": "Málaga",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 36.7213,
+  "lon": -4.4214,
+  "znamenitosti": [
+   {
+    "naziv": "Alkazaba",
+    "naziv_en": "Alcazaba of Málaga"
+   },
+   {
+    "naziv": "Pikasov muzej",
+    "naziv_en": "Museo Picasso Málaga"
+   },
+   {
+    "naziv": "Tvrđava Hibralfaro",
+    "naziv_en": "Castle of Gibralfaro"
+   }
+  ]
+ },
+ "Saragosa": {
+  "en": "Zaragoza",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 41.6488,
+  "lon": -0.8891,
+  "znamenitosti": [
+   {
+    "naziv": "Bazilika Pilar",
+    "naziv_en": "Basilica of Our Lady of the Pillar"
+   },
+   {
+    "naziv": "Palata Alhaferija",
+    "naziv_en": "Aljafería"
+   }
+  ]
+ },
+ "San Sebastijan": {
+  "en": "San Sebastián",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 43.3183,
+  "lon": -1.9812,
+  "znamenitosti": [
+   {
+    "naziv": "Plaža La Konča",
+    "naziv_en": "Beach of La Concha"
+   },
+   {
+    "naziv": "Brdo Urgul",
+    "naziv_en": "Urgull"
+   },
+   {
+    "naziv": "Brdo Igeldo",
+    "naziv_en": "Monte Igueldo"
+   }
+  ]
+ },
+ "Elče": {
+  "en": "Elche",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 38.2699,
+  "lon": -0.7126,
+  "znamenitosti": [
+   {
+    "naziv": "Palmeral",
+    "naziv_en": "Palmeral of Elche"
+   },
+   {
+    "naziv": "Bazilika Santa Marija",
+    "naziv_en": "Basilica of Santa María, Elche"
+   }
+  ]
+ },
+ "Vigo": {
+  "en": "Vigo",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 42.2406,
+  "lon": -8.7207,
+  "znamenitosti": [
+   {
+    "naziv": "Ostrva Sijes",
+    "naziv_en": "Cíes Islands"
+   },
+   {
+    "naziv": "Brdo Kastro",
+    "naziv_en": "Monte do Castro"
+   }
+  ]
+ },
+ "Magaluf": {
+  "en": "Magaluf",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 39.511,
+  "lon": 2.535,
+  "znamenitosti": [
+   {
+    "naziv": "Plaža Magaluf",
+    "naziv_en": "Magaluf Beach"
+   }
+  ]
+ },
+ "Almerija": {
+  "en": "Almería",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 36.834,
+  "lon": -2.4637,
+  "znamenitosti": [
+   {
+    "naziv": "Alkazaba u Almeriji",
+    "naziv_en": "Alcazaba of Almería"
+   },
+   {
+    "naziv": "Park Kabo de Gata",
+    "naziv_en": "Cabo de Gata-Níjar Natural Park"
+   }
+  ]
+ },
+ "Đirona": {
+  "en": "Girona",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 41.9794,
+  "lon": 2.8214,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Đironi",
+    "naziv_en": "Girona Cathedral"
+   },
+   {
+    "naziv": "Jevrejska četvrt",
+    "naziv_en": "El Call"
+   },
+   {
+    "naziv": "Kuće na reci Onjar",
+    "naziv_en": "Cases de l'Onyar"
+   }
+  ]
+ },
+ "Santjago de Kompostela": {
+  "en": "Santiago de Compostela",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 42.8782,
+  "lon": -8.5448,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala",
+    "naziv_en": "Santiago de Compostela Cathedral"
+   },
+   {
+    "naziv": "Trg Obradoiro",
+    "naziv_en": "Praza do Obradoiro"
+   }
+  ]
+ },
+ "Pamplona": {
+  "en": "Pamplona",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 42.8125,
+  "lon": -1.6458,
+  "znamenitosti": [
+   {
+    "naziv": "Trg Kastiljo",
+    "naziv_en": "Plaza del Castillo"
+   },
+   {
+    "naziv": "Citadela",
+    "naziv_en": "Citadel of Pamplona"
+   }
+  ]
+ },
+ "Formentera": {
+  "en": "Formentera",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 38.7057,
+  "lon": 1.4287,
+  "znamenitosti": [
+   {
+    "naziv": "Plaža Ses Iljetes",
+    "naziv_en": "Ses Illetes"
+   },
+   {
+    "naziv": "Svetionik La Mola",
+    "naziv_en": "La Mola Lighthouse"
+   }
+  ]
+ },
+ "Vitorija": {
+  "en": "Vitoria-Gasteiz",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 42.8467,
+  "lon": -2.6716,
+  "znamenitosti": [
+   {
+    "naziv": "Stara katedrala",
+    "naziv_en": "Cathedral of Santa María de Vitoria"
+   },
+   {
+    "naziv": "Močvare Salburua",
+    "naziv_en": "Salburua"
+   }
+  ]
+ },
+ "Estepona": {
+  "en": "Estepona",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 36.4276,
+  "lon": -5.1459,
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad i cvetne ulice",
+    "naziv_en": "Estepona Old Town"
+   },
+   {
+    "naziv": "Orhidarijum",
+    "naziv_en": "Orchidarium of Estepona"
+   }
+  ]
+ },
+ "Bilbao": {
+  "en": "Bilbao",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 43.263,
+  "lon": -2.935,
+  "znamenitosti": [
+   {
+    "naziv": "Muzej Gugenhajm",
+    "naziv_en": "Guggenheim Museum Bilbao"
+   },
+   {
+    "naziv": "Stari grad Kasko Vjeho",
+    "naziv_en": "Casco Viejo"
+   },
+   {
+    "naziv": "Viseći most Biskaja",
+    "naziv_en": "Vizcaya Bridge"
+   }
+  ]
+ },
+ "Katerini": {
+  "en": "Katerini",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 40.2719,
+  "lon": 22.5025,
+  "znamenitosti": [
+   {
+    "naziv": "Olimp",
+    "naziv_en": "Mount Olympus"
+   },
+   {
+    "naziv": "Drevni Dion",
+    "naziv_en": "Dion, Pieria"
+   },
+   {
+    "naziv": "Plaža Paralija",
+    "naziv_en": "Paralia, Pieria"
+   }
+  ]
+ },
+ "Kalambaka": {
+  "en": "Kalabaka",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 39.7041,
+  "lon": 21.6268,
+  "znamenitosti": [
+   {
+    "naziv": "Meteori",
+    "naziv_en": "Meteora"
+   },
+   {
+    "naziv": "Manastir Veliki Meteor",
+    "naziv_en": "Great Meteoron Monastery"
+   }
+  ]
+ },
+ "Volos": {
+  "en": "Volos",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 39.3622,
+  "lon": 22.942,
+  "znamenitosti": [
+   {
+    "naziv": "Pelion",
+    "naziv_en": "Pelion"
+   },
+   {
+    "naziv": "Selo Makrinica",
+    "naziv_en": "Makrinitsa"
+   },
+   {
+    "naziv": "Šetalište Argonauta",
+    "naziv_en": "Volos waterfront"
+   }
+  ]
+ },
+ "Nafplio": {
+  "en": "Nafplio",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 37.5673,
+  "lon": 22.8016,
+  "znamenitosti": [
+   {
+    "naziv": "Tvrđava Palamidi",
+    "naziv_en": "Palamidi"
+   },
+   {
+    "naziv": "Zamak Burci",
+    "naziv_en": "Bourtzi Castle"
+   },
+   {
+    "naziv": "Epidaur",
+    "naziv_en": "Ancient Theatre of Epidaurus"
+   }
+  ]
+ },
+ "Krf": {
+  "en": "Corfu",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 39.6243,
+  "lon": 19.9217,
+  "znamenitosti": [
+   {
+    "naziv": "Stara tvrđava",
+    "naziv_en": "Old Fortress, Corfu"
+   },
+   {
+    "naziv": "Spomen-kuća „Srpska kuća“",
+    "naziv_en": "Serbian Museum of Corfu"
+   },
+   {
+    "naziv": "Ostrvo Vido",
+    "naziv_en": "Vido"
+   },
+   {
+    "naziv": "Palata Ahileon",
+    "naziv_en": "Achilleion (Corfu)"
+   }
+  ]
+ },
+ "Janjina": {
+  "en": "Ioannina",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 39.665,
+  "lon": 20.8537,
+  "znamenitosti": [
+   {
+    "naziv": "Jezero Pamvotida",
+    "naziv_en": "Lake Pamvotis"
+   },
+   {
+    "naziv": "Tvrđava u Janjini",
+    "naziv_en": "Ioannina Castle"
+   },
+   {
+    "naziv": "Drevna Dodona",
+    "naziv_en": "Dodona"
+   }
+  ]
+ },
+ "Iraklion": {
+  "en": "Heraklion",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 35.3387,
+  "lon": 25.1442,
+  "znamenitosti": [
+   {
+    "naziv": "Knosos",
+    "naziv_en": "Knossos"
+   },
+   {
+    "naziv": "Arheološki muzej",
+    "naziv_en": "Heraklion Archaeological Museum"
+   },
+   {
+    "naziv": "Tvrđava Kules",
+    "naziv_en": "Koules Fortress"
+   }
+  ]
+ },
+ "Aja Napa": {
+  "en": "Ayia Napa",
+  "drzava": "Kipar",
+  "kod": "cy",
+  "lat": 34.9887,
+  "lon": 34.0005,
+  "znamenitosti": [
+   {
+    "naziv": "Plaža Nisi",
+    "naziv_en": "Nissi Beach"
+   },
+   {
+    "naziv": "Rt Kavo Greko",
+    "naziv_en": "Cape Greco"
+   },
+   {
+    "naziv": "Manastir Aja Napa",
+    "naziv_en": "Ayia Napa Monastery"
+   }
+  ]
+ },
+ "Protaras": {
+  "en": "Protaras",
+  "drzava": "Kipar",
+  "kod": "cy",
+  "lat": 35.0125,
+  "lon": 34.058,
+  "znamenitosti": [
+   {
+    "naziv": "Plaža Fig Tri Bej",
+    "naziv_en": "Fig Tree Bay"
+   },
+   {
+    "naziv": "Rt Kavo Greko",
+    "naziv_en": "Cape Greco"
+   }
+  ]
+ },
+ "Trodos": {
+  "en": "Troodos",
+  "drzava": "Kipar",
+  "kod": "cy",
+  "lat": 34.923,
+  "lon": 32.88,
+  "znamenitosti": [
+   {
+    "naziv": "Planina Olimp",
+    "naziv_en": "Mount Olympus (Cyprus)"
+   },
+   {
+    "naziv": "Manastir Kikos",
+    "naziv_en": "Kykkos Monastery"
+   }
+  ]
+ },
+ "Valeta": {
+  "en": "Valletta",
+  "drzava": "Malta",
+  "kod": "mt",
+  "lat": 35.8989,
+  "lon": 14.5146,
+  "znamenitosti": [
+   {
+    "naziv": "Konkatedrala Svetog Jovana",
+    "naziv_en": "St John's Co-Cathedral"
+   },
+   {
+    "naziv": "Gornja Baraka",
+    "naziv_en": "Upper Barrakka Gardens"
+   },
+   {
+    "naziv": "Tri grada",
+    "naziv_en": "Three Cities"
+   }
+  ]
+ },
+ "Gozo": {
+  "en": "Gozo",
+  "drzava": "Malta",
+  "kod": "mt",
+  "lat": 36.0443,
+  "lon": 14.2512,
+  "znamenitosti": [
+   {
+    "naziv": "Citadela",
+    "naziv_en": "Cittadella (Gozo)"
+   },
+   {
+    "naziv": "Hramovi Đgantija",
+    "naziv_en": "Ġgantija"
+   },
+   {
+    "naziv": "Zaliv Ramla",
+    "naziv_en": "Ramla Bay"
+   }
+  ]
  }
 }

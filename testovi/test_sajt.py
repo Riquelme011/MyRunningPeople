@@ -238,6 +238,12 @@ def test_italija():
     assert len(it) >= 38 and {"Monca", "Torino", "Napulj", "Trst", "Rim"} <= {t["grad"] for t in it} and all(t["g"].get("lat") for t in it)
     for x in ("napoli", "monza", "torino", "trieste", "bologna"): assert re.search(f'data-tekst="[^"]*{x}', strane[""] + strane["trke/"]), x
 
+def test_sredozemlje():
+    """Grčka, Kipar, Španija i Malta: najvažnije trke su tu, a rasprodate su označene."""
+    trke, strane = sajt.napravi(date(2026, 12, 28)); po = {k: [t for t in trke if t["g"].get("kod") == k] for k in ("es", "gr", "cy", "mt")}
+    assert len(po["es"]) >= 34 and len(po["gr"]) >= 18 and len(po["cy"]) >= 10 and len(po["mt"]) >= 4 and all(t["g"].get("lat") and t["g"].get("en") for l in po.values() for t in l)
+    assert "2027-03-07" in {str(t["datum"]) for t in po["gr"] if t["grad"] == "Atina"} and all(t["rasprodato"] for t in po["es"] if t["slug"] in ("maraton-u-sevilji-2027", "maraton-u-barseloni-2027", "polumaraton-u-barseloni-2027"))
+
 def test_od_hip_hopa():
     """Priča o My People izlazi 18. februara, na oba jezika, sa slikama u tekstu."""
     _, a = sajt.napravi(date(2027, 2, 17)); _, b = sajt.napravi(date(2027, 2, 18)); p = "blog/od-hip-hopa-do-trcanja/"

@@ -62,3 +62,9 @@ durmitor-skyrace-2027: {visina: {"16 km": 1000, "34 km": 3000}}
 povlen-trail-2027: {visina: {"9,5 km": 349, "16,3 km": 477}}
 23-atletski-polumaraton-maslenica-2027:
   naziv: "23. Atletski polumaraton Maslenica"
+maraton-u-sevilji-2027:
+  rasprodato: ["42,2 km"]
+maraton-u-barseloni-2027:
+  rasprodato: ["42,2 km"]
+polumaraton-u-barseloni-2027:
+  rasprodato: ["21,1 km"]
