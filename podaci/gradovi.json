@@ -8580,10 +8580,83 @@
   "kod": "us",
   "lat": 30.27,
   "lon": -97.74,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Texas State History Museum",
+    "naziv_en": "Texas State History Museum",
+    "osm": "way/27397820",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/ostin-texas-state-history-museum.webp",
+     "autor": "ajay_suresh",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:The_Bullock_Texas_State_History_Museum_(54985038510).jpg"
+    }
+   },
+   {
+    "naziv": "Lyndon Baines Johnson Presidential Library and Museum",
+    "naziv_en": "Lyndon Baines Johnson Library and Museum",
+    "osm": "way/172662523",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Mexic-Arte Museum",
+    "naziv_en": "Mexic-Arte Museum",
+    "osm": "way/929863362",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/ostin-mexic-arte-museum.webp",
+     "autor": "ajay_suresh",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mexic-Arte_Museum_(54986346552).jpg"
+    }
+   },
+   {
+    "naziv": "Barton Springs Pool",
+    "naziv_en": "Barton Springs Pool",
+    "osm": "way/27442711",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/ostin-barton-springs-pool.webp",
+     "autor": "Downtown Austin",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:360_Barton_Springs_5July08_(9).JPG"
+    }
+   },
+   {
+    "naziv": "Texas Memorial Museum",
+    "naziv_en": "Texas Memorial Museum",
+    "osm": "way/126033682",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/ostin-texas-memorial-museum.webp",
+     "autor": "Larry D. Moore",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mosasaur_Texas_Science_and_Natural_History_Museum_Austin_2024.jpg"
+    }
+   },
+   {
+    "naziv": "Harry Ransom Center",
+    "naziv_en": "Harry Ransom Center",
+    "osm": "way/172047175",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/ostin-harry-ransom-center.webp",
+     "autor": "Larry D. Moore",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Harry_ransom_center_2012.jpg"
+    }
+   }
+  ],
   "visina": 146,
   "foto_provera": "2026-12-27",
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "osm_provera": "2026-12-27"
  },
  "Kjoto": {
   "en": "Kyoto",
@@ -8862,7 +8935,58 @@
   "kod": "mx",
   "lat": 20.67,
   "lon": -103.35,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Museo de la Ciudad",
+    "naziv_en": "City Museum",
+    "osm": "node/4508993089",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Museo Regional de Guadalajara",
+    "naziv_en": "Regional Museum of Guadalajara",
+    "osm": "relation/2607681",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "La Minerva",
+    "naziv_en": "La Minerva",
+    "osm": "node/2325628059",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/gvadalahara-la-minerva.webp",
+     "autor": "Losvi GP",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:La_Minerva_Guadalajara.jpg"
+    }
+   },
+   {
+    "naziv": "Museo del Periodismo y Artes Gráficas",
+    "naziv_en": "Museo del Periodismo y Artes Gráficas",
+    "osm": "node/4408820788",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Arcos del Milenio",
+    "naziv_en": "Arcos del Milenio",
+    "osm": "node/4443217377",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/gvadalahara-arcos-del-milenio.webp",
+     "autor": "Arturo Vez",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Arcos_del_milenio_Guadalajara.jpg"
+    }
+   },
+   {
+    "naziv": "Museo de Cera Guadalajara",
+    "naziv_en": "Museo de Cera Guadalajara",
+    "osm": "node/4738630914",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 1546,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -8884,7 +9008,8 @@
     "tekst": "Gvadalahara je grad u Meksiku i glavni grad savezne države Halisko. Nalazi se na zapadu visoravni Meksika, nekih 500 km zapadno od glavnog grada Meksika. U širem gradskom području živi 5.499.678 ljudi. Grad je poznat po velikom broju crkava, i drugom po starosti univerzitetu Meksika, osnovanom 1792. Danas u gradu deluju još tri državna i dva privatna univerziteta.",
     "izvor": "https://sr.wikipedia.org/wiki/Гвадалахара_(Халиско)"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Karakas": {
   "en": "Caracas",
@@ -8892,7 +9017,51 @@
   "kod": "ve",
   "lat": 10.48,
   "lon": -66.9,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Museo Histórico Militar",
+    "naziv_en": "Museo Histórico Militar",
+    "osm": "way/264581659",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Museo de Arte Contemporáneo de Caracas Armando Reverón",
+    "naziv_en": "Caracas Contemporary Art Museum Armando Reverón",
+    "osm": "way/1193088754",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Panteón Nacional",
+    "naziv_en": "National Pantheon",
+    "osm": "way/253790141",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Casa del Vínculo y del Retorno",
+    "naziv_en": "Casa del Vínculo y del Retorno",
+    "osm": "node/1364825183",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Arco de la Federación",
+    "naziv_en": "Arco de la Federación",
+    "osm": "node/2303138554",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Galería de Arte Nacional",
+    "naziv_en": "Galería de Arte Nacional",
+    "osm": "way/103256251",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/karakas-galeria-de-arte-nacional.webp",
+     "autor": "Veronidae",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Galer%C3%ADa_de_Arte_Nacional_2013_003.JPG"
+    }
+   }
+  ],
   "visina": 882,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -8914,7 +9083,8 @@
     "tekst": "Santijago de Leon de Karakas je najveći i glavni grad Venecuele. Nalazi se u kotlini na reci Guaire. Karakas se uvećava stihijski izgradnjom bariosa na brdima oko grada. Karakas je 25. jula 1567. godine osnovao Dijego de Lozada pod imenom Santijago de Leon de Karakas.",
     "izvor": "https://sr.wikipedia.org/wiki/Каракас"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Kolkata": {
   "en": "Kolkata",
@@ -9011,7 +9181,44 @@
   "kod": "in",
   "lat": 23.02,
   "lon": 72.57,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Dada Harir Vav",
+    "naziv_en": "Dada Harir Stepwell",
+    "osm": "node/3195844534",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Sanskar Kendra",
+    "naziv_en": "Sanskar Kendra - City Museum",
+    "osm": "node/440019102",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Jamalpur Darwaja",
+    "naziv_en": "Jamalpur Darwaja",
+    "osm": "node/4460013790",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Lalbhai Dalpatbhai Museum",
+    "naziv_en": "Lalbhai Dalpatbhai Museum",
+    "osm": "node/4738144322",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Sabarmati Ashram",
+    "naziv_en": "Sabarmati Ashram",
+    "osm": "way/776683602",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Narendra Modi Stadium",
+    "naziv_en": "Narendra Modi Stadium",
+    "osm": "way/776718456",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 48,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -9033,7 +9240,8 @@
     "tekst": "Ahmedabad je najveći grad u indijskoj državi Gudžarat. Ahmedabad je poslovni i trgovački centar Gudžarata. Grad je pod britanskom upravom dobio naziv „Mančester Istoka“ zbog svoje izuzetno razvijene tekstilne industrije. Ahmedabad je postao važan ekonomski i industrijski centar Indije. On je drugi po veličini proizvonje pamuka u Indiji, i njegova berza je druga po starosti u Indiji.",
     "izvor": "https://sr.wikipedia.org/wiki/Ахмедабад"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Tel Aviv": {
   "en": "Tel Aviv",
@@ -9398,7 +9606,23 @@
   "kod": "la",
   "lat": 17.97,
   "lon": 102.63,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "ປະຕູໄຊ",
+    "naziv_en": "Patuxai",
+    "osm": "way/41566774"
+   },
+   {
+    "naziv": "ທາດຫຼວງ",
+    "naziv_en": "That Luang",
+    "osm": "relation/273288"
+   },
+   {
+    "naziv": "ຫໍພິພິທະພັນແຫ່ງຊາດລາວ",
+    "naziv_en": "Lao National Museum",
+    "osm": "way/549654627"
+   }
+  ],
   "visina": 174,
   "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
@@ -9411,7 +9635,8 @@
     "tekst": "Vijentijan je glavni i najveći grad Laosa. Nalazi se na obali reke Mekong koja predstavlja u tom delu prirodnu granicu između Tajlanda i Laosa. Vijentijan je postao prestonica 1563. godine usled bojazni od burmanske invazije. Kasnije su ga Tajvanci opljačkali i podigli iz temelja 1827. godine. Vijentijan je bio administrativna prestonica tokom francuske uprave.",
     "izvor": "https://sr.wikipedia.org/wiki/Вијентијан"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Nagoja": {
   "en": "Nagoya",
@@ -9419,7 +9644,58 @@
   "kod": "jp",
   "lat": 35.18,
   "lon": 136.91,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "名古屋城",
+    "naziv_en": "Nagoya Castle",
+    "osm": "node/12818799098",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/nagoja.webp",
+     "autor": "Fckmarcsaar",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Burg_Nagoya_Mai_2026.jpg"
+    }
+   },
+   {
+    "naziv": "名古屋市科学館",
+    "naziv_en": "Nagoya Science Museum",
+    "osm": "way/942000435",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "名古屋海洋博物館・南極観測船ふじ",
+    "naziv_en": "Fuji Antarctic Museum",
+    "osm": "node/1423951030",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "あいち航空ミュージアム",
+    "naziv_en": "Aichi Museum of Flight",
+    "osm": "node/11949696957",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/nagoja.webp",
+     "autor": "アラツク",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Aichi_Museum_of_Flight.jpg"
+    }
+   },
+   {
+    "naziv": "スカイプロムナード",
+    "naziv_en": "Sky Promenade",
+    "osm": "node/12003277976",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "八幡山古墳 (Hachimanyama Kofun(Burial mound))",
+    "naziv_en": "Hachimanyama Kofun(Burial mound)",
+    "osm": "way/52163769",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 20,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -9441,7 +9717,8 @@
     "tekst": "Nagoja grad je u Japanu u prefekturi Aiči. Nalazi se na pacifičkoj obali u regionu Čubu na centralnom delu ostrva Honšu. Ovaj grad je jedna od najznačajnijih japanskih luka.",
     "izvor": "https://sr.wikipedia.org/wiki/Нагоја"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Indor": {
   "en": "Indore",
@@ -9449,7 +9726,21 @@
   "kod": "in",
   "lat": 22.72,
   "lon": 75.86,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Rajwada Palace",
+    "naziv_en": "Rajwada Palace",
+    "osm": "way/191830230",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/indor-rajwada-palace.webp",
+     "autor": "DeepakNigam",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Indore_Rajwada01.jpg"
+    }
+   }
+  ],
   "visina": 552,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -9471,7 +9762,8 @@
     "tekst": "Indor je grad u Indiji u državi Madja Pradeš.",
     "izvor": "https://sr.wikipedia.org/wiki/Индор"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Jerusalim": {
   "en": "Jerusalem",
@@ -9479,7 +9771,86 @@
   "kod": "il",
   "lat": 31.78,
   "lon": 35.22,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "قبة الصخرة כיפת הסלע",
+    "naziv_en": "Dome of the Rock",
+    "osm": "way/4709536",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/jerusalim.webp",
+     "autor": "Ludvig14",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Jerusalem_DomeoftheRock_J65_(cropped).JPG"
+    }
+   },
+   {
+    "naziv": "מגדל דוד",
+    "naziv_en": "Tower of David",
+    "osm": "relation/136164",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/jerusalim.webp",
+     "autor": "אורי אלוני",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%92%D7%93%D7%9C_-%D7%93%D7%95%D7%93.jpg"
+    }
+   },
+   {
+    "naziv": "שער ציון",
+    "naziv_en": "Zion Gate",
+    "osm": "node/5003920348",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/jerusalim.webp",
+     "autor": "Berthold Werner",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Jerusalem_Ziongate_BW_4.JPG"
+    }
+   },
+   {
+    "naziv": "בית חסדא",
+    "naziv_en": "Pool of Bethesda",
+    "osm": "way/126864878",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/jerusalim.webp",
+     "autor": "Berthold Werner",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Jerusalem_Bethesda_BW_1.JPG"
+    }
+   },
+   {
+    "naziv": "باب العامود",
+    "naziv_en": "Damascus Gate",
+    "osm": "way/616186088",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/jerusalim.webp",
+     "autor": "Berthold Werner",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Jerusalem_Damaskustor_BW_1.jpg"
+    }
+   },
+   {
+    "naziv": "השער החדש",
+    "naziv_en": "New Gate",
+    "osm": "node/561085431",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/jerusalim.webp",
+     "autor": "Daniel Baránek",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Jerusalem,_Old_City,_New_Gate_01.jpg"
+    }
+   }
+  ],
   "visina": 793,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -9501,7 +9872,8 @@
     "tekst": "Jerusalim jeste grad u jugozapadnoj Aziji, između Sredozemnog i Mrtvog mora. Jedan je od najstarijih gradova na svetu i smatra se svetim za tri glavne avramske religije — judaizam, hrišćanstvo i islam. I Izrael i Palestina smatraju Jerusalim svojim glavnim gradom, s tim da Izrael ima kontrolu nad gradom. Međutim, nijedna pozicija nije međunarodno priznata.",
     "izvor": "https://sr.wikipedia.org/wiki/Јерусалим"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Vašington": {
   "en": "Washington, D.C.",
@@ -9705,11 +10077,13 @@
   "znamenitosti": [
    {
     "naziv": "Zamak u Limasolu",
-    "naziv_en": "Limassol Castle"
+    "naziv_en": "Limassol Castle",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Drevni Kurion",
-    "naziv_en": "Kourion"
+    "naziv_en": "Kourion",
+    "foto_provera": "2026-12-27"
    }
   ],
   "foto_provera": "2026-12-27",
@@ -9744,19 +10118,51 @@
   "znamenitosti": [
    {
     "naziv": "Bela kula",
-    "naziv_en": "White Tower of Thessaloniki"
+    "naziv_en": "White Tower of Thessaloniki",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/solun-bela-kula.webp",
+     "autor": "CeeGee",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:WhiteTowerThessaloniki_(3).JPG"
+    }
    },
    {
     "naziv": "Srpsko vojničko groblje Zejtinlik",
-    "naziv_en": "Zeitenlik"
+    "naziv_en": "Zeitenlik",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/solun-srpsko-vojnicko-groblje-zejtinlik.webp",
+     "autor": "EntaXoyas",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%CE%96%CE%AD%CE%B9%CF%84%CE%B5%CE%BD%CE%BB%CE%B9%CE%BA_-_%CE%A3%CF%85%CE%BC%CE%BC%CE%B1%CF%87%CE%B9%CE%BA%CE%AC_-_panoramio.jpg"
+    }
    },
    {
     "naziv": "Gornji grad",
-    "naziv_en": "Ano Poli"
+    "naziv_en": "Ano Poli",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/solun-gornji-grad.webp",
+     "autor": "XeresNelro",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Thessalonikki,_Macedonia,_Greece779.jpg"
+    }
    },
    {
     "naziv": "Trg Aristotel",
-    "naziv_en": "Aristotelous Square"
+    "naziv_en": "Aristotelous Square",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/solun-trg-aristotel.webp",
+     "autor": "User:JFKennedy",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Aristotelous_Plateia_2006_(cropped).jpg"
+    }
    }
   ],
   "foto_provera": "2026-12-27",
@@ -10061,15 +10467,25 @@
   "znamenitosti": [
    {
     "naziv": "Stara venecijanska luka",
-    "naziv_en": "Old Venetian Harbour of Chania"
+    "naziv_en": "Old Venetian Harbour of Chania",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Klisura Samarija",
-    "naziv_en": "Samaria Gorge"
+    "naziv_en": "Samaria Gorge",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/hanja-klisura-samarija.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Landkarte_Westkreta.jpg"
+    }
    },
    {
     "naziv": "Laguna Balos",
-    "naziv_en": "Balos"
+    "naziv_en": "Balos",
+    "foto_provera": "2026-12-27"
    }
   ],
   "visina": 13,
@@ -10104,11 +10520,20 @@
   "znamenitosti": [
    {
     "naziv": "Most Rio–Antirio",
-    "naziv_en": "Rio–Antirrio Bridge"
+    "naziv_en": "Rio–Antirrio Bridge",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Crkva Svetog Andreja",
-    "naziv_en": "Cathedral of Saint Andrew, Patras"
+    "naziv_en": "Cathedral of Saint Andrew, Patras",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/patra-crkva-svetog-andreja.webp",
+     "autor": "Annatsach",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cathedral_Agios_Andreas,_Patra_-_2.jpg"
+    }
    }
   ],
   "visina": 24,
@@ -10392,15 +10817,25 @@
   "znamenitosti": [
    {
     "naziv": "Stari grad Rodos",
-    "naziv_en": "Medieval City of Rhodes"
+    "naziv_en": "Medieval City of Rhodes",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/rodos-stari-grad-rodos.webp",
+     "autor": "Olbertz 20:06, 20. Dez. 2010 (CET)",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Marientor_Rhodos.jpg"
+    }
    },
    {
     "naziv": "Palata velikog majstora",
-    "naziv_en": "Palace of the Grand Master of the Knights of Rhodes"
+    "naziv_en": "Palace of the Grand Master of the Knights of Rhodes",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Lindos",
-    "naziv_en": "Lindos"
+    "naziv_en": "Lindos",
+    "foto_provera": "2026-12-27"
    }
   ],
   "foto_provera": "2026-12-27",
@@ -11027,7 +11462,8 @@
     "tekst": "Ženeva drugi je po veličini grad u Švajcarskoj, a najveći grad Romandije. Ženeva je i glavni grad i najveće mesto istoimenog kantona Ženeva. I pored svoje ne baš izrazite veličine Ženeva se smatra jednim od globalnih gradova, uglavnom zbog prisustva brojnih međunarodnih organizacija, uključujući evropsko sedište Ujedinjenih nacija.",
     "izvor": "https://sr.wikipedia.org/wiki/Женева"
    }
-  }
+  },
+  "visina": 387
  },
  "Kota Kinabalu": {
   "en": "Kota Kinabalu",
@@ -12391,7 +12827,8 @@
     "tekst": "Šimkent, do 1993. se zvao Čimkent je grad Kazahstanu u Južnokazahstanskoj oblasti koja je najgušće naseljena oblast zemlje. Šimkent je treći najveći grad zemlje posle Almatija i Nur Sultana. Nalazi se 690 kilometara zapadno od Almatija i 120 kilometara severno od Taškenta. Ovde se nalazi FK Ordabasi.",
     "izvor": "https://sr.wikipedia.org/wiki/Шимкент"
    }
-  }
+  },
+  "visina": 554
  },
  "Njukasl": {
   "en": "Newcastle",
@@ -12967,11 +13404,27 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala La Seu",
-    "naziv_en": "Palma Cathedral"
+    "naziv_en": "Palma Cathedral",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/palma-katedrala-la-seu.webp",
+     "autor": "Thomas Wolf , www.foto-tw.de",
+     "licenca": "CC BY-SA 3.0 de",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kathedrale_von_Palma_II.jpg"
+    }
    },
    {
     "naziv": "Zamak Belver",
-    "naziv_en": "Bellver Castle"
+    "naziv_en": "Bellver Castle",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/palma-zamak-belver.webp",
+     "autor": "Poniol60",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Castillo_de_Bellver.jpg"
+    }
    }
   ],
   "visina": 0,
@@ -13324,15 +13777,32 @@
   "znamenitosti": [
    {
     "naziv": "Crkva Svetog Lazara",
-    "naziv_en": "Church of Saint Lazarus, Larnaca"
+    "naziv_en": "Church of Saint Lazarus, Larnaca",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/larnaka-crkva-svetog-lazara.webp",
+     "autor": "Chris06",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Agios_Lazaros,_Larnaca_(3).jpg"
+    }
    },
    {
     "naziv": "Šetalište Finikudes",
-    "naziv_en": "Finikoudes"
+    "naziv_en": "Finikoudes",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Slano jezero i Hala Sultan Teke",
-    "naziv_en": "Hala Sultan Tekke"
+    "naziv_en": "Hala Sultan Tekke",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/larnaka-slano-jezero-i-hala-sultan-teke.webp",
+     "autor": "Dickelbers",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Hala_Sultan_Tekke_Larnaca_1.JPG"
+    }
    }
   ],
   "foto_provera": "2026-12-27",
@@ -13727,7 +14197,8 @@
     "tekst": "Šendžen je grad u Kini, u njenoj južnoj pokrajini Guangdung. Graniči se s Hongkongom na jugu, Huejdžouom na severoistoku, Dunguanom na severozapadu, a morsku granicu deli s gradovima Guangdžou, Džungšan i Džuhaj na zapadu i jugozapadu. Ovi gradovi zajedno čine megalopolis poznat pod nazivom Delta Biserne reke.",
     "izvor": "https://sr.wikipedia.org/wiki/Šendžen"
    }
-  }
+  },
+  "visina": 12
  },
  "Honolulu": {
   "en": "Honolulu",
@@ -14334,15 +14805,32 @@
    },
    {
     "naziv": "Egipatski muzej",
-    "naziv_en": "Museo Egizio"
+    "naziv_en": "Museo Egizio",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Kraljevska palata",
-    "naziv_en": "Royal Palace of Turin"
+    "naziv_en": "Royal Palace of Turin",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/torino-kraljevska-palata.webp",
+     "autor": "Benjamin Smith",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Torino_-_Palazzo_Reale_-_1.jpg"
+    }
    },
    {
     "naziv": "Park Valentino",
-    "naziv_en": "Parco del Valentino"
+    "naziv_en": "Parco del Valentino",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/torino-park-valentino.webp",
+     "autor": "Fulvio Spada from Torino, Italy",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Autumn_colors_(4099639400).jpg"
+    }
    }
   ],
   "visina": 242,
@@ -14424,19 +14912,37 @@
   "znamenitosti": [
    {
     "naziv": "Trg jedinstva Italije",
-    "naziv_en": "Piazza Unità d'Italia"
+    "naziv_en": "Piazza Unità d'Italia",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/trst-trg-jedinstva-italije.webp",
+     "autor": "Joergsam",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Triest_Piazza_dell%27Unita_d%27Italia.JPG"
+    }
    },
    {
     "naziv": "Zamak Miramare",
-    "naziv_en": "Miramare Castle"
+    "naziv_en": "Miramare Castle",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/trst-zamak-miramare.webp",
+     "autor": "Gmarell",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Trieste_-_castello_di_Miramare_-_202209132345.jpeg"
+    }
    },
    {
     "naziv": "Crkva Svetog Spiridona",
-    "naziv_en": "Saint Spyridon Church"
+    "naziv_en": "Saint Spyridon Church",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Veliki kanal",
-    "naziv_en": "Canal Grande"
+    "naziv_en": "Canal Grande",
+    "foto_provera": "2026-12-27"
    }
   ],
   "visina": 41,
@@ -14550,15 +15056,25 @@
   "znamenitosti": [
    {
     "naziv": "Trg Sinjora",
-    "naziv_en": "Piazza dei Signori"
+    "naziv_en": "Piazza dei Signori",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Katedrala u Trevizu",
-    "naziv_en": "Treviso Cathedral"
+    "naziv_en": "Treviso Cathedral",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/trevizo-katedrala-u-trevizu.webp",
+     "autor": "Didier Descouens",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Treviso_-_Duomo_-_facciata.jpg"
+    }
    },
    {
     "naziv": "Riblja pijaca",
-    "naziv_en": "Isola della Pescheria"
+    "naziv_en": "Isola della Pescheria",
+    "foto_provera": "2026-12-27"
    }
   ],
   "visina": 16,
@@ -14900,13 +15416,37 @@
   "znamenitosti": [
    {
     "naziv": "Ostrvo Tabarka",
-    "naziv_en": "Tabarca Island"
+    "naziv_en": "Tabarca Island",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Solane u Santa Poli",
-    "naziv_en": "Santa Pola Salt Flats"
+    "naziv_en": "Santa Pola Salt Flats",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "santa-pola.webp",
+   "autor": "User:Zeisterre",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Santa_Pola_Castillo-Fortaleza(detalle).jpg",
+   "w": 1200,
+   "h": 788
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Santa Pola is a coastal town and municipality located in the comarca of Baix Vinalopó in the Valencian Community, Spain, by the Mediterranean Sea. The town has an important salt evaporation pond known as the salines which remains in business, additionally, most of it is recognized as the Natural Park of Salines de Santa Pola, an important Ramsar site.",
+    "izvor": "https://en.wikipedia.org/wiki/Santa_Pola"
+   },
+   "sr": {
+    "tekst": "Santa Pola grad je u Španiji u autonomnoj zajednici Valensijanska Zajednica u pokrajini Alikante.",
+    "izvor": "https://sr.wikipedia.org/wiki/Санта_Пола"
+   }
+  }
  },
  "Granoljers": {
   "en": "Granollers",
@@ -14917,9 +15457,23 @@
   "znamenitosti": [
    {
     "naziv": "La Porsada",
-    "naziv_en": "La Porxada"
+    "naziv_en": "La Porxada",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 170,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Granollers is a city in central Catalonia, about 30 kilometres north-east of Barcelona. It is the capital and most densely populated city in the comarca of Vallès Oriental. Granollers is now a bustling business centre, having grown from a town dominated by Catalonia's textile industry that was prominent during the 19th century.",
+    "izvor": "https://en.wikipedia.org/wiki/Granollers"
+   },
+   "sr": {
+    "tekst": "Granoljers grad je u Španiji u autonomnoj zajednici Katalonija u pokrajini Barselona.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гранољерс"
+   }
+  }
  },
  "Las Palmas": {
   "en": "Las Palmas de Gran Canaria",
@@ -14930,17 +15484,49 @@
   "znamenitosti": [
    {
     "naziv": "Plaža Las Kanteras",
-    "naziv_en": "Las Canteras Beach"
+    "naziv_en": "Las Canteras Beach",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/las-palmas-plaza-las-kanteras.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Playa_de_las_canteras_24_Dec2006_palmas_gran_canaria.jpg"
+    }
    },
    {
     "naziv": "Stara četvrt Vegeta",
-    "naziv_en": "Vegueta"
+    "naziv_en": "Vegueta",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Dine Maspalomas",
-    "naziv_en": "Maspalomas Dunes"
+    "naziv_en": "Maspalomas Dunes",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 25,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "las-palmas.webp",
+   "autor": "Bengt Nyman from Vaxholm, Sweden",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Canteras_EM1B2907_(40642755393).jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Las Palmas, officially Las Palmas de Gran Canaria, is the capital and largest city of the autonomous community of the Canary Islands in Spain. Las Palmas is located in the northeastern part of Gran Canaria, about 150 km west of the African coast in the Atlantic Ocean. Las Palmas experiences a desert climate, offset by the local cooler Canary Current, with warm temperatures throughout the year.",
+    "izvor": "https://en.wikipedia.org/wiki/Las_Palmas"
+   },
+   "sr": {
+    "tekst": "Las Palmas de Gran Kanarija je glavni grad španske pokrajine Las Palmas i najveći grad autonomne zajednice Kanarska Ostrva. Nalazi se na 150 km od Afrike, na 1350 km od Iberijskog poluostrva i Evrope, i na samo 6 sati avionom od Amerike.",
+    "izvor": "https://sr.wikipedia.org/wiki/Лас_Палмас_де_Гран_Канарија"
+   }
+  }
  },
  "Kasteljon": {
   "en": "Castellón de la Plana",
@@ -14951,13 +15537,35 @@
   "znamenitosti": [
    {
     "naziv": "Kula El Fadri",
-    "naziv_en": "El Fadrí"
+    "naziv_en": "El Fadrí",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/kasteljon-kula-el-fadri.webp",
+     "autor": "Fernando Pascullo",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Castell%C3%B3_Cocathedral_2022_-_Fadri_tower.jpg"
+    }
    },
    {
     "naziv": "Plaža Gurugu",
-    "naziv_en": "Gurugú Beach"
+    "naziv_en": "Gurugú Beach",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 37,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Castellón de la Plana, in Spanish, or Castelló de la Plana, in Valencian, is the capital city of the province of Castellón, in the Valencian Community, Spain. It is located near the eastern coastline of the Iberian Peninsula by the Mediterranean Sea. The main urban core lies some kilometres inland while the detached district of Grau was built around the Port.",
+    "izvor": "https://en.wikipedia.org/wiki/Castellón_de_la_Plana"
+   },
+   "sr": {
+    "tekst": "Kasteljon de la Plana grad je u španskoj autonomnoj zajednici Valensija i glavni je grad istoimene pokrajine Kasteljon.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кастељон_де_ла_Плана"
+   }
+  }
  },
  "Mursija": {
   "en": "Murcia",
@@ -14968,13 +15576,44 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala u Mursiji",
-    "naziv_en": "Murcia Cathedral"
+    "naziv_en": "Murcia Cathedral",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/mursija-katedrala-u-mursiji.webp",
+     "autor": "Fernando",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Murcia_2022_-_West_facade_1.jpg"
+    }
    },
    {
     "naziv": "Kazino u Mursiji",
-    "naziv_en": "Real Casino de Murcia"
+    "naziv_en": "Real Casino de Murcia",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 55,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "mursija.webp",
+   "autor": "nesimo",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:S%C3%A1bado_Santo_en_Murcia_19-04-2014_edited.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Murcia is a city in south-eastern Spain, and the capital and most populous city of the autonomous community of the Region of Murcia. It is located on the Segura River, in the southeast of the Iberian Peninsula. It has a climate with hot summers, mild winters, and relatively low precipitation. Murcia was founded by Abd ar-Rahman II, Emir of Cordoba, in 825 with the name Mursiyah.",
+    "izvor": "https://en.wikipedia.org/wiki/Murcia"
+   },
+   "sr": {
+    "tekst": "Mursija se nalazi u jugoistočnoj Španiji i glavni je grad autonomne zajednice Mursije pokrajine Mursije. Ima jedan od najvećih univerziteta Španije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мурсија"
+   }
+  }
  },
  "Toremolinos": {
   "en": "Torremolinos",
@@ -14985,9 +15624,32 @@
   "znamenitosti": [
    {
     "naziv": "Plaža La Karihuela",
-    "naziv_en": "La Carihuela"
+    "naziv_en": "La Carihuela",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 11,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "toremolinos.webp",
+   "autor": "Hans Olav Lien",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Playamar,_Torremolinos.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Torremolinos is a municipality in Andalusia, southern Spain, west of Málaga. A poor fishing village before the growth in tourism began in the late 1950s, Torremolinos was the first of the Costa del Sol resorts to be developed and is still the most popular in the region.",
+    "izvor": "https://en.wikipedia.org/wiki/Torremolinos"
+   },
+   "sr": {
+    "tekst": "Toremolinos grad je u Španiji u autonomnoj zajednici Andaluzija u pokrajini Malaga.",
+    "izvor": "https://sr.wikipedia.org/wiki/Торемолинос"
+   }
+  }
  },
  "Malaga": {
   "en": "Málaga",
@@ -14998,17 +15660,56 @@
   "znamenitosti": [
    {
     "naziv": "Alkazaba",
-    "naziv_en": "Alcazaba of Málaga"
+    "naziv_en": "Alcazaba of Málaga",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/malaga-alkazaba.webp",
+     "autor": "Fernando",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Alcazaba_de_M%C3%A1laga_overview.jpg"
+    }
    },
    {
     "naziv": "Pikasov muzej",
-    "naziv_en": "Museo Picasso Málaga"
+    "naziv_en": "Museo Picasso Málaga",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/malaga-pikasov-muzej.webp",
+     "autor": "Llecco",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:MuseoPicassoMalaga.jpg"
+    }
    },
    {
     "naziv": "Tvrđava Hibralfaro",
-    "naziv_en": "Castle of Gibralfaro"
+    "naziv_en": "Castle of Gibralfaro",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 18,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "malaga.webp",
+   "autor": "Kiban",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Da_Gibralfaro_(cropped)2.jpg",
+   "w": 1200,
+   "h": 534
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Málaga is a municipality of Spain and the capital of the province of Málaga, in the autonomous community of Andalusia. It lies in Southern Iberia on the Costa del Sol of the Mediterranean, primarily on the left bank of the Guadalhorce. The urban core originally developed in the space between the Gibralfaro Hill and the Guadalmedina.",
+    "izvor": "https://en.wikipedia.org/wiki/Málaga"
+   },
+   "sr": {
+    "tekst": "Malaga je posle Sevilje drugi po veličini grad autonomne zajednice Andaluzije i glavni grad pokrajine Malaga. Nalazi se na krajnjem zapadu Mediterana, na nešto više od 100 km od Gibraltara. Demografski, Malaga je najgušće naseljen grad Koste del Sol. Okružena je planinskim vencima, a dve reke, Gvadalmendina i Gvadalorse, prolaze kroz grad i ulivaju se u Mediteransko more.",
+    "izvor": "https://sr.wikipedia.org/wiki/Малага"
+   }
+  }
  },
  "Saragosa": {
   "en": "Zaragoza",
@@ -15019,13 +15720,51 @@
   "znamenitosti": [
    {
     "naziv": "Bazilika Pilar",
-    "naziv_en": "Basilica of Our Lady of the Pillar"
+    "naziv_en": "Basilica of Our Lady of the Pillar",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/saragosa-bazilika-pilar.webp",
+     "autor": "Moahim",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:WLM_-_2020_-_Catedral-bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Pilar_-_02.jpg"
+    }
    },
    {
     "naziv": "Palata Alhaferija",
-    "naziv_en": "Aljafería"
+    "naziv_en": "Aljafería",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/saragosa-palata-alhaferija.webp",
+     "autor": "Fernando",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Aljafer%C3%ADa_Palace.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 224,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "saragosa.webp",
+   "autor": "Turol Jones, un artista de cojones from Villanueva del Cascajal, Repúb",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Zaragoza_-_Bas%C3%ADlica_del_Pilar_y_r%C3%ADo_Ebro.jpg",
+   "w": 1120,
+   "h": 546
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Zaragoza, traditionally known in English as Saragossa, is the capital city of the autonomous community of Aragon and the province of Zaragoza in Spain. It lies by the Ebro river and its tributaries, the Huerva and the Gállego, roughly in the centre of both Aragon and the Ebro basin. The city lies at an elevation of about 208 metres above sea level.",
+    "izvor": "https://en.wikipedia.org/wiki/Zaragoza"
+   },
+   "sr": {
+    "tekst": "Saragosa je glavni grad autonomne zajednice Aragon, pokrajine Saragose i bivše kraljevine Aragon. Nalazi se na reci Ebro i njenim pritokama u velikoj dolini sa raznovrsnim krajolicima, od pustinjskog do guste šume, livada i planina. Saragosa je peti grad po veličini u Španiji. Grad se nalazi na 199 m nadmorske visine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сарагоса"
+   }
+  }
  },
  "San Sebastijan": {
   "en": "San Sebastián",
@@ -15036,17 +15775,56 @@
   "znamenitosti": [
    {
     "naziv": "Plaža La Konča",
-    "naziv_en": "Beach of La Concha"
+    "naziv_en": "Beach of La Concha",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/san-sebastijan-plaza-la-konca.webp",
+     "autor": "Kent Wang",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kontxa_bay.jpg"
+    }
    },
    {
     "naziv": "Brdo Urgul",
-    "naziv_en": "Urgull"
+    "naziv_en": "Urgull",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/san-sebastijan-brdo-urgul.webp",
+     "autor": "Nicola at German Wikipedia",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:08.06.05_SanSebastian2.JPG"
+    }
    },
    {
     "naziv": "Brdo Igeldo",
-    "naziv_en": "Monte Igueldo"
+    "naziv_en": "Monte Igueldo",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 13,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "san-sebastijan.webp",
+   "autor": "Zarateman",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:San_Sebasti%C3%A1n_-_Ayuntamiento_10.jpg",
+   "w": 1200,
+   "h": 843
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "San Sebastián or Donostia, officially known by the bilingual name Donostia / San Sebastián, is a city and municipality located in the Basque Autonomous Community in Spain. It lies on the coast of the Bay of Biscay, 20 km from the Spain–France border. It is also a part of Basque Eurocity Bayonne-San Sebastián.",
+    "izvor": "https://en.wikipedia.org/wiki/San_Sebastián"
+   },
+   "sr": {
+    "tekst": "San Sebastijan, ili Donostija, je primorski grad na severu Španije, koji se nalazi u autonomnoj zajednici Baskiji, i glavni je grad pokrajine Gipuskoa. Glavne delatnosti ovog grada su trgovina i turizam. San Sebastijan je jedna od važnih turističkih destinacija u Španiji i Evropi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сан_Себастијан"
+   }
+  }
  },
  "Elče": {
   "en": "Elche",
@@ -15057,13 +15835,44 @@
   "znamenitosti": [
    {
     "naziv": "Palmeral",
-    "naziv_en": "Palmeral of Elche"
+    "naziv_en": "Palmeral of Elche",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/elce-palmeral.webp",
+     "autor": "José Carlos Díez",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Arcoiris_en_el_Palmeral_de_Elche.jpg"
+    }
    },
    {
     "naziv": "Bazilika Santa Marija",
-    "naziv_en": "Basilica of Santa María, Elche"
+    "naziv_en": "Basilica of Santa María, Elche",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 85,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "elce.webp",
+   "autor": "xiquinhosilva",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:36272-Elche.jpg",
+   "w": 1200,
+   "h": 795
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Elche, known as Elx in Valencian, is a city and municipality of Spain, belonging to the province of Alicante, in the Valencian Community. It is part of the comarca of Baix Vinalopó. Part of the municipality is coastal yet the city proper is roughly 15 km away from the Mediterranean Sea. Elche is the centre of the footwear industry in Spain.",
+    "izvor": "https://en.wikipedia.org/wiki/Elche"
+   },
+   "sr": {
+    "tekst": "Elče grad je u Španiji u Valensijanskoj pokrajini u provinciji Alikante.",
+    "izvor": "https://sr.wikipedia.org/wiki/Елче"
+   }
+  }
  },
  "Vigo": {
   "en": "Vigo",
@@ -15080,7 +15889,29 @@
     "naziv": "Brdo Kastro",
     "naziv_en": "Monte do Castro"
    }
-  ]
+  ],
+  "visina": 33,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "vigo.webp",
+   "autor": "HombreDHojalata",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pazo_Qui%C3%B1ones_de_Le%C3%B3n,_Castrelos_edited.jpg",
+   "w": 1200,
+   "h": 826
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Vigo is a city and municipality, the capital of the comarca of Vigo in the province of Pontevedra in the autonomous community of Galicia, in Spain. Located in the northwest of the Iberian Peninsula, it sits on the southern shore of an inlet of the Atlantic Ocean, the Ria de Vigo, the southernmost of the Rías Baixas.",
+    "izvor": "https://en.wikipedia.org/wiki/Vigo"
+   },
+   "sr": {
+    "tekst": "Vigo grad je u španskoj autonomnoj zajednici Galisija. Nalazi se na severozapadu Španije, u pokrajini Pontevedra, tačnije na istoimenom rijasu, na obali Atlantskog okeana. Vigo je ujedno i najveći španski grad koji nije glavni grad svoje pokrajine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Виго"
+   }
+  }
  },
  "Magaluf": {
   "en": "Magaluf",
@@ -15091,9 +15922,35 @@
   "znamenitosti": [
    {
     "naziv": "Plaža Magaluf",
-    "naziv_en": "Magaluf Beach"
+    "naziv_en": "Magaluf Beach",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/magaluf-plaza-magaluf.webp",
+     "autor": "Rafael Ortega Díaz",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Magalluf-Mallorca-rafax.JPG"
+    }
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "magaluf.webp",
+   "autor": "Rafael Ortega Díaz",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Magalluf-Mallorca-rafax.JPG",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Magaluf is a resort town on the western coast of the island of Mallorca. Known as a major tourist destination and holiday resort town, Magaluf is in the municipality of Calvià, which is likewise a popular package tour destination. The town is known for its nightlife.",
+    "izvor": "https://en.wikipedia.org/wiki/Magaluf"
+   }
+  }
  },
  "Almerija": {
   "en": "Almería",
@@ -15104,13 +15961,51 @@
   "znamenitosti": [
    {
     "naziv": "Alkazaba u Almeriji",
-    "naziv_en": "Alcazaba of Almería"
+    "naziv_en": "Alcazaba of Almería",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/almerija-alkazaba-u-almeriji.webp",
+     "autor": "ANE",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Alcazaba_de_Almer%C3%ADa.jpg"
+    }
    },
    {
     "naziv": "Park Kabo de Gata",
-    "naziv_en": "Cabo de Gata-Níjar Natural Park"
+    "naziv_en": "Cabo de Gata-Níjar Natural Park",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/almerija-park-kabo-de-gata.webp",
+     "autor": "Martyn Thompson ( Cabo de Gata Photography )",
+     "licenca": "CC BY-SA 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Arrecife_de_las_Sirenas.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "almerija.webp",
+   "autor": "Jebulon",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Alcazaba_1,_Almeria,_Spain.jpg",
+   "w": 1200,
+   "h": 625
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Almería is a city and municipality of Spain, located in Andalusia. It is the capital of the province of the same name. The city lies in southeastern Iberia, extending primarily in between the eastern fringes of the Sierra de Gádor and the Andarax riverbed along the coastline of the Gulf of Almería, a large inlet of the Mediterranean Sea.",
+    "izvor": "https://en.wikipedia.org/wiki/Almería"
+   },
+   "sr": {
+    "tekst": "Almerija je lučki grad autonomne zajednice Andaluzija i glavni grad pokrajine Almerije u južnoj Španiji i nalazi se u širokom sredozemnom zalivu. Almerija podseća na severnoafričke gradove: ima uzane ulice, stare bele kuće, bašte i aleje palmi. Takođe je i glavni grad istoimene pokrajine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Алмерија"
+   }
+  }
  },
  "Đirona": {
   "en": "Girona",
@@ -15131,7 +16026,29 @@
     "naziv": "Kuće na reci Onjar",
     "naziv_en": "Cases de l'Onyar"
    }
-  ]
+  ],
+  "visina": 91,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "djirona.webp",
+   "autor": "Patronat de Turisme Costa Brava Pirineu de Girona",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Girona_des_de_l_aire_edited.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Girona, also known in Spanish as Gerona, is the capital city of the Province of Girona in the autonomous community of Catalonia, Spain, at the confluence of the Ter, Onyar, Galligants, and Güell rivers. Girona is also capital of the comarca of the Gironès and the vegueria of Girona. Since much of the old quarter of this ancient city has been preserved, Girona is a popular tourist destination.",
+    "izvor": "https://en.wikipedia.org/wiki/Girona"
+   },
+   "sr": {
+    "tekst": "Đirona ili na španskom, Herona, je grad koji se nalazi u španskoj autonomnoj zajednici Katalonija, i glavni grad istoimene pokrajine Đirona. Kroz Đironu prolaze četiri reke — Ter, Gvelj, Galigants i Onjar. Đirona se nalazi na 75 m nadmorske visine. Ovde se nalazi FK Đirona.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ђирона"
+   }
+  }
  },
  "Santjago de Kompostela": {
   "en": "Santiago de Compostela",
@@ -15142,13 +16059,51 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala",
-    "naziv_en": "Santiago de Compostela Cathedral"
+    "naziv_en": "Santiago de Compostela Cathedral",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/santjago-de-kompostela-katedrala.webp",
+     "autor": "Fernando",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg"
+    }
    },
    {
     "naziv": "Trg Obradoiro",
-    "naziv_en": "Praza do Obradoiro"
+    "naziv_en": "Praza do Obradoiro",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/santjago-de-kompostela-trg-obradoiro.webp",
+     "autor": "slideshow bob",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Praza_do_Obradorio.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 214,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "santjago-de-kompostela.webp",
+   "autor": "Fernando Pascullo",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Santiago_Cathedral_2021_-_west_panorama.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Santiago de Compostela, alternatively abbreviated to Santiago or Compostela, is the capital of the autonomous community of Galicia, Spain. It is located in the province of A Coruña, in the northwest of the Iberian Peninsula.",
+    "izvor": "https://en.wikipedia.org/wiki/Santiago_de_Compostela"
+   },
+   "sr": {
+    "tekst": "Santijago de Kompostela je glavni grad španske autonomne zajednice Galisija. Nalazi se na severozapadu Španije, u pokrajini Korunja. UNESKO je 1985. godine proglasio Stari grad Santijaga de Kompostele svetskom kulturnom baštinom. Godine 2000. bio je Svetski grad kulture. Santijago de Kompostela je sedište galicijske autonomne vlade.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сантијаго_де_Компостела"
+   }
+  }
  },
  "Pamplona": {
   "en": "Pamplona",
@@ -15159,13 +16114,35 @@
   "znamenitosti": [
    {
     "naziv": "Trg Kastiljo",
-    "naziv_en": "Plaza del Castillo"
+    "naziv_en": "Plaza del Castillo",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Citadela",
-    "naziv_en": "Citadel of Pamplona"
+    "naziv_en": "Citadel of Pamplona",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/pamplona-citadela.webp",
+     "autor": "luzaide",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ciudadela_Pamplona_1.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 445,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Pamplona, historically also known as Pampeluna in English, is the capital city of the Chartered Community of Navarre in Spain. Lying at near 450 m above sea level, the city is located on the flood plain of the Arga river, a second-order tributary of the Ebro.",
+    "izvor": "https://en.wikipedia.org/wiki/Pamplona"
+   },
+   "sr": {
+    "tekst": "Pamplona ili na baskijskom, Irunja je glavni grad španske jednopokrajinalne autonomne zajednice Navara i nalazi se u centralnom delu kotline Pamplona. Prostire se na obe obale reke Arga. Pamplona je finansijski i administrativni centar Navare.",
+    "izvor": "https://sr.wikipedia.org/wiki/Памплона"
+   }
+  }
  },
  "Formentera": {
   "en": "Formentera",
@@ -15176,13 +16153,28 @@
   "znamenitosti": [
    {
     "naziv": "Plaža Ses Iljetes",
-    "naziv_en": "Ses Illetes"
+    "naziv_en": "Ses Illetes",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Svetionik La Mola",
-    "naziv_en": "La Mola Lighthouse"
+    "naziv_en": "La Mola Lighthouse",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 33,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Formentera is a Spanish island located in the Mediterranean Sea, which belongs to the Balearic Islands autonomous community together with Mallorca, Menorca, and Ibiza. Formentera is the smallest and most southerly island of the Pityusic Islands group. It covers an area of 83.24 square kilometres, including offshore islets.",
+    "izvor": "https://en.wikipedia.org/wiki/Formentera"
+   },
+   "sr": {
+    "tekst": "Formentera je najmanje i najjužnije ostrvo arhipelaga Balearska ostrva, koje pripada Španiji. Dugo je 19 km, a nalazi se oko 3 nautičke milje južno od Ibize u Sredozemnom moru. Veća sela su Sant Francesc Xavier, Sant Ferran de ses Roques, El Pilar de la Mola i La Savina.",
+    "izvor": "https://sr.wikipedia.org/wiki/Форментера"
+   }
+  }
  },
  "Vitorija": {
   "en": "Vitoria-Gasteiz",
@@ -15199,7 +16191,29 @@
     "naziv": "Močvare Salburua",
     "naziv_en": "Salburua"
    }
-  ]
+  ],
+  "visina": 532,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "vitorija.webp",
+   "autor": "Zarateman",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Plaza_de_la_Virgen_Blanca,_Escultura_vegetal_Vitoria_Gasteiz_!.jpg",
+   "w": 1200,
+   "h": 698
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Vitoria-Gasteiz is the seat of government and the capital city of the Basque Country and of the province of Álava in northern Spain. It holds the autonomous community's House of Parliament, the headquarters of the Government, and the Lehendakari's official residency.",
+    "izvor": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz"
+   },
+   "sr": {
+    "tekst": "Vitorija ili na baskijskom, Gasteiz grad je na severu Španije, koji se nalazi u autonomnoj zajednici Baskiji, i glavni je grad pokrajine Alava. Nalazi se na važnoj raskrsnici puteva u protoku saobraćaja na poluostrvu u pravcu sever-jug i predstavlja prirodni izlaz sa severa na Mediteran. Nalazi se u savršeno okrugloj dolini i okružena je planinama sa svih strana.",
+    "izvor": "https://sr.wikipedia.org/wiki/Виторија_(Шпанија)"
+   }
+  }
  },
  "Estepona": {
   "en": "Estepona",
@@ -15210,13 +16224,37 @@
   "znamenitosti": [
    {
     "naziv": "Stari grad i cvetne ulice",
-    "naziv_en": "Estepona Old Town"
+    "naziv_en": "Estepona Old Town",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Orhidarijum",
-    "naziv_en": "Orchidarium of Estepona"
+    "naziv_en": "Orchidarium of Estepona",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "estepona.webp",
+   "autor": "kallerna",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Estepona_aerial.jpg",
+   "w": 1200,
+   "h": 724
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Estepona is a town and municipality in the comarca of the Costa del Sol, southern Spain. It is located in the province of Málaga, part of the autonomous community of Andalusia. Its district covers an area of 137 square kilometers in a fertile valley crossed by small streams and a mountainous areas dominated by the Sierra Bermeja, which reaches an elevation of 1,449 m at the peak of Los Reales.",
+    "izvor": "https://en.wikipedia.org/wiki/Estepona"
+   },
+   "sr": {
+    "tekst": "Estepona grad je u Španiji u autonomnoj zajednici Andaluzija u pokrajini Malaga.",
+    "izvor": "https://sr.wikipedia.org/wiki/Естепона"
+   }
+  }
  },
  "Bilbao": {
   "en": "Bilbao",
@@ -15227,17 +16265,54 @@
   "znamenitosti": [
    {
     "naziv": "Muzej Gugenhajm",
-    "naziv_en": "Guggenheim Museum Bilbao"
+    "naziv_en": "Guggenheim Museum Bilbao",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/bilbao-muzej-gugenhajm.webp",
+     "autor": "Naotake Murayama",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg"
+    }
    },
    {
     "naziv": "Stari grad Kasko Vjeho",
-    "naziv_en": "Casco Viejo"
+    "naziv_en": "Casco Viejo",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/bilbao-stari-grad-kasko-vjeho.webp",
+     "autor": "dalbera from Paris, France",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Vue_de_la_ville_ancienne_(Casco_Viejo)_de_Bilbao_(3452403823).jpg"
+    }
    },
    {
     "naziv": "Viseći most Biskaja",
-    "naziv_en": "Vizcaya Bridge"
+    "naziv_en": "Vizcaya Bridge",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/bilbao-viseci-most-biskaja.webp",
+     "autor": "Javier Mediavilla Ezquibela Esta imagen tiene una licencia l",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Zubia_jun.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 26,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Bilbao is a city in northern Spain, the largest city in the province of Biscay and in the autonomous community of the Basque Country. The comarca of Greater Bilbao is the fifth-largest urban area in Spain. Bilbao is also the main urban area in what is defined as the Greater Basque region.",
+    "izvor": "https://en.wikipedia.org/wiki/Bilbao"
+   },
+   "sr": {
+    "tekst": "Bilbao, jedan od najvažnijih industrijskih i turističkih gradova Španije. Najveći je grad Autonomne zajednice Baskije kao i industrijsko središte sa rafinerijama i razvijenom hemijskom industrijom. Ne samo da je jedna od najvažnijih španskih luka, nego i jedno od najznačajnijih kulturnih središta na Pirinejskom poluostrvu, zahvaljujući svojoj savremenoj arhitekturi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Билбао"
+   }
+  }
  },
  "Katerini": {
   "en": "Katerini",
@@ -15248,17 +16323,63 @@
   "znamenitosti": [
    {
     "naziv": "Olimp",
-    "naziv_en": "Mount Olympus"
+    "naziv_en": "Mount Olympus",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/katerini-olimp.webp",
+     "autor": "kallerna",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Olympus_National_Park_30.jpg"
+    }
    },
    {
     "naziv": "Drevni Dion",
-    "naziv_en": "Dion, Pieria"
+    "naziv_en": "Dion, Pieria",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/katerini-drevni-dion.webp",
+     "autor": "stg_gr1",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dion_archaeological_site_102.jpg"
+    }
    },
    {
     "naziv": "Plaža Paralija",
-    "naziv_en": "Paralia, Pieria"
+    "naziv_en": "Paralia, Pieria",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/katerini-plaza-paralija.webp",
+     "autor": "Elena Chochkova",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Paralia,_Pieria_E9.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 40,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "katerini.webp",
+   "autor": "Hansi667",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Katerinitownhall.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Katerini is a city and a municipality in northern Greece. It is the capital of the Pieria regional unit in Central Macedonia. A popular tourist destination in northern Greece, Katerini is close to the sea and to several archaeological sites of great interest such as the ancient city of Dion, ancient Leivithra, ancient Pydna and the Castle of Platamon.",
+    "izvor": "https://en.wikipedia.org/wiki/Katerini"
+   },
+   "sr": {
+    "tekst": "Opština Katerini je opština u Grčkoj u okrugu Pijerija, periferija Središnja Makedonija. Administrativni centar je grad Katerini.",
+    "izvor": "https://sr.wikipedia.org/wiki/Општина_Катерини"
+   }
+  }
  },
  "Kalambaka": {
   "en": "Kalabaka",
@@ -15269,13 +16390,44 @@
   "znamenitosti": [
    {
     "naziv": "Meteori",
-    "naziv_en": "Meteora"
+    "naziv_en": "Meteora",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/kalambaka-meteori.webp",
+     "autor": "Stathis floros",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Meteora%27s_monastery_2.jpg"
+    }
    },
    {
     "naziv": "Manastir Veliki Meteor",
-    "naziv_en": "Great Meteoron Monastery"
+    "naziv_en": "Great Meteoron Monastery",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 199,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kalambaka.webp",
+   "autor": "Stanislav Amelchyts",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B0_-_panoramio_(14).jpg",
+   "w": 1200,
+   "h": 898
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Kalabaka is a town and seat of the municipality of Meteora in the Trikala regional unit, part of Thessaly in Greece. The Meteora monasteries are located near the town. Kalabaka is the northwestern terminal of the old Thessaly Railways, now part of OSE.",
+    "izvor": "https://en.wikipedia.org/wiki/Kalabaka"
+   },
+   "sr": {
+    "tekst": "Kalambaka ili Kalampaka gradić je u Grčkoj, u oblasti Središnje Grčke. Kalambaka pripada okrugu Trikala u okviru periferije Tesalija. Kalambaka je najviše poznata kao grad najbliži poznatim manastirima Meteori.",
+    "izvor": "https://sr.wikipedia.org/wiki/Каламбака"
+   }
+  }
  },
  "Volos": {
   "en": "Volos",
@@ -15296,7 +16448,29 @@
     "naziv": "Šetalište Argonauta",
     "naziv_en": "Volos waterfront"
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "volos.webp",
+   "autor": "konstantinos kolimpa…",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:VOLOS-GREECE_-_panoramio_(1).jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Volos is a coastal port city in Thessaly situated midway on the Greek mainland, about 170 kilometres north of Athens and 140 kilometres south of Thessaloniki. It is the capital of the Magnesia regional unit of the Thessaly Region. Volos is also the only outlet to the sea from Thessaly, the country's largest agricultural region.",
+    "izvor": "https://en.wikipedia.org/wiki/Volos"
+   },
+   "sr": {
+    "tekst": "Volos je glavni grad grčkog okruga Magnezija, u periferiji Tesalija, čiji je drugi grad po veličini i značaju, posle sedišta periferije, grada Larise.",
+    "izvor": "https://sr.wikipedia.org/wiki/Волос"
+   }
+  }
  },
  "Nafplio": {
   "en": "Nafplio",
@@ -15307,17 +16481,63 @@
   "znamenitosti": [
    {
     "naziv": "Tvrđava Palamidi",
-    "naziv_en": "Palamidi"
+    "naziv_en": "Palamidi",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/nafplio-tvrdjava-palamidi.webp",
+     "autor": "The original uploader was Brastite at English Wikipedia .",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Palamidi_fortress_(Nafplio,_Greece).jpg"
+    }
    },
    {
     "naziv": "Zamak Burci",
-    "naziv_en": "Bourtzi Castle"
+    "naziv_en": "Bourtzi Castle",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/nafplio-zamak-burci.webp",
+     "autor": "FocalPoint",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bourtzi_Nafplion.JPG"
+    }
    },
    {
     "naziv": "Epidaur",
-    "naziv_en": "Ancient Theatre of Epidaurus"
+    "naziv_en": "Ancient Theatre of Epidaurus",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/nafplio-epidaur.webp",
+     "autor": "Carole Raddato from FRANKFURT, Germany",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:The_great_theater_of_Epidaurus,_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC,_Sanctuary_of_Asklepeios_at_Epidaurus,_Greece_(14015010416).jpg"
+    }
    }
-  ]
+  ],
+  "visina": 42,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "nafplio.webp",
+   "autor": "Apaleutos25",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%CE%94%CE%B7%CE%BC%CE%B1%CF%81%CF%87%CE%B5%CE%AF%CE%BF_%CE%9D%CE%B1%CF%85%CF%80%CE%BB%CE%AF%CE%BF%CF%85,_Nafplio_Town_Hall.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Nafplio or Nafplion is a coastal city located in the Peloponnese in Greece. It is the capital of the regional unit of Argolis and an important tourist destination.",
+    "izvor": "https://en.wikipedia.org/wiki/Nafplio"
+   },
+   "sr": {
+    "tekst": "Nafplio, Nafplion ili Nauplion grad je u Grčkoj i upravno središte okruga Argolida, u okviru Periferije Peloponez. Grad nije najveće mesto u prefekturi, već je to grad Argos. Grad Nafplio je značajan u istoriji savremene Grčke, kao njena prva prestonica u vreme 1829—1834. godine, nakon čega je Atina preuzela za stalno ovu ulogu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Нафплио"
+   }
+  }
  },
  "Krf": {
   "en": "Corfu",
@@ -15328,21 +16548,68 @@
   "znamenitosti": [
    {
     "naziv": "Stara tvrđava",
-    "naziv_en": "Old Fortress, Corfu"
+    "naziv_en": "Old Fortress, Corfu",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/krf-stara-tvrdjava.webp",
+     "autor": "Own work I am the author. Dr.K. 15:51, 6 September 2006 (UTC",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kerkyrapalaiofrourio.JPG"
+    }
    },
    {
     "naziv": "Spomen-kuća „Srpska kuća“",
-    "naziv_en": "Serbian Museum of Corfu"
+    "naziv_en": "Serbian Museum of Corfu",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/krf-spomen-kuca-srpska-kuca.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sr_kuca_krf.jpg"
+    }
    },
    {
     "naziv": "Ostrvo Vido",
-    "naziv_en": "Vido"
+    "naziv_en": "Vido",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Palata Ahileon",
-    "naziv_en": "Achilleion (Corfu)"
+    "naziv_en": "Achilleion (Corfu)",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/krf-palata-ahileon.webp",
+     "autor": "Marc Ryckaert ( MJJR )",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Corfu_Achilleion_R05.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "krf.webp",
+   "autor": "StefanosKozanis",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pontikonisi.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Corfu or Kerkyra is one of the Ionian Islands in western Greece, and the northernmost island on Greece's west coast except for its satellite Diapontian Islands, which are also the westernmost point of all Greece. Corfu and the Diapontian Islands mark the International Hydrographic Organization border between the Ionian Sea to the south and the Adriatic Sea to the north.",
+    "izvor": "https://en.wikipedia.org/wiki/Corfu"
+   },
+   "sr": {
+    "tekst": "Krf, drugo po veličini, od sedam većih Jonskih ostrva, a ujedno i jedno od najlepših grčkih ostrva. Krf leži u Jonskom moru, koje je deo Sredozemnog mora, a sjeverno se spaja sa Jadranskim. Takvim položajem obezbeđuje sebi mesto najsevernijeg značajnijeg ostrva Grčke. Ostrvo Krf sa okolnim ostrvcima i hridima čini zasebnu opštinu, koja potpada pod okrug Krf.",
+    "izvor": "https://sr.wikipedia.org/wiki/Крф"
+   }
+  }
  },
  "Janjina": {
   "en": "Ioannina",
@@ -15353,17 +16620,47 @@
   "znamenitosti": [
    {
     "naziv": "Jezero Pamvotida",
-    "naziv_en": "Lake Pamvotis"
+    "naziv_en": "Lake Pamvotis",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/janjina-jezero-pamvotida.webp",
+     "autor": "Tsironis",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lake_pamvotis_1.jpg"
+    }
    },
    {
     "naziv": "Tvrđava u Janjini",
-    "naziv_en": "Ioannina Castle"
+    "naziv_en": "Ioannina Castle",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Drevna Dodona",
-    "naziv_en": "Dodona"
+    "naziv_en": "Dodona",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/janjina-drevna-dodona.webp",
+     "autor": "Marcus Cyron",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dodona-Greece-April-2008-107.JPG"
+    }
    }
-  ]
+  ],
+  "visina": 490,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Ioannina, often called Yanina, is the capital and largest city of the Ioannina regional unit and of Epirus, an administrative region in northwestern Greece. It lies at an elevation of approximately 500 metres above sea level, on the western shore of Lake Pamvotis.",
+    "izvor": "https://en.wikipedia.org/wiki/Ioannina"
+   },
+   "sr": {
+    "tekst": "Janjina grad je u severozapadnoj Grčkoj i upravno središte i okruga Janjina i periferije Epir. Janjina je od prestonice Atine udaljena 450 km, a od Soluna 290 km. Janjina je svekoliko središte Epira i cele severozapadne Grčke na svim poljima, jer u gradu postoje dve velike bolnice, kao i Univerzitet Epira i Tehnološki institut Epira.",
+    "izvor": "https://sr.wikipedia.org/wiki/Јањина"
+   }
+  }
  },
  "Iraklion": {
   "en": "Heraklion",
@@ -15374,17 +16671,40 @@
   "znamenitosti": [
    {
     "naziv": "Knosos",
-    "naziv_en": "Knossos"
+    "naziv_en": "Knossos",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Arheološki muzej",
-    "naziv_en": "Heraklion Archaeological Museum"
+    "naziv_en": "Heraklion Archaeological Museum",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/iraklion-arheoloski-muzej.webp",
+     "autor": "Olaf Tausch",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Stierspringer-Elfenbeinstatuette_Knossos_01.jpg"
+    }
    },
    {
     "naziv": "Tvrđava Kules",
-    "naziv_en": "Koules Fortress"
+    "naziv_en": "Koules Fortress",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 28,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Heraklion, Herakleion or Iraklion is the largest city and the administrative capital of the island of Crete and capital of Heraklion regional unit. The greater area of Heraklion has been continuously inhabited since at least 7000 BC, making it one of the oldest inhabited regions in Europe.",
+    "izvor": "https://en.wikipedia.org/wiki/Heraklion"
+   },
+   "sr": {
+    "tekst": "Iraklion ili Heraklion ili Iraklio je glavni grad istoimenog okruga Iraklion u okviru periferije Krit. To je najveći grad južne Grčke i njenog najvećeg i najznačajnijeg ostrva Krita.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ираклион"
+   }
+  }
  },
  "Aja Napa": {
   "en": "Ayia Napa",
@@ -15395,17 +16715,56 @@
   "znamenitosti": [
    {
     "naziv": "Plaža Nisi",
-    "naziv_en": "Nissi Beach"
+    "naziv_en": "Nissi Beach",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/aja-napa-plaza-nisi.webp",
+     "autor": "Urieli100",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nissi-Beach.jpg"
+    }
    },
    {
     "naziv": "Rt Kavo Greko",
-    "naziv_en": "Cape Greco"
+    "naziv_en": "Cape Greco",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/aja-napa-rt-kavo-greko.webp",
+     "autor": "kallerna",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cape_Greco_view_3.jpg"
+    }
    },
    {
     "naziv": "Manastir Aja Napa",
-    "naziv_en": "Ayia Napa Monastery"
+    "naziv_en": "Ayia Napa Monastery",
+    "foto_provera": "2026-12-27"
    }
-  ]
+  ],
+  "visina": 15,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "aja-napa.webp",
+   "autor": "Vitaly Lischenko (Vlish)",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:View_of_Agia_Napa_beach_located_in_vicinity_of_Nelia_Beach_Hotel.jpg",
+   "w": 1022,
+   "h": 550
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Ayia Napa, officially romanised Agia Napa, is a tourist resort at the far eastern end of the southern coast of Cyprus.",
+    "izvor": "https://en.wikipedia.org/wiki/Ayia_Napa"
+   },
+   "sr": {
+    "tekst": "Aja Napa turističko je mesto na jugoistočnoj obali mediteranskog ostrva Kipar. Pripada okrugu Famagusta. Udaljena je od Larnake 47 km, a od glavnog grada Nikozije oko 85 km. Najbliži aerodrom je aerodrom Larnaka.",
+    "izvor": "https://sr.wikipedia.org/wiki/Аја_Напа"
+   }
+  }
  },
  "Protaras": {
   "en": "Protaras",
@@ -15416,13 +16775,47 @@
   "znamenitosti": [
    {
     "naziv": "Plaža Fig Tri Bej",
-    "naziv_en": "Fig Tree Bay"
+    "naziv_en": "Fig Tree Bay",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/protaras-plaza-fig-tri-bej.webp",
+     "autor": "Catauggie",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Fig_Tree_Bay.jpg"
+    }
    },
    {
     "naziv": "Rt Kavo Greko",
-    "naziv_en": "Cape Greco"
+    "naziv_en": "Cape Greco",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/protaras-rt-kavo-greko.webp",
+     "autor": "kallerna",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cape_Greco_view_3.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "protaras.webp",
+   "autor": "DKjellby",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Protaras_beach,_Protaras,_Paralimni,_Cyprus_(July_2026).jpg",
+   "w": 1200,
+   "h": 843
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Protaras is a predominantly tourist resort that falls under the administrative jurisdiction of the Municipality of Paralimni in Cyprus. In ancient times, the area was home to the old city-state of Leukolla. The city had a small, safe harbour where Demetrius Poliorketes sought refuge in 306 BC, lying in wait for Ptolemy, one of the successors of Alexander the Great.",
+    "izvor": "https://en.wikipedia.org/wiki/Protaras"
+   }
+  }
  },
  "Trodos": {
   "en": "Troodos",
@@ -15433,13 +16826,32 @@
   "znamenitosti": [
    {
     "naziv": "Planina Olimp",
-    "naziv_en": "Mount Olympus (Cyprus)"
+    "naziv_en": "Mount Olympus (Cyprus)",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/trodos-planina-olimp.webp",
+     "autor": "Dickelbers",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cyprus_-_Cave_of_318_Fathers_view.JPG"
+    }
    },
    {
     "naziv": "Manastir Kikos",
-    "naziv_en": "Kykkos Monastery"
+    "naziv_en": "Kykkos Monastery",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/trodos-manastir-kikos.webp",
+     "autor": "Dickelbers",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kykkos_monastery_from_the_air.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 1596,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27"
  },
  "Valeta": {
   "en": "Valletta",
@@ -15450,7 +16862,15 @@
   "znamenitosti": [
    {
     "naziv": "Konkatedrala Svetog Jovana",
-    "naziv_en": "St John's Co-Cathedral"
+    "naziv_en": "St John's Co-Cathedral",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/valeta-konkatedrala-svetog-jovana.webp",
+     "autor": "Matthew Axiak",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:St_John%27s_Co-Cathedral,_Valletta_001.jpg"
+    }
    },
    {
     "naziv": "Gornja Baraka",
@@ -15460,7 +16880,29 @@
     "naziv": "Tri grada",
     "naziv_en": "Three Cities"
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "valeta.webp",
+   "autor": "Mandyy88",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:St_Sebastian_Curtain_(cropped).jpg",
+   "w": 1200,
+   "h": 640
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Valletta, also known as Città Umilissima, is the capital city of Malta and one of its 68 council areas. As Malta's capital city, it is a commercial centre for shopping, bars, dining, and café life. It is also the southernmost capital of Europe, and, at just 0.61 square kilometres, it is the European Union's smallest capital city.",
+    "izvor": "https://en.wikipedia.org/wiki/Valletta"
+   },
+   "sr": {
+    "tekst": "Valeta ili La Valeta je glavni grad Malte i nalazi se na istoimenom ostrvu, između luke Marsamkset na zapadu i Velike luke na istoku. Valeta je najjužnija prestonica Evrope, i sa samo 0,61 km2, najmanji je glavni grad Evropske unije. Valeta čini i jednu od 11 gradskih opština Malte. Po veličini Valeta nije najveće naselje ni grad u državi, već je to Birkirkara.",
+    "izvor": "https://sr.wikipedia.org/wiki/Валета"
+   }
+  }
  },
  "Gozo": {
   "en": "Gozo",
@@ -15471,16 +16913,62 @@
   "znamenitosti": [
    {
     "naziv": "Citadela",
-    "naziv_en": "Cittadella (Gozo)"
+    "naziv_en": "Cittadella (Gozo)",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/gozo-citadela.webp",
+     "autor": "Matthew Benn",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Citadel-Gozo.jpg"
+    }
    },
    {
     "naziv": "Hramovi Đgantija",
-    "naziv_en": "Ġgantija"
+    "naziv_en": "Ġgantija",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/gozo-hramovi-djgantija.webp",
+     "autor": "FritzPhotography",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ggantija_Temple_on_Gozo.jpg"
+    }
    },
    {
     "naziv": "Zaliv Ramla",
-    "naziv_en": "Ramla Bay"
+    "naziv_en": "Ramla Bay",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/gozo-zaliv-ramla.webp",
+     "autor": "William Shewring",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ramla_Bay.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 82,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "gozo.webp",
+   "autor": "European Space Agency",
+   "licenca": "CC BY-SA 3.0 igo",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Gozo_from_space_via_laser_ESA378503_(cropped).jpg",
+   "w": 1200,
+   "h": 833
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Gozo, known in antiquity as Gaulos, is an island in the Maltese archipelago in the Mediterranean Sea. The island is part of the Republic of Malta. After the island of Malta itself, it is the second-largest island in the archipelago.",
+    "izvor": "https://en.wikipedia.org/wiki/Gozo"
+   },
+   "sr": {
+    "tekst": "Goco je ostrvo u centralnom delu Sredozemnog mora i drugo po veličini ostrvo Malteškog arhipelaga. Stanovnici se nazivaju Gocitancima ili Audešanima. Administrativni centar ostrva, a ujedno i najveći grad je Viktorija. Ostrvo je uglavnom ruralnog karaktera i brežuljkastog reljefa maksimalne nadmorske visine do 190 metara.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гоцо"
+   }
+  }
  }
 }
