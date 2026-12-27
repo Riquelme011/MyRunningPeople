@@ -12,15 +12,16 @@
 - {naziv: Osječki Ferivi polumaraton, grad: Osijek, drzava: hr, datum: 2027-04-17}
 - {naziv: Griffon Trail xCRES, grad: Cres, drzava: hr, datum: 2027-05-01, vrsta: trail}
 - {naziv: The Great Refresh Mljet, grad: Mljet, drzava: hr, datum: 2027-05-01, vrsta: trail}
-- {naziv: Drina Trail, grad: "", drzava: "", datum: 2027-05-09, vrsta: trail}
 - {naziv: Viški polumaraton, grad: Vis, drzava: hr, datum: 2027-05-14}
 - {naziv: Meridiana Slavonica trail, grad: "", drzava: hr, datum: 2027-05-15, vrsta: trail}
 - {naziv: Susak Sand Trail, grad: Susak, drzava: hr, datum: 2027-05-22, vrsta: trail}
 - {naziv: The Great Refresh Risnjak, grad: Risnjak, drzava: hr, datum: 2027-07-24, vrsta: trail}
-- {naziv: Niš Business Run, grad: Niš, drzava: rs, datum: 2027-09-09}
 - {naziv: Umag Run, grad: Umag, drzava: hr, datum: 2027-10-02}
-- {naziv: Petrovaradin Night Trail, grad: Petrovaradin, drzava: rs, datum: 2027-10-15, vrsta: trail}
-- {naziv: Apatinski dunavski polumaraton, grad: Apatin, drzava: rs, datum: 2027-10-17}
+- {naziv: Iron Ultra Trail, grad: Valjevo, drzava: rs, datum: 2027-05-08, vrsta: trail}
+- {naziv: Maraton samoprevazilaženja, grad: "", drzava: rs, ocekuje: u februaru 2027., do: 2027-03-15}
+- {naziv: 60. Beli kros, grad: "", drzava: rs, ocekuje: u martu 2027., do: 2027-04-15}
+- {naziv: Trka Srebrno jezero, grad: Srebrno jezero, drzava: rs, ocekuje: u martu 2027., do: 2027-04-15}
+- {naziv: Titan Trail, grad: "", drzava: rs, ocekuje: oko 20. marta 2027., do: 2027-04-15}
 # svet: u kalendaru udruženja AIMS, datum još nije objavljen
 - {naziv: Hokaido maraton u Saporu, trazi: Hokkaido Marathon, grad: Saporo, drzava: jp, ocekuje: u avgustu 2027., do: 2027-08-31}
 - {naziv: Maraton u Pekingu, trazi: Beijing Marathon, grad: Peking, drzava: cn, ocekuje: u oktobru 2027., do: 2027-11-15}

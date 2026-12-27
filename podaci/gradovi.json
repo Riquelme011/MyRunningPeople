@@ -10142,5 +10142,29 @@
   "lat": 22.2,
   "lon": 113.55,
   "znamenitosti": []
+ },
+ "Kravica, Bratunac": {
+  "en": "Kravica, Bratunac",
+  "drzava": "Bosna i Hercegovina",
+  "kod": "ba",
+  "lat": 44.24,
+  "lon": 19.2,
+  "znamenitosti": []
+ },
+ "Apatin": {
+  "en": "Apatin",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 45.671,
+  "lon": 18.985,
+  "znamenitosti": []
+ },
+ "Niš": {
+  "en": "Niš",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.3209,
+  "lon": 21.8958,
+  "znamenitosti": []
  }
 }

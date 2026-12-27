@@ -353,3 +353,10 @@
 - {naziv: "Maraton u Abu Dabiju", naziv_en: "Abu Dhabi Marathon", datum: 2027-12-18, grad: "Abu Dabi", distance: ["42,2 km"], vrsta: ulica, link: "https://aims-worldrunning.org/races/10258.html"}
 - {naziv: "Maraton u Taipeju", naziv_en: "Taipei Marathon", datum: 2027-12-19, grad: "Taipej", distance: ["21,1 km", "42,2 km"], vrsta: ulica, link: "https://aims-worldrunning.org/races/927.html"}
 - {naziv: "Maraton u Čijang Maju", naziv_en: "Chiang Mai Marathon", datum: 2027-12-19, grad: "Čijang Maj", distance: ["21,1 km", "42,2 km"], vrsta: ulica, link: "https://aims-worldrunning.org/races/10433.html"}
+
+# Srbija i okolina, dopuna 27. 12. 2026.
+- {naziv: "First Challenge Run 7.7", datum: 2027-05-09, grad: Beograd, drzava: rs, distance: ["7,7 km"], vrsta: ulica, vreme: "10:00", start: "Ada Ciganlija", link: "https://myrace.rs/eventzs/2027-05-09-first-challenge-run-7-7-2027/", napomena: "Humanitarna trka.", napomena_en: "A charity run."}
+- {naziv: "Drina Trail", datum: 2027-05-09, grad: "Kravica, Bratunac", drzava: ba, distance: ["7 km", "17 km"], vrsta: trail, vreme: "09:00", start: "Opravdići, Kravica", link: "https://myrace.rs/eventzs/2027-05-08-drina-trail-2027/"}
+- {naziv: "Niš Business Run", datum: 2027-09-09, grad: Niš, drzava: rs, distance: ["5 km"], vrsta: ulica, vreme: "16:00", start: "Niška tvrđava", link: "https://serbiabusinessrun.com/nis/", napomena: "Trka i šetnja za zaposlene; prijavljuju se firme.", napomena_en: "A run and walk for employees; companies sign up their teams."}
+- {naziv: "Petrovaradin Night Trail", datum: 2027-10-15, grad: Novi Sad, drzava: rs, distance: [], vrsta: trail, start: "Petrovaradinska tvrđava", link: "https://www.serbiaepicseries.com/", potvrdjeno: false}
+- {naziv: "Apatinski dunavski polumaraton", naziv_en: "Apatin Danube Half Marathon", datum: 2027-10-17, grad: Apatin, drzava: rs, distance: ["21,1 km"], vrsta: ulica, link: "https://dunavskipolumaraton.com/", potvrdjeno: false}
