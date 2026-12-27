@@ -28,5 +28,5 @@ U_ZEMLJI = {v[0]: v[2] for v in SVE.values()}
 VAN_EVROPE = {v[0] for v in SVET.values()}
 EXYU = {"Srbija", "Hrvatska", "Slovenija", "Bosna i Hercegovina", "Crna Gora", "Severna Makedonija"}
 DEO = {v[0]: v[3] for v in SVET.values()}
-DELOVI = [("region", "Srbija i region"), ("evropa", "Ostatak Evrope"), ("azija", "Azija i Bliski istok"), ("afrika", "Afrika"), ("severna", "Severna i Srednja Amerika"), ("juzna", "Južna Amerika"), ("okeanija", "Australija i Okeanija")]
-def deo_sveta(zemlja): return "region" if zemlja in EXYU else DEO.get(zemlja, "evropa") if zemlja else ""
+DELOVI = [("srbija", "Srbija"), ("region", "Region"), ("evropa", "Evropa"), ("azija", "Azija"), ("afrika", "Afrika"), ("severna", "Severna Amerika"), ("juzna", "Južna Amerika"), ("okeanija", "Australija i Okeanija"), ("", "Ceo svet")]
+def deo_sveta(zemlja): return "srbija" if zemlja == "Srbija" else "region" if zemlja in EXYU else DEO.get(zemlja, "evropa") if zemlja else ""

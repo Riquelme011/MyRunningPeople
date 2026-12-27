@@ -64,9 +64,9 @@ if(nf&&lista)nf.addEventListener('submit',e=>{e.preventDefault();const f=new For
 
 // ---------- mapa
 const mapa=jedan('.mapa');
-if(mapa&&lista){const NS='http://www.w3.org/2000/svg',plat=jedan('.platno',mapa),iz=jedan('.izabrano',mapa),dug=sve('[data-prikaz]'),pocetak=iz.innerHTML;let svg,g,v,izabran='';
+if(mapa&&lista){const NS='http://www.w3.org/2000/svg',plat=jedan('.platno',mapa),iz=jedan('.izabrano',mapa),dug=sve('[data-prikaz]'),pocetak=iz.innerHTML;let svg,g,v,izabran='',prosla='';
  const X=o=>(o+180)/360*1000,Y=a=>(.5-Math.log(Math.tan(Math.PI/4+a*Math.PI/360))/(2*Math.PI))*1000;
- const okvir=(z,j,i,s)=>({x:X(z),y:Y(s),w:X(i)-X(z),h:Y(j)-Y(s)}),P={region:okvir(12.8,40.6,24.6,47.4),evropa:okvir(-12,35,33,61),svet:okvir(-162,-46,164,71)};
+ const okvir=(z,j,i,s)=>({x:X(z),y:Y(s),w:X(i)-X(z),h:Y(j)-Y(s)}),P={srbija:okvir(18.6,42.1,23.2,46.3),azija:okvir(33,-10,146,54),afrika:okvir(-19,-36,53,38),severna:okvir(-162,8,-52,60),juzna:okvir(-84,-50,-33,13),okeanija:okvir(110,-46,160,-8),region:okvir(12.8,40.6,24.6,47.4),evropa:okvir(-12,35,33,61),svet:okvir(-162,-46,164,71)};
  const uklopi=b=>{const r=plat.clientWidth/plat.clientHeight;let{x,y,w,h}=b;if(w/h<r){x-=(h*r-w)/2;w=h*r}else{y-=(w/r-h)/2;h=w/r}return{x,y,w,h}};
  const naredne=()=>{iz.innerHTML=pocetak;iz.append(...sve('.trka',lista).filter(r=>!r.hidden).slice(0,4).map(kartica));osvezi()};
  const tacke=()=>{const m=new Map();for(const r of sve('.trka',lista))if(!r.hidden&&r.dataset.lat){const k=r.dataset.lat+','+r.dataset.lon;m.has(k)||m.set(k,{k,x:X(+r.dataset.lon),y:Y(+r.dataset.lat),grad:r.dataset.grad,r:[]});m.get(k).r.push(r)}return[...m.values()]};
@@ -90,10 +90,10 @@ if(mapa&&lista){const NS='http://www.w3.org/2000/svg',plat=jedan('.platno',mapa)
    addEventListener('pointermove',e=>{if(!od)return;const dx=e.clientX-od.x,dy=e.clientY-od.y;if(!vuca&&Math.hypot(dx,dy)<6)return;vuca=true;const px=v.w/plat.clientWidth;v={...v,x:od.v.x-dx*px,y:od.v.y-dy*px};oznaci('');crtaj()});
    for(const t of['pointerup','pointercancel'])addEventListener(t,()=>{od=null;setTimeout(()=>vuca=false,0)});
    new ResizeObserver(()=>{if(v&&!mapa.hidden&&plat.clientWidth){v=uklopi(v);crtaj()}}).observe(plat)}
-  if(!izabran)naredne();v?crtaj():pogled('region')};
+  if(!izabran)naredne();const zona=mapa.parentElement.dataset.deo||'svet';v&&zona===prosla?crtaj():pogled(prosla=zona)};
  mapa.addEventListener('click',e=>{const b=e.target.closest('button');if(!svg||!b)return;if(b.dataset.pogled)pogled(b.dataset.pogled);if(b.dataset.zum)zum(+b.dataset.zum)});
  for(const b of dug)b.addEventListener('click',()=>{const m=b.dataset.prikaz==='mapa';mapa.hidden=!m;lista.hidden=m;for(const d of dug)d.setAttribute('aria-pressed',d===b);if(m)otvoriMapu()});
- document.querySelector('.filteri').parentElement.addEventListener('filtrirano',()=>{izabran='';naredne();crtaj()})}
+ document.querySelector('.filteri').parentElement.addEventListener('filtrirano',()=>{izabran='';naredne();const zona=mapa.parentElement.dataset.deo||'svet';if(svg&&!mapa.hidden&&zona!==prosla)pogled(prosla=zona);else crtaj()})}
 
 // ---------- prijava i odjava za nedeljni mejl
 const PG=EN?{ime:'Please enter your name.',mejl:'That email address does not look right.',saglasnost:'Please tick the box to agree.',previse:'Too many attempts. Please wait a minute.',x:'It did not work this time. Please try again.'}:{ime:'Upiši ime i prezime.',mejl:'Mejl adresa nije ispravna.',saglasnost:'Štikliraj polje da pristaješ.',previse:'Previše pokušaja. Sačekaj minut.',x:'Nije uspelo. Pokušaj ponovo.'};

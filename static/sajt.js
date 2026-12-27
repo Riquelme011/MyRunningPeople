@@ -18,18 +18,23 @@ for(const f of sve('.filteri')){
  const kut=f.parentElement,en=EN(f),lista=kut.querySelector('.lista'),redovi=sve('.trka',lista),prazno=kut.querySelector('.prazno'),q=f.elements;
  for(const r of redovi)r.t=cisto(r.dataset.tekst);const cip=sve('[data-brzo]',f),plus=(x)=>{const y=new Date(n);y.setDate(y.getDate()+x);return `${y.getFullYear()}-${String(y.getMonth()+1).padStart(2,'0')}-${String(y.getDate()).padStart(2,'0')}`},ned=plus((7-n.getDay())%7),sub=plus((7-n.getDay())%7-1);
  const BRZO={vikend:r=>r.dataset.datum<=ned&&r.dataset.kraj>=(sub<danas?danas:sub),km300:r=>r.dataset.km!==''&&+r.dataset.km<=300,km600:r=>r.dataset.km!==''&&+r.dataset.km<=600,prvi:r=>r.dataset.duz.split(' ').includes('polu')&&r.dataset.vrsta==='ulica'&&!r.dataset.ceka&&r.dataset.datum>=plus(84),moje:r=>(window.mojeTrke?.()||{})[r.dataset.id]};
+ // deo sveta: Region obuhvata i Srbiju, a Evropa sve to zajedno; isti izbor važi za listu i mapu
+ const SIRE={region:['srbija','region'],evropa:['srbija','region','evropa']},delovi=sve('[data-izbor]',f);let deo='';
+ const izaberi=x=>{deo=x;for(const b of delovi)b.setAttribute('aria-pressed',b.dataset.izbor===x);if(delovi.length)kut.dataset.deo=x};
  const primeni=()=>{const t=q.tekst.value,d=q.duz.value,z=q.zemlja.value,v=q.vrsta.value;let k=0;const reci=cisto(t).split(/\s+/).filter(Boolean);
-  for(const r of redovi){const da=r.dataset.kraj>=danas&&reci.every(x=>r.t.includes(x))&&(!d||r.dataset.duz.split(' ').includes(d))&&(!z||(z[0]==='@'?r.dataset.deo===z.slice(1):r.dataset.zemlja===z))&&(!v||r.dataset.vrsta===v)&&cip.every(c=>c.getAttribute('aria-pressed')!=='true'||BRZO[c.dataset.brzo](r));r.hidden=!da;k+=da}
-  lista.classList.toggle('trazi',!!(reci.length||d||z||v||cip.some(c=>c.getAttribute('aria-pressed')==='true')));const jf=f.querySelector('.jos-filtera');if(jf){const b=!!d+!!z+!!v;jf.textContent=(en?'More filters':'Još filtera')+(b?` (${b})`:'')}
+  for(const r of redovi){const da=r.dataset.kraj>=danas&&reci.every(x=>r.t.includes(x))&&(!d||r.dataset.duz.split(' ').includes(d))&&(!z||r.dataset.zemlja===z)&&(!deo||(SIRE[deo]||[deo]).includes(r.dataset.deo))&&(!v||r.dataset.vrsta===v)&&cip.every(c=>c.getAttribute('aria-pressed')!=='true'||BRZO[c.dataset.brzo](r));r.hidden=!da;k+=da}
+  lista.classList.toggle('trazi',!!(reci.length||d||z||v||(deo&&k<=40)||cip.some(c=>c.getAttribute('aria-pressed')==='true')));const jf=f.querySelector('.jos-filtera');if(jf){const b=!!d+!!z+!!v;jf.textContent=(en?'More filters':'Još filtera')+(b?` (${b})`:'')}
   for(const s of sve('.deo,.mesec',lista))s.hidden=!s.querySelector('.trka:not([hidden])');
+  for(const s of sve('.mesec h2 small',lista)){const b=sve('.trka:not([hidden])',s.closest('.mesec')).length;s.textContent=b+(en?(b===1?' race':' races'):b%10>1&&b%10<5&&(b%100<12||b%100>14)?' trke':' trka')}
   kut.querySelector('.rezultat').textContent=k+(en?(k===1?' race':' races'):k%10>1&&k%10<5&&(k%100<12||k%100>14)?' trke':' trka');prazno.hidden=k>0;kut.dispatchEvent(new Event('filtrirano'))};
  const jf=f.querySelector('.jos-filtera');if(jf){jf.hidden=false;f.classList.add('skupljeni');jf.addEventListener('click',()=>{jf.setAttribute('aria-expanded',!f.classList.toggle('skupljeni'))})}
  // dalji meseci su sklopljeni; otvara ih klik na mesec, a pretraga i filteri uvek gledaju ceo kalendar
  const granica=plus(75);for(const m of sve('.mesec',lista)){const r=sve('.trka',m).filter(x=>x.dataset.kraj>=danas);if(!r.length)continue;const h=m.querySelector('h2'),b=document.createElement('button'),s=document.createElement('small');b.type='button';s.textContent=r.length+(en?(r.length===1?' race':' races'):r.length%10>1&&r.length%10<5&&(r.length%100<12||r.length%100>14)?' trke':' trka');b.append(h.textContent,s);h.replaceChildren(b);
   const z=r[0].dataset.datum>granica;m.classList.toggle('zatvoren',z);b.setAttribute('aria-expanded',!z);b.addEventListener('click',()=>{if(lista.classList.contains('trazi'))return;b.setAttribute('aria-expanded',!m.classList.toggle('zatvoren'))})}
  for(const c of cip)c.addEventListener('click',()=>{c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');primeni()});addEventListener('mojetrke',primeni);
+ for(const b of delovi)b.addEventListener('click',()=>{izaberi(b.dataset.izbor);q.zemlja.value='';primeni()});q.zemlja.addEventListener('input',()=>{if(q.zemlja.value)izaberi('')});
  f.addEventListener('input',primeni);f.addEventListener('submit',e=>e.preventDefault());
- prazno.querySelector('button').addEventListener('click',()=>{f.reset();for(const c of cip)c.setAttribute('aria-pressed',false);primeni()});primeni();
+ prazno.querySelector('button').addEventListener('click',()=>{f.reset();izaberi('');for(const c of cip)c.setAttribute('aria-pressed',false);primeni()});primeni();
 }
 // vesti: teme i "prikaži još"
 for(const n of sve('.novosti')){const kart=sve('.vest',n),dug=sve('.teme button',n),jos=n.querySelector('.jos');if(!jos)continue;let t='',k=13;
