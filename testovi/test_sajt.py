@@ -240,5 +240,12 @@ def test_vodic_u_shopu():
 def test_gde_sam_trcao():
     """Zbirovi su isti kao u Ristinom spisku, a svaka trka „na redu“ ima svoju stranu u kalendaru."""
     _, s = sajt.napravi(date(2026, 12, 28)); a = s["gde-sam-trcao/"]
-    assert "<dd>24</dd>" in a and "<dd>35</dd>" in a and "<dd>7</dd>" in a and a.count('class="idem') == 8
+    assert "<dd>24</dd>" in a and "<dd>35</dd>" in a and "<dd>7</dd>" in a and a.count('class="idem') == 9
     assert s["en/where-i-have-run/"].count("/en/race/") >= 7 and "polumaraton u" not in s["en/where-i-have-run/"].lower()
+
+def test_podeli_sajt():
+    """Dugme za deljenje je u vrhu svake strane, a link vodi na početnu na istom jeziku."""
+    _, s = sajt.napravi(date(2026, 12, 28))
+    assert all('class="deli"' in s[p] for p in ("", "en/", "blog/", "shop/")) and s["podeli/"].count("data-story") == 3
+    assert 'data-url="https://myrunningpeople.com/"' in s["podeli/"] and 'data-url="https://myrunningpeople.com/en/"' in s["en/share/"]
+    assert {f.name for f in (sajt.K / "dist/slike/story/sajt").iterdir()} == {f"{v}{j}.jpg" for v in ("mapa", "moja-trka", "ponovi") for j in ("", "-en")}

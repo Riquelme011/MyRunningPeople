@@ -7,6 +7,8 @@
     {do: 2027-02-28, "10 km": 65, "21,1 km": 70, "42,2 km": 80}, {do: 2027-03-31, "10 km": 75, "21,1 km": 80, "42,2 km": 90}, {od: 2027-04-14, do: 2027-04-18, "10 km": 85, "21,1 km": 90, "42,2 km": 100}]}
   napomena: "Od 14. aprila prijava je moguća samo na sajmu trke."
   napomena_en: "From 14 April you can enter only at the race expo."
+stramilano-polumaraton-u-milanu-2027:
+  cene: {valuta: "€", izvor: "https://www.stramilano.it/runs/stramilano-half-marathon-21-km/regulations/?lang=en", provereno: 2026-12-27, periodi: [{do: 2027-01-31, "21,1 km": 45}, {do: 2027-03-12, "21,1 km": 50}, {do: 2027-03-18, "21,1 km": 55}]}
 polumaraton-u-varsavi-2027:
   cene: {valuta: "€", izvor: "https://polmaratonwarszawski.com/en/info-half-marathon/", provereno: 2026-12-27, periodi: [{do: 2026-12-31, "21,1 km": 68}, {do: 2027-01-31, "21,1 km": 80}, {do: 2027-03-13, "21,1 km": 105}]}
   start: "Most Poniatowski, Varšava"

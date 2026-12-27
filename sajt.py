@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import quote, urlencode
 import markdown, nh3, yaml
 import drzave, ideje, iskustva, kartice, mejl
+import podeli
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 from markupsafe import Markup
 
@@ -19,7 +20,7 @@ DAYS = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
 DRZAVE_EN = {"Srbija": "Serbia", "Hrvatska": "Croatia", "Slovenija": "Slovenia", "Bosna i Hercegovina": "Bosnia and Herzegovina", "Crna Gora": "Montenegro", "Severna Makedonija": "North Macedonia",
     "Portugal": "Portugal", "Italija": "Italy", "Češka": "Czechia", "Nemačka": "Germany", "Austrija": "Austria", "Velika Britanija": "United Kingdom", "Španija": "Spain", "Danska": "Denmark", "Norveška": "Norway",
     "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "Malta": "Malta", "Poljska": "Poland", "Letonija": "Latvia", "Brazil": "Brazil", "SAD": "USA", "Albanija": "Albania", "Australija": "Australia", "Južna Afrika": "South Africa"} | drzave.ENGLESKI
-PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy", "kalkulator": "pace-calculator", "prijavi-trku": "submit-race", "napisi-pricu": "write-a-story", "ideje": "ideas", "ekipe": "run-crews", "prijavi-ekipu": "submit-a-crew", "prosle-trke": "past-races", "40-za-40": "40-for-40", "gde-sam-trcao": "where-i-have-run"}
+PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy", "kalkulator": "pace-calculator", "prijavi-trku": "submit-race", "napisi-pricu": "write-a-story", "ideje": "ideas", "ekipe": "run-crews", "prijavi-ekipu": "submit-a-crew", "prosle-trke": "past-races", "40-za-40": "40-for-40", "gde-sam-trcao": "where-i-have-run", "podeli": "share"}
 DRZAVE_PRIJAVA = dict(rs="Srbija", hr="Hrvatska", si="Slovenija", ba="Bosna i Hercegovina", me="Crna Gora", mk="Severna Makedonija", al="Albanija", at="Austrija", bg="Bugarska", ch="Švajcarska", cz="Češka", de="Nemačka",
     es="Španija", fr="Francuska", gb="Velika Britanija", gr="Grčka", hu="Mađarska", it="Italija", pl="Poljska", pt="Portugal", ro="Rumunija", sk="Slovačka", tr="Turska") | drzave.IMENA
 PUT_CEO = {}      # srpski put -> engleski put, za strane koje sajt sam pravi
@@ -303,7 +304,7 @@ def moje_trke(trke, en, _):
     zemlje = [dict(x, drz=drz(x["kod"]), imena=[ime(n) for n in x["mesta"]], sta=sta(x)) for x in m["zemlje"]]
     sled = [dict(x, drz=drz(x["kod"]), ime=ime(x["grad"]), kad=datum_tekst(d(x["datum"]), d(x["datum"]), en), url=next((t["url"] for t in trke if t["grad"] == x["grad"] and t["datum"] <= d(x["datum"]) <= t["kraj"]), None)) for x in m["sledece"]]
     polu = sum(x["polu"] for x in m["zemlje"] + m["van_evrope"])
-    return dict(zemlje=zemlje, sledece=sled, brojke=[(len(zemlje), _("zemlje Evrope")), (polu, _("polumaratona")), (1, _("maraton")), (len(sled), _("novih zemalja 2027."))],
+    return dict(zemlje=zemlje, sledece=sled, brojke=[(len(zemlje), _("zemlje Evrope")), (polu, _("polumaratona")), (1, _("maraton")), (sum(not x.get("vec") for x in sled), _("novih zemalja 2027."))],
                 visina=round(1375 * (Y(j) - Y(s)) / ((i - z) / 180 * pi)), tacke=[tacka(n, "bio") for x in m["zemlje"] + m["van_evrope"] for n in x["mesta"]] + [tacka(x["grad"], "idem") for x in m["sledece"]])
 NATPISI = {"Madrid", "Lisabon", "Kardif", "Pariz", "Amsterdam", "Berlin", "Kopenhagen", "Stokholm", "Atina", "Istanbul", "Limasol", "Marakeš", "Malta", "Bukurešt", "Barselona"}
 
@@ -472,7 +473,7 @@ def napravi(danas=None, pregled=None):
         env.globals.update(imena_agencija=(" and " if en else " i ").join(a["agencija"] for a in put["agencije"]), _=_, en=en, jez=jez, u=lambda p="": adr(p, en), ub=ub, osvezeno=datum_tekst(d(stanje["osvezeno"]), d(stanje["osvezeno"]), en) + ("" if not en else "."),
                            kratko=lambda x: x if len(x) < 10 else datum_tekst(d(x), d(x), en))
         def dodaj(p, sablon, naslov, opis, **k):
-            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku", "napisi-pricu", "ideje", "ekipe", "prijavi-ekipu", "shop", "prosle-trke", "40-za-40", "gde-sam-trcao") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
+            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku", "napisi-pricu", "ideje", "ekipe", "prijavi-ekipu", "shop", "prosle-trke", "40-za-40", "gde-sam-trcao", "podeli") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
             drugi = p if ima else "" if p == "404" else p.split("/")[0] + "/"
             put = adresa_puta(p, en)
             strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, "slika_deljenja": None, "statistika_ovde": sablon != "odjava.html", **k})
@@ -516,6 +517,7 @@ def napravi(danas=None, pregled=None):
             pr = {b.get("izazov"): b for b in T["blog"] if b.get("izazov")}
             red40 = [dict(x, prica=pr.get(x["br"]), drz=DRZAVE_EN.get(n, n) if en else n) for x in yml("podaci/izazov-40.yml") for n in [(drzave.IMENA | DRZAVE_PRIJAVA).get(x["drzava"], "")]]
             dodaj("40-za-40/", "izazov-40.html", f"{_('40 trka za 40. rođendan')} | {naz}", _("Četrdeset zvaničnih trka u jednoj godini, u sedam zemalja: spisak i priče."), red40=red40, price40=[pr[k] for k in sorted(pr)])
+        if not pregled: dodaj("podeli/", "podeli.html", f"{_('Podeli sajt')} | {naz}", _("Slike za Story i link za slanje, da i drugi nađu svoju sledeću trku."))
         if not pregled: dodaj("gde-sam-trcao/", "gde-sam-trcao.html", f"{_('Trka u svakoj zemlji Evrope')} | {naz}", _("Mapa i spisak: gde sam sve trčao i koje su zemlje na redu 2027."), **moje_trke(sve_trke, en, _))
         dodaj("blog/", "blog.html", f"{_('Priče sa trka')} | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=[b for b in T["blog"] if not b["serijal"]], niz=serijal, broj_zemalja=len(yml("podaci/moje-trke.yml")["zemlje"]))
         dodaj("podkast/", "podkast.html", f"{_('Podkast')} | {naz}", _("Razgovori sa trkačima o trkama, treninzima i putovanjima."), lista=T["podkast"])
@@ -588,6 +590,7 @@ def napravi(danas=None, pregled=None):
         k = kartice.za_pricu(b, re.sub(r"^\d+\. ", "", tr["naziv"]) if tr else "", slika_price(cfg, b) or (gradovi.get(b["grad"]) or {}).get("foto"))
         kartice.napravi(k, dist / "slike/prica" / f"{b['slug']}.jpg"); kartice.napravi(k, dist / "slike/story" / f"prica-{b['slug']}.jpg", True)
     for en in (False, True):                             # slika kad se trka podeli, i slika za Story
+        podeli.napravi(dist / "slike/story/sajt", en, len(sve_trke), len({t["g"].get("kod") for t in sve_trke}), [(round(t["g"]["lat"], 2), round(t["g"]["lon"], 2)) for t in sve_trke if t["g"].get("lat")])
         for t in [na_jeziku(t, cfg, en, danas) for t in sve_trke]:
             kartice.napravi(t, dist / "slike" / ("race" if en else "trka") / f"{t['slug']}.jpg")
             if not en: kartice.napravi(t, dist / "slike/story" / f"{t['slug']}.jpg", True)

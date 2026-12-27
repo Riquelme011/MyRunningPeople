@@ -87,10 +87,10 @@ const pt=$('#put');if(pt){const P=JSON.parse(pt.dataset.put),s=$('#polazak'),r=M
  s.addEventListener('change',()=>{crtaj();try{localStorage.setItem(KP,s.value)}catch{}})}
 
 // ---------- podeli trku i dopuni podatke
-const pd=$('#podeli-trku');if(pd){pd.hidden=false;const n=pd.textContent;pd.addEventListener('click',async()=>{const u=$('link[rel=canonical]').href;if(navigator.share&&matchMedia('(pointer:coarse)').matches)try{return await navigator.share({title:$('h1').textContent,url:u})}catch(e){if(e.name==='AbortError')return}
+const pd=$('#podeli-trku');if(pd){pd.hidden=false;const n=pd.textContent;pd.addEventListener('click',async()=>{const u=pd.dataset.url||$('link[rel=canonical]').href;if(navigator.share&&matchMedia('(pointer:coarse)').matches)try{return await navigator.share({title:pd.dataset.naslov||$('h1').textContent,url:u})}catch(e){if(e.name==='AbortError')return}
  try{await navigator.clipboard.writeText(u);pd.textContent=EN?'Link copied':'Link je kopiran'}catch{prompt(EN?'Copy:':'Kopiraj:',u)}setTimeout(()=>pd.textContent=n,2000)})}
 // slika za Story: na telefonu se deli pravo u Instagram, a link je već kopiran za stiker; na računaru se preuzima
-for(const a of document.querySelectorAll('[data-story]')){let f=null;const st=a.closest('div,section').querySelector('.poruka-story'),url=$('link[rel=canonical]').href;if(!navigator.canShare||!matchMedia('(pointer:coarse)').matches)continue;
+for(const a of document.querySelectorAll('[data-story]')){let f=null;const st=a.closest('div,section').querySelector('.poruka-story'),url=a.dataset.url||$('link[rel=canonical]').href;if(!navigator.canShare||!matchMedia('(pointer:coarse)').matches)continue;
  const uzmi=()=>f||(f=fetch(a.href).then(r=>r.blob()).then(b=>new File([b],a.download||'story.jpg',{type:'image/jpeg'})).catch(()=>f=null));new IntersectionObserver((x,o)=>{if(x.some(e=>e.isIntersecting)){uzmi();o.disconnect()}}).observe(a);
  a.addEventListener('click',async e=>{e.preventDefault();const d=await uzmi(),preuzmi=()=>{const l=document.createElement('a');l.href=a.href;l.download=a.download;l.click()};if(!d||!navigator.canShare({files:[d]}))return preuzmi();
   navigator.clipboard?.writeText(url).then(()=>{if(st)st.textContent=EN?'The link is copied. In Instagram, add it as a link sticker.':'Link je kopiran. U Instagramu ga dodaj kao stiker „Link“.'}).catch(()=>{});try{await navigator.share({files:[d]})}catch(x){if(x.name!=='AbortError')preuzmi()}})}

@@ -30,6 +30,7 @@ van_evrope:
 - {kod: ma, od: 2025, polu: 1, mesta: [Marakeš]}
 sledece:
 - {kod: pl, grad: Varšava, datum: 2027-03-14}
+- {kod: it, grad: Milano, datum: 2027-03-21, vec: true}      # vec = u toj zemlji je već trčao, ne ulazi u nove
 - {kod: sk, grad: Bratislava, datum: 2027-04-11}
 - {kod: at, grad: Beč, datum: 2027-04-18}
 - {kod: lv, grad: Riga, datum: 2027-05-16}
