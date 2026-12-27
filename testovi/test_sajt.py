@@ -149,7 +149,9 @@ def test_kako_do_trke():
     assert not p("Zlatibor")["avion"] and p("Berlin")["prvo_avion"] and p("Bratislava")["vinjeta"] and p("Beograd")["izabran"] == "Novi Sad"
     assert not p("Tokio")["kopno"] and "2027-04-10" in p("Berlin")["letovi"]["url"] and p("Berlin")["automobil"] is None
     x = p("Berlin", {**cfg, "partneri": {"letovi": "https://m.example/k?u={url_kodiran}", "automobil": "https://m.example/a?u={url_kodiran}"}})
-    assert x["letovi"]["placen"] and x["letovi"]["url"].startswith("https://m.example/k?u=https%3A") and x["automobil"]["placen"]
+    assert x["letovi"]["placen"] and x["letovi"]["url"].startswith("https://m.example/k?u=https%3A") and x["automobil"] is None
+    assert p("Atina")["automobil"]["placen"] and p("Atina")["transfer"] and not p("Atina")["internet"] and p("Tokio")["internet"]
+    svi = {v["en"] for v in g.values()}; assert sajt.GDE["transfer"] | sajt.GDE["prtljag"] <= svi
 
 def test_drive_samo_na_pocetnoj():
     from pathlib import Path

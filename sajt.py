@@ -167,9 +167,13 @@ def kako_do_trke(cfg, t, en):
     par = {k: (cfg.get("partneri") or {}).get(k) or "" for k in ("letovi", "prevoz", "automobil")}
     link = lambda k: partner(cfg, k, adrese[k].replace("{A}", quote(p[1], safe="")))
     return dict(polasci=POLASCI, izabran=p[0], km=f"{km:,}" if en else f"{km:,}".replace(",", "."), avion=uvek or ostrvo or (km >= 400 and p[2] != g["kod"]), kopno=not uvek, prvo_avion=uvek or ostrvo or km >= 700, ostrvo=ostrvo,
-                auto=link("auto"), prevoz=link("prevoz"), letovi=link("letovi"), automobil=partner(cfg, "automobil", "https://www.booking.com/cars/index.html") if par["automobil"] else None,
+                auto=link("auto"), prevoz=link("prevoz"), letovi=link("letovi"), automobil=partner(cfg, "automobil", "https://www.booking.com/cars/index.html") if gde_radi(cfg, "automobil", g["kod"]) else None,
+                transfer=gde_radi(cfg, "transfer", g["en"]), internet=gde_radi(cfg, "internet", g["kod"]),
                 kiwi=(cfg.get("partneri") or {}).get("kiwi") or None, cilj=g["en"], od=od, do=do, vinjeta=g["kod"] in VINJETA and not uvek, putarina=g["kod"] in PUTARINA,
                 podaci=json.dumps(dict(lat=g["lat"], lon=g["lon"], kod=g["kod"], uvek=uvek, ostrvo=ostrvo, adrese=adrese, partneri=par), ensure_ascii=False))
+
+GDE = {k: set(v) for k, v in yml("podaci/partneri.yml").items()}
+gde_radi = lambda cfg, vrsta, mesto: (cfg.get("partneri") or {}).get(vrsta) if mesto in GDE[vrsta] else None
 
 def linkovi(cfg, t, en=False):
     od, do, g = t["datum"] - timedelta(1), t["kraj"] + timedelta(1), t["g"]
@@ -184,6 +188,7 @@ def linkovi(cfg, t, en=False):
              znam=[(z.get("naziv_en") or z["naziv"] if en else z["naziv"], gm(f"{z.get('naziv_en') or z['naziv']}, {g['en']}")) for z in g["znamenitosti"]],
              sajt=t.get("link") or "https://www.google.com/search?" + urlencode(dict(q=f"{t.get('naziv_en') or t['naziv']} {t['datum'].year} official site")))
     x["put"] = kako_do_trke(cfg, t, en)
+    x["prtljag"] = gde_radi(cfg, "prtljag", g["en"]); x["prtljag_grad"] = g["en"]
     return x
 
 def plejer(link):

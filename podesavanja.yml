@@ -16,7 +16,10 @@ partneri:
   letovi: ""
   kiwi: "https://kiwi.tpk.lu/sDXzTgMb"     # gotov link (Travelpayouts): vodi na početnu Kiwija, bez grada i datuma
   prevoz: ""
-  automobil: ""                            # iznajmljivanje auta; dugme se pojavi tek kad je ovo popunjeno
+  prtljag: "https://radicalstorage.tpk.lu/IPeT0zxn"   # Radical Storage; gradovi su u podaci/partneri.yml
+  transfer: "https://tpk.lu/Zulqi9cU"      # Welcome Pickups, od aerodroma do grada
+  internet: "https://airalo.tpk.lu/vLkdf5mS"   # Airalo eSIM, samo van EU
+  automobil: "https://localrent.tpk.lu/D4UW6yYt"                            # Localrent; zemlje su u podaci/partneri.yml
 
 # Cloudflare Web Analytics, bez kolačića. Nema ga na odjavi (mejl je u adresi), na /upravljanje/ ni na /tim/. Prazno = isključeno.
 statistika: "fd82963b953841ccbf2a395deeeaa91a"

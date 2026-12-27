@@ -49,7 +49,7 @@ Otvori nalog u partnerskoj mreži, napravi partnerski link i zalepi ga u `podesa
 `https://partnerska-mreza.com/klik?id=TVOJ_BROJ&url={url_kodiran}`
 Sajt tada sam dodaje obaveštenje da su linkovi partnerski.
 
-Polja: `smestaj` (Booking), `letovi`, `prevoz` (autobus i voz) i `automobil` (iznajmljivanje). `kiwi` je gotov link za Kiwi.com: vodi na početnu stranu, pa pored dugmeta piše koji grad i datume treba upisati. Dugme „Iznajmi auto“ se pojavljuje tek kad popuniš `automobil`. Gradovi iz kojih se bira polazak su u `sajt.py`, u spisku `POLASCI`.
+Polja: `smestaj` (Booking), `letovi`, `prevoz` (autobus i voz) i `automobil` (iznajmljivanje). `prtljag` je Radical Storage i vidi se samo u gradovima iz `podaci/partneri.yml`, gde su i spiskovi za `transfer` (Welcome Pickups), `internet` (Airalo) i `automobil` (Localrent). `kiwi` je gotov link za Kiwi.com: vodi na početnu stranu, pa pored dugmeta piše koji grad i datume treba upisati. Dugme „Iznajmi auto“ se pojavljuje tek kad popuniš `automobil`. Gradovi iz kojih se bira polazak su u `sajt.py`, u spisku `POLASCI`.
 
 ## 7. Restorani sa ocenama na samom sajtu
 Bez ovoga dugmad otvaraju Google mape, što je besplatno.
