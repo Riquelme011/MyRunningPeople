@@ -4655,8 +4655,8 @@
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "Равна стена",
-    "naziv_en": "Равна стена",
+    "naziv": "Ravna stena",
+    "naziv_en": "Ravna Stena",
     "osm": "node/7769392696",
     "foto_provera": "2026-12-27"
    }
@@ -5348,7 +5348,7 @@
   "lon": 21.5527,
   "znamenitosti": [
    {
-    "naziv": "Меморијален музеј 11. Октомври 1941",
+    "naziv": "Memorijalni muzej 11. oktobar 1941.",
     "naziv_en": "11 October 1941 Memorial Museum",
     "osm": "way/208711817",
     "foto_provera": "2026-12-26",
@@ -5361,31 +5361,31 @@
     }
    },
    {
-    "naziv": "Спомен-дом Блаже Конески",
+    "naziv": "Spomen-kuća Blaže Koneskog",
     "naziv_en": "Blazhe Koneski Memorial House",
     "osm": "way/1054395729",
     "foto_provera": "2026-12-26"
    },
    {
-    "naziv": "Слонот",
+    "naziv": "Stena Slon",
     "naziv_en": "The Elephant",
     "osm": "node/10300604089",
     "foto_provera": "2026-12-26"
    },
    {
-    "naziv": "Бобарски Гробишта",
+    "naziv": "Bobarski Grobišta",
     "naziv_en": "Bobarski Grobishta",
     "osm": "node/11570808622",
     "foto_provera": "2026-12-26"
    },
    {
-    "naziv": "Бостаниште",
+    "naziv": "Bostanište",
     "naziv_en": "Bostanishte",
     "osm": "node/11570808623",
     "foto_provera": "2026-12-26"
    },
    {
-    "naziv": "Црквиште",
+    "naziv": "Crkvište",
     "naziv_en": "Crkvishte",
     "osm": "node/11570808624",
     "foto_provera": "2026-12-26"
@@ -5509,7 +5509,7 @@
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "Суботичка синагога",
+    "naziv": "Subotička sinagoga",
     "naziv_en": "Subotica Synagogue",
     "osm": "way/80904292",
     "foto_provera": "2026-12-27",
@@ -5750,8 +5750,8 @@
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "Равна стена",
-    "naziv_en": "Равна стена",
+    "naziv": "Ravna stena",
+    "naziv_en": "Ravna Stena",
     "osm": "node/7769392696",
     "foto_provera": "2026-12-27"
    }
@@ -6065,8 +6065,8 @@
   "lon": 20.0807,
   "znamenitosti": [
    {
-    "naziv": "Хумка-тумул",
-    "naziv_en": "Хумка-тумул",
+    "naziv": "Humka (tumul)",
+    "naziv_en": "Tumulus",
     "osm": "node/9808929329",
     "foto_provera": "2026-12-27"
    }
@@ -6231,8 +6231,8 @@
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "Равна стена",
-    "naziv_en": "Равна стена",
+    "naziv": "Ravna stena",
+    "naziv_en": "Ravna Stena",
     "osm": "node/7769392696",
     "foto_provera": "2026-12-27"
    }
@@ -6840,7 +6840,7 @@
     }
    },
    {
-    "naziv": "சென்னை அரசு அருங்காட்சியகம்",
+    "naziv": "Državni muzej u Čenaju",
     "naziv_en": "Chennai Government Museum",
     "osm": "way/1126975457",
     "foto_provera": "2026-12-27"
@@ -6916,7 +6916,7 @@
   "lon": 100.5,
   "znamenitosti": [
    {
-    "naziv": "ถนนข้าวสาร",
+    "naziv": "Ulica Kao San",
     "naziv_en": "Khao San Road",
     "osm": "way/23610119",
     "foto_provera": "2026-12-27",
@@ -6929,7 +6929,7 @@
     }
    },
    {
-    "naziv": "วัดอรุณ",
+    "naziv": "Hram Vat Arun",
     "naziv_en": "Wat Arun",
     "osm": "way/23481741",
     "foto_provera": "2026-12-27",
@@ -6942,7 +6942,7 @@
     }
    },
    {
-    "naziv": "พระที่นั่งอนันตสมาคม",
+    "naziv": "Prestona dvorana Ananta Samakom",
     "naziv_en": "Ananta Samakhom Throne Hall",
     "osm": "way/31987148",
     "foto_provera": "2026-12-27",
@@ -6955,7 +6955,7 @@
     }
    },
    {
-    "naziv": "พระบรมมหาราชวัง",
+    "naziv": "Velika palata",
     "naziv_en": "Grand Palace",
     "osm": "way/23482754",
     "foto_provera": "2026-12-27",
@@ -6968,7 +6968,7 @@
     }
    },
    {
-    "naziv": "วัดพระศรีรัตนศาสดาราม",
+    "naziv": "Hram Smaragdnog Bude (Vat Pra Keo)",
     "naziv_en": "Wat Phra Kaew",
     "osm": "way/230010054",
     "foto_provera": "2026-12-27",
@@ -6981,8 +6981,8 @@
     }
    },
    {
-    "naziv": "วัดพระเชตุพนวิมลมังคลารามราชวรมหาวิหาร",
-    "naziv_en": "Wat Phra Chettuphon Wimon Mangkhalaram Ratchaworamahawihan",
+    "naziv": "Hram ležećeg Bude (Vat Po)",
+    "naziv_en": "Wat Pho",
     "osm": "relation/11169995",
     "foto_provera": "2026-12-27"
    }
@@ -7019,7 +7019,7 @@
   "lon": 121.56,
   "znamenitosti": [
    {
-    "naziv": "國立故宮博物院",
+    "naziv": "Muzej Nacionalne palate",
     "naziv_en": "National Palace Museum",
     "osm": "way/827791918",
     "foto_provera": "2026-12-27",
@@ -7032,13 +7032,13 @@
     }
    },
    {
-    "naziv": "台北101",
+    "naziv": "Taipei 101",
     "naziv_en": "Taipei 101",
     "osm": "way/1159328965",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "中正紀念堂",
+    "naziv": "Memorijal Čang Kaj Šeka",
     "naziv_en": "Chiang Kai-shek Memorial Hall",
     "osm": "way/1052759757",
     "foto_provera": "2026-12-27",
@@ -7051,7 +7051,7 @@
     }
    },
    {
-    "naziv": "國立臺灣博物館",
+    "naziv": "Nacionalni muzej Tajvana",
     "naziv_en": "National Taiwan Museum",
     "osm": "way/1050624691",
     "foto_provera": "2026-12-27",
@@ -7064,7 +7064,7 @@
     }
    },
    {
-    "naziv": "台北當代藝術館",
+    "naziv": "Muzej savremene umetnosti",
     "naziv_en": "Museum of Contemporary Art Taipei",
     "osm": "way/217690234",
     "foto_provera": "2026-12-27",
@@ -7077,7 +7077,7 @@
     }
    },
    {
-    "naziv": "台北二二八紀念館",
+    "naziv": "Memorijalni muzej 228",
     "naziv_en": "Taipei 228 Memorial Museum",
     "osm": "way/1050624645",
     "foto_provera": "2026-12-27",
@@ -7122,13 +7122,13 @@
   "lon": 118.09,
   "znamenitosti": [
    {
-    "naziv": "陈嘉庚纪念馆",
+    "naziv": "Memorijal Tan Ka Kija",
     "naziv_en": "Tan Kah Kee Memorial Hall",
     "osm": "way/675481454",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "胡里山炮台",
+    "naziv": "Tvrđava Hulišan",
     "naziv_en": "Hulishan Cannon Fort",
     "osm": "node/3126479317",
     "foto_provera": "2026-12-27"
@@ -7162,7 +7162,7 @@
   "lon": 106.55,
   "znamenitosti": [
    {
-    "naziv": "三峡博物馆",
+    "naziv": "Muzej Tri klisure",
     "naziv_en": "Three Gorges Museum",
     "osm": "way/230584222",
     "foto_provera": "2026-12-27",
@@ -7175,25 +7175,25 @@
     }
    },
    {
-    "naziv": "抗战胜利纪功碑暨人民解放纪念碑",
+    "naziv": "Spomenik oslobođenju",
     "naziv_en": "People's Liberation Monument",
     "osm": "way/589752618",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "湖广会馆",
+    "naziv": "Kuća esnafa Huguang",
     "naziv_en": "Huguang Assembly Hall",
     "osm": "way/866088553",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "重庆科技馆",
+    "naziv": "Muzej nauke i tehnologije",
     "naziv_en": "Chongqing Science and Technology Museum",
     "osm": "relation/9817953",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "史迪威博物馆",
+    "naziv": "Muzej Džozefa Stilvela",
     "naziv_en": "Joseph Stilwell Museum",
     "osm": "node/4150438289",
     "foto_provera": "2026-12-27",
@@ -7206,7 +7206,7 @@
     }
    },
    {
-    "naziv": "重庆十八梯传统风貌区",
+    "naziv": "Četvrt Osamnaest stepenica",
     "naziv_en": "Eighteen Stairs",
     "osm": "way/312090249",
     "foto_provera": "2026-12-27"
@@ -7293,37 +7293,37 @@
   "lon": 51.53,
   "znamenitosti": [
    {
-    "naziv": "ميناء الدوحة",
+    "naziv": "Stara luka u Dohi",
     "naziv_en": "Port of Doha",
     "osm": "node/7448066172",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "سوق واقف",
+    "naziv": "Pijaca Suk Vakif",
     "naziv_en": "Souq Waqif",
     "osm": "way/43688092",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "متحف الفن الإسلامي",
+    "naziv": "Muzej islamske umetnosti",
     "naziv_en": "Museum of Islamic Art",
     "osm": "relation/10671567",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "برج أسباير",
+    "naziv": "Kula Aspajer",
     "naziv_en": "Aspire Tower",
     "osm": "way/770633250",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "المتحف الوطني في قطر",
+    "naziv": "Nacionalni muzej Katara",
     "naziv_en": "Qatar National Museum Complex",
     "osm": "way/322813004",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "الحي الثقافي كتارا",
+    "naziv": "Kulturno selo Katara",
     "naziv_en": "Katara Cultural Village",
     "osm": "node/4773763526",
     "foto_provera": "2026-12-27",
@@ -7464,13 +7464,13 @@
   "lon": 114.17,
   "znamenitosti": [
    {
-    "naziv": "香港歷史博物館 Hong Kong Museum of History",
+    "naziv": "Muzej istorije Hongkonga",
     "naziv_en": "Hong Kong Museum of History",
     "osm": "way/99148524",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "蘭桂坊 Lan Kwai Fong",
+    "naziv": "Četvrt Lan Kvaj Fong",
     "naziv_en": "Lan Kwai Fong",
     "osm": "way/988355887",
     "foto_provera": "2026-12-27",
@@ -7483,13 +7483,13 @@
     }
    },
    {
-    "naziv": "香港科學館 Hong Kong Science Museum",
+    "naziv": "Muzej nauke",
     "naziv_en": "Hong Kong Science Museum",
     "osm": "way/56752303",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "皇后像廣場 Statue Square",
+    "naziv": "Trg statua",
     "naziv_en": "Statue Square",
     "osm": "relation/6970394",
     "foto_provera": "2026-12-27",
@@ -7502,7 +7502,7 @@
     }
    },
    {
-    "naziv": "天際100 Sky100",
+    "naziv": "Vidikovac Sky100",
     "naziv_en": "Sky100",
     "osm": "node/2106910301",
     "foto_provera": "2026-12-27",
@@ -7515,7 +7515,7 @@
     }
    },
    {
-    "naziv": "維多利亞城界碑 Boundary Stone, City of Victoria",
+    "naziv": "Granični kamen grada Viktorije",
     "naziv_en": "Boundary Stone, City of Victoria",
     "osm": "node/9694595017",
     "foto_provera": "2026-12-27"
@@ -7556,13 +7556,13 @@
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "माहीम किल्ला",
+    "naziv": "Tvrđava Mahim",
     "naziv_en": "Mahim Fort",
     "osm": "node/537766323",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "सायन किल्ला",
+    "naziv": "Tvrđava Sion",
     "naziv_en": "Sion Fort",
     "osm": "way/431512593",
     "foto_provera": "2026-12-27"
@@ -7619,7 +7619,7 @@
   "lon": 55.27,
   "znamenitosti": [
    {
-    "naziv": "برج خليفة",
+    "naziv": "Burdž Kalifa",
     "naziv_en": "Burj Khalifa",
     "osm": "way/446646206",
     "foto_provera": "2026-12-27",
@@ -7632,31 +7632,31 @@
     }
    },
    {
-    "naziv": "دبي مول",
+    "naziv": "Tržni centar Dubai Mall",
     "naziv_en": "The Dubai Mall",
     "osm": "relation/18195959",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "متحف المستقبل",
+    "naziv": "Muzej budućnosti",
     "naziv_en": "Museum Of The Future",
     "osm": "relation/23154417",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "متحف الاتحاد",
+    "naziv": "Muzej Etihad",
     "naziv_en": "Etihad Museum",
     "osm": "node/5332056385",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "سوق التوابل",
+    "naziv": "Pijaca začina",
     "naziv_en": "Spice Souk",
     "osm": "way/542042596",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "حصن الفهيدي",
+    "naziv": "Tvrđava Al Fahidi",
     "naziv_en": "Al Fahidi Fort",
     "osm": "relation/7214772",
     "foto_provera": "2026-12-27"
@@ -7685,8 +7685,8 @@
   "lon": 103.1,
   "znamenitosti": [
    {
-    "naziv": "พระบรมราชานุสาวรีย์พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช",
-    "naziv_en": "Rama 1 Monument",
+    "naziv": "Spomenik kralju Rami I",
+    "naziv_en": "King Rama I Monument",
     "osm": "node/1831806735",
     "foto_provera": "2026-12-27"
    }
@@ -7713,7 +7713,7 @@
   "lon": 33.36,
   "znamenitosti": [
    {
-    "naziv": "Κυπριακό Μουσείο",
+    "naziv": "Muzej Kipra",
     "naziv_en": "Cyprus Museum",
     "osm": "way/331964706",
     "foto_provera": "2026-12-27"
@@ -7731,7 +7731,7 @@
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "Φυλακισμένα Μνήματα",
+    "naziv": "Zatočeni grobovi",
     "naziv_en": "The Imprisoned Graves",
     "osm": "node/7689361603",
     "foto_provera": "2026-12-27"
@@ -7781,7 +7781,7 @@
   "lon": 58.41,
   "znamenitosti": [
    {
-    "naziv": "متحف التاريخ الطبيعي",
+    "naziv": "Prirodnjački muzej",
     "naziv_en": "Oman Natural History Museum",
     "osm": "node/420521727",
     "foto_provera": "2026-12-27"
@@ -7799,8 +7799,8 @@
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "Oil and Gas Exhibition Center مكتب نفط عمان",
-    "naziv_en": "Oil and Gas Exhibition Center مكتب نفط عمان",
+    "naziv": "Muzej nafte i gasa",
+    "naziv_en": "Oil and Gas Exhibition Centre",
     "osm": "node/571119169",
     "foto_provera": "2026-12-27"
    }
@@ -7868,13 +7868,13 @@
   "lon": -7.99,
   "znamenitosti": [
    {
-    "naziv": "ⵊⴰⵎⵄ ⵍⴼⵏⴰ جامع الفناء",
+    "naziv": "Trg Džema el Fna",
     "naziv_en": "Jemaa El-Fna",
     "osm": "way/1132585098",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "Jardin Majorelle حديقة ماجوريل",
+    "naziv": "Vrt Mažorel",
     "naziv_en": "Majorelle Garden",
     "osm": "way/41922120",
     "foto_provera": "2026-12-27",
@@ -7887,7 +7887,7 @@
     }
    },
    {
-    "naziv": "Tombeaux Saadiens ضريح السعديين",
+    "naziv": "Grobnice Sadijaca",
     "naziv_en": "Saadian Tombs",
     "osm": "relation/15662474",
     "foto_provera": "2026-12-27",
@@ -7900,7 +7900,7 @@
     }
    },
    {
-    "naziv": "Palais El Badi قصر البديع",
+    "naziv": "Palata El Badi",
     "naziv_en": "El Badi Palace",
     "osm": "relation/3241554",
     "foto_provera": "2026-12-27",
@@ -7913,7 +7913,7 @@
     }
    },
    {
-    "naziv": "Musée de Marrakech متحف مراكش",
+    "naziv": "Muzej Marakeša",
     "naziv_en": "Marrakech Museum",
     "osm": "relation/4627685",
     "foto_provera": "2026-12-27",
@@ -7926,8 +7926,8 @@
     }
    },
    {
-    "naziv": "Bab Agnaou باب أكناو",
-    "naziv_en": "Bab Agnaou باب أكناو",
+    "naziv": "Kapija Bab Agnau",
+    "naziv_en": "Bab Agnaou",
     "osm": "node/374299688",
     "foto_provera": "2026-12-27"
    }
@@ -8046,7 +8046,7 @@
   "lon": 135.5,
   "znamenitosti": [
    {
-    "naziv": "大阪城",
+    "naziv": "Zamak u Osaki",
     "naziv_en": "Osaka Castle",
     "osm": "way/34619038",
     "foto_provera": "2026-12-27",
@@ -8059,7 +8059,7 @@
     }
    },
    {
-    "naziv": "通天閣",
+    "naziv": "Kula Cutenkaku",
     "naziv_en": "Tsūtenkaku",
     "osm": "way/254319878",
     "foto_provera": "2026-12-27",
@@ -8072,7 +8072,7 @@
     }
    },
    {
-    "naziv": "アメリカ村",
+    "naziv": "Četvrt Amerika-mura",
     "naziv_en": "American Village",
     "osm": "node/4586410090",
     "foto_provera": "2026-12-27",
@@ -8085,13 +8085,13 @@
     }
    },
    {
-    "naziv": "道頓堀グリコサイン",
+    "naziv": "Svetleća reklama Gliko, Dotonbori",
     "naziv_en": "Glico Man Sign",
     "osm": "node/3507545614",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "大阪歴史博物館",
+    "naziv": "Muzej istorije Osake",
     "naziv_en": "Osaka Museum of History",
     "osm": "node/4920617728",
     "foto_provera": "2026-12-27",
@@ -8104,7 +8104,7 @@
     }
    },
    {
-    "naziv": "大阪市立美術館",
+    "naziv": "Gradski muzej umetnosti",
     "naziv_en": "Osaka Municipal Museum of Art",
     "osm": "way/173693696",
     "foto_provera": "2026-12-27",
@@ -8238,7 +8238,7 @@
   "lon": 46.68,
   "znamenitosti": [
    {
-    "naziv": "قلعة المصمك",
+    "naziv": "Tvrđava Al Masmak",
     "naziv_en": "Al Masmak Palace",
     "osm": "way/1385940120",
     "foto_provera": "2026-12-27",
@@ -8251,13 +8251,13 @@
     }
    },
    {
-    "naziv": "الطريف",
+    "naziv": "Stari grad At Turaif, Dirija",
     "naziv_en": "At-Turaif District in ad-Dir'iyah",
     "osm": "way/978220391",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "المتحف الوطني السعودي",
+    "naziv": "Nacionalni muzej Saudijske Arabije",
     "naziv_en": "National Museum of Saudi Arabia",
     "osm": "relation/6196003",
     "foto_provera": "2026-12-27",
@@ -8270,19 +8270,19 @@
     }
    },
    {
-    "naziv": "مهد آل سعود",
+    "naziv": "Rodno mesto dinastije Saud",
     "naziv_en": "Birthplace of the House of Saud",
     "osm": "node/13415346082",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "قصر المربع",
+    "naziv": "Palata Muraba",
     "naziv_en": "Murraba Palace",
     "osm": "relation/239102",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "قصر اليمامة",
+    "naziv": "Palata Jamama",
     "naziv_en": "Yamamah Palace",
     "osm": "way/329990284",
     "foto_provera": "2026-12-27"
@@ -8513,7 +8513,7 @@
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "एल्बर्ट हॉल",
+    "naziv": "Muzej Albert Hol",
     "naziv_en": "Albert Hall",
     "osm": "node/1496872519",
     "foto_provera": "2026-12-27"
@@ -8666,7 +8666,7 @@
   "lon": 135.77,
   "znamenitosti": [
    {
-    "naziv": "清水寺",
+    "naziv": "Hram Kijomizu",
     "naziv_en": "Kiyomizu-dera",
     "osm": "way/336641107",
     "foto_provera": "2026-12-27",
@@ -8679,7 +8679,7 @@
     }
    },
    {
-    "naziv": "下鴨神社",
+    "naziv": "Svetilište Šimogamo",
     "naziv_en": "Shimogamo Shrine",
     "osm": "way/98106488",
     "foto_provera": "2026-12-27",
@@ -8692,7 +8692,7 @@
     }
    },
    {
-    "naziv": "二条城",
+    "naziv": "Zamak Nidžo",
     "naziv_en": "Nijō Castle",
     "osm": "way/57111281",
     "foto_provera": "2026-12-27",
@@ -8705,7 +8705,7 @@
     }
    },
    {
-    "naziv": "京都御所",
+    "naziv": "Carska palata",
     "naziv_en": "Kyoto Imperial Palace",
     "osm": "way/554879249",
     "foto_provera": "2026-12-27",
@@ -8718,13 +8718,13 @@
     }
    },
    {
-    "naziv": "仁和寺",
-    "naziv_en": "Ninna temple",
+    "naziv": "Hram Nina",
+    "naziv_en": "Ninna-ji",
     "osm": "way/98103060",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "龍安寺",
+    "naziv": "Hram Rjoan i kameni vrt",
     "naziv_en": "Ryōan-ji",
     "osm": "way/98103477",
     "foto_provera": "2026-12-27",
@@ -9120,7 +9120,7 @@
     }
    },
    {
-    "naziv": "ভিক্টোরিয়া মেমোরিয়াল হল",
+    "naziv": "Viktorijin memorijal",
     "naziv_en": "Victoria Memorial",
     "osm": "way/36165294",
     "foto_provera": "2026-12-27",
@@ -9251,19 +9251,19 @@
   "lon": 34.78,
   "znamenitosti": [
    {
-    "naziv": "תל יונה",
+    "naziv": "Brdo Tel Jona",
     "naziv_en": "Tel Yona",
     "osm": "node/278474037",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "תל קנה",
+    "naziv": "Brdo Tel Kana",
     "naziv_en": "Tel Kana",
     "osm": "node/278477721",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "תל זיתון",
+    "naziv": "Brdo Tel Zeton",
     "naziv_en": "Tel Zeton",
     "osm": "node/278478093",
     "foto_provera": "2026-12-27",
@@ -9276,7 +9276,7 @@
     }
    },
    {
-    "naziv": "בית בן גוריון",
+    "naziv": "Kuća Ben-Guriona",
     "naziv_en": "Ben Gurion House",
     "osm": "node/412398150",
     "foto_provera": "2026-12-27",
@@ -9289,13 +9289,13 @@
     }
    },
    {
-    "naziv": "מוזיאון האצ\"ל בתש\"ח",
+    "naziv": "Muzej Ecel",
     "naziv_en": "Etzel Museum",
     "osm": "node/735827234",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "המצודה האשורית",
+    "naziv": "Asirska tvrđava",
     "naziv_en": "The Assyrian Fortress",
     "osm": "node/824101267",
     "foto_provera": "2026-12-27"
@@ -9333,7 +9333,7 @@
   "lon": 32.42,
   "znamenitosti": [
    {
-    "naziv": "Τάφοι των Βασιλέων",
+    "naziv": "Grobnice kraljeva",
     "naziv_en": "Tombs of the Kings",
     "osm": "relation/13970957",
     "foto_provera": "2026-12-27"
@@ -9364,15 +9364,9 @@
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "Μάα - Αρχαιολογικός Χώρος και Μουσείο Παλαιόκαστρου",
+    "naziv": "Arheološko nalazište i muzej Paleokastro",
     "naziv_en": "Maa Palaeokastro Archaeological Site and Museum",
     "osm": "node/267191236",
-    "foto_provera": "2026-12-27"
-   },
-   {
-    "naziv": "Τάφος",
-    "naziv_en": "Kings Tomb 8",
-    "osm": "node/564686199",
     "foto_provera": "2026-12-27"
    }
   ],
@@ -9443,7 +9437,7 @@
     }
    },
    {
-    "naziv": "हुमायूँ का मकबरा",
+    "naziv": "Humajunov mauzolej",
     "naziv_en": "Humayun's Tomb",
     "osm": "way/220385654",
     "foto_provera": "2026-12-27"
@@ -9608,17 +9602,17 @@
   "lon": 102.63,
   "znamenitosti": [
    {
-    "naziv": "ປະຕູໄຊ",
+    "naziv": "Kapija pobede Patuksaj",
     "naziv_en": "Patuxai",
     "osm": "way/41566774"
    },
    {
-    "naziv": "ທາດຫຼວງ",
+    "naziv": "Zlatna stupa Tat Luang",
     "naziv_en": "That Luang",
     "osm": "relation/273288"
    },
    {
-    "naziv": "ຫໍພິພິທະພັນແຫ່ງຊາດລາວ",
+    "naziv": "Nacionalni muzej Laosa",
     "naziv_en": "Lao National Museum",
     "osm": "way/549654627"
    }
@@ -9646,7 +9640,7 @@
   "lon": 136.91,
   "znamenitosti": [
    {
-    "naziv": "名古屋城",
+    "naziv": "Zamak u Nagoji",
     "naziv_en": "Nagoya Castle",
     "osm": "node/12818799098",
     "foto_provera": "2026-12-27",
@@ -9659,19 +9653,19 @@
     }
    },
    {
-    "naziv": "名古屋市科学館",
+    "naziv": "Muzej nauke",
     "naziv_en": "Nagoya Science Museum",
     "osm": "way/942000435",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "名古屋海洋博物館・南極観測船ふじ",
+    "naziv": "Brod-muzej Fudži",
     "naziv_en": "Fuji Antarctic Museum",
     "osm": "node/1423951030",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "あいち航空ミュージアム",
+    "naziv": "Muzej avijacije Aiči",
     "naziv_en": "Aichi Museum of Flight",
     "osm": "node/11949696957",
     "foto_provera": "2026-12-27",
@@ -9684,14 +9678,14 @@
     }
    },
    {
-    "naziv": "スカイプロムナード",
+    "naziv": "Vidikovac Sky Promenade",
     "naziv_en": "Sky Promenade",
     "osm": "node/12003277976",
     "foto_provera": "2026-12-27"
    },
    {
-    "naziv": "八幡山古墳 (Hachimanyama Kofun(Burial mound))",
-    "naziv_en": "Hachimanyama Kofun(Burial mound)",
+    "naziv": "Drevna humka Hačimanjama",
+    "naziv_en": "Hachimanyama Kofun burial mound",
     "osm": "way/52163769",
     "foto_provera": "2026-12-27"
    }
@@ -9773,7 +9767,7 @@
   "lon": 35.22,
   "znamenitosti": [
    {
-    "naziv": "قبة الصخرة כיפת הסלע",
+    "naziv": "Kupola na steni",
     "naziv_en": "Dome of the Rock",
     "osm": "way/4709536",
     "foto_provera": "2026-12-27",
@@ -9786,7 +9780,7 @@
     }
    },
    {
-    "naziv": "מגדל דוד",
+    "naziv": "Davidova kula",
     "naziv_en": "Tower of David",
     "osm": "relation/136164",
     "foto_provera": "2026-12-27",
@@ -9799,7 +9793,7 @@
     }
    },
    {
-    "naziv": "שער ציון",
+    "naziv": "Sionska kapija",
     "naziv_en": "Zion Gate",
     "osm": "node/5003920348",
     "foto_provera": "2026-12-27",
@@ -9812,7 +9806,7 @@
     }
    },
    {
-    "naziv": "בית חסדא",
+    "naziv": "Banja Vitezda",
     "naziv_en": "Pool of Bethesda",
     "osm": "way/126864878",
     "foto_provera": "2026-12-27",
@@ -9825,7 +9819,7 @@
     }
    },
    {
-    "naziv": "باب العامود",
+    "naziv": "Kapija Damaska",
     "naziv_en": "Damascus Gate",
     "osm": "way/616186088",
     "foto_provera": "2026-12-27",
@@ -9838,7 +9832,7 @@
     }
    },
    {
-    "naziv": "השער החדש",
+    "naziv": "Nova kapija",
     "naziv_en": "New Gate",
     "osm": "node/561085431",
     "foto_provera": "2026-12-27",

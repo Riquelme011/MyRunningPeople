@@ -250,6 +250,12 @@ def test_slika_sezone():
     for p in ("moja-sezona/", "en/my-season/"): assert s[p].count("data-nacrt=") == 3 and "/slika-sezone.js" in s[p] and "/alati.js" in s[p]
     assert (sajt.K / "dist/slika-sezone.js").exists() and d["maraton-u-rigi-2027"]["foto"].count(",") >= 1
 
+def test_nazivi_latinicom():
+    """Znamenitosti se ne ispisuju na hindu, kineskom, arapskom ili ćirilici."""
+    import osvezi
+    lose = [(k, z["naziv"]) for k, g in sajt.js("podaci/gradovi.json").items() for z in g["znamenitosti"] if not osvezi.citljivo(z["naziv"] + z.get("naziv_en", ""))]
+    assert not lose and osvezi.citljivo("Đenova, Alcázar, São") and not osvezi.citljivo("एल्बर्ट हॉल")
+
 def test_od_hip_hopa():
     """Priča o My People izlazi 18. februara, na oba jezika, sa slikama u tekstu."""
     _, a = sajt.napravi(date(2027, 2, 17)); _, b = sajt.napravi(date(2027, 2, 18)); p = "blog/od-hip-hopa-do-trcanja/"

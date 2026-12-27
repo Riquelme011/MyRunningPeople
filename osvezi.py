@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urljoin
 from urllib.robotparser import RobotFileParser
-import drzave, requests, yaml
+import drzave, kartice, requests, yaml
 from bs4 import BeautifulSoup
 
 P = Path(__file__).parent / "podaci"
@@ -169,6 +169,10 @@ def geokodiraj(grad, kod=None):
     x = r.json()[0]; k = x["address"]["country_code"]
     return dict(en=x.get("name") or grad if k in STRANE else grad, drzava=(DRZAVE | STRANE)[k], kod=k, lat=round(float(x["lat"]), 4), lon=round(float(x["lon"]), 4), znamenitosti=[])
 
+def citljivo(s):
+    """Sva slova su latinična, pa naziv može da pročita svako."""
+    return all(not c.isalpha() or unicodedata.name(c, "").startswith(("LATIN", "MODIFIER", "FEMININE", "MASCULINE")) for c in s)
+
 def znamenitosti(g):
     """Najpoznatija mesta oko grada iz OpenStreetMap-a; što više prevoda imena, to je mesto poznatije."""
     o = f"(around:12000,{g['lat']},{g['lon']})"
@@ -177,9 +181,10 @@ def znamenitosti(g):
     r.raise_for_status(); time.sleep(3)
     vidjeno, out = set(), []
     for e in sorted(r.json()["elements"], key=lambda e: -sum(k.startswith("name:") for k in e["tags"])):
-        t = e["tags"]; ime = t.get("name:sr-Latn") or t["name"]
-        if t["wikidata"] in vidjeno: continue
-        vidjeno.add(t["wikidata"]); out.append({"naziv": ime, "naziv_en": t.get("name:en") or ime, "osm": f"{e['type']}/{e['id']}"})
+        t = e["tags"]; en = next((x for x in (t.get("name:en"), t.get("int_name"), t["name"], kartice.latinicom(t["name"])) if x and citljivo(x)), None)
+        ime = next((x for x in (t.get("name:sr-Latn"), kartice.latinicom(t.get("name:sr", "")), t["name"], kartice.latinicom(t["name"]), en) if x and citljivo(x)), None)
+        if t["wikidata"] in vidjeno or not ime: continue        # ime samo na hindu, kineskom, arapskom i sl. ne prikazujemo
+        vidjeno.add(t["wikidata"]); out.append({"naziv": ime, "naziv_en": en or ime, "osm": f"{e['type']}/{e['id']}"})
     return out[:6]
 
 NIJE_OPREMA = re.compile(r"\b(bike|bicycle|saddle|cycling|cyclist|tour de france|e-bike|triathlon|swim\w*|roadtrailride|podcast|giveaway|deals?|sale|% off|coupon|cyber monday|black friday|gift guide|transgender|eligibility|doping|dopers?|hockey|drones?|boxing day|glp-1|weight|arrest\w*|murder\w*|dies|dead|death)\b", re.I)
