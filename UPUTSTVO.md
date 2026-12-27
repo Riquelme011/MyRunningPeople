@@ -158,3 +158,9 @@ Ručno dodaj samo ljude koji su ti rekli da žele mejlove.
 ## Šta se još samo pravi
 
 Strane po zemlji, mesecu i dužini, vodiči kroz gradove i vreme na dan trke prave se od kalendara. Kad dodaš trku, dobijaš ih bez dodatnog posla. Mapa (`static/mapa.svg`) se ne menja; pravi je `alati/napravi_mapu.py`.
+
+## Trke van našeg područja: odakle datumi
+- Glavni izvor je kalendar udruženja AIMS (https://aims-worldrunning.org/calendar.html, strane trka /races/BROJ.html). Datumi „tbc“ se ne upisuju. Putanju /events pravila tog sajta zabranjuju, pa se ne čita.
+- **ahotu.com se ne čita automatski**: njihov robots.txt zabranjuje AI čitače na celom sajtu. Trka koju vlasnik sam tamo nađe upisuje se tek kad se datum potvrdi kod organizatora.
+- Datum samo iz jednog izvora: `potvrdjeno: false`. Nova zemlja: red u `drzave.py`.
+- Trke dalje od 3000 km ne ulaze u nedeljni mejl ni na naslovnu, osim najvećih (`MAJORI` u `ideje.py`).
