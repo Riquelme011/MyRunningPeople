@@ -42,7 +42,7 @@ Može i bez uređivača: dodaj `.md` fajl u `sadrzaj/blog` po uzoru na postojeć
 **Zakazivanje**: svaki tekst sa budućim datumom čeka svoj dan i tada se sam objavi, u noći pre jutra tog datuma.
 
 ## 5. Dodavanje trke ručno
-Kopiraj jedan red u `podaci/trke.yml` i promeni podatke. Nov grad na našem području sajt sam nađe na mapi. Za drugi strani grad dodaj red i u `podaci/gradovi.json`.
+Kopiraj jedan red u `podaci/trke.yml` i promeni podatke. Nov grad na našem području sajt sam nađe na mapi. Za strani grad upiši i `drzava:` (kod zemlje, npr. `ma`), pa ga sajt sam nađe na mapi. Zemlja koje još nema u `drzave.py` traži jedan nov red tamo.
 
 ## 6. Zarada
 Otvori nalog u partnerskoj mreži, napravi partnerski link i zalepi ga u `podesavanja.yml` pod `partneri`, a na mesto ciljne adrese stavi `{url_kodiran}`. Primer oblika:

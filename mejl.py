@@ -8,6 +8,7 @@ TXT = {False: dict(ovaj="Ovog vikenda", sled="Sledećeg vikenda", red="Sledeće 
 def sastavi(trke, citanje, cfg, danas, vikendi, adresa, en=False):
     """trke su na traženom jeziku; citanje = [(naslov, opis, put, slika)]; adresa(put) daje putanju bez domena."""
     X = TXT[en]; a = lambda p: cfg["adresa"] + "/" + adresa(p); (v1, v2) = vikendi
+    trke = [t for t in trke if ideje.nadohvat(t)]
     izm = lambda od, do: [t for t in trke if t["datum"] <= do and t["kraj"] >= od][:8]
     prvi, drugi = izm(*v1), izm(*v2); imena = {t["slug"] for t in prvi + drugi}
     dalje = [t for t in trke if t["datum"] > v2[1] and t["slug"] not in imena][:max(0, 5 - len(imena))]

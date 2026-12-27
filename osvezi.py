@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urljoin
 from urllib.robotparser import RobotFileParser
-import requests, yaml
+import drzave, requests, yaml
 from bs4 import BeautifulSoup
 
 P = Path(__file__).parent / "podaci"
@@ -151,7 +151,7 @@ def osvezi_izvor(naziv, fn, trke, danas):
 
 DRZAVE = {"rs": "Srbija", "hr": "Hrvatska", "si": "Slovenija", "ba": "Bosna i Hercegovina", "me": "Crna Gora", "mk": "Severna Makedonija"}
 STRANE = {"al": "Albanija", "at": "Austrija", "bg": "Bugarska", "ch": "Švajcarska", "cz": "Češka", "de": "Nemačka", "es": "Španija", "fr": "Francuska", "gb": "Velika Britanija", "gr": "Grčka",
-    "hu": "Mađarska", "it": "Italija", "pl": "Poljska", "pt": "Portugal", "ro": "Rumunija", "sk": "Slovačka", "tr": "Turska"}
+    "hu": "Mađarska", "it": "Italija", "pl": "Poljska", "pt": "Portugal", "ro": "Rumunija", "sk": "Slovačka", "tr": "Turska"} | drzave.IMENA
 def prijavljene(x, gradovi):
     """Trke koje su prijavili organizatori, a vlasnik ih je odobrio na /upravljanje/."""
     f = lambda k: f"{k:g} km".replace(".", ","); po = {goli(g): g for g in gradovi}; out = []
@@ -493,7 +493,7 @@ def main():
     sacuvaj("automatski.json", trke)
 
     gradovi = ucitaj("gradovi.json"); rucne = yaml.safe_load((P / "trke.yml").read_text("utf-8")) or []
-    drz = {t["grad"]: t.get("drzava") for t in trke}
+    drz = {t["grad"]: t["drzava"] for t in trke + rucne if t.get("drzava")}
     for ime in sorted({t["grad"] for t in trke + rucne}):
         try:
             if ime not in gradovi:
@@ -523,6 +523,7 @@ def main():
         for t in rucne:
             if str(t.get("kraj", t["datum"])) < danas or not t.get("link"): continue
             try:
+                if "aims-worldrunning" in t["link"]: time.sleep(1)
                 if S.get(t["link"], timeout=30).status_code in (404, 410): upozorenja.append(f"Link ne radi: {t['naziv']} ({t['link']})")
             except requests.ConnectionError: upozorenja.append(f"Sajt se ne otvara: {t['naziv']} ({t['link']})")
             except requests.RequestException: pass

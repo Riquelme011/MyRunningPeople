@@ -66,7 +66,7 @@ if(nf&&lista)nf.addEventListener('submit',e=>{e.preventDefault();const f=new For
 const mapa=jedan('.mapa');
 if(mapa&&lista){const NS='http://www.w3.org/2000/svg',plat=jedan('.platno',mapa),iz=jedan('.izabrano',mapa),dug=sve('[data-prikaz]'),pocetak=iz.innerHTML;let svg,g,v,izabran='';
  const X=o=>(o+180)/360*1000,Y=a=>(.5-Math.log(Math.tan(Math.PI/4+a*Math.PI/360))/(2*Math.PI))*1000;
- const okvir=(z,j,i,s)=>({x:X(z),y:Y(s),w:X(i)-X(z),h:Y(j)-Y(s)}),P={region:okvir(12.8,40.6,24.6,47.4),evropa:okvir(-12,35,33,61),svet:okvir(-130,-40,155,71)};
+ const okvir=(z,j,i,s)=>({x:X(z),y:Y(s),w:X(i)-X(z),h:Y(j)-Y(s)}),P={region:okvir(12.8,40.6,24.6,47.4),evropa:okvir(-12,35,33,61),svet:okvir(-162,-46,164,71)};
  const uklopi=b=>{const r=plat.clientWidth/plat.clientHeight;let{x,y,w,h}=b;if(w/h<r){x-=(h*r-w)/2;w=h*r}else{y-=(w/r-h)/2;h=w/r}return{x,y,w,h}};
  const naredne=()=>{iz.innerHTML=pocetak;iz.append(...sve('.trka',lista).filter(r=>!r.hidden).slice(0,4).map(kartica));osvezi()};
  const tacke=()=>{const m=new Map();for(const r of sve('.trka',lista))if(!r.hidden&&r.dataset.lat){const k=r.dataset.lat+','+r.dataset.lon;m.has(k)||m.set(k,{k,x:X(+r.dataset.lon),y:Y(+r.dataset.lat),grad:r.dataset.grad,r:[]});m.get(k).r.push(r)}return[...m.values()]};

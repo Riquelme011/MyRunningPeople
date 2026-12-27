@@ -2,8 +2,8 @@
 from datetime import timedelta
 MORE = {"Maslenica", "Pula", "Rovinj", "Rijeka", "Šibenik", "Split", "Zadar", "Dubrovnik", "Tivat", "Kotor", "Budva", "Bar", "Barselona", "Nica", "Valensija", "Alikante", "Malta", "Ibica", "Lisabon", "Atina", "Solun", "Venecija", "Kopenhagen", "Kejptaun", "Rio de Žaneiro", "Sidnej", "Istanbul", "Opatija", "Umag", "Poreč", "Makarska", "Hvar", "Portorož", "Kopar", "Burgas", "Varna", "Konstanca", "Drač"}
 MAJORI = {"Tokio", "Boston", "London", "Berlin", "Čikago", "Njujork", "Sidnej"}
-EXYU = {"Srbija", "Hrvatska", "Slovenija", "Bosna i Hercegovina", "Crna Gora", "Severna Makedonija"}
-VAN_EVROPE = {"SAD", "Japan", "Australija", "Južna Afrika", "Brazil"}
+from drzave import EXYU, VAN_EVROPE
+nadohvat = lambda t: t["km"] is None or t["km"] <= 3000 or t["grad"] in MAJORI      # za mejl, naslovnu i nedeljni pregled: Evropa i okolina, a iz sveta samo najveće
 ulica = lambda t: t["vrsta"] == "ulica"
 evropa = lambda t: t["g"]["drzava"] and t["g"]["drzava"] not in VAN_EVROPE and t["g"]["drzava"] not in EXYU
 def prijatno(t):

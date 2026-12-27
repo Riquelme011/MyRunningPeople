@@ -6796,5 +6796,1541 @@
    }
   },
   "osm_provera": "2026-12-27"
+ },
+ "Čenaj": {
+  "en": "Chennai",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 13.08,
+  "lon": 80.27,
+  "znamenitosti": []
+ },
+ "Bangkok": {
+  "en": "Bangkok",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 13.75,
+  "lon": 100.5,
+  "znamenitosti": []
+ },
+ "Taipej": {
+  "en": "Taipei",
+  "drzava": "Tajvan",
+  "kod": "tw",
+  "lat": 25.03,
+  "lon": 121.56,
+  "znamenitosti": []
+ },
+ "Sjamen": {
+  "en": "Xiamen",
+  "drzava": "Kina",
+  "kod": "cn",
+  "lat": 24.48,
+  "lon": 118.09,
+  "znamenitosti": []
+ },
+ "Čungking": {
+  "en": "Chongqing",
+  "drzava": "Kina",
+  "kod": "cn",
+  "lat": 29.56,
+  "lon": 106.55,
+  "znamenitosti": []
+ },
+ "Merida": {
+  "en": "Mérida",
+  "drzava": "Meksiko",
+  "kod": "mx",
+  "lat": 20.97,
+  "lon": -89.62,
+  "znamenitosti": []
+ },
+ "Doha": {
+  "en": "Doha",
+  "drzava": "Katar",
+  "kod": "qa",
+  "lat": 25.29,
+  "lon": 51.53,
+  "znamenitosti": []
+ },
+ "Hjuston": {
+  "en": "Houston",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 29.76,
+  "lon": -95.37,
+  "znamenitosti": []
+ },
+ "Hongkong": {
+  "en": "Hong Kong",
+  "drzava": "Hongkong",
+  "kod": "hk",
+  "lat": 22.3,
+  "lon": 114.17,
+  "znamenitosti": []
+ },
+ "Mumbaj": {
+  "en": "Mumbai",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 19.08,
+  "lon": 72.88,
+  "znamenitosti": []
+ },
+ "Dubai": {
+  "en": "Dubai",
+  "drzava": "Ujedinjeni Arapski Emirati",
+  "kod": "ae",
+  "lat": 25.2,
+  "lon": 55.27,
+  "znamenitosti": []
+ },
+ "Buriram": {
+  "en": "Buriram",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 14.99,
+  "lon": 103.1,
+  "znamenitosti": []
+ },
+ "Nikozija": {
+  "en": "Nicosia",
+  "drzava": "Kipar",
+  "kod": "cy",
+  "lat": 35.17,
+  "lon": 33.36,
+  "znamenitosti": []
+ },
+ "Maskat": {
+  "en": "Muscat",
+  "drzava": "Oman",
+  "kod": "om",
+  "lat": 23.59,
+  "lon": 58.41,
+  "znamenitosti": []
+ },
+ "Ras el Hajma": {
+  "en": "Ras Al Khaimah",
+  "drzava": "Ujedinjeni Arapski Emirati",
+  "kod": "ae",
+  "lat": 25.8,
+  "lon": 55.97,
+  "znamenitosti": []
+ },
+ "Marakeš": {
+  "en": "Marrakesh",
+  "drzava": "Maroko",
+  "kod": "ma",
+  "lat": 31.63,
+  "lon": -7.99,
+  "znamenitosti": []
+ },
+ "Funšal": {
+  "en": "Funchal",
+  "drzava": "Portugal",
+  "kod": "pt",
+  "lat": 32.65,
+  "lon": -16.91,
+  "znamenitosti": []
+ },
+ "Osaka": {
+  "en": "Osaka",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 34.69,
+  "lon": 135.5,
+  "znamenitosti": []
+ },
+ "Majami": {
+  "en": "Miami",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 25.76,
+  "lon": -80.19,
+  "znamenitosti": []
+ },
+ "Rijad": {
+  "en": "Riyadh",
+  "drzava": "Saudijska Arabija",
+  "kod": "sa",
+  "lat": 24.71,
+  "lon": 46.68,
+  "znamenitosti": []
+ },
+ "Moši": {
+  "en": "Moshi",
+  "drzava": "Tanzanija",
+  "kod": "tz",
+  "lat": -3.35,
+  "lon": 37.34,
+  "znamenitosti": []
+ },
+ "Kaskais": {
+  "en": "Cascais",
+  "drzava": "Portugal",
+  "kod": "pt",
+  "lat": 38.7,
+  "lon": -9.42,
+  "znamenitosti": []
+ },
+ "Verona": {
+  "en": "Verona",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.44,
+  "lon": 10.99,
+  "znamenitosti": []
+ },
+ "Džajpur": {
+  "en": "Jaipur",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 26.91,
+  "lon": 75.79,
+  "znamenitosti": []
+ },
+ "Avasa": {
+  "en": "Hawassa",
+  "drzava": "Etiopija",
+  "kod": "et",
+  "lat": 7.06,
+  "lon": 38.48,
+  "znamenitosti": []
+ },
+ "Ostin": {
+  "en": "Austin",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 30.27,
+  "lon": -97.74,
+  "znamenitosti": []
+ },
+ "Kjoto": {
+  "en": "Kyoto",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 35.01,
+  "lon": 135.77,
+  "znamenitosti": []
+ },
+ "Sevilja": {
+  "en": "Seville",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 37.39,
+  "lon": -5.98,
+  "znamenitosti": []
+ },
+ "Napulj": {
+  "en": "Naples",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 40.85,
+  "lon": 14.27,
+  "znamenitosti": []
+ },
+ "Gvadalahara": {
+  "en": "Guadalajara",
+  "drzava": "Meksiko",
+  "kod": "mx",
+  "lat": 20.67,
+  "lon": -103.35,
+  "znamenitosti": []
+ },
+ "Karakas": {
+  "en": "Caracas",
+  "drzava": "Venecuela",
+  "kod": "ve",
+  "lat": 10.48,
+  "lon": -66.9,
+  "znamenitosti": []
+ },
+ "Kolkata": {
+  "en": "Kolkata",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 22.57,
+  "lon": 88.36,
+  "znamenitosti": []
+ },
+ "Ahmedabad": {
+  "en": "Ahmedabad",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 23.02,
+  "lon": 72.57,
+  "znamenitosti": []
+ },
+ "Tel Aviv": {
+  "en": "Tel Aviv",
+  "drzava": "Izrael",
+  "kod": "il",
+  "lat": 32.08,
+  "lon": 34.78,
+  "znamenitosti": []
+ },
+ "Pafos": {
+  "en": "Paphos",
+  "drzava": "Kipar",
+  "kod": "cy",
+  "lat": 34.77,
+  "lon": 32.42,
+  "znamenitosti": []
+ },
+ "Tegu": {
+  "en": "Daegu",
+  "drzava": "Južna Koreja",
+  "kod": "kr",
+  "lat": 35.87,
+  "lon": 128.6,
+  "znamenitosti": []
+ },
+ "Nju Delhi": {
+  "en": "New Delhi",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 28.61,
+  "lon": 77.21,
+  "znamenitosti": []
+ },
+ "Los Anđeles": {
+  "en": "Los Angeles",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 34.05,
+  "lon": -118.24,
+  "znamenitosti": []
+ },
+ "Vijentijan": {
+  "en": "Vientiane",
+  "drzava": "Laos",
+  "kod": "la",
+  "lat": 17.97,
+  "lon": 102.63,
+  "znamenitosti": []
+ },
+ "Nagoja": {
+  "en": "Nagoya",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 35.18,
+  "lon": 136.91,
+  "znamenitosti": []
+ },
+ "Indor": {
+  "en": "Indore",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 22.72,
+  "lon": 75.86,
+  "znamenitosti": []
+ },
+ "Jerusalim": {
+  "en": "Jerusalem",
+  "drzava": "Izrael",
+  "kod": "il",
+  "lat": 31.78,
+  "lon": 35.22,
+  "znamenitosti": []
+ },
+ "Vašington": {
+  "en": "Washington, D.C.",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 38.91,
+  "lon": -77.04,
+  "znamenitosti": []
+ },
+ "Seul": {
+  "en": "Seoul",
+  "drzava": "Južna Koreja",
+  "kod": "kr",
+  "lat": 37.57,
+  "lon": 126.98,
+  "znamenitosti": []
+ },
+ "Da Nang": {
+  "en": "Da Nang",
+  "drzava": "Vijetnam",
+  "kod": "vn",
+  "lat": 16.05,
+  "lon": 108.21,
+  "znamenitosti": []
+ },
+ "Novi Taipej": {
+  "en": "New Taipei City",
+  "drzava": "Tajvan",
+  "kod": "tw",
+  "lat": 25.17,
+  "lon": 121.44,
+  "znamenitosti": []
+ },
+ "Kolombo": {
+  "en": "Colombo",
+  "drzava": "Šri Lanka",
+  "kod": "lk",
+  "lat": 6.93,
+  "lon": 79.85,
+  "znamenitosti": []
+ },
+ "Fes": {
+  "en": "Fez",
+  "drzava": "Maroko",
+  "kod": "ma",
+  "lat": 34.03,
+  "lon": -5.0,
+  "znamenitosti": []
+ },
+ "Antalija": {
+  "en": "Antalya",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 36.9,
+  "lon": 30.7,
+  "znamenitosti": []
+ },
+ "Mrtvo more": {
+  "en": "Dead Sea",
+  "drzava": "Jordan",
+  "kod": "jo",
+  "lat": 31.72,
+  "lon": 35.59,
+  "znamenitosti": []
+ },
+ "Limasol": {
+  "en": "Limassol",
+  "drzava": "Kipar",
+  "kod": "cy",
+  "lat": 34.68,
+  "lon": 33.04,
+  "znamenitosti": []
+ },
+ "Solun": {
+  "en": "Thessaloniki",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 40.64,
+  "lon": 22.94,
+  "znamenitosti": []
+ },
+ "Hobart": {
+  "en": "Hobart",
+  "drzava": "Australija",
+  "kod": "au",
+  "lat": -42.88,
+  "lon": 147.33,
+  "znamenitosti": []
+ },
+ "Brajton": {
+  "en": "Brighton",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 50.82,
+  "lon": -0.14,
+  "znamenitosti": []
+ },
+ "Sao Paulo": {
+  "en": "São Paulo",
+  "drzava": "Brazil",
+  "kod": "br",
+  "lat": -23.55,
+  "lon": -46.63,
+  "znamenitosti": []
+ },
+ "Roterdam": {
+  "en": "Rotterdam",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 51.92,
+  "lon": 4.48,
+  "znamenitosti": []
+ },
+ "Kanbera": {
+  "en": "Canberra",
+  "drzava": "Australija",
+  "kod": "au",
+  "lat": -35.28,
+  "lon": 149.13,
+  "znamenitosti": []
+ },
+ "Kluž-Napoka": {
+  "en": "Cluj-Napoca",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 46.77,
+  "lon": 23.59,
+  "znamenitosti": []
+ },
+ "Cirih": {
+  "en": "Zurich",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 47.38,
+  "lon": 8.54,
+  "znamenitosti": []
+ },
+ "Hanover": {
+  "en": "Hanover",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 52.37,
+  "lon": 9.73,
+  "znamenitosti": []
+ },
+ "Poznanj": {
+  "en": "Poznań",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 52.41,
+  "lon": 16.93,
+  "znamenitosti": []
+ },
+ "Hanja": {
+  "en": "Chania",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 35.51,
+  "lon": 24.02,
+  "znamenitosti": []
+ },
+ "Patra": {
+  "en": "Patras",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 38.25,
+  "lon": 21.73,
+  "znamenitosti": []
+ },
+ "Enshede": {
+  "en": "Enschede",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 52.22,
+  "lon": 6.9,
+  "znamenitosti": []
+ },
+ "Lođ": {
+  "en": "Łódź",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 51.76,
+  "lon": 19.46,
+  "znamenitosti": []
+ },
+ "Dušanbe": {
+  "en": "Dushanbe",
+  "drzava": "Tadžikistan",
+  "kod": "tj",
+  "lat": 38.56,
+  "lon": 68.79,
+  "znamenitosti": []
+ },
+ "Moskva": {
+  "en": "Moscow",
+  "drzava": "Rusija",
+  "kod": "ru",
+  "lat": 55.76,
+  "lon": 37.62,
+  "znamenitosti": []
+ },
+ "Almati": {
+  "en": "Almaty",
+  "drzava": "Kazahstan",
+  "kod": "kz",
+  "lat": 43.24,
+  "lon": 76.89,
+  "znamenitosti": []
+ },
+ "Krakov": {
+  "en": "Kraków",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.06,
+  "lon": 19.94,
+  "znamenitosti": []
+ },
+ "Nagano": {
+  "en": "Nagano",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 36.65,
+  "lon": 138.18,
+  "znamenitosti": []
+ },
+ "Padova": {
+  "en": "Padua",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.41,
+  "lon": 11.88,
+  "znamenitosti": []
+ },
+ "Rodos": {
+  "en": "Rhodes",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 36.44,
+  "lon": 28.22,
+  "znamenitosti": []
+ },
+ "Rimini": {
+  "en": "Rimini",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 44.06,
+  "lon": 12.57,
+  "znamenitosti": []
+ },
+ "Mančester": {
+  "en": "Manchester",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 53.48,
+  "lon": -2.24,
+  "znamenitosti": []
+ },
+ "Bergen": {
+  "en": "Bergen",
+  "drzava": "Norveška",
+  "kod": "no",
+  "lat": 60.39,
+  "lon": 5.32,
+  "znamenitosti": []
+ },
+ "Gdinja": {
+  "en": "Gdynia",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 54.52,
+  "lon": 18.53,
+  "znamenitosti": []
+ },
+ "Lagos": {
+  "en": "Lagos",
+  "drzava": "Nigerija",
+  "kod": "ng",
+  "lat": 6.52,
+  "lon": 3.38,
+  "znamenitosti": []
+ },
+ "Hamburg": {
+  "en": "Hamburg",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 53.55,
+  "lon": 9.99,
+  "znamenitosti": []
+ },
+ "Kaunas": {
+  "en": "Kaunas",
+  "drzava": "Litvanija",
+  "kod": "lt",
+  "lat": 54.9,
+  "lon": 23.9,
+  "znamenitosti": []
+ },
+ "Big Sur": {
+  "en": "Big Sur",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 36.27,
+  "lon": -121.81,
+  "znamenitosti": []
+ },
+ "Kali": {
+  "en": "Cali",
+  "drzava": "Kolumbija",
+  "kod": "co",
+  "lat": 3.45,
+  "lon": -76.53,
+  "znamenitosti": []
+ },
+ "Daljen": {
+  "en": "Dalian",
+  "drzava": "Kina",
+  "kod": "cn",
+  "lat": 38.91,
+  "lon": 121.61,
+  "znamenitosti": []
+ },
+ "Gifu": {
+  "en": "Gifu",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 35.42,
+  "lon": 136.76,
+  "znamenitosti": []
+ },
+ "Kazanj": {
+  "en": "Kazan",
+  "drzava": "Rusija",
+  "kod": "ru",
+  "lat": 55.8,
+  "lon": 49.11,
+  "znamenitosti": []
+ },
+ "Adelejd": {
+  "en": "Adelaide",
+  "drzava": "Australija",
+  "kod": "au",
+  "lat": -34.93,
+  "lon": 138.6,
+  "znamenitosti": []
+ },
+ "Belfast": {
+  "en": "Belfast",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 54.6,
+  "lon": -5.93,
+  "znamenitosti": []
+ },
+ "Mendosa": {
+  "en": "Mendoza",
+  "drzava": "Argentina",
+  "kod": "ar",
+  "lat": -32.89,
+  "lon": -68.84,
+  "znamenitosti": []
+ },
+ "Toronto": {
+  "en": "Toronto",
+  "drzava": "Kanada",
+  "kod": "ca",
+  "lat": 43.65,
+  "lon": -79.38,
+  "znamenitosti": []
+ },
+ "Vankuver": {
+  "en": "Vancouver",
+  "drzava": "Kanada",
+  "kod": "ca",
+  "lat": 49.28,
+  "lon": -123.12,
+  "znamenitosti": []
+ },
+ "Durban": {
+  "en": "Durban",
+  "drzava": "Južna Afrika",
+  "kod": "za",
+  "lat": -29.86,
+  "lon": 31.02,
+  "znamenitosti": []
+ },
+ "Helsinki": {
+  "en": "Helsinki",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 60.17,
+  "lon": 24.94,
+  "znamenitosti": []
+ },
+ "Lajden": {
+  "en": "Leiden",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 52.16,
+  "lon": 4.49,
+  "znamenitosti": []
+ },
+ "Ženeva": {
+  "en": "Geneva",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.2,
+  "lon": 6.14,
+  "znamenitosti": []
+ },
+ "Kota Kinabalu": {
+  "en": "Kota Kinabalu",
+  "drzava": "Malezija",
+  "kod": "my",
+  "lat": 5.98,
+  "lon": 116.07,
+  "znamenitosti": []
+ },
+ "Gaborone": {
+  "en": "Gaborone",
+  "drzava": "Bocvana",
+  "kod": "bw",
+  "lat": -24.65,
+  "lon": 25.91,
+  "znamenitosti": []
+ },
+ "Peking": {
+  "en": "Beijing",
+  "drzava": "Kina",
+  "kod": "cn",
+  "lat": 39.9,
+  "lon": 116.41,
+  "znamenitosti": []
+ },
+ "Santjago": {
+  "en": "Santiago",
+  "drzava": "Čile",
+  "kod": "cl",
+  "lat": -33.45,
+  "lon": -70.67,
+  "znamenitosti": []
+ },
+ "Lima": {
+  "en": "Lima",
+  "drzava": "Peru",
+  "kod": "pe",
+  "lat": -12.05,
+  "lon": -77.04,
+  "znamenitosti": []
+ },
+ "Salcburg": {
+  "en": "Salzburg",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 47.81,
+  "lon": 13.04,
+  "znamenitosti": []
+ },
+ "Vircburg": {
+  "en": "Würzburg",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 49.79,
+  "lon": 9.95,
+  "znamenitosti": []
+ },
+ "Landžou": {
+  "en": "Lanzhou",
+  "drzava": "Kina",
+  "kod": "cn",
+  "lat": 36.06,
+  "lon": 103.83,
+  "znamenitosti": []
+ },
+ "Stokholm": {
+  "en": "Stockholm",
+  "drzava": "Švedska",
+  "kod": "se",
+  "lat": 59.33,
+  "lon": 18.07,
+  "znamenitosti": []
+ },
+ "Namče Bazar": {
+  "en": "Namche Bazaar",
+  "drzava": "Nepal",
+  "kod": "np",
+  "lat": 27.81,
+  "lon": 86.71,
+  "znamenitosti": []
+ },
+ "Otava": {
+  "en": "Ottawa",
+  "drzava": "Kanada",
+  "kod": "ca",
+  "lat": 45.42,
+  "lon": -75.7,
+  "znamenitosti": []
+ },
+ "Edinburg": {
+  "en": "Edinburgh",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 55.95,
+  "lon": -3.19,
+  "znamenitosti": []
+ },
+ "Brizbejn": {
+  "en": "Brisbane",
+  "drzava": "Australija",
+  "kod": "au",
+  "lat": -27.47,
+  "lon": 153.03,
+  "znamenitosti": []
+ },
+ "Astana": {
+  "en": "Astana",
+  "drzava": "Kazahstan",
+  "kod": "kz",
+  "lat": 51.17,
+  "lon": 71.43,
+  "znamenitosti": []
+ },
+ "Kork": {
+  "en": "Cork",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 51.9,
+  "lon": -8.47,
+  "znamenitosti": []
+ },
+ "Oranjestad": {
+  "en": "Oranjestad",
+  "drzava": "Aruba",
+  "kod": "aw",
+  "lat": 12.52,
+  "lon": -70.03,
+  "znamenitosti": []
+ },
+ "Toršavn": {
+  "en": "Tórshavn",
+  "drzava": "Farska Ostrva",
+  "kod": "fo",
+  "lat": 62.01,
+  "lon": -6.77,
+  "znamenitosti": []
+ },
+ "San Dijego": {
+  "en": "San Diego",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 32.72,
+  "lon": -117.16,
+  "znamenitosti": []
+ },
+ "Vroclav": {
+  "en": "Wrocław",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 51.11,
+  "lon": 17.04,
+  "znamenitosti": []
+ },
+ "Puket": {
+  "en": "Phuket",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 7.98,
+  "lon": 98.33,
+  "znamenitosti": []
+ },
+ "Kigali": {
+  "en": "Kigali",
+  "drzava": "Ruanda",
+  "kod": "rw",
+  "lat": -1.95,
+  "lon": 30.06,
+  "znamenitosti": []
+ },
+ "Pnom Pen": {
+  "en": "Phnom Penh",
+  "drzava": "Kambodža",
+  "kod": "kh",
+  "lat": 11.56,
+  "lon": 104.92,
+  "znamenitosti": []
+ },
+ "Kito": {
+  "en": "Quito",
+  "drzava": "Ekvador",
+  "kod": "ec",
+  "lat": -0.18,
+  "lon": -78.47,
+  "znamenitosti": []
+ },
+ "Džakarta": {
+  "en": "Jakarta",
+  "drzava": "Indonezija",
+  "kod": "id",
+  "lat": -6.21,
+  "lon": 106.85,
+  "znamenitosti": []
+ },
+ "Džokjakarta": {
+  "en": "Yogyakarta",
+  "drzava": "Indonezija",
+  "kod": "id",
+  "lat": -7.8,
+  "lon": 110.36,
+  "znamenitosti": []
+ },
+ "San Luis Potosi": {
+  "en": "San Luis Potosí",
+  "drzava": "Meksiko",
+  "kod": "mx",
+  "lat": 22.16,
+  "lon": -100.99,
+  "znamenitosti": []
+ },
+ "Cermat": {
+  "en": "Zermatt",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.02,
+  "lon": 7.75,
+  "znamenitosti": []
+ },
+ "Gold Koust": {
+  "en": "Gold Coast",
+  "drzava": "Australija",
+  "kod": "au",
+  "lat": -28.02,
+  "lon": 153.4,
+  "znamenitosti": []
+ },
+ "Viktorijini vodopadi": {
+  "en": "Victoria Falls",
+  "drzava": "Zimbabve",
+  "kod": "zw",
+  "lat": -17.93,
+  "lon": 25.83,
+  "znamenitosti": []
+ },
+ "Sankt Peterburg": {
+  "en": "Saint Petersburg",
+  "drzava": "Rusija",
+  "kod": "ru",
+  "lat": 59.93,
+  "lon": 30.34,
+  "znamenitosti": []
+ },
+ "Kerns": {
+  "en": "Cairns",
+  "drzava": "Australija",
+  "kod": "au",
+  "lat": -16.92,
+  "lon": 145.77,
+  "znamenitosti": []
+ },
+ "Bogota": {
+  "en": "Bogotá",
+  "drzava": "Kolumbija",
+  "kod": "co",
+  "lat": 4.71,
+  "lon": -74.07,
+  "znamenitosti": []
+ },
+ "San Francisko": {
+  "en": "San Francisco",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 37.77,
+  "lon": -122.42,
+  "znamenitosti": []
+ },
+ "Panama": {
+  "en": "Panama City",
+  "drzava": "Panama",
+  "kod": "pa",
+  "lat": 8.98,
+  "lon": -79.52,
+  "znamenitosti": []
+ },
+ "Sijem Reap": {
+  "en": "Siem Reap",
+  "drzava": "Kambodža",
+  "kod": "kh",
+  "lat": 13.36,
+  "lon": 103.86,
+  "znamenitosti": []
+ },
+ "Male": {
+  "en": "Malé",
+  "drzava": "Maldivi",
+  "kod": "mv",
+  "lat": 4.18,
+  "lon": 73.51,
+  "znamenitosti": []
+ },
+ "Turku": {
+  "en": "Turku",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 60.45,
+  "lon": 22.27,
+  "znamenitosti": []
+ },
+ "Rejkjavik": {
+  "en": "Reykjavik",
+  "drzava": "Island",
+  "kod": "is",
+  "lat": 64.15,
+  "lon": -21.94,
+  "znamenitosti": []
+ },
+ "Hajderabad": {
+  "en": "Hyderabad",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 17.39,
+  "lon": 78.49,
+  "znamenitosti": []
+ },
+ "Stavanger": {
+  "en": "Stavanger",
+  "drzava": "Norveška",
+  "kod": "no",
+  "lat": 58.97,
+  "lon": 5.73,
+  "znamenitosti": []
+ },
+ "Meksiko Siti": {
+  "en": "Mexico City",
+  "drzava": "Meksiko",
+  "kod": "mx",
+  "lat": 19.43,
+  "lon": -99.13,
+  "znamenitosti": []
+ },
+ "Asunsion": {
+  "en": "Asunción",
+  "drzava": "Paragvaj",
+  "kod": "py",
+  "lat": -25.26,
+  "lon": -57.58,
+  "znamenitosti": []
+ },
+ "Pojak": {
+  "en": "Pauillac",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 45.2,
+  "lon": -0.75,
+  "znamenitosti": []
+ },
+ "Medeljin": {
+  "en": "Medellín",
+  "drzava": "Kolumbija",
+  "kod": "co",
+  "lat": 6.24,
+  "lon": -75.58,
+  "znamenitosti": []
+ },
+ "Leh": {
+  "en": "Leh",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 34.15,
+  "lon": 77.58,
+  "znamenitosti": []
+ },
+ "Talin": {
+  "en": "Tallinn",
+  "drzava": "Estonija",
+  "kod": "ee",
+  "lat": 59.44,
+  "lon": 24.75,
+  "znamenitosti": []
+ },
+ "Minster": {
+  "en": "Münster",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 51.96,
+  "lon": 7.63,
+  "znamenitosti": []
+ },
+ "Vilnjus": {
+  "en": "Vilnius",
+  "drzava": "Litvanija",
+  "kod": "lt",
+  "lat": 54.69,
+  "lon": 25.28,
+  "znamenitosti": []
+ },
+ "Šimkent": {
+  "en": "Shymkent",
+  "drzava": "Kazahstan",
+  "kod": "kz",
+  "lat": 42.34,
+  "lon": 69.6,
+  "znamenitosti": []
+ },
+ "Njukasl": {
+  "en": "Newcastle",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 54.98,
+  "lon": -1.61,
+  "znamenitosti": []
+ },
+ "Oslo": {
+  "en": "Oslo",
+  "drzava": "Norveška",
+  "kod": "no",
+  "lat": 59.91,
+  "lon": 10.75,
+  "znamenitosti": []
+ },
+ "Antverpen": {
+  "en": "Antwerp",
+  "drzava": "Belgija",
+  "kod": "be",
+  "lat": 51.22,
+  "lon": 4.4,
+  "znamenitosti": []
+ },
+ "Buenos Ajres": {
+  "en": "Buenos Aires",
+  "drzava": "Argentina",
+  "kod": "ar",
+  "lat": -34.6,
+  "lon": -58.38,
+  "znamenitosti": []
+ },
+ "Porto": {
+  "en": "Porto",
+  "drzava": "Portugal",
+  "kod": "pt",
+  "lat": 41.15,
+  "lon": -8.61,
+  "znamenitosti": []
+ },
+ "Udine": {
+  "en": "Udine",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 46.06,
+  "lon": 13.24,
+  "znamenitosti": []
+ },
+ "Bangalor": {
+  "en": "Bengaluru",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 12.97,
+  "lon": 77.59,
+  "znamenitosti": []
+ },
+ "Kišinjev": {
+  "en": "Chișinău",
+  "drzava": "Moldavija",
+  "kod": "md",
+  "lat": 47.01,
+  "lon": 28.86,
+  "znamenitosti": []
+ },
+ "Katmandu": {
+  "en": "Kathmandu",
+  "drzava": "Nepal",
+  "kod": "np",
+  "lat": 27.72,
+  "lon": 85.32,
+  "znamenitosti": []
+ },
+ "Lugano": {
+  "en": "Lugano",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.0,
+  "lon": 8.95,
+  "znamenitosti": []
+ },
+ "Odense": {
+  "en": "Odense",
+  "drzava": "Danska",
+  "kod": "dk",
+  "lat": 55.4,
+  "lon": 10.4,
+  "znamenitosti": []
+ },
+ "Krems": {
+  "en": "Krems",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 48.41,
+  "lon": 15.61,
+  "znamenitosti": []
+ },
+ "Trento": {
+  "en": "Trento",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 46.07,
+  "lon": 11.12,
+  "znamenitosti": []
+ },
+ "Tartu": {
+  "en": "Tartu",
+  "drzava": "Estonija",
+  "kod": "ee",
+  "lat": 58.38,
+  "lon": 26.73,
+  "znamenitosti": []
+ },
+ "Keln": {
+  "en": "Cologne",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 50.94,
+  "lon": 6.96,
+  "znamenitosti": []
+ },
+ "Košice": {
+  "en": "Košice",
+  "drzava": "Slovačka",
+  "kod": "sk",
+  "lat": 48.72,
+  "lon": 21.26,
+  "znamenitosti": []
+ },
+ "Katovice": {
+  "en": "Katowice",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.26,
+  "lon": 19.02,
+  "znamenitosti": []
+ },
+ "Ajndhoven": {
+  "en": "Eindhoven",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 51.44,
+  "lon": 5.48,
+  "znamenitosti": []
+ },
+ "Bregenc": {
+  "en": "Bregenz",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 47.5,
+  "lon": 9.75,
+  "znamenitosti": []
+ },
+ "Viktorija": {
+  "en": "Victoria, British Columbia",
+  "drzava": "Kanada",
+  "kod": "ca",
+  "lat": 48.43,
+  "lon": -123.37,
+  "znamenitosti": []
+ },
+ "Melburn": {
+  "en": "Melbourne",
+  "drzava": "Australija",
+  "kod": "au",
+  "lat": -37.81,
+  "lon": 144.96,
+  "znamenitosti": []
+ },
+ "Palma": {
+  "en": "Palma",
+  "drzava": "Španija",
+  "kod": "es",
+  "lat": 39.57,
+  "lon": 2.65,
+  "znamenitosti": []
+ },
+ "Kučing": {
+  "en": "Kuching",
+  "drzava": "Malezija",
+  "kod": "my",
+  "lat": 1.55,
+  "lon": 110.35,
+  "znamenitosti": []
+ },
+ "Dablin": {
+  "en": "Dublin",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 53.35,
+  "lon": -6.26,
+  "znamenitosti": []
+ },
+ "Lozana": {
+  "en": "Lausanne",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.52,
+  "lon": 6.63,
+  "znamenitosti": []
+ },
+ "Adis Abeba": {
+  "en": "Addis Ababa",
+  "drzava": "Etiopija",
+  "kod": "et",
+  "lat": 9.03,
+  "lon": 38.74,
+  "znamenitosti": []
+ },
+ "Amsterdam": {
+  "en": "Amsterdam",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 52.37,
+  "lon": 4.9,
+  "znamenitosti": []
+ },
+ "Frankfurt": {
+  "en": "Frankfurt",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 50.11,
+  "lon": 8.68,
+  "znamenitosti": []
+ },
+ "Lucern": {
+  "en": "Lucerne",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 47.05,
+  "lon": 8.31,
+  "znamenitosti": []
+ },
+ "Najrobi": {
+  "en": "Nairobi",
+  "drzava": "Kenija",
+  "kod": "ke",
+  "lat": -1.29,
+  "lon": 36.82,
+  "znamenitosti": []
+ },
+ "Šarm el Šeik": {
+  "en": "Sharm El Sheikh",
+  "drzava": "Egipat",
+  "kod": "eg",
+  "lat": 27.92,
+  "lon": 34.33,
+  "znamenitosti": []
+ },
+ "Samarkand": {
+  "en": "Samarkand",
+  "drzava": "Uzbekistan",
+  "kod": "uz",
+  "lat": 39.65,
+  "lon": 66.98,
+  "znamenitosti": []
+ },
+ "Ravena": {
+  "en": "Ravenna",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 44.42,
+  "lon": 12.2,
+  "znamenitosti": []
+ },
+ "Larnaka": {
+  "en": "Larnaca",
+  "drzava": "Kipar",
+  "kod": "cy",
+  "lat": 34.92,
+  "lon": 33.63,
+  "znamenitosti": []
+ },
+ "Brazilija": {
+  "en": "Brasília",
+  "drzava": "Brazil",
+  "kod": "br",
+  "lat": -15.79,
+  "lon": -47.88,
+  "znamenitosti": []
+ },
+ "Firenca": {
+  "en": "Florence",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 43.77,
+  "lon": 11.26,
+  "znamenitosti": []
+ },
+ "Bejrut": {
+  "en": "Beirut",
+  "drzava": "Liban",
+  "kod": "lb",
+  "lat": 33.89,
+  "lon": 35.5,
+  "znamenitosti": []
+ },
+ "Vilemstad": {
+  "en": "Willemstad",
+  "drzava": "Kurasao",
+  "kod": "cw",
+  "lat": 12.11,
+  "lon": -68.93,
+  "znamenitosti": []
+ },
+ "Zanzibar": {
+  "en": "Zanzibar",
+  "drzava": "Tanzanija",
+  "kod": "tz",
+  "lat": -6.16,
+  "lon": 39.2,
+  "znamenitosti": []
+ },
+ "Sijetl": {
+  "en": "Seattle",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 47.61,
+  "lon": -122.33,
+  "znamenitosti": []
+ },
+ "Tunis": {
+  "en": "Tunis",
+  "drzava": "Tunis",
+  "kod": "tn",
+  "lat": 36.81,
+  "lon": 10.18,
+  "znamenitosti": []
+ },
+ "Pune": {
+  "en": "Pune",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 18.52,
+  "lon": 73.86,
+  "znamenitosti": []
+ },
+ "San Hose": {
+  "en": "San José",
+  "drzava": "Kostarika",
+  "kod": "cr",
+  "lat": 9.93,
+  "lon": -84.08,
+  "znamenitosti": []
+ },
+ "Negril": {
+  "en": "Negril",
+  "drzava": "Jamajka",
+  "kod": "jm",
+  "lat": 18.27,
+  "lon": -78.35,
+  "znamenitosti": []
+ },
+ "Džordžtaun": {
+  "en": "George Town",
+  "drzava": "Kajmanska Ostrva",
+  "kod": "ky",
+  "lat": 19.29,
+  "lon": -81.38,
+  "znamenitosti": []
+ },
+ "Šangaj": {
+  "en": "Shanghai",
+  "drzava": "Kina",
+  "kod": "cn",
+  "lat": 31.23,
+  "lon": 121.47,
+  "znamenitosti": []
+ },
+ "Šendžen": {
+  "en": "Shenzhen",
+  "drzava": "Kina",
+  "kod": "cn",
+  "lat": 22.54,
+  "lon": 114.06,
+  "znamenitosti": []
+ },
+ "Honolulu": {
+  "en": "Honolulu",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 21.31,
+  "lon": -157.86,
+  "znamenitosti": []
+ },
+ "Abu Dabi": {
+  "en": "Abu Dhabi",
+  "drzava": "Ujedinjeni Arapski Emirati",
+  "kod": "ae",
+  "lat": 24.45,
+  "lon": 54.38,
+  "znamenitosti": []
+ },
+ "Čijang Maj": {
+  "en": "Chiang Mai",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 18.79,
+  "lon": 98.98,
+  "znamenitosti": []
  }
 }
