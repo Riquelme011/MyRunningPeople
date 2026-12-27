@@ -54,6 +54,28 @@ def runtrace(html, osnova="https://runtrace.net/"):
                            link=urljoin(osnova, prijava if prijava in putanje else "/" + sifra))
     return list(trke.values())
 
+def runtrace_duzine(html):
+    """Dužine iz padajućeg spiska staza na strani trke („BBKT 12K“, „5 km“). Tabela učesnika se preskače."""
+    soup, dist = BeautifulSoup(html, "html.parser"), set()
+    for x in soup(["table", "script", "style", "title"]): x.decompose()
+    for x in soup.stripped_strings:
+        if len(x) > 40 or re.search(r"štafet|relay|deca|dečj|kids|hod|šetnj|walk", x, re.I): continue
+        if re.search(r"polu-?maraton|half", x, re.I): dist.add(21.1); continue
+        for k in re.findall(r"(?<![\d.,])(\d{1,3}(?:[.,]\d{1,3})?)\s*(?:km|k)\b", x, re.I):
+            if 1 <= float(k.replace(",", ".")) <= 250: dist.add(round(float(k.replace(",", ".")), 1))
+    return [f"{k:g} km".replace(".", ",") for k in sorted({42.2 if 42 < k < 42.3 else 21.1 if 21 < k < 21.3 else k for k in dist})]
+
+def sa_duzinama(nove, stare, strana):
+    """Strana trke otvara se samo dok dužine nisu poznate, najviše 25 za noć."""
+    poznate = {t["id"]: t.get("distance") for t in stare}; n = 0
+    for t in nove:
+        t["distance"] = poznate.get(t["id"]) or []
+        if t["distance"] or n >= 25: continue
+        n += 1
+        try: t["distance"] = runtrace_duzine(strana(re.sub(r"/reg$", "", t["link"])))
+        except Exception as e: print("runtrace", t["id"], e)
+    return nove
+
 NIJE_TRCANJE = re.compile(r"hyrox|hybrid|granfondo|bicikl|triat|tour de|plivan|duatlon|\bmtb\b", re.I)
 def utrka(html, poznate, detalji, danas, osnova="https://www.utrka.com/"):
     """Tabela trka na utrka.com. Mesto i dužine su na strani trke, pa se nova trka otvara samo jednom."""
@@ -432,11 +454,11 @@ def male_slike():
 
 def main():
     danas = date.today().isoformat(); trke = ucitaj("automatski.json"); brojevi = {}
+    def detalji(url): time.sleep(2); return preuzmi(url)
     if CFG["izvori"].get("runtrace"):
-        trke, brojevi["RunTrace"] = osvezi_izvor("RunTrace", lambda: runtrace(preuzmi("https://runtrace.net/")), trke, danas)
+        trke, brojevi["RunTrace"] = osvezi_izvor("RunTrace", lambda: sa_duzinama([t for t in runtrace(preuzmi("https://runtrace.net/")) if t["datum"] >= danas], trke, detalji), trke, danas)
     if CFG["izvori"].get("utrka"):
         poznate = {t["id"]: t for t in trke}
-        def detalji(url): time.sleep(2); return preuzmi(url)
         trke, brojevi["Utrka.com"] = osvezi_izvor("Utrka.com", lambda: utrka(preuzmi("https://www.utrka.com/"), poznate, detalji, danas), trke, danas)
     for iz in CFG["izvori"].get("ical") or []:
         trke, brojevi[iz["naziv"]] = osvezi_izvor(iz["naziv"], lambda iz=iz: ical(preuzmi(iz["url"]), iz), trke, danas)

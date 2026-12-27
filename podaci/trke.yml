@@ -95,3 +95,33 @@
 - {naziv: "8. Divča Trail", naziv_en: "8th Divča Trail", datum: 2027-09-25, grad: "Divčibare", distance: [], vrsta: trail, link: "https://www.facebook.com/westserbiatrails/"}
 - {naziv: "Gledić Ultra Trail", datum: 2027-10-30, grad: "Gledićke planine", distance: ["8 km", "22 km", "58 km", "100 km"], vrsta: trail, link: "https://myrace.rs/eventzs/2027-10-30-gledic-ultra-trejl/", vreme: "06:00"}
 - {naziv: "11. Tuzlanski maraton", naziv_en: "11th Tuzla Marathon", datum: 2027-10-31, grad: "Tuzla", distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica, link: "https://tuzlanskimaraton.com/"}
+# Dodato 27. 12. 2026: datum potvrđen kod organizatora ili u bar dva kalendara, osim gde piše potvrdjeno: false.
+- {naziv: "57. Novogodišnja atletska trka Mrsać", naziv_en: "57th New Year Race in Mrsać", datum: 2027-01-02, grad: Kraljevo, drzava: rs, distance: ["3,4 km", "6,8 km"], vrsta: ulica, potvrdjeno: false, link: ""}
+- {naziv: Unusual maraton Sarajevo, naziv_en: "Unusual Marathon Sarajevo", datum: 2027-01-10, grad: Sarajevo, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica, link: "https://ontime-timing.com/en/upcoming-events/"}
+- {naziv: "14. Šidski novogodišnji maraton", naziv_en: "14th Šid New Year Marathon", datum: 2027-01-14, grad: Šid, drzava: rs, distance: ["17,3 km", "32,9 km", "43 km"], vrsta: trail, potvrdjeno: false, link: ""}
+- {naziv: Savinska Dubrava Night Mini Trail, datum: 2027-01-17, grad: Herceg Novi, drzava: me, distance: ["5 km"], vrsta: trail, link: ""}
+- {naziv: "4. Zimska humanitarna petica", naziv_en: "4th Winter Charity 5K, Odžaci", datum: 2027-01-31, grad: Odžaci, drzava: rs, distance: ["5 km"], vrsta: ulica, link: ""}
+- {naziv: KTJ trejl štafeta 2027, naziv_en: "KTJ Trail Relay 2027", datum: 2027-02-07, grad: Fruška gora, distance: ["5 km"], vrsta: trail, link: ""}
+- {naziv: Splitski maraton, naziv_en: "Split Marathon", datum: 2027-02-14, grad: Split, drzava: hr, distance: ["21,1 km", "42,2 km"], vrsta: ulica, link: "https://visitsplit.com/en/8045/split-marathon-2027", napomena: "Prateće trke su ranije tog vikenda.", napomena_en: "The side races are earlier that weekend."}
+- {naziv: Durmitor Winter Run, datum: 2027-02-27, grad: Žabljak, distance: ["11 km"], vrsta: trail, link: ""}
+- {naziv: "1. Ženska trka Novi Sad", naziv_en: "1st Novi Sad Women's Run", datum: 2027-03-06, grad: Novi Sad, distance: ["5 km"], vrsta: ulica, link: ""}
+- {naziv: "Ko je smestio Zeki trejleru, Inđija", naziv_en: "Zeka Trail, Inđija", datum: 2027-03-07, grad: Inđija, drzava: rs, distance: ["5,3 km", "11,4 km", "25,6 km"], vrsta: trail, potvrdjeno: false, link: ""}
+- {naziv: Mostar Run polumaraton, naziv_en: "Mostar Run Half Marathon", datum: 2027-03-20, grad: Mostar, drzava: ba, distance: ["21,1 km"], vrsta: ulica, vreme: "08:30", start: "Most Vojno–Potoci, Mostar", link: "https://mostar.run/", napomena: "Autobusi do starta polaze od 7:30 do 8:00 iz Ulice dr. Ante Starčevića. Brojevi se preuzimaju 18. i 19. marta, ne i na dan trke.", napomena_en: "Buses to the start leave from 7:30 to 8:00 from Dr. Ante Starčević Street. Bibs are collected on 18 and 19 March, not on race day."}
+- {naziv: Istria 100 by UTMB, datum: 2027-04-01, kraj: 2027-04-04, grad: Umag, drzava: hr, distance: ["21 km", "42 km", "69 km", "110 km", "168 km"], vrsta: trail, link: "https://istria.utmb.world/"}
+- {naziv: Zadar Night Run, datum: 2027-04-03, grad: Zadar, drzava: hr, distance: ["5 km", "10 km", "21,1 km"], vrsta: ulica, link: ""}
+- {naziv: Prolećni polumaraton Vivicittà u Budimpešti, naziv_en: "Vivicittà Spring Half Marathon, Budapest", datum: 2027-04-10, kraj: 2027-04-11, grad: Budimpešta, distance: ["7 km", "10 km", "21,1 km"], vrsta: ulica, link: "https://runinbudapest.com/"}
+- {naziv: Medun trail, datum: 2027-04-18, grad: Podgorica, distance: ["6 km"], vrsta: trail, link: ""}
+- {naziv: "5. Jablanik Trail", naziv_en: "5th Jablanik Trail", datum: 2027-04-25, grad: Valjevo, drzava: rs, distance: ["8,5 km", "17,1 km"], vrsta: trail, start: "Planinarski dom Krušik, Jablanik", link: "https://www.facebook.com/westserbiatrails/"}
+- {naziv: Tour de Hvar, datum: 2027-05-14, kraj: 2027-05-16, grad: Hvar, drzava: hr, distance: ["23 km", "50 km", "100 km"], vrsta: trail, link: "https://visithvar.hr/tour-de-hvar-2027-save-the-date-14-16-may/"}
+- {naziv: OneRun Beograd 2027, naziv_en: "OneRun Belgrade 2027", datum: 2027-05-22, grad: Beograd, vrsta: ulica, link: ""}
+- {naziv: "3. Mokra Gora Trail", naziv_en: "3rd Mokra Gora Trail", datum: 2027-05-29, grad: Mokra Gora, drzava: rs, distance: ["6 km", "12 km"], vrsta: trail, link: "https://www.facebook.com/westserbiatrails/"}
+- {naziv: "10. Gradac Vidra Trail", naziv_en: "10th Gradac Vidra Trail", datum: 2027-06-12, grad: Valjevo, drzava: rs, distance: ["9,6 km", "15,8 km"], vrsta: trail, start: "Degurić, Valjevo", link: "https://www.facebook.com/westserbiatrails/"}
+- {naziv: "Serbia Epic Hero, Vrnjačka Banja", datum: 2027-06-19, grad: Vrnjačka Banja, drzava: rs, distance: ["6 km", "10 km"], vrsta: trail, potvrdjeno: false, link: ""}
+- {naziv: "Serbia Epic Hero, Mionica", datum: 2027-06-26, kraj: 2027-06-27, grad: Mionica, drzava: rs, vrsta: trail, potvrdjeno: false, link: ""}
+- {naziv: Noćna desetka u Sarajevu, naziv_en: "Sarajevo 10K Night Run", datum: 2027-06-27, grad: Sarajevo, distance: ["10 km"], vrsta: ulica, link: "https://sarajevomarathon.ba/en/races/10k-night-run/86"}
+- {naziv: Splitski noćni polumaraton, naziv_en: "Split Night Half", datum: 2027-08-08, grad: Split, drzava: hr, distance: ["21,1 km"], vrsta: ulica, potvrdjeno: false, link: ""}
+- {naziv: "8. Bobija Trail", naziv_en: "8th Bobija Trail", datum: 2027-08-14, grad: Bobija, drzava: rs, distance: ["8,7 km", "16,2 km"], vrsta: trail, start: "Tornička Bobija", link: "https://www.facebook.com/westserbiatrails/"}
+- {naziv: "1. Gradac Night Trail", naziv_en: "1st Gradac Night Trail", datum: 2027-08-28, grad: Valjevo, drzava: rs, distance: ["9,6 km"], vrsta: trail, link: "https://www.facebook.com/westserbiatrails/"}
+- {naziv: Durmitor SkyRace, datum: 2027-09-04, grad: Žabljak, distance: ["16 km", "34 km"], vrsta: trail, vreme: "07:00", start: "Crno jezero, Žabljak", link: ""}
+- {naziv: Polumaraton u Budimpešti, naziv_en: "Budapest Half Marathon", datum: 2027-09-05, grad: Budimpešta, distance: ["21,1 km"], vrsta: ulica, link: "https://runinbudapest.com/"}
+- {naziv: Povlen Trail, datum: 2027-10-17, grad: Povlen, drzava: rs, distance: ["9,5 km", "16,3 km"], vrsta: trail, link: "https://www.facebook.com/westserbiatrails/"}

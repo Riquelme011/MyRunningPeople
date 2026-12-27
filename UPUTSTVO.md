@@ -99,6 +99,10 @@ Trkači šalju priče i slike na `/napisi-pricu/`. Čekaju te na `/upravljanje/`
 - **Ekipe za trčanje**: ekipa se prijavi na `/prijavi-ekipu/`, a ti je odobriš na `/upravljanje/`. One koje smo mi upisali su u `podaci/ekipe.yml`.
 - **Patike koje tek izlaze** su u `podaci/najave.yml`. Upisuje se samo ono što je brend javno objavio. Model sam nestaje kad mu prođe mesec izlaska.
 
+## Cene, dužine i uspon
+
+`podaci/dodaci.yml` dopunjava svaku trku, i ručnu i automatsku: dužine, uspon, cene prijave po rokovima i popunjena mesta. Ključ je kraj adrese trke. Cene se upisuju samo sa zvaničnog sajta, uz datum provere. Trke koje poskupljuju u naredne tri nedelje same izlaze na početnu stranu. Dužine trka sa RunTrace i Utrka.com noćno osvežavanje čita samo.
+
 ## Statistika i jutarnji dashboard
 
 Posete broji Cloudflare Web Analytics (kod je u `podesavanja.yml`, polje `statistika`). Zbirne brojeve za jutarnji dashboard daje `server/statistika.js` na tajnoj adresi. Za posete treba tajna `STATISTIKA_KLJUC` na Cloudflare-u (dozvola Account Analytics, samo čitanje) i broj naloga `NALOG` u `wrangler.jsonc`.

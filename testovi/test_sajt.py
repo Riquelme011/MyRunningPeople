@@ -174,3 +174,20 @@ def test_statistika_samo_na_javnim_stranama():
     bez = {str(f.relative_to("dist")) for f in Path("dist").rglob("*.html") if "cloudflareinsights" not in f.read_text("utf-8")}
     assert "index.html" not in bez and "en/index.html" not in bez and {"odjava/index.html", "upravljanje/index.html", "tim/index.html", "mejl/sr/index.html"} <= bez
     assert all("cloudflareinsights" not in f.read_text("utf-8") for f in Path("dist").rglob("*.html") if "data-odjava" in f.read_text("utf-8"))
+
+def test_runtrace_duzine():
+    h = "<title>X 9K</title><div><a>BBKT 12K</a><a>6,5 km</a><a>Štafeta 21 km</a><span>Polumaraton</span></div><table><tr><td>Ana 10K tim</td></tr></table>"
+    assert osvezi.runtrace_duzine(h) == ["6,5 km", "12 km", "21,1 km"]
+    nove = [dict(id="a", link="https://runtrace.net/a/reg"), dict(id="b", link="https://runtrace.net/b")]; otvoreno = []
+    osvezi.sa_duzinama(nove, [dict(id="a", distance=["5 km"])], lambda u: otvoreno.append(u) or h)
+    assert nove[0]["distance"] == ["5 km"] and otvoreno == ["https://runtrace.net/b"]
+
+def test_cene_i_uspon():
+    trke, strane = sajt.napravi(date(2026, 12, 27)); bg = next(t for t in trke if "beogradski-maraton" in t["slug"])
+    c = sajt.cena_trke(bg, date(2027, 2, 20), False)
+    assert c["rok"] == "1. marta" and c["dana"] == 9 and c["redovi"][0]["cene"][1] == ("21,1 km", "70 €")
+    assert sajt.cena_trke(bg, date(2027, 4, 5), False)["redovi"][0]["sada"] is False          # između dva roka prijava ne važi
+    assert sajt.cena_trke(bg, date(2027, 4, 5), False)["rok"] == "" and sajt.cena_trke(bg, date(2027, 4, 19), False) is None
+    assert sajt.cena_trke(bg, date(2027, 1, 1), True)["redovi"][0]["cene"][1] == ("21.1 km", "€70")
+    kljucevi = {t["slug"] for t in trke}
+    assert not [k for k in sajt.yml("podaci/dodaci.yml") if k[-4:] == "2027" and k not in kljucevi]

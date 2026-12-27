@@ -1,0 +1,59 @@
+# Dopunski podaci uz trke, i ručne i automatske. Ključ je kraj adrese trke na sajtu (myrunningpeople.com/trka/<ključ>/).
+# duzine: samo ako fale kod trke. visina: metara uspona po dužini. startovi, napomena, napomena_en: po potrebi.
+# cene: samo sa zvaničnog sajta. periodi idu redom, "do" je poslednji dan te cene (bez "do" = do zatvaranja prijava).
+# rasprodato: dužine za koje više nema mesta. Kad menjaš cene, promeni i "provereno".
+40-beogradski-maraton-i-evropsko-prvenstvo-u-trcanju-2027:
+  cene: {valuta: "€", izvor: "https://europeanrunningchampionships.com/", provereno: 2026-12-27, periodi: [
+    {do: 2027-02-28, "10 km": 65, "21,1 km": 70, "42,2 km": 80}, {do: 2027-03-31, "10 km": 75, "21,1 km": 80, "42,2 km": 90}, {od: 2027-04-14, do: 2027-04-18, "10 km": 85, "21,1 km": 90, "42,2 km": 100}]}
+  napomena: "Od 14. aprila prijava je moguća samo na sajmu trke."
+  napomena_en: "From 14 April you can enter only at the race expo."
+polumaraton-u-varsavi-2027:
+  cene: {valuta: "€", izvor: "https://polmaratonwarszawski.com/en/info-half-marathon/", provereno: 2026-12-27, periodi: [{do: 2026-12-31, "21,1 km": 68}, {do: 2027-01-31, "21,1 km": 80}, {do: 2027-03-13, "21,1 km": 105}]}
+  start: "Most Poniatowski, Varšava"
+  vreme: "11:00"
+maraton-u-rigi-2027:
+  cene: {valuta: "€", izvor: "https://rimirigamarathon.com/en/registration/", provereno: 2026-12-27, periodi: [
+    {do: 2026-12-31, "6 km": 17, "10 km": 22, "21,1 km": 39, "42,2 km": 61}, {do: 2027-02-28, "6 km": 20, "10 km": 29, "21,1 km": 46, "42,2 km": 71}, {do: 2027-04-30, "6 km": 26, "10 km": 31, "21,1 km": 56, "42,2 km": 80}, {do: 2027-05-13, "6 km": 29, "10 km": 39, "21,1 km": 64, "42,2 km": 89}]}
+ljubljanski-maraton-2027:
+  visina: {"21,1 km": 71, "42,2 km": 159}
+  cene: {valuta: "€", izvor: "https://ljubljanskimaraton.si/en/marathon", provereno: 2026-12-27, periodi: [
+    {do: 2026-12-31, "21,1 km": 50, "42,2 km": 55}, {do: 2027-03-31, "21,1 km": 59, "42,2 km": 65}, {do: 2027-05-31, "21,1 km": 65, "42,2 km": 69}, {do: 2027-07-31, "21,1 km": 69, "42,2 km": 75}, {do: 2027-08-31, "21,1 km": 79, "42,2 km": 85}, {do: 2027-09-15, "21,1 km": 85, "42,2 km": 89}]}
+mostar-run-polumaraton-2027:
+  cene: {valuta: "KM", izvor: "https://mostar.run/", provereno: 2026-12-27, periodi: [{do: 2027-01-31, "21,1 km": 80}, {do: 2027-02-28, "21,1 km": 90}, {"21,1 km": 120}]}
+sarajevski-polumaraton-2027:
+  cene: {valuta: "€", izvor: "https://sarajevomarathon.ba/en/races/persil-sarajevo-half-marathon/85", provereno: 2026-12-27, periodi: [{do: 2027-03-01, "21,1 km": 31}, {do: 2027-08-15, "21,1 km": 41}, {do: 2027-09-09, "21,1 km": 51}]}
+  vreme: "08:30"
+  start: "Marijin Dvor, Sarajevo"
+maraton-u-becu-2027:
+  rasprodato: ["21,1 km", "42,2 km"]
+  napomena: "Prijave za maraton i polumaraton zatvorene su u septembru 2026, jer su mesta popunjena. Trke na 5 i 10 km su u oktobru još bile otvorene."
+  napomena_en: "Entry for the marathon and half marathon closed in September 2026 because they were full. The 5 km and 10 km were still open in October."
+maraton-u-bratislavi-2027:
+  napomena: "Trka na 10 km je u subotu 10. aprila u 16:00, a maraton i polumaraton u nedelju 11. aprila u 9:00."
+  napomena_en: "The 10 km is on Saturday 10 April at 16:00. The marathon and half marathon are on Sunday 11 April at 9:00."
+  vreme: "09:00"
+  link: "https://bratislavamarathon.sk/en/event/bratislava-marathon"
+3-novogodisnji-mrazaton-2026: {duzine: ["5 km", "10 km"]}
+bbkt-2027: {duzine: ["3 km", "6 km", "12 km"], visina: {"6 km": 165, "12 km": 320}}
+10-decathlon-zimske-varazdinske-utrke-2027: {duzine: ["10 km", "21,1 km", "42,2 km"]}
+trka-svetog-trifuna-radmilovac-trail-2027: {duzine: ["5 km"]}
+love-run-beograd-2027: {duzine: ["5 km", "10 km"]}
+trka-jezera-tikvara-2027: {duzine: ["5 km", "10 km"]}
+rovinj-run-popolana-2027: {duzine: ["5 km", "10 km", "21,1 km"]}
+litice-oko-virovitice-trail-2027: {duzine: ["7 km", "14 km", "24 km"]}
+duga-resa-grin-run-2027: {duzine: ["3 km", "10 km"]}
+8-divca-trail-2027: {duzine: ["7,9 km", "17,7 km"], visina: {"7,9 km": 323, "17,7 km": 862}}
+10-zimski-nocni-polumaraton-2027: {duzine: ["5 km", "10 km", "21,1 km"]}
+durmitor-winter-run-2027: {visina: {"11 km": 450}}
+divca-winter-trail-2027: {visina: {"6,7 km": 320, "12,7 km": 650}}
+krali-marko-trails-2027: {duzine: ["13 km", "23 km", "40 km", "63 km"], visina: {"13 km": 780, "23 km": 1380, "40 km": 2330, "63 km": 3710}}
+avala-trail-2027: {visina: {"7,5 km": 300, "12 km": 520, "18 km": 790}}
+medun-trail-2027: {visina: {"6 km": 307}}
+boka-bay-trail-2027: {visina: {"7,5 km": 440, "16 km": 800, "34 km": 2050, "60 km": 3000, "83 km": 4100}}
+50-fruskogorski-maraton-2027: {visina: {"22 km": 900, "42 km": 2100, "59 km": 2250, "107 km": 4270, "134 km": 5950}}
+5-jablanik-trail-2027: {visina: {"8,5 km": 290, "17,1 km": 776}}
+10-gradac-vidra-trail-2027: {visina: {"9,6 km": 299, "15,8 km": 576}}
+sova-night-trail-2027: {visina: {"6,7 km": 320, "12,7 km": 650}}
+8-bobija-trail-2027: {visina: {"8,7 km": 269, "16,2 km": 683}}
+durmitor-skyrace-2027: {visina: {"16 km": 1000, "34 km": 3000}}
+povlen-trail-2027: {visina: {"9,5 km": 349, "16,3 km": 477}}

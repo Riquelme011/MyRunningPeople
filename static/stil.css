@@ -192,3 +192,6 @@ h1{font-size:clamp(32px,3.6vw,44px)}
 @media(max-width:599px){.vrh nav a[href$="/o-sajtu/"],.vrh nav a[href$="/about/"]{display:none}.vrh nav{justify-content:space-between;gap:9px}.vrh nav a{font-size:14.5px}.vrh nav a[href$="/shop/"]{padding-right:0}}
 .strava{background:var(--staza);color:#fff}.strava .dugme{margin:0}
 .traka-prijave.strava .dugme,.traka-prijave.strava .dugme:hover{background:var(--zuto);border-color:var(--zuto);color:#221512}
+.tabela{overflow-x:auto;margin-bottom:12px}.cene{border-collapse:collapse;font-variant-numeric:tabular-nums}.cene th,.cene td{padding:8px 22px 8px 0;text-align:left;border-bottom:1px solid var(--lin);white-space:nowrap}.cene th{font-size:15px;font-weight:600;color:var(--tih)}.cene .sada td{font-weight:700}.cene .sada td:first-child{box-shadow:inset 4px 0 var(--zuto);padding-left:12px}
+.uspon{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 28px}.uspon b{font:700 26px/1 "Barlow Condensed",sans-serif}.uspon span{color:var(--tih)}
+@media(max-width:760px){.cene{width:100%}.cene th,.cene td{padding-right:10px;font-size:16px}.cene th{font-size:14px}.cene td:first-child,.cene th:first-child{white-space:normal}}
