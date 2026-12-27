@@ -8059,7 +8059,24 @@
   "kod": "it",
   "lat": 45.44,
   "lon": 10.99,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Arena u Veroni",
+    "naziv_en": "Verona Arena"
+   },
+   {
+    "naziv": "Julijin balkon",
+    "naziv_en": "Juliet's House"
+   },
+   {
+    "naziv": "Trg Erbe",
+    "naziv_en": "Piazza delle Erbe"
+   },
+   {
+    "naziv": "Kula Lamberti",
+    "naziv_en": "Torre dei Lamberti"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "verona.webp",
@@ -8194,7 +8211,24 @@
   "kod": "it",
   "lat": 40.85,
   "lon": 14.27,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad Napulja",
+    "naziv_en": "Historic Centre of Naples"
+   },
+   {
+    "naziv": "Pompeja",
+    "naziv_en": "Pompeii"
+   },
+   {
+    "naziv": "Zamak Ovo",
+    "naziv_en": "Castel dell'Ovo"
+   },
+   {
+    "naziv": "Vezuv",
+    "naziv_en": "Mount Vesuvius"
+   }
+  ],
   "visina": 5,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -9297,7 +9331,20 @@
   "kod": "it",
   "lat": 45.41,
   "lon": 11.88,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Bazilika Svetog Antuna",
+    "naziv_en": "Basilica of Saint Anthony of Padua"
+   },
+   {
+    "naziv": "Kapela Skrovenji",
+    "naziv_en": "Scrovegni Chapel"
+   },
+   {
+    "naziv": "Prato dela Vale",
+    "naziv_en": "Prato della Valle"
+   }
+  ],
   "visina": 16,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -9337,7 +9384,16 @@
   "kod": "it",
   "lat": 44.06,
   "lon": 12.57,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Avgustov luk",
+    "naziv_en": "Arch of Augustus (Rimini)"
+   },
+   {
+    "naziv": "Tiberijev most",
+    "naziv_en": "Ponte di Tiberio"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "rimini.webp",
@@ -11861,7 +11917,16 @@
   "kod": "it",
   "lat": 44.42,
   "lon": 12.2,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Bazilika San Vitale",
+    "naziv_en": "Basilica of San Vitale"
+   },
+   {
+    "naziv": "Danteov grob",
+    "naziv_en": "Tomb of Dante"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "ravena.webp",
@@ -11941,7 +12006,24 @@
   "kod": "it",
   "lat": 43.77,
   "lon": 11.26,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala Santa Marija del Fjore",
+    "naziv_en": "Florence Cathedral"
+   },
+   {
+    "naziv": "Stari most",
+    "naziv_en": "Ponte Vecchio"
+   },
+   {
+    "naziv": "Galerija Ufici",
+    "naziv_en": "Uffizi Gallery"
+   },
+   {
+    "naziv": "Mikelanđelov trg",
+    "naziv_en": "Piazzale Michelangelo"
+   }
+  ],
   "visina": 78,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12421,5 +12503,362 @@
     "izvor": "https://sr.wikipedia.org/wiki/Ниш"
    }
   }
+ },
+ "Bergamo": {
+  "en": "Bergamo",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.6983,
+  "lon": 9.6773,
+  "znamenitosti": [
+   {
+    "naziv": "Gornji grad",
+    "naziv_en": "Città Alta"
+   },
+   {
+    "naziv": "Venecijanske zidine",
+    "naziv_en": "Venetian Walls"
+   },
+   {
+    "naziv": "Trg Vekja",
+    "naziv_en": "Piazza Vecchia"
+   }
+  ]
+ },
+ "Bolonja": {
+  "en": "Bologna",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 44.4938,
+  "lon": 11.3387,
+  "znamenitosti": [
+   {
+    "naziv": "Dve kule",
+    "naziv_en": "Two Towers"
+   },
+   {
+    "naziv": "Trg Mađore",
+    "naziv_en": "Piazza Maggiore"
+   },
+   {
+    "naziv": "Portici San Luka",
+    "naziv_en": "Portico di San Luca"
+   }
+  ]
+ },
+ "Monca": {
+  "en": "Monza",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.5845,
+  "lon": 9.2744,
+  "znamenitosti": [
+   {
+    "naziv": "Autodrom u Monci",
+    "naziv_en": "Autodromo Nazionale Monza"
+   },
+   {
+    "naziv": "Park u Monci",
+    "naziv_en": "Monza Park"
+   },
+   {
+    "naziv": "Kraljevska vila",
+    "naziv_en": "Royal Villa of Monza"
+   }
+  ]
+ },
+ "Breša": {
+  "en": "Brescia",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.5389,
+  "lon": 10.2204,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak u Breši",
+    "naziv_en": "Brescia Castle"
+   },
+   {
+    "naziv": "Santa Đulija",
+    "naziv_en": "Santa Giulia Museum"
+   },
+   {
+    "naziv": "Trg Lođa",
+    "naziv_en": "Piazza della Loggia"
+   }
+  ]
+ },
+ "Modena": {
+  "en": "Modena",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 44.6471,
+  "lon": 10.9252,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala i kula Girlandina",
+    "naziv_en": "Modena Cathedral"
+   },
+   {
+    "naziv": "Muzej Enca Ferarija",
+    "naziv_en": "Museo Enzo Ferrari"
+   },
+   {
+    "naziv": "Trg Grande",
+    "naziv_en": "Piazza Grande"
+   }
+  ]
+ },
+ "Torino": {
+  "en": "Turin",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.0703,
+  "lon": 7.6869,
+  "znamenitosti": [
+   {
+    "naziv": "Mole Antonelijana",
+    "naziv_en": "Mole Antonelliana"
+   },
+   {
+    "naziv": "Egipatski muzej",
+    "naziv_en": "Museo Egizio"
+   },
+   {
+    "naziv": "Kraljevska palata",
+    "naziv_en": "Royal Palace of Turin"
+   },
+   {
+    "naziv": "Park Valentino",
+    "naziv_en": "Parco del Valentino"
+   }
+  ]
+ },
+ "Đenova": {
+  "en": "Genoa",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 44.4056,
+  "lon": 8.9463,
+  "znamenitosti": [
+   {
+    "naziv": "Akvarijum",
+    "naziv_en": "Aquarium of Genoa"
+   },
+   {
+    "naziv": "Stara luka",
+    "naziv_en": "Old Port"
+   },
+   {
+    "naziv": "Bokadase",
+    "naziv_en": "Boccadasse"
+   },
+   {
+    "naziv": "Ulica Garibaldi",
+    "naziv_en": "Via Garibaldi"
+   }
+  ]
+ },
+ "Trst": {
+  "en": "Trieste",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.6495,
+  "lon": 13.7768,
+  "znamenitosti": [
+   {
+    "naziv": "Trg jedinstva Italije",
+    "naziv_en": "Piazza Unità d'Italia"
+   },
+   {
+    "naziv": "Zamak Miramare",
+    "naziv_en": "Miramare Castle"
+   },
+   {
+    "naziv": "Crkva Svetog Spiridona",
+    "naziv_en": "Saint Spyridon Church"
+   },
+   {
+    "naziv": "Veliki kanal",
+    "naziv_en": "Canal Grande"
+   }
+  ]
+ },
+ "Luka": {
+  "en": "Lucca",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 43.8429,
+  "lon": 10.5027,
+  "znamenitosti": [
+   {
+    "naziv": "Gradske zidine",
+    "naziv_en": "Walls of Lucca"
+   },
+   {
+    "naziv": "Trg Amfiteatra",
+    "naziv_en": "Piazza dell'Anfiteatro"
+   },
+   {
+    "naziv": "Kula Guiniđi",
+    "naziv_en": "Guinigi Tower"
+   }
+  ]
+ },
+ "Jezolo": {
+  "en": "Jesolo",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.5327,
+  "lon": 12.6425,
+  "znamenitosti": [
+   {
+    "naziv": "Lido di Jezolo",
+    "naziv_en": "Lido di Jesolo"
+   }
+  ]
+ },
+ "Trevizo": {
+  "en": "Treviso",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.6669,
+  "lon": 12.243,
+  "znamenitosti": [
+   {
+    "naziv": "Trg Sinjora",
+    "naziv_en": "Piazza dei Signori"
+   },
+   {
+    "naziv": "Katedrala u Trevizu",
+    "naziv_en": "Treviso Cathedral"
+   },
+   {
+    "naziv": "Riblja pijaca",
+    "naziv_en": "Isola della Pescheria"
+   }
+  ]
+ },
+ "Piza": {
+  "en": "Pisa",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 43.7228,
+  "lon": 10.4017,
+  "znamenitosti": [
+   {
+    "naziv": "Krivi toranj",
+    "naziv_en": "Leaning Tower of Pisa"
+   },
+   {
+    "naziv": "Trg čuda",
+    "naziv_en": "Piazza dei Miracoli"
+   },
+   {
+    "naziv": "Trg vitezova",
+    "naziv_en": "Piazza dei Cavalieri"
+   }
+  ]
+ },
+ "Palermo": {
+  "en": "Palermo",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 38.1157,
+  "lon": 13.3615,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Palermu",
+    "naziv_en": "Palermo Cathedral"
+   },
+   {
+    "naziv": "Teatro Masimo",
+    "naziv_en": "Teatro Massimo"
+   },
+   {
+    "naziv": "Normanska palata",
+    "naziv_en": "Palazzo dei Normanni"
+   },
+   {
+    "naziv": "Pijaca Balaro",
+    "naziv_en": "Ballarò market"
+   }
+  ]
+ },
+ "Palmanova": {
+  "en": "Palmanova",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.9054,
+  "lon": 13.3098,
+  "znamenitosti": [
+   {
+    "naziv": "Veliki trg",
+    "naziv_en": "Piazza Grande"
+   },
+   {
+    "naziv": "Zidine u obliku zvezde",
+    "naziv_en": "Star-shaped fortress walls"
+   }
+  ]
+ },
+ "Komo": {
+  "en": "Como",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.8081,
+  "lon": 9.0852,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Komu",
+    "naziv_en": "Como Cathedral"
+   },
+   {
+    "naziv": "Uspinjača za Brunate",
+    "naziv_en": "Como–Brunate funicular"
+   },
+   {
+    "naziv": "Vila Olmo",
+    "naziv_en": "Villa Olmo"
+   }
+  ]
+ },
+ "Katanija": {
+  "en": "Catania",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 37.5079,
+  "lon": 15.083,
+  "znamenitosti": [
+   {
+    "naziv": "Etna",
+    "naziv_en": "Mount Etna"
+   },
+   {
+    "naziv": "Trg Duomo",
+    "naziv_en": "Piazza del Duomo"
+   },
+   {
+    "naziv": "Riblja pijaca",
+    "naziv_en": "La Pescheria"
+   }
+  ]
+ },
+ "Ređo Emilija": {
+  "en": "Reggio Emilia",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 44.6989,
+  "lon": 10.6297,
+  "znamenitosti": [
+   {
+    "naziv": "Teatro Vali",
+    "naziv_en": "Teatro Municipale Valli"
+   },
+   {
+    "naziv": "Trg Prampolini",
+    "naziv_en": "Piazza Prampolini"
+   }
+  ]
  }
 }

@@ -117,6 +117,11 @@ def cena_trke(t, danas, en):
     s = redovi[0]; dalje = s["sada"] and len(redovi) > 1 and s["do"]
     return dict(redovi=redovi, duzine=[k for k, _ in s["cene"]], rok=kratak(s["do"] + timedelta(1)) if dalje else "", rok_datum=str(s["do"] + timedelta(1)) if dalje else "", dana=(s["do"] - danas).days + 1 if dalje else None, izvor=c["izvor"], provereno=datum_tekst(c["provereno"], c["provereno"], en))
 
+# kako se grad piše kod kuće, da ga nađe i onaj ko u pretragu ukuca Napoli ili Monza
+DOMACA = {"Rim": "Roma", "Napulj": "Napoli", "Torino": "Turin", "Venecija": "Venezia", "Firenca": "Firenze Florence", "Bolonja": "Bologna", "Monca": "Monza", "Breša": "Brescia", "Đenova": "Genova Genoa", "Trst": "Trieste", "Luka": "Lucca",
+          "Jezolo": "Jesolo", "Trevizo": "Treviso", "Piza": "Pisa", "Komo": "Como", "Katanija": "Catania", "Ređo Emilija": "Reggio Emilia", "Ravena": "Ravenna", "Udine": "Udine", "Kortina d’Ampeco": "Cortina", "Milano": "Milan",
+          "Beč": "Wien", "Prag": "Praha", "Minhen": "München", "Keln": "Köln", "Varšava": "Warszawa", "Lisabon": "Lisboa", "Solun": "Thessaloniki", "Atina": "Athina", "Kopenhagen": "København", "Bukurešt": "București", "Valensija": "Valencia", "Barselona": "Barcelona", "Sevilja": "Sevilla", "Ženeva": "Genève", "Cirih": "Zürich"}
+
 def ceka_datum(danas, jos=()):
     """Trke bez objavljenog datuma. Trka nestaje sa spiska kad joj vlasnik upiše datum ili kad prođe očekivani mesec."""
     upisane = {t.get("za") for t in js("podaci/automatski.json")}
@@ -379,7 +384,7 @@ def na_jeziku(t, cfg, en, danas=None):
     t = dict(t, l=linkovi(cfg, t, en), ime=t["naziv"], mesto=t["grad"], drz=g["drzava"], deo_sveta=drzave.deo_sveta(g["drzava"]), bib=f"{t['datum'].day}.{t['datum'].month}.")
     t["foto"] = g.get("foto"); t["km"] = km_od_bg(g); t["vodic"] = f"grad/{slug(t['grad'])}/"
     t["malo"] = "/gradovi/male/" + g["foto"]["fajl"] if g.get("foto") and (K / "podaci/slike/male" / g["foto"]["fajl"]).exists() else ""
-    t["trazi"] = " ".join([t["naziv"], t.get("naziv_en") or "", t["grad"], g["en"], g.get("prikaz_en") or "", g["drzava"], DRZAVE_EN.get(g["drzava"], "")]).lower()
+    t["trazi"] = " ".join([DOMACA.get(t["grad"], ""), t["naziv"], t.get("naziv_en") or "", t["grad"], g["en"], g.get("prikaz_en") or "", g["drzava"], DRZAVE_EN.get(g["drzava"], "")]).lower()
     t["cena"] = cena_trke(t, danas or date.today(), en); t["uspon"] = [(k.replace(",", ".") if en else k, f"{v:,}".replace(",", "," if en else ".")) for k, v in (t.get("visina") or {}).items()]
     t["puno"] = [k.replace(",", ".") if en else k for k in t.get("rasprodato") or []]
     if en:

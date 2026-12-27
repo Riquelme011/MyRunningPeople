@@ -232,6 +232,12 @@ def test_40_za_40():
     for p in ("blog/vezirac-trail/", "en/blog/vezirac-trail/", "blog/becej-moja-prica/", "en/blog/becej-moja-prica/"): assert p in b
     assert "/blog/malta-moja-prica/" in b["40-za-40/"] and "/blog/becej-moja-prica/" in b[""]
 
+def test_italija():
+    """Najvažnije trke u Italiji su u kalendaru, a nalaze se i po italijanskom imenu grada."""
+    trke, strane = sajt.napravi(date(2026, 12, 28)); it = [t for t in trke if t["g"].get("kod") == "it"]
+    assert len(it) >= 38 and {"Monca", "Torino", "Napulj", "Trst", "Rim"} <= {t["grad"] for t in it} and all(t["g"].get("lat") for t in it)
+    for x in ("napoli", "monza", "torino", "trieste", "bologna"): assert re.search(f'data-tekst="[^"]*{x}', strane[""] + strane["trke/"]), x
+
 def test_od_hip_hopa():
     """Priča o My People izlazi 18. februara, na oba jezika, sa slikama u tekstu."""
     _, a = sajt.napravi(date(2027, 2, 17)); _, b = sajt.napravi(date(2027, 2, 18)); p = "blog/od-hip-hopa-do-trcanja/"
