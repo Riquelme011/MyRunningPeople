@@ -87,7 +87,7 @@ const pt=$('#put');if(pt){const P=JSON.parse(pt.dataset.put),s=$('#polazak'),r=M
  s.addEventListener('change',()=>{crtaj();try{localStorage.setItem(KP,s.value)}catch{}})}
 
 // ---------- podeli trku i dopuni podatke
-const pd=$('#podeli-trku');if(pd){pd.hidden=false;const n=pd.textContent;pd.addEventListener('click',async()=>{const u=pd.dataset.url||$('link[rel=canonical]').href;if(navigator.share&&matchMedia('(pointer:coarse)').matches)try{return await navigator.share({title:pd.dataset.naslov||$('h1').textContent,url:u})}catch(e){if(e.name==='AbortError')return}
+for(const pd of $$('#podeli-trku,[data-podeli]')){pd.hidden=false;const n=pd.textContent;pd.addEventListener('click',async()=>{const u=pd.dataset.url||$('link[rel=canonical]').href;if(navigator.share&&matchMedia('(pointer:coarse)').matches)try{return await navigator.share({title:pd.dataset.naslov||$('h1').textContent,url:u})}catch(e){if(e.name==='AbortError')return}
  try{await navigator.clipboard.writeText(u);pd.textContent=EN?'Link copied':'Link je kopiran'}catch{prompt(EN?'Copy:':'Kopiraj:',u)}setTimeout(()=>pd.textContent=n,2000)})}
 // slika za Story: sajt ne sme sam da otvori Instagram ili TikTok, ali telefon nudi izbor aplikacija sa već ubačenom slikom.
 // Na telefonu se slika nikad ne skida sama. Ako pregledač ne ume da deli slike (npr. sajt otvoren unutar Instagrama), nudimo otvaranje u Safariju ili Chrome-u.

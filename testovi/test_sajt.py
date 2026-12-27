@@ -250,7 +250,7 @@ def test_podeli_sajt():
     _, s = sajt.napravi(date(2026, 12, 28))
     assert all('class="deli"' in s[p] for p in ("", "en/", "blog/", "shop/")) and 5 <= s["podeli/"].count("data-story") <= 6
     assert 'data-url="https://myrunningpeople.com/"' in s["podeli/"] and 'data-url="https://myrunningpeople.com/en/"' in s["en/share/"]
-    assert {f.name for f in (sajt.K / "dist/slike/story/sajt").iterdir()} == {f"{v}{j}.jpg" for v in ("mapa", "mala", "moja-trka", "ponovi", "nedelja", "vikend") for j in ("", "-en")}
+    assert {f.name for f in (sajt.K / "dist/slike/story/sajt").iterdir()} == {f"{v}{j}.jpg" for v in ("mapa", "mala", "moja-trka", "ponovi", "nedelja", "vikend", "moja-prica") for j in ("", "-en")}
 
 def test_oprema_na_srpskom():
     """Na srpskoj strani nema vesti bez prevoda, a na engleskoj ostaje original."""
@@ -265,3 +265,8 @@ def test_poruka_nedelje():
     for x in p:
         assert x["vrsta"] in ("tekst", "popuni", "izbor") and len(x.get("redovi") or []) == len(x.get("redovi_en") or [])
         for en in (False, True): podeli.crtaj_poruku(x, en, 0)
+
+def test_moja_prica():
+    """Jedan link za svih devet epizoda, sa svojom slikom, na oba jezika."""
+    _, s = sajt.napravi(date(2026, 12, 28)); a, b = s["moja-prica/"], s["en/my-story/"]
+    assert a.count("/blog/moja-trkacka-prica-") >= 9 and "deljenje-prica.jpg" in a and "deljenje-prica-en.jpg" in b and "data-podeli" in a

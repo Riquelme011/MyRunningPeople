@@ -76,6 +76,18 @@ def za_link(put, en, trka, zemalja, tacke, moje):
     d.text((50, 300), str(moje), font=slova(B, 230), fill=TAMNA); w = slova(B, 230).getlength(str(moje)); redovi(d, 50 + w + 26, 410, "countries\nso far" if en else f"{oblik(moje, 'zemlja', 'zemlje', 'zemalja')}\ndo sada", slova(B, 62), TAMNA, 62); d.text((56, 566), "Rista MajPipl, myrunningpeople.com", font=slova(M, 28), fill=TAMNA)
     im.save(put / f"deljenje-evropa{j}.jpg", quality=88)
 
+def moja_prica(put, en):
+    """Slike za /moja-prica/: 1200x630 uz link i 1080x1920 za Story. Fotografija je kadar iz druge epizode, bez natpisa."""
+    j = "-en" if en else ""; (put / "story/sajt").mkdir(parents=True, exist_ok=True)
+    f = Image.open(K / "sadrzaj/slike/moja-trkacka-prica/2.jpg").convert("RGB"); naslov = "My running\nstory" if en else "Moja trkačka\npriča"
+    pod = "From 800 metres to\nthe Athens Marathon" if en else "Od 800 metara do\nmaratona u Atini"; ep = "9 short videos" if en else "9 kratkih snimaka"
+    im = Image.new("RGB", (1200, 630), TAMNA); im.paste(f.crop((140, 214, 540, 656)).resize((570, 630), Image.LANCZOS), (630, 0)); d = ImageDraw.Draw(im); d.rectangle((622, 0, 630, 630), fill=ZUTA)
+    l = logo(330); im.paste(l, (52, 48), l); redovi(d, 52, 138, naslov, slova(B, 112), BELA, 108); redovi(d, 52, 398, pod, slova(B, 52), ZUTA, 56); d.text((52, 546), f"Rista MajPipl, {ep}", font=slova(M, 32), fill=BELA)
+    im.save(put / f"deljenje-prica{j}.jpg", quality=88)
+    im = Image.new("RGB", (W, H), TAMNA); im.paste(f.crop((6, 246, 570, 643)).resize((W, 760), Image.LANCZOS), (0, 0)); d = ImageDraw.Draw(im); d.rectangle((0, 760, W, 770), fill=ZUTA)
+    redovi(d, X0, 796, naslov, slova(B, 170), BELA, 164); redovi(d, X0, 1172, pod, slova(B, 76), ZUTA, 80); potpis(im, d, 1400)
+    im.save(put / "story/sajt" / f"moja-prica{j}.jpg", quality=88)
+
 VRSTE = ("mapa", "moja-trka", "ponovi")
 def napravi(put, en, trka, zemalja, tacke):
     put.mkdir(parents=True, exist_ok=True); tacke = sorted(set(tacke))
