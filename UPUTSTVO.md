@@ -184,3 +184,7 @@ Vesti i naučni radovi stižu na engleskom. Srpski naslovi su u `podaci/prevodi-
 
 ## Slike za Story na strani Podeli sajt
 Dve se menjaju same svakog ponedeljka: poruka nedelje (`podaci/story-poruke.yml`, nova se dodaje na kraj spiska) i „Ovog vikenda se trči“ iz kalendara. Tri su stalne. Crta ih `podeli.py`.
+
+## Slika od izabranih trka
+
+Na strani „Moja sezona“ posetilac bira trke, jedan od tri izgleda (Spisak, Gradovi, Startni broj) i oblik (Story ili Objava). Crta je `static/slika-sezone.js` u njegovom telefonu, ništa se ne šalje. Uz fotografije gradova uvek ide ime autora, jer to traži licenca.

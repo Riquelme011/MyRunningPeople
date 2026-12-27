@@ -244,6 +244,12 @@ def test_sredozemlje():
     assert len(po["es"]) >= 34 and len(po["gr"]) >= 18 and len(po["cy"]) >= 10 and len(po["mt"]) >= 4 and all(t["g"].get("lat") and t["g"].get("en") for l in po.values() for t in l)
     assert "2027-03-07" in {str(t["datum"]) for t in po["gr"] if t["grad"] == "Atina"} and all(t["rasprodato"] for t in po["es"] if t["slug"] in ("maraton-u-sevilji-2027", "maraton-u-barseloni-2027", "polumaraton-u-barseloni-2027"))
 
+def test_slika_sezone():
+    """Moja sezona nudi tri izgleda slike za sve izabrane trke, a uz fotografije ide i ime autora."""
+    _, s = sajt.napravi(date(2026, 12, 28)); d = json.loads((sajt.K / "dist/trke.json").read_text("utf-8"))
+    for p in ("moja-sezona/", "en/my-season/"): assert s[p].count("data-nacrt=") == 3 and "/slika-sezone.js" in s[p] and "/alati.js" in s[p]
+    assert (sajt.K / "dist/slika-sezone.js").exists() and d["maraton-u-rigi-2027"]["foto"].count(",") >= 1
+
 def test_od_hip_hopa():
     """Priča o My People izlazi 18. februara, na oba jezika, sa slikama u tekstu."""
     _, a = sajt.napravi(date(2027, 2, 17)); _, b = sajt.napravi(date(2027, 2, 18)); p = "blog/od-hip-hopa-do-trcanja/"

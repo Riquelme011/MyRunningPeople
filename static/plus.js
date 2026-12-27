@@ -37,7 +37,7 @@ if(sez)(async()=>{
   const red=([s,t],stara)=>el('li',{},t.slika?el('img',{src:t.slika,alt:'',width:96,height:77,loading:'lazy'}):null,el('div',{},T[s]?el('a',{href:t.put,textContent:t.ime}):el('strong',{textContent:t.ime}),el('small',{textContent:`${t.tekst} ${t.mesto}`.replace(/(\d{4}) /,'$1, ')})),el('span',{className:'kad',textContent:stara?(EN?'done':'istrčano'):kad(Math.max(0,za(t.datum)))}),tudje?null:el('button',{type:'button',className:'ukloni',textContent:EN?'Remove':'Ukloni','aria-label':(EN?'Remove: ':'Ukloni: ')+t.ime,onclick:()=>{const o={...moje()};delete o[s];upisi(o);crtaj()}}));
   if(pred.length){const ul=el('ol',{className:'moje'});pred.forEach((x,i)=>{if(i){const w=razmak(pred[i-1][1],x[1]);if(w)ul.append(el('li',{className:'upoz',textContent:w}))}ul.append(red(x))});kut.append(ul)}
   if(pros.length)kut.append(el('h2',{textContent:EN?'Already run':'Istrčano'}),el('ol',{className:'moje stare'},...pros.reverse().map(x=>red(x,true))));
-  jedan('.bez',sez).hidden=lista.length>0;jedan('.akcije',sez).hidden=!pred.length||!!tudje;sez.pred=pred};
+  jedan('.bez',sez).hidden=lista.length>0;jedan('.akcije',sez).hidden=!pred.length||!!tudje;sez.pred=tudje?[]:pred;sez.trke=T;sez.dispatchEvent(new Event('nacrtano'))};
  crtaj();addEventListener('hashchange',crtaj);addEventListener('storage',crtaj);
  jedan('.akcije',sez).addEventListener('click',async e=>{const a=e.target.dataset?.a;if(!a)return;const p=sez.pred;
   if(a==='podeli'){const url=`${location.origin}${location.pathname}#plan=${p.map(([s])=>s).join(',')}`,title=EN?'My race season':'Moja trkačka sezona';

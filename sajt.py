@@ -620,7 +620,7 @@ def napravi(danas=None, pregled=None):
     (dist / "kalendar.ics").write_text(ics(sve_trke, cfg["adresa"]), "utf-8", newline="")
     for en in (False, True):
         T = [na_jeziku(t, cfg, en, danas) for t in sve_trke]; (dist / ("en/races.xml" if en else "trke.xml")).write_text(rss_nedelje(T, cfg, danas, en), "utf-8")
-        (dist / ("en/races.json" if en else "trke.json")).write_text(json.dumps({t["slug"]: dict(ime=t["ime"], datum=str(t["datum"]), kraj=str(t["kraj"]), tekst=t["tekst"], mesto=f"{t['mesto']}, {t['drz']}", put="/" + adresa_puta(t["url"], en), slika=t["malo"], duz=t["duz"], km=t["km"]) for t in T}, ensure_ascii=False), "utf-8")
+        (dist / ("en/races.json" if en else "trke.json")).write_text(json.dumps({t["slug"]: dict(ime=t["ime"], datum=str(t["datum"]), kraj=str(t["kraj"]), tekst=t["tekst"], mesto=f"{t['mesto']}, {t['drz']}", put="/" + adresa_puta(t["url"], en), slika=t["malo"], duz=t["duz"], km=t["km"], **({"foto": f"{t['foto']['autor'][:40].strip()}, {t['foto']['licenca']}"} if t.get("foto") else {})) for t in T}, ensure_ascii=False), "utf-8")
     (dist / "gradovi.json").write_text(json.dumps({slug(t["grad"]): dict(en=t["g"]["en"], drzava=DRZAVE_EN.get(t["g"]["drzava"], t["g"]["drzava"]), lat=t["g"].get("lat"), lon=t["g"].get("lon")) for t in sve_trke}, ensure_ascii=False), "utf-8")
     (dist / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{cfg['adresa']}/{p}</loc></url>" for p in strane) + "</urlset>", "utf-8")
     for j, h in mejlovi.items(): (dist / "mejl" / j).mkdir(parents=True); (dist / "mejl" / j / "index.html").write_text(h, "utf-8")      # van mape sajta, sa oznakom noindex
