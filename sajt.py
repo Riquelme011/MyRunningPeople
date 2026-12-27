@@ -191,7 +191,7 @@ def plejer(link):
     m = re.search(r"open\.spotify\.com/(?:intl-\w+/)?episode/(\w+)", link or "")
     if m: return dict(url=f"https://open.spotify.com/embed/episode/{m[1]}", vrsta="zvuk")
 
-u_html = lambda t: nh3.clean(markdown.markdown(t, extensions=["extra", "sane_lists"]), link_rel="noopener nofollow")
+u_html = lambda t: nh3.clean(markdown.markdown(re.sub(r"(?m)^((?:19|20)\d\d)\. ", r"\1\\. ", t), extensions=["extra", "sane_lists"]), link_rel="noopener nofollow")
 golo = lambda h: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h)).strip()
 skrati = lambda t: t[:150].rsplit(" ", 1)[0] + "…" if len(t) > 150 else t
 
