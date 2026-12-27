@@ -2,7 +2,7 @@
 import hashlib, math, re, shutil
 from PIL import Image, ImageDraw
 from kartice import K, B, M, TAMNA, ZUTA, BELA, SIVA, slova, logo, prelomi
-VERZIJA, W, H, X0 = "2", 1080, 1920, 84
+VERZIJA, W, H, X0 = "3", 1080, 1920, 84
 # Instagram pokriva oko 250 px gore i 340 px dole. Prostor oko y=1400-1540 je prazan, za stiker sa linkom.
 
 def oblik(n, jedan, dva, pet): return jedan if n % 10 == 1 and n % 100 != 11 else dva if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else pet
@@ -58,6 +58,24 @@ def crtaj(vrsta, en, trka, zemalja, tacke):
     potpis(im, d, 1572 if vrsta == "ponovi" else 1470, vrsta != "ponovi") if vrsta == "ponovi" else potpis(im, d, 1440)
     return im
 
+def za_link(put, en, trka, zemalja, tacke, moje):
+    """Slika 1200x630 koja se vidi kad se link pošalje u Viber, WhatsApp, Instagram ili na Facebook."""
+    put.mkdir(parents=True, exist_ok=True); tacke = sorted(set(tacke)); kes = K / ".kes" / ("link-" + hashlib.sha1(repr([VERZIJA, en, trka, zemalja, tacke]).encode()).hexdigest() + ".jpg"); kes.parent.mkdir(exist_ok=True); j = "-en" if en else ""
+    if not kes.exists():
+        x = Image.new("RGB", (W, H), TAMNA); mapa(x, 0, 560, tacke); im = Image.new("RGB", (1200, 630), TAMNA); im.paste(x.crop((0, 0, W, 560)).resize((1200, 622), Image.LANCZOS), (0, 8))
+        sen = Image.new("L", (1200, 1)); sen.putdata([max(0, min(255, round(255 * (1 - (q - 430) / 150)))) for q in range(1200)]); im.paste(TAMNA, (0, 0), sen.resize((1200, 630)))
+        d = ImageDraw.Draw(im); l = logo(330); im.paste(l, (56, 52), l)
+        redovi(d, 56, 158, "Where will\nyou run next?" if en else "Gde trčiš\nsledeće?", slova(B, 118), BELA, 116)
+        a = f"{trka} races in {zemalja} countries" if en else f"{trka} {oblik(trka, 'trka', 'trke', 'trka')} u {zemalja} {oblik(zemalja, 'zemlji', 'zemlje', 'zemalja')}"
+        d.text((56, 414), a, font=slova(B, 58), fill=ZUTA); d.text((56, 496), "Entry, a place to stay, how to get there" if en else "Prijava, smeštaj i kako do trke", font=slova(M, 32), fill=BELA); d.text((56, 550), "myrunningpeople.com", font=slova(M, 28), fill=SIVA)
+        im.save(kes, quality=88)
+    shutil.copy(kes, put / f"deljenje{j}.jpg")
+    im = Image.new("RGB", (1200, 630), ZUTA); x = Image.new("RGBA", im.size)
+    for r in range(90, 1000, 46): ImageDraw.Draw(x).ellipse((1060 - r, 560 - r, 1060 + r, 560 + r), outline=(34, 21, 18, 60), width=4)
+    im.paste(x, (0, 0), x); d = ImageDraw.Draw(im); redovi(d, 56, 60, "A race in every\nEuropean country" if en else "Trka u svakoj\nzemlji Evrope", slova(B, 116), TAMNA, 114)
+    d.text((50, 300), str(moje), font=slova(B, 230), fill=TAMNA); w = slova(B, 230).getlength(str(moje)); redovi(d, 50 + w + 26, 410, "countries\nso far" if en else f"{oblik(moje, 'zemlja', 'zemlje', 'zemalja')}\ndo sada", slova(B, 62), TAMNA, 62); d.text((56, 566), "Rista MajPipl, myrunningpeople.com", font=slova(M, 28), fill=TAMNA)
+    im.save(put / f"deljenje-evropa{j}.jpg", quality=88)
+
 VRSTE = ("mapa", "moja-trka", "ponovi")
 def napravi(put, en, trka, zemalja, tacke):
     put.mkdir(parents=True, exist_ok=True); tacke = sorted(set(tacke))
@@ -65,3 +83,4 @@ def napravi(put, en, trka, zemalja, tacke):
         kes = K / ".kes" / ("sajt-" + hashlib.sha1(repr([VERZIJA, v, en] + ([trka, zemalja, tacke] if v == "mapa" else [])).encode()).hexdigest() + ".jpg"); kes.parent.mkdir(exist_ok=True)
         if not kes.exists(): crtaj(v, en, trka, zemalja, tacke).save(kes, quality=88)
         shutil.copy(kes, put / f"{v}{'-en' if en else ''}.jpg")
+    with Image.open(put / f"mapa{'-en' if en else ''}.jpg") as f: f.resize((252, 448), Image.LANCZOS).save(put / f"mala{'-en' if en else ''}.jpg", quality=82)

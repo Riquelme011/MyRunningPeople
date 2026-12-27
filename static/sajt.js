@@ -40,6 +40,8 @@ for(const f of sve('.filteri')){
  f.addEventListener('input',primeni);f.addEventListener('submit',e=>e.preventDefault());
  prazno.querySelector('button').addEventListener('click',()=>{f.reset();izaberi('');for(const c of cip)c.setAttribute('aria-pressed',false);primeni()});primeni();
 }
+// dugi spiskovi: prvih nekoliko, pa "prikaži sve"
+for(const l of sve('[data-skupi]')){const d=[...l.children],n=matchMedia('(max-width:760px)').matches&&+l.dataset.tel||+l.dataset.skupi;if(d.length<=n+1)continue;d.slice(n).forEach(x=>x.hidden=true);const b=document.createElement('button');b.type='button';b.className='dugme obris skupi';b.textContent=(EN(l)?'Show all ':'Prikaži sve ')+`(${d.length})`;l.after(b);b.addEventListener('click',()=>{d.forEach(x=>x.hidden=false);b.remove();const a=d[n].matches('a')?d[n]:d[n].querySelector('a');a?.focus({preventScroll:true})})}
 // vesti: teme i "prikaži još"
 for(const n of sve('.novosti')){const kart=sve('.vest',n),dug=sve('.teme button',n),jos=n.querySelector('.jos');if(!jos)continue;let t='',k=13;
  const crtaj=()=>{const m=kart.filter(v=>!t||v.dataset.tema===t);kart.forEach(v=>{v.hidden=true;v.classList.remove('prva')});m.slice(0,k).forEach((v,i)=>{v.hidden=false;v.classList.toggle('prva',!i)});jos.hidden=m.length<=k;for(const d of dug)d.setAttribute('aria-pressed',d.dataset.t===t)};

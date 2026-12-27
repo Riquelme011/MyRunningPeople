@@ -1,6 +1,6 @@
 """Pravi ceo sajt u folder dist/.   python sajt.py
    --pregled <fajl>  pravi jednu HTML stranu za brz pregled."""
-import os, json, math, re, shutil, sys, unicodedata
+import hashlib, os, json, math, re, shutil, sys, unicodedata
 from itertools import zip_longest
 from datetime import date, datetime, timedelta
 from difflib import SequenceMatcher
@@ -87,6 +87,7 @@ def ucitaj_trke(danas, prosle=None):
         t.update({k: x[k] for k in ("vreme", "start", "napomena", "napomena_en", "link") if x.get(k)}, visina=x.get("visina") or {}, rasprodato=x.get("rasprodato") or [], cene=x.get("cene"))
         dop = dopune.get(s) or {}                       # podaci koje je vlasnik odobrio na /upravljanje/
         if dop.get("skloni"): continue
+        if x.get("naziv"): t["naziv"] = x["naziv"]         # samo ispravka pisanja, adresa ostaje ista
         if dop.get("datum"): n = d(dop["datum"]); t["kraj"] += n - t["datum"]; t.update(datum=n, potvrdjeno=True)
         if dop.get("duzine"): t["distance"] = [f"{k:g} km".replace(".", ",") for k in dop["duzine"]]
         t.update({k: dop[k] for k in ("vreme", "start", "link") if dop.get(k)})
@@ -429,7 +430,7 @@ def napravi(danas=None, pregled=None):
     put = ucitaj_putovanja(cfg, danas); mreze = ucitaj_objave(cfg); gradovi = js("podaci/gradovi.json")
     vreme = js("podaci/vreme.json"); PUT_CEO.clear(); teme = [] if pregled else tematske(sve_trke); PUT_CEO.update({x["put"]: x["put_en"] for x in teme}); PUT_CEO["trke/ovog-vikenda/"] = "en/races/this-weekend/"
     env = Environment(loader=FileSystemLoader(K / "sabloni"), autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True, undefined=StrictUndefined)
-    env.filters["sl"] = slug
+    env.filters["sl"] = slug; male = {}; env.filters["mala"] = lambda u: mala_slika(u, male)
     env.globals.update(cfg=cfg, pregled=bool(pregled), ima_podkast=bool(pregled) or bool(tekstovi["podkast"]), osnova="gola.html" if pregled else "osnova.html", partneri=any((cfg.get("partneri") or {}).values()), vesti=vesti, tema_ime=TEME, agencija=put, paketi=PAKETI, tematske=teme)
     strane, parovi, naz = {}, {}, cfg["naziv"]
     mejlovi = {}
@@ -476,7 +477,7 @@ def napravi(danas=None, pregled=None):
             ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku", "napisi-pricu", "ideje", "ekipe", "prijavi-ekipu", "shop", "prosle-trke", "40-za-40", "gde-sam-trcao", "podeli") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
             drugi = p if ima else "" if p == "404" else p.split("/")[0] + "/"
             put = adresa_puta(p, en)
-            strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, "slika_deljenja": None, "statistika_ovde": sablon != "odjava.html", **k})
+            strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, "slika_deljenja": None if pregled else f"/slike/deljenje{'-en' if en else ''}.jpg", "statistika_ovde": sablon != "odjava.html", **k})
         serijal = sorted([b for b in T["blog"] if b["serijal"]], key=lambda b: b["epizoda"])
         P = [putovanje_na_jeziku(p, trke, gradovi, en) for p in put["putovanja"]]
         for t in trke: t["ide"] = next((p for p in P if p["trka_strana"] == t["url"] and not p["rasprodato"]), None)
@@ -518,7 +519,7 @@ def napravi(danas=None, pregled=None):
             red40 = [dict(x, prica=pr.get(x["br"]), drz=DRZAVE_EN.get(n, n) if en else n) for x in yml("podaci/izazov-40.yml") for n in [(drzave.IMENA | DRZAVE_PRIJAVA).get(x["drzava"], "")]]
             dodaj("40-za-40/", "izazov-40.html", f"{_('40 trka za 40. rođendan')} | {naz}", _("Četrdeset zvaničnih trka u jednoj godini, u sedam zemalja: spisak i priče."), red40=red40, price40=[pr[k] for k in sorted(pr)])
         if not pregled: dodaj("podeli/", "podeli.html", f"{_('Podeli sajt')} | {naz}", _("Slike za Story i link za slanje, da i drugi nađu svoju sledeću trku."))
-        if not pregled: dodaj("gde-sam-trcao/", "gde-sam-trcao.html", f"{_('Trka u svakoj zemlji Evrope')} | {naz}", _("Mapa i spisak: gde sam sve trčao i koje su zemlje na redu 2027."), **moje_trke(sve_trke, en, _))
+        if not pregled: dodaj("gde-sam-trcao/", "gde-sam-trcao.html", f"{_('Trka u svakoj zemlji Evrope')} | {naz}", _("Mapa i spisak: gde sam sve trčao i koje su zemlje na redu 2027."), slika_deljenja=f"/slike/deljenje-evropa{'-en' if en else ''}.jpg", **moje_trke(sve_trke, en, _))
         dodaj("blog/", "blog.html", f"{_('Priče sa trka')} | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=[b for b in T["blog"] if not b["serijal"]], niz=serijal, broj_zemalja=len(yml("podaci/moje-trke.yml")["zemlje"]))
         dodaj("podkast/", "podkast.html", f"{_('Podkast')} | {naz}", _("Razgovori sa trkačima o trkama, treninzima i putovanjima."), lista=T["podkast"])
         if P: dodaj("putovanja/", "putovanja.html", f"{_('Putovanja na trke')} | {naz}", _("Organizovana putovanja na trke: datumi, cene i link ka agenciji."), lista=P)
@@ -580,6 +581,7 @@ def napravi(danas=None, pregled=None):
     if (K / "sadrzaj/slike").exists(): shutil.copytree(K / "sadrzaj/slike", dist / "slike")
     if danas >= d(cfg["vodic_od"]): shutil.copytree(K / "sadrzaj/vodici", dist / "vodici")
     if (K / "podaci/slike").exists(): shutil.copytree(K / "podaci/slike", dist / "gradovi")
+    napravi_male(male, dist)
     (dist / "velicine.json").write_text(json.dumps({"/" + f.relative_to(dist).as_posix(): f.stat().st_size for f in sorted(dist.rglob("*.mp4"))}), "utf-8")
     for put, html in strane.items():
         f = dist / put / "index.html"; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(html, "utf-8")
@@ -590,6 +592,7 @@ def napravi(danas=None, pregled=None):
         k = kartice.za_pricu(b, re.sub(r"^\d+\. ", "", tr["naziv"]) if tr else "", slika_price(cfg, b) or (gradovi.get(b["grad"]) or {}).get("foto"))
         kartice.napravi(k, dist / "slike/prica" / f"{b['slug']}.jpg"); kartice.napravi(k, dist / "slike/story" / f"prica-{b['slug']}.jpg", True)
     for en in (False, True):                             # slika kad se trka podeli, i slika za Story
+        podeli.za_link(dist / "slike", en, len(sve_trke), len({t["g"].get("kod") for t in sve_trke}), [(round(t["g"]["lat"], 2), round(t["g"]["lon"], 2)) for t in sve_trke if t["g"].get("lat")], len(yml("podaci/moje-trke.yml")["zemlje"]))
         podeli.napravi(dist / "slike/story/sajt", en, len(sve_trke), len({t["g"].get("kod") for t in sve_trke}), [(round(t["g"]["lat"], 2), round(t["g"]["lon"], 2)) for t in sve_trke if t["g"].get("lat")])
         for t in [na_jeziku(t, cfg, en, danas) for t in sve_trke]:
             kartice.napravi(t, dist / "slike" / ("race" if en else "trka") / f"{t['slug']}.jpg")
@@ -609,6 +612,20 @@ def napravi(danas=None, pregled=None):
     return sve_trke, strane
 
 TEME = {"patike": "Patike", "odeca": "Odeća i dodaci", "satovi": "Satovi i tehnika", "ishrana": "Ishrana", "trening": "Trening i zdravlje", "price": "Priče i trke"}
+def mala_slika(u, male):
+    """Za kartice: /gradovi/x.webp i /slike/... postaju /male/..., široke 720 px. Ostale adrese ostaju iste."""
+    izvor = K / "podaci/slike" / u[9:] if u.startswith("/gradovi/") else K / "sadrzaj/slike" / u[7:] if u.startswith("/slike/") else None
+    if not izvor or not izvor.is_file(): return u
+    m = "/male/" + re.sub(r"\.\w+$", ".webp", u[1:]); male[m] = izvor; return m
+
+def napravi_male(male, dist):
+    from PIL import Image, ImageOps
+    for u, izvor in male.items():
+        kes = K / ".kes" / ("mala-" + hashlib.sha1(izvor.read_bytes()).hexdigest() + ".webp"); kes.parent.mkdir(exist_ok=True); cilj = dist / u[1:]; cilj.parent.mkdir(parents=True, exist_ok=True)
+        if not kes.exists():
+            with Image.open(izvor) as f: i = ImageOps.exif_transpose(f); icc = i.info.get("icc_profile"); i = i.convert("RGB"); i.thumbnail((720, 1280)); i.save(kes, quality=74, **({"icc_profile": icc} if icc else {}))
+        shutil.copy(kes, cilj)
+
 def vesti_na_srpskom(v):
     """Na srpskoj strani samo ono što ima srpski naslov (podaci/prevodi-vesti.yml), da niko ne naiđe na engleski naslov."""
     p = yml("podaci/prevodi-vesti.yml") or {}; o = {k: [dict(x, naslov=p[x["link"]]["n"], opis=p[x["link"]].get("o", "")) for x in v[k] if x["link"] in p] for k in ("vesti", "oprema", "ishrana", "povrede")}

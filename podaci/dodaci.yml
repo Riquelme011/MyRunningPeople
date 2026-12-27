@@ -1,6 +1,7 @@
 # Dopunski podaci uz trke, i ručne i automatske. Ključ je kraj adrese trke na sajtu (myrunningpeople.com/trka/<ključ>/).
 # duzine: samo ako fale kod trke. visina: metara uspona po dužini. startovi, napomena, napomena_en: po potrebi.
 # cene: samo sa zvaničnog sajta. periodi idu redom, "do" je poslednji dan te cene (bez "do" = do zatvaranja prijava).
+# naziv: samo kad je u izvoru pogrešno napisan (veliko i malo slovo); adresa strane ostaje ista.
 # rasprodato: dužine za koje više nema mesta. Kad menjaš cene, promeni i "provereno".
 40-beogradski-maraton-i-evropsko-prvenstvo-u-trcanju-2027:
   cene: {valuta: "€", izvor: "https://europeanrunningchampionships.com/", provereno: 2026-12-27, periodi: [
@@ -59,3 +60,5 @@ sova-night-trail-2027: {visina: {"6,7 km": 320, "12,7 km": 650}}
 8-bobija-trail-2027: {visina: {"8,7 km": 269, "16,2 km": 683}}
 durmitor-skyrace-2027: {visina: {"16 km": 1000, "34 km": 3000}}
 povlen-trail-2027: {visina: {"9,5 km": 349, "16,3 km": 477}}
+23-atletski-polumaraton-maslenica-2027:
+  naziv: "23. Atletski polumaraton Maslenica"
