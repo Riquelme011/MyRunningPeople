@@ -1,0 +1,39 @@
+// Zbirni brojevi za jutarnji dashboard: /izvestaj/<ključ>. Vraća samo brojeve, nikad imena ni mejlove. Ovde stoji otisak ključa, a sam ključ zna samo zakazani zadatak.
+// Posete čita iz Cloudflare Web Analytics; za to na Cloudflare-u treba tajna STATISTIKA_KLJUC (samo čitanje) i promenljiva NALOG u wrangler.jsonc.
+import { J, previse } from './prijava.js';
+import { danUBeogradu } from './mejl.js';
+const OTISAK = 'cf9ce796ef50cc9b1180300b1e8b409a5813ec3c5f03d74efabac8dd16a9b7d4', SAJT = 'myrunningpeople.com';
+const pomeri = (d, n) => new Date(Date.parse(d) + n * 864e5).toISOString().slice(0, 10);
+const otisak = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
+const G = 'rumPageloadEventsAdaptiveGroups', P = 'count sum { visits }';
+const deo = (ime, od, dok, sta, n) => `${ime}: ${G}(limit: ${n}, filter: { date_geq: "${od}", date_leq: "${dok}", requestHost: "${SAJT}", bot: 0 }, orderBy: [${sta === 'date' ? 'date_ASC' : 'count_DESC'}]) { ${P} dimensions { ${sta} } }`;
+export function vrsta(p) {
+  const d = p.replace(/^\/en(?=\/)/, '').split('/')[1];
+  return !d ? 'Početna' : { trka: 'Strana trke', race: 'Strana trke', grad: 'Vodič kroz grad', city: 'Vodič kroz grad', trke: 'Spisak trka', races: 'Spisak trka', ideje: 'Ideje', ideas: 'Ideje', blog: 'Blog', oprema: 'Oprema', gear: 'Oprema', prijava: 'Prijava na mejl', newsletter: 'Prijava na mejl' }[d] || 'Ostalo';
+}
+export async function posete(env, danas) {
+  if (!env.STATISTIKA_KLJUC || !env.NALOG) return { stanje: 'nije-povezano' };
+  const juce = pomeri(danas, -1), n = pomeri(danas, -7), p1 = pomeri(danas, -14), p2 = pomeri(danas, -8), delovi = [deo('dani', pomeri(danas, -30), juce, 'date', 40)];
+  for (const [ime, sta, k] of [['strane', 'requestPath', 60], ['izvori', 'refererHost', 25], ['zemlje', 'countryName', 15], ['uredjaji', 'deviceType', 6]])
+    delovi.push(deo(ime + 'Juce', juce, juce, sta, k), deo(ime + '7', n, juce, sta, k), deo(ime + 'Pre', p1, p2, sta, k));
+  const r = await fetch((env.STATISTIKA_ADRESA || 'https://api.cloudflare.com') + '/client/v4/graphql', { method: 'POST', headers: { authorization: 'Bearer ' + env.STATISTIKA_KLJUC.trim(), 'content-type': 'application/json' }, body: JSON.stringify({ query: `query { viewer { accounts(filter: { accountTag: "${env.NALOG}" }) { ${delovi.join('\n')} } } }` }) });
+  const o = await r.json().catch(() => ({})), a = o.data?.viewer?.accounts?.[0];
+  if (!r.ok || o.errors?.length || !a) return { stanje: 'greska', poruka: String(o.errors?.[0]?.message || 'Cloudflare ' + r.status).slice(0, 300) };
+  const red = (x, k) => ({ ime: x.dimensions[k] || '(direktno)', pregledi: x.count, posete: x.sum.visits });
+  const poDanu = Object.fromEntries(a.dani.map(x => [x.dimensions.date, x])), out = { stanje: 'ok', juce, dani: [] };
+  for (let i = 30; i >= 1; i--) { const d = pomeri(danas, -i), x = poDanu[d]; out.dani.push({ dan: d, pregledi: x?.count || 0, posete: x?.sum.visits || 0 }); }
+  for (const [ime, k] of [['strane', 'requestPath'], ['izvori', 'refererHost'], ['zemlje', 'countryName'], ['uredjaji', 'deviceType']]) out[ime] = { juce: a[ime + 'Juce'].map(x => red(x, k)), sedam: a[ime + '7'].map(x => red(x, k)), pre: a[ime + 'Pre'].map(x => red(x, k)) };
+  const zbir = l => { const z = {}; for (const x of l) { const v = vrsta(x.ime), q = z[v] ||= { ime: v, pregledi: 0, posete: 0 }; q.pregledi += x.pregledi; q.posete += x.posete; } return Object.values(z).sort((x, y) => y.pregledi - x.pregledi); };
+  out.vrste = { juce: zbir(out.strane.juce), sedam: zbir(out.strane.sedam), pre: zbir(out.strane.pre) };
+  return out;
+}
+async function kljucevi(env, prefiks) { const k = []; let cursor; do { const l = await env.LJUDI.list({ prefix: prefiks, cursor }); k.push(...l.keys); cursor = l.list_complete ? null : l.cursor; } while (cursor); return k; }
+export async function izvestaj(put, request, env) {
+  if (await otisak(put.slice(10).replace(/\/$/, '')) !== OTISAK) return await previse(env, request, 'izvestaj') ? J({ greska: 'previse' }, 429) : J({ greska: 'nema' }, 404);
+  const danas = danUBeogradu(new Date()), ljudi = await kljucevi(env, 'p:'), po = {}, ceka = {};
+  for (const k of ljudi) { const d = k.metadata?.datum || 'ranije'; po[d] = (po[d] || 0) + 1; }
+  for (const [ime, pre] of [['trke', 't:'], ['price', 's:'], ['ekipe', 'e:']]) ceka[ime] = (await kljucevi(env, pre)).filter(k => k.metadata?.s !== 'da').length;
+  ceka.dopune = (await kljucevi(env, 'd:')).length;
+  const m = await env.LJUDI.get('m:stanje', 'json');
+  return J({ danas, mejl: { ukupno: ljudi.length, engleski: ljudi.filter(k => k.metadata?.jezik === 'en').length, poDanu: Object.entries(po).filter(([d]) => d >= pomeri(danas, -30)).sort().map(([dan, novih]) => ({ dan, novih })), slanjeUkljuceno: !!m?.ukljuceno }, ceka, posete: await posete(env, danas).catch(e => ({ stanje: 'greska', poruka: e.message })) });
+}

@@ -99,6 +99,10 @@ Trkači šalju priče i slike na `/napisi-pricu/`. Čekaju te na `/upravljanje/`
 - **Ekipe za trčanje**: ekipa se prijavi na `/prijavi-ekipu/`, a ti je odobriš na `/upravljanje/`. One koje smo mi upisali su u `podaci/ekipe.yml`.
 - **Patike koje tek izlaze** su u `podaci/najave.yml`. Upisuje se samo ono što je brend javno objavio. Model sam nestaje kad mu prođe mesec izlaska.
 
+## Statistika i jutarnji dashboard
+
+Posete broji Cloudflare Web Analytics (kod je u `podesavanja.yml`, polje `statistika`). Zbirne brojeve za jutarnji dashboard daje `server/statistika.js` na tajnoj adresi. Za posete treba tajna `STATISTIKA_KLJUC` na Cloudflare-u (dozvola Account Analytics, samo čitanje) i broj naloga `NALOG` u `wrangler.jsonc`.
+
 ## Zatvorene ekipe
 
 Na `/upravljanje/` napraviš ekipu i dobiješ dva linka. **Link za kolege** služi za prijavu, a **link organizatora** za vođenje: uvod, termini, link do grupe, spisak. Link organizatora ne šalji u grupu. Kad neko drugi preuzima ekipu, klikni „Novi link organizatora“ i pošalji mu ga: stari prestaje da važi. Podaci su u Cloudflare skladištu, nikad na GitHubu.
