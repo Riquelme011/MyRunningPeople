@@ -2751,7 +2751,20 @@
   "kod": "me",
   "lat": 42.4304,
   "lon": 19.2594,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Duklja",
+    "naziv_en": "Doclea",
+    "osm": "way/961707114",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Spomenik palim borcima Lješanske nahije",
+    "naziv_en": "Memorial to the Fallen of the Lješanska Nahija Region",
+    "osm": "node/4751745100",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 48,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -2773,7 +2786,8 @@
     "tekst": "Podgorica je glavni i najveći grad Crne Gore. Nalazi se na ušću rijeke Ribnice u Moraču u Zetsko-bjelopavlićkoj ravnici, blizu zimskim centrima na sjeveru Crne Gore i ljetovalištima na Jadranskom moru. Podgorica se nalazi blizu ostataka rimskog grada Dokleje.",
     "izvor": "https://sr.wikipedia.org/wiki/Подгорица"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Bukurešt": {
   "en": "Bucharest",
@@ -4421,10 +4435,42 @@
   "kod": "rs",
   "lat": 44.945,
   "lon": 19.525,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Sirmijum",
+    "naziv_en": "Sirmijum",
+    "osm": "node/1750908057",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Sirmium Palatium Imperiale",
+    "naziv_en": "Sirmium Imperial Palace",
+    "osm": "way/250104065",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Muzej Srema",
+    "naziv_en": "Muzej Srema",
+    "osm": "way/282699715",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Leget",
+    "naziv_en": "Leget",
+    "osm": "node/11189409939",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Muzej Srema (arheološka postavka)",
+    "naziv_en": "Muzej Srema (arheološka postavka)",
+    "osm": "way/282755936",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 75,
   "foto_provera": "2026-12-26",
-  "opis_provera": "2026-12-26"
+  "opis_provera": "2026-12-26",
+  "osm_provera": "2026-12-27"
  },
  "Divčibare": {
   "en": "Divčibare",
@@ -4523,7 +4569,14 @@
   "kod": "rs",
   "lat": 43.729,
   "lon": 19.701,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Spomenik palim partizanima",
+    "naziv_en": "Spomenik palim partizanima",
+    "osm": "node/1747383444",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 987,
   "foto_provera": "2026-12-26",
   "foto": {
@@ -4545,7 +4598,8 @@
     "tekst": "Zlatibor je planina i park prirode u Srbiji koja se prostire na površini od oko 1.000 km², dugačka je 55 km, a široka i do 20 km. Pruža se pravcem sjeverozapad–jugoistok. Najviši vrh je Tornik. Zlatibor se prostire između 43° 31' N i 43° 51' N, i između 19° 28' E i 19° 56' E. Poznato je ljetovalište i zimovalište, kao i klimatsko lječilište.",
     "izvor": "https://sr.wikipedia.org/wiki/Златибор"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Tara": {
   "en": "Tara",
@@ -5808,7 +5862,21 @@
   "kod": "ba",
   "lat": 44.1998,
   "lon": 17.9093,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Vranduk Fortress",
+    "naziv_en": "Vranduk Fortress",
+    "osm": "relation/20678377",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/zenica-vranduk-fortress.webp",
+     "autor": "Assetta",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Vranduk_1.jpg"
+    }
+   }
+  ],
   "visina": 328,
   "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
@@ -5821,7 +5889,8 @@
     "tekst": "Zenica je grad, administrativno i ekonomsko središte Zeničko-dobojskog kantona i istoimene jedinice lokalne samouprave u Federaciji BiH. Nalazi se u dolini rijeke Bosne, oko 70 kilometara sjeverozapadno od Sarajeva. Grad je poznat po željezari i drugoj teškoj industriji, ali i kao značajan univerzitetski centar. Grad Zenica je geografski smješten u srcu Bosne.",
     "izvor": "https://sr.wikipedia.org/wiki/Зеница_(град)"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Bobija": {
   "en": "Bobija",
@@ -6289,7 +6358,20 @@
   "kod": "rs",
   "lat": 44.1303,
   "lon": 19.7405,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Taorska vrela",
+    "naziv_en": "Taorska vrela",
+    "osm": "node/1641074086",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Vodenica Save Savanovića",
+    "naziv_en": "Vodenica Save Savanovića",
+    "osm": "node/8882109319",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 1232,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -6311,7 +6393,8 @@
     "tekst": "Povlen je planina u zapadnoj Srbiji koja se nalazi na tridesetak kilometara jugozapadno od Valjeva. Čine je više vrhova, od kojih su tri najvažnija: najviši Mali Povlen, Srednji Povlen i Veliki Povlen. Pripada vencu valjevskih planina koje su produžetak starovlaške visije i pružaju se zapadno od Valjeva ka ravnoj Mačvi.",
     "izvor": "https://sr.wikipedia.org/wiki/Povlen"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Split": {
   "en": "Split",
@@ -6322,33 +6405,67 @@
   "znamenitosti": [
    {
     "naziv": "Dioklecijanova palata",
-    "naziv_en": "Diocletian's Palace"
+    "naziv_en": "Diocletian's Palace",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/split-dioklecijanova-palata.webp",
+     "autor": "Dennis G. Jarvis",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Croatia-01239_-_The_Peristil_(9551533404).jpg"
+    }
    },
    {
     "naziv": "Peristil i katedrala Svetog Duje",
-    "naziv_en": "Peristyle and Cathedral of Saint Domnius"
+    "naziv_en": "Peristyle and Cathedral of Saint Domnius",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Splitska riva",
-    "naziv_en": "Split Riva"
+    "naziv_en": "Split Riva",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Park-šuma Marjan",
-    "naziv_en": "Marjan Forest Park"
+    "naziv_en": "Marjan Forest Park",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Plaža Bačvice",
-    "naziv_en": "Bačvice Beach"
+    "naziv_en": "Bačvice Beach",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Galerija Meštrović",
-    "naziv_en": "Meštrović Gallery"
+    "naziv_en": "Meštrović Gallery",
+    "foto_provera": "2026-12-27"
    }
   ],
   "visina": 9,
   "prikaz_en": "Split",
   "foto_clanak": "Split, Croatia",
-  "opis_clanak": "Split, Croatia"
+  "opis_clanak": "Split, Croatia",
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "split.webp",
+   "autor": "Tatyana Peshkova",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Split_080620-133710-IMG_0968x.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Split is the second-largest city in Croatia, after the capital Zagreb, situated on the eastern shore of the Adriatic Sea. As the administrative seat of Split-Dalmatia County and the largest city on the Croatian coast, it serves as a key economic, cultural, and transportation hub for the region.",
+    "izvor": "https://en.wikipedia.org/wiki/Split,_Croatia"
+   },
+   "sr": {
+    "tekst": "Split, u starijim tekstovima i Spljet ili Splet, drugi je najveći grad u Hrvatskoj i administrativno sedište Splitsko-dalmatinske županije. Kao najveći grad Dalmacije i značajno istorijsko i kulturno središte Hrvatske, uvršten je u Uneskov spisak Svetske baštine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сплит"
+   }
+  }
  },
  "Umag": {
   "en": "Umag",
@@ -6359,11 +6476,20 @@
   "znamenitosti": [
    {
     "naziv": "Stari grad Umag",
-    "naziv_en": "Umag Old Town"
+    "naziv_en": "Umag Old Town",
+    "foto_provera": "2026-12-27"
    },
    {
     "naziv": "Svetionik Savudrija",
-    "naziv_en": "Savudrija Lighthouse"
+    "naziv_en": "Savudrija Lighthouse",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/umag-svetionik-savudrija.webp",
+     "autor": "Mihael Grmek",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Savudrija_lighthouse_01.jpg"
+    }
    }
   ],
   "osm_provera": "2026-12-27",
@@ -6615,7 +6741,38 @@
   "kod": "rs",
   "lat": 45.1281,
   "lon": 19.2264,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Spomen Kuća Save Šumanovića",
+    "naziv_en": "Spomen Kuća Save Šumanovića",
+    "osm": "node/4176308698",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Gradina na Bosutu",
+    "naziv_en": "Gradina na Bosutu",
+    "osm": "node/9798772472",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Spomen-obeležje Sremski front",
+    "naziv_en": "Syrmian Front Memorial Complex",
+    "osm": "way/692362999",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Despotovac",
+    "naziv_en": "Despotovac",
+    "osm": "relation/12494347",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Nekropola Beljnjača",
+    "naziv_en": "Nekropola Beljnjača",
+    "osm": "node/9825207108",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 95,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -6637,6 +6794,7 @@
     "tekst": "Šid je gradsko naselje u Srbiji i sedište istoimene opštine u Sremskom upravnom okrugu. Nalazi se na zapadu srpskog dela Srema, na padinama Fruške gore.",
     "izvor": "https://sr.wikipedia.org/wiki/Шид"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  }
 }
