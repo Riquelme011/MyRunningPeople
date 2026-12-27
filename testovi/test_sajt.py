@@ -214,3 +214,11 @@ def test_price_i_iskustva(monkeypatch):
     assert "očekuje se u septembru 2027." in strane[""] and "Trka oko izmišljenog jezera" in strane[""]
     assert "Riba na obali." in strane["ideje/iskustva-trka-oko-izmisljenog-jezera/"] and "Očekuje se u septembru 2027." in strane["blog/trka-oko-jezera-bbbb/"]
     assert "Sledeća prilika" in strane["blog/moja-trkacka-prica-8-maraton-u-atini/"]
+
+def test_prosle_trke():
+    """Održana trka ostaje na istoj adresi, sa pozivom za iskustvo, a u kalendaru je više nema."""
+    pre = {t["slug"]: t for t in sajt.ucitaj_trke(date(2026, 12, 26))}; trke, strane = sajt.napravi(date(2027, 2, 10))
+    sada = {t["slug"] for t in trke}; stare = [t for s, t in pre.items() if t["kraj"] < date(2027, 2, 10)]
+    assert len(stare) > 20 and not sada & {t["slug"] for t in stare} and sada <= set(pre)
+    for t in stare: assert "napisi-pricu/?trka=" in strane[t["url"]] and t["url"] in strane["prosle-trke/"], t["slug"]
+    assert not any(t["url"] in strane["trke/"] or f'data-id="{t["slug"]}"' in strane[""] for t in stare)

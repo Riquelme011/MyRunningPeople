@@ -9,7 +9,7 @@ const G = 'rumPageloadEventsAdaptiveGroups', P = 'count sum { visits }';
 const deo = (ime, od, dok, sta, n) => `${ime}: ${G}(limit: ${n}, filter: { date_geq: "${od}", date_leq: "${dok}", requestHost: "${SAJT}", bot: 0, AND: [{ requestPath_neq: "/upravljanje/" }, { requestPath_neq: "/tim/" }] }, orderBy: [${sta === 'date' ? 'date_ASC' : 'count_DESC'}]) { ${P} dimensions { ${sta} } }`;
 export function vrsta(p) {
   const d = p.replace(/^\/en(?=\/)/, '').split('/')[1];
-  return !d ? 'Početna' : { trka: 'Strana trke', race: 'Strana trke', grad: 'Vodič kroz grad', city: 'Vodič kroz grad', trke: 'Spisak trka', races: 'Spisak trka', ideje: 'Ideje', ideas: 'Ideje', blog: 'Blog', oprema: 'Oprema', gear: 'Oprema', prijava: 'Prijava na mejl', newsletter: 'Prijava na mejl' }[d] || 'Ostalo';
+  return !d ? 'Početna' : { trka: 'Strana trke', race: 'Strana trke', grad: 'Vodič kroz grad', city: 'Vodič kroz grad', trke: 'Spisak trka', races: 'Spisak trka', ideje: 'Ideje', ideas: 'Ideje', blog: 'Priče', 'prosle-trke': 'Prošle trke', 'past-races': 'Prošle trke', oprema: 'Oprema', gear: 'Oprema', prijava: 'Prijava na mejl', newsletter: 'Prijava na mejl' }[d] || 'Ostalo';
 }
 export async function posete(env, danas) {
   if (!env.STATISTIKA_KLJUC || !env.NALOG) return { stanje: 'nije-povezano', fali: ['STATISTIKA_KLJUC', 'NALOG'].filter(k => !env[k]), slicno: Object.keys(env).filter(k => /stat|klju|analit/i.test(k)) };   // samo imena, nikad vrednosti

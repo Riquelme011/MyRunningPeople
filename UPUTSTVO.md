@@ -172,3 +172,6 @@ stranu „Iskustva trkača“ u Idejama (čim trka ima dva saveta), izvod na str
 Trka koje nemamo ulazi u „Čekamo datum“ kad vlasnik odobri priču, ako je autor upisao mesec.
 
 Pri osvežavanju na dve nedelje: pročitaj odobrene priče (https://myrunningpeople.com/api/price i sadrzaj/blog/). Ako u tekstu priče ima korisnih saveta kojih nema u kratkim poljima, izdvoji ih u `podaci/iskustva.yml` po pravilima na vrhu tog fajla, i dodaj engleski prevod saveta koje je trkač sam upisao. Samo ono što u priči zaista piše. Mejlove, telefone i podatke o trećim licima ne prenosi.
+
+## Prošle trke
+Kad trka prođe, njena strana ostaje na istoj adresi godinu dana, sa pozivom da trkači dopišu iskustvo i procenom sledećeg datuma. Sve su na `/prosle-trke/`. Zato se održane trke **ne brišu** iz `podaci/trke.yml` ni iz `podaci/automatski.json`. Novo izdanje se upisuje kao nov red; ako je naziv isti (bez rednog broja i godine), stara strana sama vodi na novu.
