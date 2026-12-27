@@ -1,5 +1,6 @@
 // Priče koje šalju trkači. Tekst i slike čekaju u KV skladištu dok ih vlasnik ne odobri na /upravljanje/.
 import { DRZAVE } from './trke.js';
+import { javiAutoru } from './mejl.js';
 import { J, isti, telo, previse, sredi, brana } from './prijava.js';
 const CEKA = 60 * 86400, NAJVISE = 150, UUID = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/;
 const tekst = s => String(s ?? '').normalize('NFC').replace(/\r\n?/g, '\n').replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, ' ').replace(/[ \t]+/g, ' ').replace(/ ?\n ?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
@@ -83,7 +84,9 @@ export async function priceUprava(request, env) {
     for (const f of o.fotke) { const b = await env.LJUDI.get('f:' + f, 'arrayBuffer'); if (b) { await env.LJUDI.put('f:' + f, b, { metadata: { s: 'da' } }); ostaju.push(f); } }
     for (const f of stara.fotke) if (!ostaju.includes(f)) await env.LJUDI.delete('f:' + f);
     const nova = { ...o, fotke: ostaju, mejl: stara.mejl, poslato: stara.poslato, objavljeno: stara.objavljeno || new Date().toISOString().slice(0, 10) };   // mejl ostaje da bi autor mogao da traži brisanje
-    await env.LJUDI.put('s:' + x.id, JSON.stringify(nova), { metadata: { s: 'da' } }); return J({ ok: true, prica: nova });
+    await env.LJUDI.put('s:' + x.id, JSON.stringify(nova), { metadata: { s: 'da' } });
+    const javljeno = x.javi === true && !stara.objavljeno ? await javiAutoru(env, { ...nova, id: x.id }) : null;
+    return J({ ok: true, prica: nova, javljeno });
   }
   return J({ greska: 'metod' }, 405);
 }

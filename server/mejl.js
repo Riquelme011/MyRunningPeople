@@ -102,3 +102,13 @@ export async function mejlUprava(request, env) {
   if (x.radnja === 'ukljuci') { if (!s.proba) return J({ greska: 'prvo-proba' }, 409); s.ukljuceno = true; s.greska = ''; await upisi(env, s); return J({ ok: true }); }
   return J({ greska: 'telo' }, 400);
 }
+
+// Autoru priče, jednom, kad je vlasnik odobri. Stiže sutradan u podne, kad je strana sigurno na sajtu.
+const adresaPrice = p => { const s = p.naslov.toLowerCase().replace(/đ/g, 'dj').normalize('NFKD').replace(/[^\x00-\x7f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); return `${s.slice(0, 60).replace(/^-+|-+$/g, '') || 'prica'}-${p.id.slice(0, 4)}`; };
+export async function javiAutoru(env, p, sada = new Date()) {
+  if (!env.RESEND_KLJUC) return false;
+  const s = adresaPrice(p), l = `https://myrunningpeople.com/blog/${s}/`, e = t => t.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`), kad = new Date(Date.parse(danUBeogradu(sada) + 'T11:00:00Z') + 864e5);
+  const dugme = (h, t) => `<p><a href="${h}" style="display:inline-block;padding:13px 20px;background:#ffd91a;color:#221512;font-weight:bold;text-decoration:none;border-radius:6px">${t}</a></p>`;
+  const html = `<div style="font:17px/1.5 Arial,sans-serif;color:#221512;max-width:560px"><p>Zdravo,</p><p>tvoja priča „${e(p.naslov)}“ je na sajtu. Hvala ti, nekome će baš ona pomoći da se odluči za trku.</p>${dugme(l, 'Otvori svoju priču')}<p>Podeli je sa ekipom, ili stavi na Story sliku koju smo napravili za tebe:</p>${dugme(`https://myrunningpeople.com/slike/story/prica-${s}.jpg`, 'Slika za Story')}<p>Ako nas označiš, @myrunningpeople, delimo i mi tvoj Story.</p><p>Ako želiš nešto da izmeniš ili da priču skinemo, samo odgovori na ovaj mejl.</p><p>Rista, My Running People</p></div>`;
+  try { await resend(env, 'POST', '/emails', { from: OD, reply_to: ODGOVOR, to: [p.mejl], subject: 'Tvoja priča je na sajtu', html, scheduled_at: kad.toISOString() }); return true; } catch (x) { console.error('mejl autoru', x.message); return false; }
+}

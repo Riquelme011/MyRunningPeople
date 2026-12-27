@@ -230,6 +230,17 @@ def sa_sajta(cfg, put, kljuc):
         time.sleep(5)
     raise RuntimeError(f"{put} nije pročitano: {greska}")     # tada na mreži ostaje prethodna verzija sajta
 
+def slika_price(cfg, b):
+    """Prva slika uz priču; za poslate priče se čita sa sajta. Naslovne slike epizoda imaju svoj tekst, pa se ne koriste."""
+    if not b["slika"] or b["serijal"]: return None
+    f = K / "sadrzaj" / b["slika"].lstrip("/")
+    if f.exists(): return dict(bajtovi=f.read_bytes())
+    if not os.environ.get("WORKERS_CI") or not b["poslata"]: return None
+    import urllib.request
+    try:
+        with urllib.request.urlopen(urllib.request.Request(cfg["adresa"] + b["slika"], headers={"User-Agent": "MyRunningPeople/1.0 (izrada sajta)"}), timeout=20) as r: return dict(bajtovi=r.read())
+    except Exception as e: print("slika priče", b["slug"], repr(e)[:100]); return None
+
 def price_trkaca(cfg): return sa_sajta(cfg, "/api/price", "price")
 
 EKIPE_DRZAVE = {"rs": "Srbija", "hr": "Hrvatska", "ba": "Bosna i Hercegovina", "me": "Crna Gora", "mk": "Severna Makedonija", "si": "Slovenija"}
@@ -477,7 +488,7 @@ def napravi(danas=None, pregled=None):
                 niz = [x for x in serijal if x["serijal"] == b["serijal"] and x["jezik"] == ("en" if en else "sr")] if b["serijal"] else []
                 ld = {"@context": "https://schema.org", "@type": "VideoObject", "name": f"{_('Moja trkačka priča')} {b['epizoda']}: {b['naslov']}", "description": b["opis"], "thumbnailUrl": cfg["adresa"] + b["slika"], "contentUrl": cfg["adresa"] + b["snimak"],
                       "uploadDate": f"{b['datum']}T08:00:00+01:00", "duration": f"PT{b['sekundi'] // 60}M{b['sekundi'] % 60}S", "inLanguage": "sr"} if b["snimak"] else None
-                dodaj(b["url"], sab, f"{_('Moja trkačka priča') + ': ' if niz else ''}{b['naslov']} | {naz}", b["opis"], b=b, niz=niz, ld=Markup(json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")) if ld else None, vodici=(vd := [izvod[k] for k in dict.fromkeys(x["trka"] for x in sva_isk if x["b"]["slug"] == b["slug"]) if k in izvod]),
+                dodaj(b["url"], sab, f"{_('Moja trkačka priča') + ': ' if niz else ''}{b['naslov']} | {naz}", b["opis"], b=b, niz=niz, slika_deljenja=f"/slike/prica/{b['slug']}.jpg" if v == "blog" and not pregled else None, ld=Markup(json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")) if ld else None, vodici=(vd := [izvod[k] for k in dict.fromkeys(x["trka"] for x in sva_isk if x["b"]["slug"] == b["slug"]) if k in izvod]),
                       trke=[x["t"] for x in vd if x["t"]] if len(vd) > 2 else [t for t in trke if b["grad"] and t["grad"] == b["grad"] and not any(x["t"] is t for x in vd)][:3])
         dodaj("o-sajtu/", "o-sajtu.html", f"{_('O sajtu')} | {naz}", _("%s skuplja trke na jedno mesto i uz svaku dodaje ono što ti treba za put.", naz), fotke=fotke)
         if not pregled:
@@ -530,6 +541,10 @@ def napravi(danas=None, pregled=None):
         f = dist / put / "index.html"; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(html, "utf-8")
     (dist / "404.html").write_text(nema, "utf-8")
     for t in sve_trke: (dist / t["url"] / "trka.ics").write_text(ics([t], cfg["adresa"]), "utf-8", newline="")
+    for b in tekstovi["blog"]:                           # ista kartica za priče, da autor ima šta da podeli
+        tr = next((reg[x["trka"]] for x in sva_isk if x["b"] is b and x["trka"] in reg), None) if sum(x["b"] is b for x in sva_isk) == 1 else None
+        k = kartice.za_pricu(b, re.sub(r"^\d+\. ", "", tr["naziv"]) if tr else "", slika_price(cfg, b) or (gradovi.get(b["grad"]) or {}).get("foto"))
+        kartice.napravi(k, dist / "slike/prica" / f"{b['slug']}.jpg"); kartice.napravi(k, dist / "slike/story" / f"prica-{b['slug']}.jpg", True)
     for en in (False, True):                             # slika kad se trka podeli, i slika za Story
         for t in [na_jeziku(t, cfg, en, danas) for t in sve_trke]:
             kartice.napravi(t, dist / "slike" / ("race" if en else "trka") / f"{t['slug']}.jpg")
