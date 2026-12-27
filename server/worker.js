@@ -1,6 +1,6 @@
 // Cloudflare sam šalje strane iz foldera dist; ovde stiže samo ono što nije strana.
 import { onRequestGet } from '../functions/api/mesta.js';
-import { prijava, odjava, ljudi } from './prijava.js';
+import { prijava, odjava, ljudi, knjiga } from './prijava.js';
 import { novaSlika, novaPrica, odobrenePrice, slikaPrice, priceUprava } from './price.js';
 import { novaTrka, odobrene, trkeUprava } from './trke.js';
 import { novaEkipa, odobreneEkipe, ekipeUprava } from './ekipe.js';
@@ -40,6 +40,7 @@ export default {
     try {
       if (p === '/api/prijava' && m === 'POST') return await prijava(request, env, ctx);
       if (p === '/api/odjava' && m === 'POST') return await odjava(request, env, ctx);
+      if (p === '/api/knjiga') return await knjiga(request, env);
       if (p === '/api/ljudi') return await ljudi(request, env, ctx);
       if (p === '/api/trka' && m === 'POST') return await novaTrka(request, env);
       if (p === '/api/odobrene' && m === 'GET') return await odobrene(env);

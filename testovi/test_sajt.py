@@ -222,3 +222,10 @@ def test_prosle_trke():
     assert len(stare) > 20 and not sada & {t["slug"] for t in stare} and sada <= set(pre)
     for t in stare: assert "napisi-pricu/?trka=" in strane[t["url"]] and t["url"] in strane["prosle-trke/"], t["slug"]
     assert not any(t["url"] in strane["trke/"] or f'data-id="{t["slug"]}"' in strane[""] for t in stare)
+
+def test_40_za_40():
+    """Priča izlazi na svoj datum, na oba jezika, i tada je ima na strani izazova i na početnoj."""
+    _, a = sajt.napravi(date(2027, 1, 6)); _, b = sajt.napravi(date(2027, 1, 15))
+    assert "blog/vezirac-trail/" not in a and a["40-za-40/"].count("<li") >= 40
+    for p in ("blog/vezirac-trail/", "en/blog/vezirac-trail/", "blog/becej-moja-prica/", "en/blog/becej-moja-prica/"): assert p in b
+    assert "/blog/malta-moja-prica/" in b["40-za-40/"] and "/blog/becej-moja-prica/" in b[""]
