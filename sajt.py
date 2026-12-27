@@ -430,7 +430,7 @@ def napravi(danas=None, pregled=None):
     put = ucitaj_putovanja(cfg, danas); mreze = ucitaj_objave(cfg); gradovi = js("podaci/gradovi.json")
     vreme = js("podaci/vreme.json"); PUT_CEO.clear(); teme = [] if pregled else tematske(sve_trke); PUT_CEO.update({x["put"]: x["put_en"] for x in teme}); PUT_CEO["trke/ovog-vikenda/"] = "en/races/this-weekend/"
     env = Environment(loader=FileSystemLoader(K / "sabloni"), autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True, undefined=StrictUndefined)
-    env.filters["sl"] = slug; male = {}; env.filters["mala"] = lambda u: mala_slika(u, male)
+    env.filters["sl"] = slug; male = {}; story = {}; env.filters["mala"] = lambda u: mala_slika(u, male)
     env.globals.update(cfg=cfg, pregled=bool(pregled), ima_podkast=bool(pregled) or bool(tekstovi["podkast"]), osnova="gola.html" if pregled else "osnova.html", partneri=any((cfg.get("partneri") or {}).values()), vesti=vesti, tema_ime=TEME, agencija=put, paketi=PAKETI, tematske=teme)
     strane, parovi, naz = {}, {}, cfg["naziv"]
     mejlovi = {}
@@ -518,7 +518,9 @@ def napravi(danas=None, pregled=None):
             pr = {b.get("izazov"): b for b in T["blog"] if b.get("izazov")}
             red40 = [dict(x, prica=pr.get(x["br"]), drz=DRZAVE_EN.get(n, n) if en else n) for x in yml("podaci/izazov-40.yml") for n in [(drzave.IMENA | DRZAVE_PRIJAVA).get(x["drzava"], "")]]
             dodaj("40-za-40/", "izazov-40.html", f"{_('40 trka za 40. rođendan')} | {naz}", _("Četrdeset zvaničnih trka u jednoj godini, u sedam zemalja: spisak i priče."), red40=red40, price40=[pr[k] for k in sorted(pr)])
-        if not pregled: dodaj("podeli/", "podeli.html", f"{_('Podeli sajt')} | {naz}", _("Slike za Story i link za slanje, da i drugi nađu svoju sledeću trku."))
+        if not pregled:
+            poruke = yml("podaci/story-poruke.yml"); por, _n = podeli.poruka_nedelje(poruke, danas); vik = trke_za_story(sve_trke, danas, en, _); story[en] = (poruke, vik)
+            dodaj("podeli/", "podeli.html", f"{_('Podeli sajt')} | {naz}", _("Slike za Story i link za slanje, da i drugi nađu svoju sledeću trku."), poruka=dict(vrsta=por["vrsta"], naslov=por["en" if en else "sr"]), vikend=vik and vik[0], god=danas.year - (danas.month < 3), v=danas.isocalendar()[1])
         if not pregled: dodaj("gde-sam-trcao/", "gde-sam-trcao.html", f"{_('Trka u svakoj zemlji Evrope')} | {naz}", _("Mapa i spisak: gde sam sve trčao i koje su zemlje na redu 2027."), slika_deljenja=f"/slike/deljenje-evropa{'-en' if en else ''}.jpg", **moje_trke(sve_trke, en, _))
         dodaj("blog/", "blog.html", f"{_('Priče sa trka')} | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=[b for b in T["blog"] if not b["serijal"]], niz=serijal, broj_zemalja=len(yml("podaci/moje-trke.yml")["zemlje"]))
         dodaj("podkast/", "podkast.html", f"{_('Podkast')} | {naz}", _("Razgovori sa trkačima o trkama, treninzima i putovanjima."), lista=T["podkast"])
@@ -592,6 +594,7 @@ def napravi(danas=None, pregled=None):
         k = kartice.za_pricu(b, re.sub(r"^\d+\. ", "", tr["naziv"]) if tr else "", slika_price(cfg, b) or (gradovi.get(b["grad"]) or {}).get("foto"))
         kartice.napravi(k, dist / "slike/prica" / f"{b['slug']}.jpg"); kartice.napravi(k, dist / "slike/story" / f"prica-{b['slug']}.jpg", True)
     for en in (False, True):                             # slika kad se trka podeli, i slika za Story
+        podeli.nedeljne(dist / "slike/story/sajt", en, danas, *story[en])
         podeli.za_link(dist / "slike", en, len(sve_trke), len({t["g"].get("kod") for t in sve_trke}), [(round(t["g"]["lat"], 2), round(t["g"]["lon"], 2)) for t in sve_trke if t["g"].get("lat")], len(yml("podaci/moje-trke.yml")["zemlje"]))
         podeli.napravi(dist / "slike/story/sajt", en, len(sve_trke), len({t["g"].get("kod") for t in sve_trke}), [(round(t["g"]["lat"], 2), round(t["g"]["lon"], 2)) for t in sve_trke if t["g"].get("lat")])
         for t in [na_jeziku(t, cfg, en, danas) for t in sve_trke]:
@@ -612,6 +615,16 @@ def napravi(danas=None, pregled=None):
     return sve_trke, strane
 
 TEME = {"patike": "Patike", "odeca": "Odeća i dodaci", "satovi": "Satovi i tehnika", "ishrana": "Ishrana", "trening": "Trening i zdravlje", "price": "Priče i trke"}
+def trke_za_story(sve, danas, en, _):
+    """Trke za sliku „Ovog vikenda se trči“: prvo Srbija i region. Od ponedeljka do nedelje ide vikend koji dolazi; ako tada nema bar dve trke, onda sledeći."""
+    for (a, b), naslov in zip(vikendi(danas), ("Ovog vikenda se trči", "Sledećeg vikenda se trči")):
+        t = [x for x in sve if x["datum"] <= b and x["kraj"] >= a and x["potvrdjeno"]]
+        if len(t) < 2: continue
+        red = {"rs": 0, "ba": 1, "me": 1, "hr": 1, "mk": 1, "si": 1, "ro": 2, "hu": 2, "bg": 2}; t = sorted(sorted(t, key=lambda x: (red.get(x["g"].get("kod"), 3), not ({"polu", "maraton"} & set(x["duz"]))))[:5], key=lambda x: x["datum"])
+        svih = sum(x["datum"] <= b and x["kraj"] >= a and x["potvrdjeno"] for x in sve); n = [na_jeziku(x, yml("podesavanja.yml"), en, danas) for x in t]
+        return _(naslov), [(f"{x['datum'].day}.{x['datum'].month}." if not en else f"{x['datum'].day}/{x['datum'].month}", x["ime"], x["mesto"] + (f", {x['drz']}" if x["drz"] and x["drz"] != x["mesto"] else "")) for x in n], svih
+    return None
+
 def mala_slika(u, male):
     """Za kartice: /gradovi/x.webp i /slike/... postaju /male/..., široke 720 px. Ostale adrese ostaju iste."""
     izvor = K / "podaci/slike" / u[9:] if u.startswith("/gradovi/") else K / "sadrzaj/slike" / u[7:] if u.startswith("/slike/") else None

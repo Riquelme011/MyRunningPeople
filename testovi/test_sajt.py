@@ -246,12 +246,20 @@ def test_gde_sam_trcao():
 def test_podeli_sajt():
     """Dugme za deljenje je u vrhu svake strane, a link vodi na početnu na istom jeziku."""
     _, s = sajt.napravi(date(2026, 12, 28))
-    assert all('class="deli"' in s[p] for p in ("", "en/", "blog/", "shop/")) and s["podeli/"].count("data-story") == 3
+    assert all('class="deli"' in s[p] for p in ("", "en/", "blog/", "shop/")) and 5 <= s["podeli/"].count("data-story") <= 6
     assert 'data-url="https://myrunningpeople.com/"' in s["podeli/"] and 'data-url="https://myrunningpeople.com/en/"' in s["en/share/"]
-    assert {f.name for f in (sajt.K / "dist/slike/story/sajt").iterdir()} == {f"{v}{j}.jpg" for v in ("mapa", "mala", "moja-trka", "ponovi") for j in ("", "-en")}
+    assert {f.name for f in (sajt.K / "dist/slike/story/sajt").iterdir()} == {f"{v}{j}.jpg" for v in ("mapa", "mala", "moja-trka", "ponovi", "nedelja", "vikend") for j in ("", "-en")}
 
 def test_oprema_na_srpskom():
     """Na srpskoj strani nema vesti bez prevoda, a na engleskoj ostaje original."""
     _, s = sajt.napravi(date(2026, 12, 28)); v = sajt.js("podaci/oprema.json"); p = sajt.yml("podaci/prevodi-vesti.yml")
     for x in v["vesti"] + v["oprema"] + v["ishrana"] + v["povrede"]: assert (x["link"] in s["oprema/"]) == (x["link"] in p) and x["link"] in s["en/gear/"]
     a = s["oprema/"]; assert a.index("Naslovi i kratke najave") < a.index("<section class=\"uzak")
+
+def test_poruka_nedelje():
+    """Svakog ponedeljka druga poruka, a sve su popunjene na oba jezika i staju na sliku."""
+    import podeli; p = sajt.yml("podaci/story-poruke.yml"); dan = lambda *a: podeli.poruka_nedelje(p, date(*a))[0]
+    assert dan(2026, 12, 27) == dan(2027, 1, 3) == p[0] and dan(2027, 1, 4) == p[1]
+    for x in p:
+        assert x["vrsta"] in ("tekst", "popuni", "izbor") and len(x.get("redovi") or []) == len(x.get("redovi_en") or [])
+        for en in (False, True): podeli.crtaj_poruku(x, en, 0)

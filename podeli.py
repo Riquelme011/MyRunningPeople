@@ -84,3 +84,52 @@ def napravi(put, en, trka, zemalja, tacke):
         if not kes.exists(): crtaj(v, en, trka, zemalja, tacke).save(kes, quality=88)
         shutil.copy(kes, put / f"{v}{'-en' if en else ''}.jpg")
     with Image.open(put / f"mapa{'-en' if en else ''}.jpg") as f: f.resize((252, 448), Image.LANCZOS).save(put / f"mala{'-en' if en else ''}.jpg", quality=82)
+
+# ---------- menja se svake nedelje
+PRVA = __import__("datetime").date(2026, 12, 28)
+def poruka_nedelje(spisak, danas): return spisak[max(0, (danas - PRVA).days // 7) % len(spisak)], max(0, (danas - PRVA).days // 7)
+
+def crtaj_poruku(p, en, n):
+    j = "en" if en else "sr"; red = p.get("redovi_en" if en else "redovi") or []; zuta = p["vrsta"] == "tekst" and n % 2 == 0
+    im = Image.new("RGB", (W, H), ZUTA if zuta else TAMNA); d = ImageDraw.Draw(im)
+    if p["vrsta"] == "tekst":
+        x = Image.new("RGBA", (W, H)); boja = (34, 21, 18, 60) if zuta else (255, 217, 26, 60); cx, cy = (W, 1500) if n % 4 < 2 else (0, 1560)
+        for r in range(150, 1700, 62): ImageDraw.Draw(x).ellipse((cx - r, cy - r, cx + r, cy + r), outline=boja, width=5)
+        im.paste(x, (0, 0), x); d = ImageDraw.Draw(im); y = 290
+        for i, rec in enumerate(re.split(r"(?<=\.) ", p[j])):
+            f, linije, v = prelomi(rec, W - 2 * X0, range(210, 110, -10), 4 if len(rec) > 18 else 2)
+            for l in linije: d.text((X0, y), l, font=f, fill=(TAMNA if zuta else BELA) if i == 0 else (TAMNA if zuta else ZUTA)); y += v * .98
+            y += 40
+    else:
+        f, linije, v = prelomi(p[j], W - 2 * X0, range(150, 90, -6), 2); y = 256
+        for l in linije: d.text((X0, y), l, font=f, fill=BELA); y += v
+        y += 50; kor = min(158 if p["vrsta"] == "popuni" else 128, (1330 - y - 100) // len(red)); dno = y + 100 + kor * len(red); d.rounded_rectangle((X0, y, W - X0, dno), 28, fill=BELA)
+        for cx in (X0 + 56, W - X0 - 56): d.ellipse((cx - 14, y + 32, cx + 14, y + 60), fill=TAMNA)
+        for i, t in enumerate(red):
+            q = y + 84 + i * kor
+            if p["vrsta"] == "popuni": d.text((X0 + 50, q), t, font=slova(M, 42), fill="#655c57"); d.line((X0 + 50, q + kor - 34, W - X0 - 50, q + kor - 34), fill=TAMNA, width=4)
+            else: d.rounded_rectangle((X0 + 50, q + 10, X0 + 122, q + 82), 12, outline=TAMNA, width=6); d.text((X0 + 156, q + 8), t, font=slova(B, 62), fill=TAMNA)
+        if dno < 1320: d.text((X0, dno + 28), ("And you?" if en else "A ti?"), font=slova(B, 72), fill=ZUTA)
+    potpis(im, d, 1572 if zuta else 1440, not zuta); return im
+
+def crtaj_vikend(naslov, trke, ukupno, en):
+    im = Image.new("RGB", (W, H), TAMNA); d = ImageDraw.Draw(im); f, linije, v = prelomi(naslov, W - 2 * X0, range(166, 100, -6), 2); y = 256
+    for l in linije: d.text((X0, y), l, font=f, fill=BELA); y += v
+    y += 44
+    for dan, ime, gde in trke:
+        d.rounded_rectangle((X0, y, X0 + 150, y + 128), 14, fill=ZUTA); s = slova(B, 72); d.text((X0 + 75, y + 60), dan, font=s, fill=TAMNA, anchor="mm")
+        f, l, v = prelomi(ime, W - 2 * X0 - 184, range(54, 38, -2), 1); d.text((X0 + 184, y + 6), l[0], font=f, fill=BELA); f, l, v = prelomi(gde, W - 2 * X0 - 184, range(36, 26, -2), 1); q = slova(M, 34)
+        while q.getlength(gde) > W - 2 * X0 - 184: gde = gde[:-2].rstrip("…") + "…"
+        d.text((X0 + 184, y + 72), gde, font=q, fill=SIVA); y += 158
+    jos = ukupno - len(trke)
+    if jos > 0: d.text((X0, y + 6), f"and {jos} more" if en else f"i još {jos}", font=slova(B, 64), fill=ZUTA)
+    potpis(im, d, 1440); return im
+
+def sacuvaj(kljuc, crtez, cilj):
+    kes = K / ".kes" / ("nedelja-" + hashlib.sha1(repr([VERZIJA, kljuc]).encode()).hexdigest() + ".jpg"); kes.parent.mkdir(exist_ok=True); cilj.parent.mkdir(parents=True, exist_ok=True)
+    if not kes.exists(): crtez().save(kes, quality=88)
+    shutil.copy(kes, cilj)
+
+def nedeljne(put, en, danas, spisak, vikend):
+    p, n = poruka_nedelje(spisak, danas); j = "-en" if en else ""; sacuvaj([p, en, n % 4], lambda: crtaj_poruku(p, en, n), put / f"nedelja{j}.jpg")
+    if vikend: sacuvaj([vikend, en], lambda: crtaj_vikend(*vikend, en), put / f"vikend{j}.jpg")

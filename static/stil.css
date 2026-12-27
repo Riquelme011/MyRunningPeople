@@ -227,7 +227,7 @@ h1{font-size:clamp(32px,3.6vw,44px)}
 
 /* podeli sajt */
 .deli{order:3}.deli+.sacuvane{margin-left:-10px}.deli{margin-left:auto}@media(min-width:901px){.deli{margin-left:0}}
-.za-story{list-style:none;margin:8px 0 18px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.za-story img{display:block;width:100%;border-radius:12px;border:1px solid var(--lin)}.za-story h2{font-size:26px;margin:14px 0 4px}.poruka-story:empty{display:none}.baner-40 img{width:84px;height:auto;flex:none;border-radius:6px;border:1px solid #fff4}
+.za-story{list-style:none;margin:8px 0 18px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.za-story img{display:block;width:100%;border-radius:12px;border:1px solid var(--lin)}.za-story h3{font:700 26px/1.1 "Barlow Condensed",sans-serif;color:var(--ink);margin:14px 0 4px}.poruka-story:empty{display:none}.baner-40 img{width:84px;height:auto;flex:none;border-radius:6px;border:1px solid #fff4}
 @media(max-width:760px){.za-story{grid-template-columns:1fr;gap:34px}.za-story img{width:min(100%,270px)}}
 .deli svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.spisak-ev mark{margin-left:6px;padding:1px 7px;border-radius:4px;background:var(--zuto);color:#221512;font-size:14px;font-weight:600}
 @media(max-width:599px){.vrh{column-gap:8px}.deli,.sacuvane{padding:0 7px}.deli+.sacuvane{margin-left:0}}
@@ -235,3 +235,5 @@ h1{font-size:clamp(32px,3.6vw,44px)}
 @media(max-width:380px){.vrh{column-gap:6px}.jezik{padding:0 7px}.deli,.sacuvane{padding:0 4px}.vrh .znak img{height:28px;width:auto}}@media(max-width:340px){.vrh .znak img{height:25px}}
 .skupi{margin-top:20px}.clanak details summary{cursor:pointer;font-weight:600;min-height:44px;padding:10px 0}.qr{display:flex;gap:20px;align-items:center;margin-top:18px}.qr img{background:#fff;padding:8px;border-radius:8px;border:1px solid var(--lin)}.qr p{margin:0;max-width:420px}@media(pointer:coarse){.qr{display:none}}.poruka-story .dugme{margin-left:8px}
 .story-poruka{display:grid;gap:10px;justify-items:start;margin:12px 0 0;font-weight:600}
+.svoja{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start;margin-top:20px}.svoja canvas{width:100%;height:auto;border-radius:12px;border:1px solid var(--lin);background:#221512}.svoja .obrazac fieldset{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}.svoja .obrazac fieldset[hidden]{display:none}.svoja .obrazac p{margin:0}@media(max-width:760px){.svoja{grid-template-columns:1fr;gap:22px}.svoja canvas{width:min(100%,270px);order:-1}}
+.obrazac .svoja input[type=range],.svoja .obrazac input[type=range]{padding:0;border:0;background:none;accent-color:#ffd91a}

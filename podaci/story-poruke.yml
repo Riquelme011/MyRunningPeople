@@ -1,0 +1,26 @@
+# Poruka nedelje na strani Podeli sajt. Svakog ponedeljka na red dolazi sledeća, a posle poslednje opet prva. Prva nedelja: 28.12.2026.
+# Novu dodaj na KRAJ spiska. vrsta: tekst (samo rečenica), popuni (naslov i do 4 reda za upis), izbor (naslov i do 5 kućica). Naslov do oko 30 znakova.
+- {vrsta: popuni, sr: "Moja trkačka 2027.", en: "My running 2027", redovi: [Prva trka, Glavni cilj, Nova zemlja, Sa kim], redovi_en: [First race, Main goal, New country, With]}
+- {vrsta: izbor, sr: "Kakav si trkač?", en: "What kind of runner are you?", redovi: [Prvi na startu, Stižem pet minuta pre, Pričam sve vreme, Ćutim i patim, Tu sam zbog medalje], redovi_en: [First at the start, Five minutes to spare, I talk all the way, I suffer in silence, Here for the medal]}
+- {vrsta: tekst, sr: "Trka je izgovor za druženje.", en: "The race is an excuse to meet up."}
+- {vrsta: popuni, sr: "Moja prva trka", en: "My first race", redovi: [Gde, Kada, Koliko km, Prva misao na cilju], redovi_en: [Where, When, How far, First thought at the finish]}
+- {vrsta: izbor, sr: "Šta ide u ranac?", en: "What goes in the bag?", redovi: [Patike, Stara majica, Pasoš, Banana, Previše stvari], redovi_en: [Shoes, An old T-shirt, Passport, A banana, Too much stuff]}
+- {vrsta: tekst, sr: "Još malo. Lažu te.", en: "Almost there. They lie."}
+- {vrsta: popuni, sr: "Gde hoću da trčim", en: "Where I want to run", redovi: [Prvi grad, Drugi grad, Treći grad], redovi_en: [First city, Second city, Third city]}
+- {vrsta: izbor, sr: "Zima i trčanje", en: "Winter running", redovi: [Po svakom vremenu, Samo bez vetra, Traka, Vidimo se u martu], redovi_en: [In any weather, Only without wind, Treadmill, See you in March]}
+- {vrsta: tekst, sr: "Prvi kilometar uvek laže.", en: "The first kilometre always lies."}
+- {vrsta: popuni, sr: "Moja najdraža medalja", en: "My favourite medal", redovi: [Trka, Godina, Zašto baš ona], redovi_en: [Race, Year, Why this one]}
+- {vrsta: izbor, sr: "Posle trke", en: "After the race", redovi: [Pivo, Kafa, Burek, Spavanje, Sve redom], redovi_en: [Beer, Coffee, Pastry, Sleep, All of it]}
+- {vrsta: tekst, sr: "Ne jurim vreme. Idem da vidim grad.", en: "Not chasing time. Here to see the city."}
+- {vrsta: popuni, sr: "Moja muzika za trku", en: "My race playlist", redovi: [Za start, Za sredinu, Kad zaboli], redovi_en: [For the start, For the middle, When it hurts]}
+- {vrsta: izbor, sr: "Moja distanca", en: "My distance", redovi: [5 km, 10 km, "21,1 km", "42,2 km", Zavisi ko pita], redovi_en: [5 km, 10 km, "21.1 km", "42.2 km", Depends who asks]}
+- {vrsta: tekst, sr: "Grad se najbolje vidi u patikama.", en: "A city looks best in running shoes."}
+- {vrsta: popuni, sr: "Tražim društvo za trku", en: "Looking for race company", redovi: [Trka, Datum, Moj tempo], redovi_en: [Race, Date, My pace]}
+- {vrsta: izbor, sr: "Noć pred trku", en: "The night before", redovi: [Spavam kao beba, Budim se na sat, Broj je već na majici, Još tražim čarape], redovi_en: [I sleep like a baby, Awake every hour, Bib already on, Still looking for socks]}
+- {vrsta: tekst, sr: "Danas lagano. To kažem svaki put.", en: "Easy run today. I say that every time."}
+- {vrsta: popuni, sr: "Moja trkačka ekipa", en: "My running crew", redovi: [Najbrži, Uvek kasni, Nosi hranu, Najviše priča], redovi_en: [The fastest, Always late, Brings the food, Talks the most]}
+- {vrsta: izbor, sr: "Zašto trčim?", en: "Why do I run?", redovi: [Zbog zdravlja, Zbog medalja, Zbog putovanja, Zbog hrane, Nemam pojma], redovi_en: [For health, For medals, For travel, For food, No idea]}
+- {vrsta: tekst, sr: "Cilj je tamo gde te neko čeka.", en: "The finish is where someone waits for you."}
+- {vrsta: popuni, sr: "Trka koju preporučujem", en: "A race I recommend", redovi: [Trka, Zašto, Gde se jede, Moj savet], redovi_en: [Race, Why, Where to eat, My tip]}
+- {vrsta: izbor, sr: "Letnje trčanje", en: "Summer running", redovi: [Pre šest ujutru, Posle zalaska, Uz more, Vidimo se na jesen], redovi_en: [Before six, After sunset, By the sea, See you in autumn]}
+- {vrsta: tekst, sr: "Dve zemlje, dva vikenda, jedan ranac.", en: "Two countries, two weekends, one bag."}
