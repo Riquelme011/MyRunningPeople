@@ -42,7 +42,7 @@ const izabrane=()=>sve.filter(t=>!bez.has(t.s));
 const mali=document.createElement('canvas');
 const crtaj=()=>{const l=izabrane();kut.querySelector('.prazna').hidden=l.length>0;kut.querySelector('.dugmad').hidden=!l.length;c.hidden=!l.length;if(!l.length)return;
  for(const b of kut.querySelectorAll('[data-nacrt]')){nacrtaj(b.dataset.nacrt,mali);const m=b.querySelector('canvas');m.width=270;m.height=H/4;const g=m.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(mali,0,0,m.width,m.height);b.setAttribute('aria-pressed',b.dataset.nacrt===koji)}
- nacrtaj(koji,c);a.dataset.url=`${location.origin}${location.pathname}#plan=${l.map(t=>t.s).join(',')}`;
+ nacrtaj(koji,c);a.dataset.url=`${location.origin}${location.pathname}#plan=${l.map(t=>t.s).join(',')}`;a.dataset.prenesi=`${location.origin}${location.pathname}?dodaj=${sve.map(t=>t.s).join(',')}`;
  clearTimeout(red);fajl=null;red=setTimeout(()=>c.toBlob(b=>{if(!b)return;fajl=new File([b],a.download,{type:'image/jpeg'});URL.revokeObjectURL(adr);a.href=adr=URL.createObjectURL(b)},'image/jpeg',.9),80)};
 a.zivo=()=>fajl;
 const ucitaj=()=>{for(const t of izabrane().slice(0,8))if(!(t.s in slike)&&t.slika){slike[t.s]=null;const i=new Image();i.onload=()=>{slike[t.s]=i;crtaj()};i.onerror=()=>{const j=new Image();j.onload=()=>{slike[t.s]=j;crtaj()};j.src=t.slika};i.src=t.slika.replace('/male/','/')}};

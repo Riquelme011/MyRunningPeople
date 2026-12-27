@@ -23,6 +23,8 @@ const sez=jedan('.sezona');
 if(sez)(async()=>{
  let T={};try{const r=await fetch(sez.dataset.izvor);if(!r.ok)throw 0;T=await r.json()}catch{jedan('.plan-trka',sez).textContent=EN?'The calendar could not be loaded. Please try again.':'Kalendar nije učitan. Pokušaj ponovo.';return}
  const kut=jedan('.plan-trka',sez),por=jedan('.poruka',sez);
+ // trke prenete iz drugog pregledača (npr. iz Instagrama u Safari)
+ const dod=new URLSearchParams(location.search).get('dodaj');if(dod){const o={...moje()};for(const s of dod.split(',').slice(0,60))if(T[s])o[s]??={};history.replaceState(null,'',location.pathname);upisi(o);setTimeout(()=>jedan('.slika-sezone')?.scrollIntoView(),300)}
  const deljen=()=>{const h=location.hash.match(/^#plan=([\w,-]+)/);return h?h[1].split(',').filter(x=>T[x]).slice(0,60):null};
  const razmak=(a,b)=>{const d=Math.round((Date.parse(b.datum)-Date.parse(a.kraj))/864e5),treba=a.duz?.some(x=>x==='maraton'||x==='ultra')?28:a.duz?.includes('polu')?14:0;
   if(d<=0)return EN?'These two races are on the same day.':'Ove dve trke su istog dana.';
