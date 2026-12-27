@@ -18,11 +18,11 @@ for(const f of sve('.filteri')){
  const kut=f.parentElement,en=EN(f),lista=kut.querySelector('.lista'),redovi=sve('.trka',lista),prazno=kut.querySelector('.prazno'),q=f.elements;
  for(const r of redovi)r.t=cisto(r.dataset.tekst);const cip=sve('[data-brzo]',f),plus=(x)=>{const y=new Date(n);y.setDate(y.getDate()+x);return `${y.getFullYear()}-${String(y.getMonth()+1).padStart(2,'0')}-${String(y.getDate()).padStart(2,'0')}`},ned=plus((7-n.getDay())%7),sub=plus((7-n.getDay())%7-1);
  const BRZO={vikend:r=>r.dataset.datum<=ned&&r.dataset.kraj>=(sub<danas?danas:sub),km300:r=>r.dataset.km!==''&&+r.dataset.km<=300,km600:r=>r.dataset.km!==''&&+r.dataset.km<=600,prvi:r=>r.dataset.duz.split(' ').includes('polu')&&r.dataset.vrsta==='ulica'&&!r.dataset.ceka&&r.dataset.datum>=plus(84),moje:r=>(window.mojeTrke?.()||{})[r.dataset.id]};
- // deo sveta: Region obuhvata i Srbiju, a Evropa sve to zajedno; isti izbor važi za listu i mapu
- const SIRE={region:['srbija','region'],evropa:['srbija','region','evropa']},delovi=sve('[data-izbor]',f);let deo='';
+ // deo sveta: svaka trka je u tačno jednom delu (Region je bez Srbije, Evropa bez Srbije i regiona); isti izbor važi za listu i mapu
+ const delovi=sve('[data-izbor]',f);let deo='';
  const izaberi=x=>{deo=x;for(const b of delovi)b.setAttribute('aria-pressed',b.dataset.izbor===x);if(delovi.length)kut.dataset.deo=x};
  const primeni=()=>{const t=q.tekst.value,d=q.duz.value,z=q.zemlja.value,v=q.vrsta.value;let k=0;const reci=cisto(t).split(/\s+/).filter(Boolean);
-  for(const r of redovi){const da=r.dataset.kraj>=danas&&reci.every(x=>r.t.includes(x))&&(!d||r.dataset.duz.split(' ').includes(d))&&(!z||r.dataset.zemlja===z)&&(!deo||(SIRE[deo]||[deo]).includes(r.dataset.deo))&&(!v||r.dataset.vrsta===v)&&cip.every(c=>c.getAttribute('aria-pressed')!=='true'||BRZO[c.dataset.brzo](r));r.hidden=!da;k+=da}
+  for(const r of redovi){const da=r.dataset.kraj>=danas&&reci.every(x=>r.t.includes(x))&&(!d||r.dataset.duz.split(' ').includes(d))&&(!z||r.dataset.zemlja===z)&&(!deo||r.dataset.deo===deo)&&(!v||r.dataset.vrsta===v)&&cip.every(c=>c.getAttribute('aria-pressed')!=='true'||BRZO[c.dataset.brzo](r));r.hidden=!da;k+=da}
   lista.classList.toggle('trazi',!!(reci.length||d||z||v||(deo&&k<=40)||cip.some(c=>c.getAttribute('aria-pressed')==='true')));const jf=f.querySelector('.jos-filtera');if(jf){const b=!!d+!!z+!!v;jf.textContent=(en?'More filters':'Još filtera')+(b?` (${b})`:'')}
   for(const s of sve('.deo,.mesec',lista))s.hidden=!s.querySelector('.trka:not([hidden])');
   for(const s of sve('.mesec h2 small',lista)){const b=sve('.trka:not([hidden])',s.closest('.mesec')).length;s.textContent=b+(en?(b===1?' race':' races'):b%10>1&&b%10<5&&(b%100<12||b%100>14)?' trke':' trka')}
