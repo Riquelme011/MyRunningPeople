@@ -1,0 +1,45 @@
+# Trke za koje se zna da postoje, a fali potvrda. NISU u kalendaru; vidi ih samo vlasnik na /upravljanje/, u delu „Dodaj trku ili datum“.
+# datum: našli smo ga na samo jednom mestu, pa je unapred upisan u obrazac. Bez datuma: ocekuje + do (posle tog dana red nestaje).
+# Kad vlasnik doda trku, red sam nestaje sa spiska. Ovde ne ide ništa sa sajtova koji zabranjuju automatsko čitanje (ahotu.com, Trčanje.rs, Trka.rs).
+- {naziv: Krndija trail, grad: Kutjevo, drzava: hr, datum: 2027-02-13, vrsta: trail}
+- {naziv: Brtonigla adventure trek, grad: Brtonigla, drzava: hr, datum: 2027-02-20, vrsta: trail}
+- {naziv: Škraping, grad: Tkon, drzava: hr, datum: 2027-03-06, vrsta: trail}
+- {naziv: Feričanačka utrka, grad: Feričanci, drzava: hr, datum: 2027-03-14}
+- {naziv: Turopoljski polumaraton, grad: Velika Gorica, drzava: hr, datum: 2027-03-14}
+- {naziv: Trka u Hajdukovu, grad: Hajdukovo, drzava: rs, datum: 2027-03-21}
+- {naziv: Borački krš X Trail, grad: "", drzava: "", datum: 2027-03-28, vrsta: trail}
+- {naziv: Vodno Matka Trails, grad: Skoplje, drzava: mk, datum: 2027-04-11, vrsta: trail}
+- {naziv: Osječki Ferivi polumaraton, grad: Osijek, drzava: hr, datum: 2027-04-17}
+- {naziv: Griffon Trail xCRES, grad: Cres, drzava: hr, datum: 2027-05-01, vrsta: trail}
+- {naziv: The Great Refresh Mljet, grad: Mljet, drzava: hr, datum: 2027-05-01, vrsta: trail}
+- {naziv: Drina Trail, grad: "", drzava: "", datum: 2027-05-09, vrsta: trail}
+- {naziv: Viški polumaraton, grad: Vis, drzava: hr, datum: 2027-05-14}
+- {naziv: Meridiana Slavonica trail, grad: "", drzava: hr, datum: 2027-05-15, vrsta: trail}
+- {naziv: Susak Sand Trail, grad: Susak, drzava: hr, datum: 2027-05-22, vrsta: trail}
+- {naziv: The Great Refresh Risnjak, grad: Risnjak, drzava: hr, datum: 2027-07-24, vrsta: trail}
+- {naziv: Niš Business Run, grad: Niš, drzava: rs, datum: 2027-09-09}
+- {naziv: Umag Run, grad: Umag, drzava: hr, datum: 2027-10-02}
+- {naziv: Petrovaradin Night Trail, grad: Petrovaradin, drzava: rs, datum: 2027-10-15, vrsta: trail}
+- {naziv: Apatinski dunavski polumaraton, grad: Apatin, drzava: rs, datum: 2027-10-17}
+# svet: u kalendaru udruženja AIMS, datum još nije objavljen
+- {naziv: Hokaido maraton u Saporu, trazi: Hokkaido Marathon, grad: Saporo, drzava: jp, ocekuje: u avgustu 2027., do: 2027-08-31}
+- {naziv: Maraton u Pekingu, trazi: Beijing Marathon, grad: Peking, drzava: cn, ocekuje: u oktobru 2027., do: 2027-11-15}
+- {naziv: Maraton u Čengduu, trazi: Chengdu Marathon, grad: Čengdu, drzava: cn, ocekuje: u oktobru 2027., do: 2027-11-15}
+- {naziv: Maraton u Hanoju, trazi: Techcombank Hanoi Marathon, grad: Hanoj, drzava: vn, ocekuje: u oktobru 2027., do: 2027-11-15}
+- {naziv: Maraton u Kanazavi, trazi: Kanazawa Marathon, grad: Kanazava, drzava: jp, ocekuje: u oktobru 2027., do: 2027-11-15}
+- {naziv: Maraton u Kuala Lumpuru, trazi: Kuala Lumpur Marathon, grad: Kuala Lumpur, drzava: my, ocekuje: u oktobru 2027., do: 2027-11-15}
+- {naziv: Maraton u Minhenu, trazi: München Marathon, grad: Minhen, drzava: de, ocekuje: u oktobru 2027., do: 2027-11-15}
+- {naziv: Maraton u Jerevanu, trazi: Yerevan Marathon, grad: Jerevan, drzava: am, ocekuje: u oktobru 2027., do: 2027-11-15}
+- {naziv: Maraton u Hangdžouu, trazi: Hangzhou Marathon, grad: Hangdžou, drzava: cn, ocekuje: u novembru 2027., do: 2027-12-15}
+- {naziv: Maraton u Kobeu, trazi: Kobe Marathon, grad: Kobe, drzava: jp, ocekuje: u novembru 2027., do: 2027-12-15}
+- {naziv: Jesenji maraton u Seulu (JTBC), trazi: JTBC Seoul Marathon, grad: Seul, drzava: kr, ocekuje: u novembru 2027., do: 2027-12-15}
+- {naziv: Maraton u Havani, trazi: Marabana Havana Marathon, grad: Havana, drzava: cu, ocekuje: u novembru 2027., do: 2027-12-15}
+- {naziv: Maraton u Gvadalahari, trazi: Guadalajara Marathon, grad: Gvadalahara, drzava: mx, ocekuje: u novembru 2027., do: 2027-12-15}
+- {naziv: Maraton u Oklandu, trazi: Auckland Marathon, grad: Okland, drzava: nz, ocekuje: u novembru 2027., do: 2027-12-15}
+- {naziv: Maraton u Kuvajtu, trazi: Gulf Bank 642 Marathon Kuwait, grad: Kuvajt, drzava: kw, ocekuje: u novembru 2027., do: 2027-12-15}
+- {naziv: Borobudur maraton, trazi: Borobudur Marathon, grad: Magelang, drzava: id, ocekuje: u novembru 2027., do: 2027-12-15}
+- {naziv: Maraton u Singapuru, trazi: Singapore Marathon, grad: Singapur, drzava: sg, ocekuje: u decembru 2027., do: 2027-12-31}
+- {naziv: Maraton u Fukuoki, trazi: Fukuoka International Marathon, grad: Fukuoka, drzava: jp, ocekuje: u decembru 2027., do: 2027-12-31}
+- {naziv: Maraton u Guangdžouu, trazi: Guangzhou Marathon, grad: Guangdžou, drzava: cn, ocekuje: u decembru 2027., do: 2027-12-31}
+- {naziv: Maraton u Ho Ši Minu, trazi: Ho Chi Minh City Marathon Techcombank, grad: Ho Ši Min, drzava: vn, ocekuje: u decembru 2027., do: 2027-12-31}
+- {naziv: Maraton u Makau, trazi: Macao International Marathon, grad: Makao, drzava: mo, ocekuje: u decembru 2027., do: 2027-12-31}

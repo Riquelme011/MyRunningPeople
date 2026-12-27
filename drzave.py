@@ -2,6 +2,7 @@
 SVET = {
     "us": ("SAD", "USA", "u SAD", "severna"), "ca": ("Kanada", "Canada", "u Kanadi", "severna"), "mx": ("Meksiko", "Mexico", "u Meksiku", "severna"), "pa": ("Panama", "Panama", "u Panami", "severna"),
     "cr": ("Kostarika", "Costa Rica", "u Kostariki", "severna"), "jm": ("Jamajka", "Jamaica", "na Jamajci", "severna"), "cw": ("Kurasao", "Curaçao", "na Kurasau", "severna"), "aw": ("Aruba", "Aruba", "na Arubi", "severna"), "ky": ("Kajmanska Ostrva", "Cayman Islands", "na Kajmanskim Ostrvima", "severna"),
+    "cu": ("Kuba", "Cuba", "na Kubi", "severna"),
     "br": ("Brazil", "Brazil", "u Brazilu", "juzna"), "ar": ("Argentina", "Argentina", "u Argentini", "juzna"), "cl": ("Čile", "Chile", "u Čileu", "juzna"), "pe": ("Peru", "Peru", "u Peruu", "juzna"), "co": ("Kolumbija", "Colombia", "u Kolumbiji", "juzna"),
     "ec": ("Ekvador", "Ecuador", "u Ekvadoru", "juzna"), "py": ("Paragvaj", "Paraguay", "u Paragvaju", "juzna"), "ve": ("Venecuela", "Venezuela", "u Venecueli", "juzna"),
     "au": ("Australija", "Australia", "u Australiji", "okeanija"), "nz": ("Novi Zeland", "New Zealand", "na Novom Zelandu", "okeanija"),
@@ -13,13 +14,14 @@ SVET = {
     "id": ("Indonezija", "Indonesia", "u Indoneziji", "azija"), "sg": ("Singapur", "Singapore", "u Singapuru", "azija"), "ph": ("Filipini", "Philippines", "na Filipinima", "azija"), "in": ("Indija", "India", "u Indiji", "azija"), "np": ("Nepal", "Nepal", "u Nepalu", "azija"),
     "lk": ("Šri Lanka", "Sri Lanka", "na Šri Lanki", "azija"), "bd": ("Bangladeš", "Bangladesh", "u Bangladešu", "azija"), "mv": ("Maldivi", "Maldives", "na Maldivima", "azija"), "ae": ("Ujedinjeni Arapski Emirati", "United Arab Emirates", "u Emiratima", "azija"),
     "qa": ("Katar", "Qatar", "u Kataru", "azija"), "sa": ("Saudijska Arabija", "Saudi Arabia", "u Saudijskoj Arabiji", "azija"), "om": ("Oman", "Oman", "u Omanu", "azija"), "jo": ("Jordan", "Jordan", "u Jordanu", "azija"), "lb": ("Liban", "Lebanon", "u Libanu", "azija"),
+    "kw": ("Kuvajt", "Kuwait", "u Kuvajtu", "azija"), "mo": ("Makao", "Macao", "u Makau", "azija"),
     "il": ("Izrael", "Israel", "u Izraelu", "azija"), "kz": ("Kazahstan", "Kazakhstan", "u Kazahstanu", "azija"), "uz": ("Uzbekistan", "Uzbekistan", "u Uzbekistanu", "azija"), "tj": ("Tadžikistan", "Tajikistan", "u Tadžikistanu", "azija"),
 }
 # evropske zemlje koje nisu u spisku za prijavu trke
 EVROPA = {
     "dk": ("Danska", "Denmark", "u Danskoj"), "no": ("Norveška", "Norway", "u Norveškoj"), "se": ("Švedska", "Sweden", "u Švedskoj"), "fi": ("Finska", "Finland", "u Finskoj"), "is": ("Island", "Iceland", "na Islandu"), "ie": ("Irska", "Ireland", "u Irskoj"),
     "nl": ("Holandija", "Netherlands", "u Holandiji"), "be": ("Belgija", "Belgium", "u Belgiji"), "ee": ("Estonija", "Estonia", "u Estoniji"), "lv": ("Letonija", "Latvia", "u Letoniji"), "lt": ("Litvanija", "Lithuania", "u Litvaniji"), "mt": ("Malta", "Malta", "na Malti"),
-    "cy": ("Kipar", "Cyprus", "na Kipru"), "md": ("Moldavija", "Moldova", "u Moldaviji"), "ru": ("Rusija", "Russia", "u Rusiji"), "fo": ("Farska Ostrva", "Faroe Islands", "na Farskim Ostrvima"),
+    "am": ("Jermenija", "Armenia", "u Jermeniji"), "cy": ("Kipar", "Cyprus", "na Kipru"), "md": ("Moldavija", "Moldova", "u Moldaviji"), "ru": ("Rusija", "Russia", "u Rusiji"), "fo": ("Farska Ostrva", "Faroe Islands", "na Farskim Ostrvima"),
 }
 SVE = SVET | EVROPA
 IMENA = {k: v[0] for k, v in SVE.items()}

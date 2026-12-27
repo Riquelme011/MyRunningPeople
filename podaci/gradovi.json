@@ -9998,5 +9998,149 @@
   "lat": 18.79,
   "lon": 98.98,
   "znamenitosti": []
+ },
+ "Saporo": {
+  "en": "Sapporo",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 43.06,
+  "lon": 141.35,
+  "znamenitosti": []
+ },
+ "Čengdu": {
+  "en": "Chengdu",
+  "drzava": "Kina",
+  "kod": "cn",
+  "lat": 30.57,
+  "lon": 104.07,
+  "znamenitosti": []
+ },
+ "Hanoj": {
+  "en": "Hanoi",
+  "drzava": "Vijetnam",
+  "kod": "vn",
+  "lat": 21.03,
+  "lon": 105.85,
+  "znamenitosti": []
+ },
+ "Kanazava": {
+  "en": "Kanazawa",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 36.56,
+  "lon": 136.66,
+  "znamenitosti": []
+ },
+ "Kuala Lumpur": {
+  "en": "Kuala Lumpur",
+  "drzava": "Malezija",
+  "kod": "my",
+  "lat": 3.14,
+  "lon": 101.69,
+  "znamenitosti": []
+ },
+ "Minhen": {
+  "en": "Munich",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 48.14,
+  "lon": 11.58,
+  "znamenitosti": []
+ },
+ "Jerevan": {
+  "en": "Yerevan",
+  "drzava": "Jermenija",
+  "kod": "am",
+  "lat": 40.18,
+  "lon": 44.51,
+  "znamenitosti": []
+ },
+ "Hangdžou": {
+  "en": "Hangzhou",
+  "drzava": "Kina",
+  "kod": "cn",
+  "lat": 30.27,
+  "lon": 120.16,
+  "znamenitosti": []
+ },
+ "Kobe": {
+  "en": "Kobe",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 34.69,
+  "lon": 135.2,
+  "znamenitosti": []
+ },
+ "Havana": {
+  "en": "Havana",
+  "drzava": "Kuba",
+  "kod": "cu",
+  "lat": 23.11,
+  "lon": -82.37,
+  "znamenitosti": []
+ },
+ "Okland": {
+  "en": "Auckland",
+  "drzava": "Novi Zeland",
+  "kod": "nz",
+  "lat": -36.85,
+  "lon": 174.76,
+  "znamenitosti": []
+ },
+ "Kuvajt": {
+  "en": "Kuwait City",
+  "drzava": "Kuvajt",
+  "kod": "kw",
+  "lat": 29.38,
+  "lon": 47.98,
+  "znamenitosti": []
+ },
+ "Magelang": {
+  "en": "Magelang",
+  "drzava": "Indonezija",
+  "kod": "id",
+  "lat": -7.48,
+  "lon": 110.22,
+  "znamenitosti": []
+ },
+ "Singapur": {
+  "en": "Singapore",
+  "drzava": "Singapur",
+  "kod": "sg",
+  "lat": 1.29,
+  "lon": 103.85,
+  "znamenitosti": []
+ },
+ "Fukuoka": {
+  "en": "Fukuoka",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 33.59,
+  "lon": 130.4,
+  "znamenitosti": []
+ },
+ "Guangdžou": {
+  "en": "Guangzhou",
+  "drzava": "Kina",
+  "kod": "cn",
+  "lat": 23.13,
+  "lon": 113.26,
+  "znamenitosti": []
+ },
+ "Ho Ši Min": {
+  "en": "Ho Chi Minh City",
+  "drzava": "Vijetnam",
+  "kod": "vn",
+  "lat": 10.78,
+  "lon": 106.7,
+  "znamenitosti": []
+ },
+ "Makao": {
+  "en": "Macao",
+  "drzava": "Makao",
+  "kod": "mo",
+  "lat": 22.2,
+  "lon": 113.55,
+  "znamenitosti": []
  }
 }

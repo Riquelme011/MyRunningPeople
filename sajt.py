@@ -21,7 +21,7 @@ DRZAVE_EN = {"Srbija": "Serbia", "Hrvatska": "Croatia", "Slovenija": "Slovenia",
     "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "Malta": "Malta", "Poljska": "Poland", "Letonija": "Latvia", "Brazil": "Brazil", "SAD": "USA", "Albanija": "Albania", "Australija": "Australia", "Južna Afrika": "South Africa"} | drzave.ENGLESKI
 PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy", "kalkulator": "pace-calculator", "prijavi-trku": "submit-race", "napisi-pricu": "write-a-story", "ideje": "ideas", "ekipe": "run-crews", "prijavi-ekipu": "submit-a-crew"}
 DRZAVE_PRIJAVA = dict(rs="Srbija", hr="Hrvatska", si="Slovenija", ba="Bosna i Hercegovina", me="Crna Gora", mk="Severna Makedonija", al="Albanija", at="Austrija", bg="Bugarska", ch="Švajcarska", cz="Češka", de="Nemačka",
-    es="Španija", fr="Francuska", gb="Velika Britanija", gr="Grčka", hu="Mađarska", it="Italija", pl="Poljska", pt="Portugal", ro="Rumunija", sk="Slovačka", tr="Turska")
+    es="Španija", fr="Francuska", gb="Velika Britanija", gr="Grčka", hu="Mađarska", it="Italija", pl="Poljska", pt="Portugal", ro="Rumunija", sk="Slovačka", tr="Turska") | drzave.IMENA
 PUT_CEO = {}      # srpski put -> engleski put, za strane koje sajt sam pravi
 DANI = "ponedeljak utorak sreda četvrtak petak subota nedelja".split()
 yml = lambda p: yaml.safe_load((K / p).read_text("utf-8")) or []
@@ -118,11 +118,21 @@ def ceka_datum(danas):
     upisane = {t.get("za") for t in js("podaci/automatski.json")}
     return [o for o in yml("podaci/ocekuju-se.yml") if o["naziv"] not in upisane and d(o["do"]) >= danas]
 
+def kandidati(trke, danas):
+    """Trke kojima fali potvrda (podaci/kandidati.yml). Red nestaje kad vlasnik doda trku, kad se ona pojavi u kalendaru ili kad prođe rok."""
+    ima = {t.get("za") for t in js("podaci/automatski.json")} | {t["naziv"] for t in trke}; out = []
+    for o in yml("podaci/kandidati.yml"):
+        if o["naziv"] in ima or d(o.get("do") or o["datum"]) < danas: continue
+        out.append(dict(naziv=o["naziv"], trazi=o.get("trazi") or "", grad=o["grad"], drzava=o["drzava"], datum=str(o.get("datum") or ""), vrsta=o.get("vrsta") or "ulica", link="",
+                        kad=f"jedan izvor kaže {datum_tekst(o['datum'], o['datum'])}" if o.get("datum") else f"očekuje se {o['ocekuje']}", red=str(o.get("do") or o["datum"]),
+                        duzine="21,1" if "polumaraton" in o["naziv"].lower() else "42,2" if "maraton" in o["naziv"].lower() else ""))
+    return out
+
 def cekamo_json(trke, danas):
     """Spisak za stranu /upravljanje/, da datum može da se upiše jednim klikom."""
     g = js("podaci/gradovi.json"); km = lambda n: "21,1" if "polumaraton" in n.lower() else "42,2" if "maraton" in n.lower() else ""
-    return [dict(naziv=o["naziv"], grad=o["grad"], drzava=o.get("drzava") or g.get(o["grad"], {}).get("kod", ""), kad=o["mesec"], duzine=km(o["naziv"]), vrsta="ulica", link="") for o in ceka_datum(danas)] + \
-           [dict(naziv=t["naziv"], grad=t["grad"], drzava=t["g"]["kod"], kad=f"za sada piše {t['tekst']}", datum=str(t["datum"]), duzine=" / ".join(x.replace(" km", "") for x in t["distance"]), vrsta=t["vrsta"], link=t.get("link") or "") for t in trke if not t["potvrdjeno"]]
+    return [dict(naziv=o["naziv"], grad=o["grad"], drzava=o.get("drzava") or g.get(o["grad"], {}).get("kod", ""), kad="očekuje se " + o["mesec"], red=str(o["do"]), duzine=km(o["naziv"]), vrsta="ulica", link="") for o in ceka_datum(danas)] + \
+           [dict(naziv=t["naziv"], grad=t["grad"], drzava=t["g"]["kod"], kad=f"za sada piše {t['tekst']}", datum=str(t["datum"]), red=str(t["datum"]), duzine=" / ".join(x.replace(" km", "") for x in t["distance"]), vrsta=t["vrsta"], link=t.get("link") or "") for t in trke if not t["potvrdjeno"]] + kandidati(trke, danas)
 
 def partner(cfg, vrsta, url):
     sab = (cfg.get("partneri") or {}).get(vrsta) or ""
@@ -133,7 +143,7 @@ POLASCI = [   # gradovi iz kojih posetilac bira polazak: naziv, engleski naziv, 
     ("Zagreb", "Zagreb", "hr", 45.8131, 15.9775), ("Split", "Split", "hr", 43.5081, 16.4402), ("Ljubljana", "Ljubljana", "si", 46.0514, 14.506), ("Sarajevo", "Sarajevo", "ba", 43.8563, 18.4131),
     ("Banja Luka", "Banja Luka", "ba", 44.7721, 17.1918), ("Podgorica", "Podgorica", "me", 42.4304, 19.2594), ("Skoplje", "Skopje", "mk", 41.9965, 21.4314)]
 VINJETA, PUTARINA = {"si", "hu", "at", "ch", "ro", "bg", "cz", "sk"}, {"rs", "hr", "ba", "mk", "it", "fr", "gr"}
-SAMO_AVION, OSTRVA = set(drzave.SVET) | {"mt", "cy", "ru", "fo"}, {"gb", "ie", "is"}      # prvo: samo avionom; drugo: može i kolima, ali je avion prvi
+SAMO_AVION, OSTRVA = set(drzave.SVET) | {"am", "mt", "cy", "ru", "fo"}, {"gb", "ie", "is"}      # prvo: samo avionom; drugo: može i kolima, ali je avion prvi
 
 def razdaljina(a, b, c, e):
     a, b, c, e = map(math.radians, (a, b, c, e)); h = math.sin((c - a) / 2) ** 2 + math.cos(a) * math.cos(c) * math.sin((e - b) / 2) ** 2

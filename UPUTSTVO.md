@@ -164,3 +164,4 @@ Strane po zemlji, mesecu i dužini, vodiči kroz gradove i vreme na dan trke pra
 - **ahotu.com se ne čita automatski**: njihov robots.txt zabranjuje AI čitače na celom sajtu. Trka koju vlasnik sam tamo nađe upisuje se tek kad se datum potvrdi kod organizatora.
 - Datum samo iz jednog izvora: `potvrdjeno: false`. Nova zemlja: red u `drzave.py`.
 - Trke dalje od 3000 km ne ulaze u nedeljni mejl ni na naslovnu, osim najvećih (`MAJORI` u `ideje.py`).
+- Trka za koju znamo da postoji, a nema datuma ili sigurnog izvora, ide u `podaci/kandidati.yml`. Nije u kalendaru; vlasnik je vidi na `/upravljanje/`, nađe podatke i doda je. Pri svakom osvežavanju na dve nedelje dopuni taj spisak novim trkama i izbaci one koje su u međuvremenu ušle u kalendar.

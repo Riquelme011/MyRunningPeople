@@ -191,3 +191,11 @@ def test_cene_i_uspon():
     assert sajt.cena_trke(bg, date(2027, 1, 1), True)["redovi"][0]["cene"][1] == ("21.1 km", "€70")
     kljucevi = {t["slug"] for t in trke}
     assert not [k for k in sajt.yml("podaci/dodaci.yml") if k[-4:] == "2027" and k not in kljucevi]
+
+def test_zemlje_su_iste_svuda():
+    """Zemlja koju obrazac nudi mora da postoji i na serveru i na /upravljanje/, inače se trka odbija."""
+    import re, sajt
+    koren = sajt.K; s = (koren / "server/trke.js").read_text("utf-8"); a = (koren / "static/upravljanje/upravljanje.js").read_text("utf-8")
+    server = set(" ".join(re.findall(r"'([a-z ]+)'", s.split("DRZAVE =")[1].split(".split")[0])).split())
+    uprava = set(re.findall(r"'?(\w\w)'?:'", a.split("DRZ={")[1].split("}")[0]))
+    assert server == uprava == set(sajt.DRZAVE_PRIJAVA)
