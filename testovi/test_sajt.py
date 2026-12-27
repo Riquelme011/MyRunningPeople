@@ -236,3 +236,9 @@ def test_vodic_u_shopu():
     assert "trci-i-putuj" not in a["shop/"] and "trci-i-putuj" not in a["en/shop/"]
     for p in ("shop/", "en/shop/"): assert "data-vodic" in b[p] and "/vodici/trci-i-putuj-2027.pdf" in b[p]
     assert "data-vodic" not in b["prijava/"]
+
+def test_gde_sam_trcao():
+    """Zbirovi su isti kao u Ristinom spisku, a svaka trka „na redu“ ima svoju stranu u kalendaru."""
+    _, s = sajt.napravi(date(2026, 12, 28)); a = s["gde-sam-trcao/"]
+    assert "<dd>24</dd>" in a and "<dd>35</dd>" in a and "<dd>7</dd>" in a and a.count('class="idem') == 8
+    assert s["en/where-i-have-run/"].count("/en/race/") >= 7 and "polumaraton u" not in s["en/where-i-have-run/"].lower()

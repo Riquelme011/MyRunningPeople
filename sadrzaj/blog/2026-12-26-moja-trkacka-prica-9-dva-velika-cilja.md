@@ -17,7 +17,7 @@ tekst_en: |
 
   ## Two goals for life
 
-  **A race in every European country** that has one. It does not have to be a half marathon, a 10K is fine.
+  **A race in every European country** that has one. It does not have to be a half marathon, a 10K is fine. See how far I have got [on the map](/en/where-i-have-run/).
 
   **A race on every continent.** A 10K would count here too, but when you go that far, it feels silly to do it for 10 kilometres. At least 21.
 
@@ -40,7 +40,7 @@ Uopšte nemam ambicije sa kilometražom. Imam ambicije sa trkama i putovanjima.
 
 ## Dva cilja za ceo život
 
-**Trka u svakoj evropskoj zemlji** koja ima svoju trku. Ne mora da bude polumaraton, može i desetka.
+**Trka u svakoj evropskoj zemlji** koja ima svoju trku. Ne mora da bude polumaraton, može i desetka. Dokle sam stigao vidi se na [mapi](/gde-sam-trcao/).
 
 **Trka na svakom kontinentu.** I tu može desetka, ali kad već ideš toliko daleko, nekako je glupo da to bude zbog 10 kilometara. Bar 21.
 

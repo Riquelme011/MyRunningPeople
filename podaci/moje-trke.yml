@@ -1,0 +1,44 @@
+# Gde je Rista trčao, za stranu /gde-sam-trcao/. Iz njegovih spiskova od 27.12.2026.
+# od = prva godina trke u toj zemlji; polu = broj polumaratona; m = koordinate mesta kojih nema u podaci/gradovi.json
+# Kad istrči trku iz „sledece“: prebaci je u „zemlje“. Troškove i planove posle 2027. ne objavljujemo.
+zemlje:
+- {kod: rs, od: 2019, polu: 5, mesta: [Beograd]}
+- {kod: ba, od: 2019, polu: 1, mesta: [Tuzla]}
+- {kod: hr, od: 2019, polu: 4, mesta: [Zagreb, Split, Dubrovnik, Pula]}
+- {kod: si, od: 2019, polu: 1, mesta: [Ljubljana]}
+- {kod: me, od: 2022, polu: 4, mesta: [Podgorica, Kotor]}
+- {kod: mt, od: 2023, polu: 1, mesta: [Malta]}
+- {kod: ro, od: 2023, polu: 1, mesta: [Temišvar, Bukurešt]}
+- {kod: es, od: 2023, polu: 5, mesta: [Madrid, Marbelja, Valensija, Sevilja, Barselona]}
+- {kod: mk, od: 2023, polu: 2, mesta: [Ohrid, Skoplje]}
+- {kod: pt, od: 2024, polu: 1, mesta: [Lisabon]}
+- {kod: cz, od: 2024, polu: 1, mesta: [Prag]}
+- {kod: dk, od: 2024, polu: 1, mesta: [Kopenhagen]}
+- {kod: it, od: 2025, polu: 0, km: "10", mesta: [Monca]}
+- {kod: de, od: 2025, polu: 1, mesta: [Berlin]}
+- {kod: hu, od: 2025, polu: 1, mesta: [Budimpešta]}
+- {kod: gb, od: 2025, polu: 1, mesta: [Kardif]}
+- {kod: gr, od: 2025, polu: 0, km: "42,2", mesta: [Atina]}
+- {kod: fr, od: 2026, polu: 1, mesta: [Kan, Pariz]}
+- {kod: cy, od: 2026, polu: 0, km: "10", mesta: [Limasol]}
+- {kod: bg, od: 2026, polu: 1, mesta: [Sofija]}
+- {kod: se, od: 2026, polu: 1, mesta: [Stokholm]}
+- {kod: ch, od: 2026, polu: 0, km: "10", mesta: [Lugano]}
+- {kod: nl, od: 2026, polu: 1, mesta: [Amsterdam]}
+- {kod: tr, od: 2026, polu: 0, km: "15,5", mesta: [Istanbul]}
+van_evrope:
+- {kod: ma, od: 2025, polu: 1, mesta: [Marakeš]}
+sledece:
+- {kod: pl, grad: Varšava, datum: 2027-03-14}
+- {kod: sk, grad: Bratislava, datum: 2027-04-11}
+- {kod: at, grad: Beč, datum: 2027-04-18}
+- {kod: lv, grad: Riga, datum: 2027-05-16}
+- {kod: lt, grad: Vilnjus, datum: 2027-05-22}
+- {kod: fi, grad: Helsinki, datum: 2027-06-12}
+- {kod: "no", grad: Tromse, datum: 2027-06-19}
+m:
+  Ohrid: {lat: 41.1231, lon: 20.8016, en: Ohrid}
+  Marbelja: {lat: 36.5101, lon: -4.8825, en: Marbella}
+  Monca: {lat: 45.5845, lon: 9.2744, en: Monza}
+  Kan: {lat: 43.5528, lon: 7.0174, en: Cannes}
+  Malta: {lat: 35.9122, lon: 14.5042, en: Malta}

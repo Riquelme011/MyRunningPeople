@@ -19,7 +19,7 @@ DAYS = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
 DRZAVE_EN = {"Srbija": "Serbia", "Hrvatska": "Croatia", "Slovenija": "Slovenia", "Bosna i Hercegovina": "Bosnia and Herzegovina", "Crna Gora": "Montenegro", "Severna Makedonija": "North Macedonia",
     "Portugal": "Portugal", "Italija": "Italy", "Češka": "Czechia", "Nemačka": "Germany", "Austrija": "Austria", "Velika Britanija": "United Kingdom", "Španija": "Spain", "Danska": "Denmark", "Norveška": "Norway",
     "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "Malta": "Malta", "Poljska": "Poland", "Letonija": "Latvia", "Brazil": "Brazil", "SAD": "USA", "Albanija": "Albania", "Australija": "Australia", "Južna Afrika": "South Africa"} | drzave.ENGLESKI
-PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy", "kalkulator": "pace-calculator", "prijavi-trku": "submit-race", "napisi-pricu": "write-a-story", "ideje": "ideas", "ekipe": "run-crews", "prijavi-ekipu": "submit-a-crew", "prosle-trke": "past-races", "40-za-40": "40-for-40"}
+PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy", "kalkulator": "pace-calculator", "prijavi-trku": "submit-race", "napisi-pricu": "write-a-story", "ideje": "ideas", "ekipe": "run-crews", "prijavi-ekipu": "submit-a-crew", "prosle-trke": "past-races", "40-za-40": "40-for-40", "gde-sam-trcao": "where-i-have-run"}
 DRZAVE_PRIJAVA = dict(rs="Srbija", hr="Hrvatska", si="Slovenija", ba="Bosna i Hercegovina", me="Crna Gora", mk="Severna Makedonija", al="Albanija", at="Austrija", bg="Bugarska", ch="Švajcarska", cz="Češka", de="Nemačka",
     es="Španija", fr="Francuska", gb="Velika Britanija", gr="Grčka", hu="Mađarska", it="Italija", pl="Poljska", pt="Portugal", ro="Rumunija", sk="Slovačka", tr="Turska") | drzave.IMENA
 PUT_CEO = {}      # srpski put -> engleski put, za strane koje sajt sam pravi
@@ -289,6 +289,24 @@ def ics(trke, adresa):
               f"LOCATION:{e(t['grad'])}", f"URL:{adresa}/{t['url']}", "END:VEVENT"]
     return "\r\n".join(r + ["END:VCALENDAR", ""])
 
+MAPA_EV = (-12.5, 29.5, 37, 71.3)                          # zapad, jug, istok, sever; isto u alat/mapa_evrope.py
+def moje_trke(trke, en, _):
+    """Podaci za stranu „Gde sam trčao“: zemlje, tačke na mapi (u procentima) i trke koje su na redu."""
+    from math import log, tan, pi
+    m = yml("podaci/moje-trke.yml"); g = js("podaci/gradovi.json"); imena = drzave.IMENA | DRZAVE_PRIJAVA; z, j, i, s = MAPA_EV
+    Y = lambda a: -log(tan(pi / 4 + a * pi / 360)); mesto = lambda n: m["m"].get(n) or g[n]; ime = lambda n: mesto(n).get("en") or n if en else n
+    drz = lambda k: DRZAVE_EN.get(imena[k], imena[k]) if en else imena[k]
+    def tacka(n, vrsta): return dict(ime=ime(n), vrsta=vrsta, natpis=n in NATPISI or vrsta == "idem", levo=n in ("Beč", "Istanbul", "Limasol"), x=round((mesto(n)["lon"] - z) / (i - z) * 100, 2), y=round((Y(mesto(n)["lat"]) - Y(s)) / (Y(j) - Y(s)) * 100, 2))
+    def sta(x):
+        if not x["polu"]: return _("maraton") if x["km"] == "42,2" else (x["km"].replace(",", ".") if en else x["km"]) + " km"
+        n = x["polu"]; return f"{n} half marathon{'s' * (n > 1)}" if en else f"{n} polumaraton{'' if n == 1 else 'a'}"
+    zemlje = [dict(x, drz=drz(x["kod"]), imena=[ime(n) for n in x["mesta"]], sta=sta(x)) for x in m["zemlje"]]
+    sled = [dict(x, drz=drz(x["kod"]), ime=ime(x["grad"]), kad=datum_tekst(d(x["datum"]), d(x["datum"]), en), url=next((t["url"] for t in trke if t["grad"] == x["grad"] and t["datum"] <= d(x["datum"]) <= t["kraj"]), None)) for x in m["sledece"]]
+    polu = sum(x["polu"] for x in m["zemlje"] + m["van_evrope"])
+    return dict(zemlje=zemlje, sledece=sled, brojke=[(len(zemlje), _("zemlje Evrope")), (polu, _("polumaratona")), (1, _("maraton")), (len(sled), _("novih zemalja 2027."))],
+                visina=round(1375 * (Y(j) - Y(s)) / ((i - z) / 180 * pi)), tacke=[tacka(n, "bio") for x in m["zemlje"] + m["van_evrope"] for n in x["mesta"]] + [tacka(x["grad"], "idem") for x in m["sledece"]])
+NATPISI = {"Madrid", "Lisabon", "Kardif", "Pariz", "Amsterdam", "Berlin", "Kopenhagen", "Stokholm", "Atina", "Istanbul", "Limasol", "Marakeš", "Malta", "Bukurešt", "Barselona"}
+
 def adresa_puta(p, en):
     if not en: return p
     if p in PUT_CEO: return PUT_CEO[p]
@@ -454,7 +472,7 @@ def napravi(danas=None, pregled=None):
         env.globals.update(imena_agencija=(" and " if en else " i ").join(a["agencija"] for a in put["agencije"]), _=_, en=en, jez=jez, u=lambda p="": adr(p, en), ub=ub, osvezeno=datum_tekst(d(stanje["osvezeno"]), d(stanje["osvezeno"]), en) + ("" if not en else "."),
                            kratko=lambda x: x if len(x) < 10 else datum_tekst(d(x), d(x), en))
         def dodaj(p, sablon, naslov, opis, **k):
-            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku", "napisi-pricu", "ideje", "ekipe", "prijavi-ekipu", "shop", "prosle-trke", "40-za-40") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
+            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku", "napisi-pricu", "ideje", "ekipe", "prijavi-ekipu", "shop", "prosle-trke", "40-za-40", "gde-sam-trcao") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
             drugi = p if ima else "" if p == "404" else p.split("/")[0] + "/"
             put = adresa_puta(p, en)
             strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, "slika_deljenja": None, "statistika_ovde": sablon != "odjava.html", **k})
@@ -498,7 +516,8 @@ def napravi(danas=None, pregled=None):
             pr = {b.get("izazov"): b for b in T["blog"] if b.get("izazov")}
             red40 = [dict(x, prica=pr.get(x["br"]), drz=DRZAVE_EN.get(n, n) if en else n) for x in yml("podaci/izazov-40.yml") for n in [(drzave.IMENA | DRZAVE_PRIJAVA).get(x["drzava"], "")]]
             dodaj("40-za-40/", "izazov-40.html", f"{_('40 trka za 40. rođendan')} | {naz}", _("Četrdeset zvaničnih trka u jednoj godini, u sedam zemalja: spisak i priče."), red40=red40, price40=[pr[k] for k in sorted(pr)])
-        dodaj("blog/", "blog.html", f"{_('Priče sa trka')} | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=[b for b in T["blog"] if not b["serijal"]], niz=serijal)
+        if not pregled: dodaj("gde-sam-trcao/", "gde-sam-trcao.html", f"{_('Trka u svakoj zemlji Evrope')} | {naz}", _("Mapa i spisak: gde sam sve trčao i koje su zemlje na redu 2027."), **moje_trke(sve_trke, en, _))
+        dodaj("blog/", "blog.html", f"{_('Priče sa trka')} | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=[b for b in T["blog"] if not b["serijal"]], niz=serijal, broj_zemalja=len(yml("podaci/moje-trke.yml")["zemlje"]))
         dodaj("podkast/", "podkast.html", f"{_('Podkast')} | {naz}", _("Razgovori sa trkačima o trkama, treninzima i putovanjima."), lista=T["podkast"])
         if P: dodaj("putovanja/", "putovanja.html", f"{_('Putovanja na trke')} | {naz}", _("Organizovana putovanja na trke: datumi, cene i link ka agenciji."), lista=P)
         dodaj("oprema/", "oprema.html", f"{_('Oprema i istraživanja')} | {naz}", _("Novi modeli, testovi i nauka o trčanju i ishrani."), lista=T["oprema"])
