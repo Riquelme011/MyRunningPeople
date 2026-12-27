@@ -2826,7 +2826,95 @@
   "kod": "sk",
   "lat": 48.1486,
   "lon": 17.1077,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Bratislavský hrad",
+    "naziv_en": "Bratislava Castle",
+    "osm": "relation/22180338",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/bratislava-bratislavsky-hrad.webp",
+     "autor": "C.Stadler/Bwag",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bratislava_-_Burg_(b).JPG"
+    }
+   },
+   {
+    "naziv": "Grasalkovičov palác",
+    "naziv_en": "Grassalkovich Palace",
+    "osm": "way/78068599",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/bratislava-grasalkovicov-palac.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Palacio_Grassalkovich,_Bratislava,_Eslovaquia,_2020-02-01,_DD_21.jpg"
+    }
+   },
+   {
+    "naziv": "Primaciálny palác",
+    "naziv_en": "Primate's Palace",
+    "osm": "relation/189440",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Katedrála svätého Martina",
+    "naziv_en": "Saint Martin's Cathedral",
+    "osm": "relation/16609274",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Slovenské národné múzeum",
+    "naziv_en": "Slovak National Museum",
+    "osm": "relation/5893240",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/bratislava-slovenske-narodne-muzeum.webp",
+     "autor": "Matus Lanyi",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:SNM_logo.jpg"
+    }
+   },
+   {
+    "naziv": "Devín",
+    "naziv_en": "Devín Castle",
+    "osm": "way/722938329",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/bratislava-devin.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Devin02.jpg"
+    }
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 147,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "bratislava.webp",
+   "autor": "Arne Müseler",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Slovakia_bratislava.jpg",
+   "w": 1200,
+   "h": 899
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Bratislava, is the capital and largest city of Slovakia and the fourth largest of all cities on the river Danube. Bratislava is in southwestern Slovakia at the foot of the Little Carpathians, occupying both banks of the Danube and the left bank of the River Morava.",
+    "izvor": "https://en.wikipedia.org/wiki/Bratislava"
+   },
+   "sr": {
+    "tekst": "Bratislava je glavni i najveći grad Slovačke i sedište Bratislavskog kraja. Udaljena je samo 60 km od Beča, a pre Prvog svetskog rata njegovo je predgrađe bilo povezano sa Bratislavom električnim tramvajem. S obzirom na međusobnu udaljenost, Beč i Bratislava su najbliži glavni gradovi u Evropi. Granice grada gotovo dosežu državne granice sa Austrijom i Mađarskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Братислава"
+   }
+  }
  },
  "Pariz": {
   "en": "Paris",
@@ -4443,10 +4531,42 @@
   "kod": "rs",
   "lat": 43.914,
   "lon": 19.424,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kozja stena",
+    "naziv_en": "Kozja stena",
+    "osm": "node/1651894180",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Nekropola stećaka Mramorje",
+    "naziv_en": "Nekropola stećaka Mramorje",
+    "osm": "node/1644697815",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Skit Svetog Đorđa",
+    "naziv_en": "Skit Svetog Đorđa",
+    "osm": "node/4600552127",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Nekropola stećaka Gornje Mramorje",
+    "naziv_en": "Nekropola stećaka Gornje Mramorje",
+    "osm": "node/7274431497",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Равна стена",
+    "naziv_en": "Равна стена",
+    "osm": "node/7769392696",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 1176,
   "foto_provera": "2026-12-26",
-  "opis_provera": "2026-12-26"
+  "opis_provera": "2026-12-26",
+  "osm_provera": "2026-12-27"
  },
  "Stara planina": {
   "en": "Stara planina",
@@ -4454,10 +4574,18 @@
   "kod": "rs",
   "lat": 43.38,
   "lon": 22.6,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Čunguljski skok",
+    "naziv_en": "Čunguljski skok",
+    "osm": "node/4857413800",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 1309,
   "foto_provera": "2026-12-26",
-  "opis_provera": "2026-12-26"
+  "opis_provera": "2026-12-26",
+  "osm_provera": "2026-12-27"
  },
  "Gledićke planine": {
   "en": "Gledićke planine",
@@ -4801,7 +4929,58 @@
   "kod": "me",
   "lat": 42.4249,
   "lon": 18.7713,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Palata Drago",
+    "naziv_en": "The Drago Palace",
+    "osm": "way/305481245",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Njegošev Mauzolej",
+    "naziv_en": "Mausoleum of Njegoš",
+    "osm": "way/1314651364",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/kotor-njegosev-mauzolej.webp",
+     "autor": "photo by Darko Bulatovic",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Njego%C5%A1ev_mauzolej.JPG"
+    }
+   },
+   {
+    "naziv": "Museum Maritimum",
+    "naziv_en": "Maritime Museum (Former place of Grgurina family 18th century)",
+    "osm": "node/3503321474",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Crkva Gospe od Zdravlja",
+    "naziv_en": "Church of Our Lady of Remedy",
+    "osm": "way/207434563",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/kotor-crkva-gospe-od-zdravlja.webp",
+     "autor": "User:Ggia",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:20090719_Crkva_Gospa_od_Zdravlja_Kotor_Bay_Montenegro.jpg"
+    }
+   },
+   {
+    "naziv": "Tvrđava Vrmac",
+    "naziv_en": "Fort Vrmac",
+    "osm": "way/170847930",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Palata Pima",
+    "naziv_en": "The Pima Palace",
+    "osm": "way/197926362",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 365,
   "foto_provera": "2026-12-26",
   "foto": {
@@ -4823,7 +5002,8 @@
     "tekst": "Kotor je grad i sjedište istoimene opštine u Crnoj Gori na obali Bokokotorskog zaliva.",
     "izvor": "https://sr.wikipedia.org/wiki/Котор"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Kragujevac": {
   "en": "Kragujevac",
@@ -4831,7 +5011,44 @@
   "kod": "rs",
   "lat": 44.0132,
   "lon": 20.9196,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Muzej 21. oktobar",
+    "naziv_en": "Museum 21 October",
+    "osm": "way/292742396",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Spomenik „Prekinut let”",
+    "naziv_en": "\"Broken Wing\" Monument",
+    "osm": "way/1387751858",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Spomenik Uznesenje",
+    "naziv_en": "Monument \"Ascension\"",
+    "osm": "node/1723134810",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Skulptura „Suđaje”",
+    "naziv_en": "\"Suđaje\" sculpture",
+    "osm": "node/5766451990",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Spomenik „Protiv zla”",
+    "naziv_en": "\"Against evil\" Monument",
+    "osm": "node/5766452003",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Spomenik „Večni plamen slobode”",
+    "naziv_en": "\"Eternal freedom flame\" Monument",
+    "osm": "node/5766452004",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 174,
   "foto_provera": "2026-12-26",
   "foto": {
@@ -4853,7 +5070,8 @@
     "tekst": "Kragujevac je gradsko naselje i sedište istoimene teritorijalne jedinice u Srbiji. Administrativni je centar Šumadijskog upravnog okruga i najveći grad Šumadije i zapadne Srbije. Smešten je u geografskom središtu zemlje, 145 km južno od Beograda. Od 1818. do 1841. bio je prestonica srpske države.",
     "izvor": "https://sr.wikipedia.org/wiki/Крагујевац"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Kruševac": {
   "en": "Kruševac",
@@ -5179,7 +5397,51 @@
   "kod": "rs",
   "lat": 46.1002,
   "lon": 19.6653,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Gradska kuća",
+    "naziv_en": "Town hall",
+    "osm": "relation/1180039",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Palata Rajhl",
+    "naziv_en": "Reichl Palace",
+    "osm": "way/80903500",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Суботичка синагога",
+    "naziv_en": "Subotica Synagogue",
+    "osm": "way/80904292",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/subotica.webp",
+     "autor": "Mvukota",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Pogled_na_Suboti%C4%8Dku_sinagogu_iz_dvori%C5%A1ta.jpg"
+    }
+   },
+   {
+    "naziv": "Spomenik palim borcima i žrtvama fašizma",
+    "naziv_en": "Monument to the fallen fighters and victims of fascism",
+    "osm": "way/483216132",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Trg slobode",
+    "naziv_en": "Trg slobode",
+    "osm": "relation/1371017",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Spomenik Svetog Trojstva",
+    "naziv_en": "Spomenik Svetog Trojstva",
+    "osm": "node/11799600576",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 109,
   "foto_provera": "2026-12-26",
   "foto": {
@@ -5201,7 +5463,8 @@
     "tekst": "Subotica je gradsko naselje i sedište istoimene teritorijalne jedinice u Srbiji. Nalazi se na 10 km udaljenosti od granice Srbije sa Mađarskom. Subotica se prvi put pominje 1391. pod latinskim imenom Zabatka. Godine 1526/27. Subotica je bila prestonica kratkotrajne srpske države samoproglašenog cara Jovana Nenada.",
     "izvor": "https://sr.wikipedia.org/wiki/Суботица"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Tešanj": {
   "en": "Tešanj",
@@ -5209,7 +5472,27 @@
   "kod": "ba",
   "lat": 44.6129,
   "lon": 17.9858,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tešanjska tvrđava",
+    "naziv_en": "Tešanj Castle",
+    "osm": "relation/17564155",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/tesanj-tesanjska-tvrdjava.webp",
+     "autor": "Alias88",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gradina_1.jpg"
+    }
+   },
+   {
+    "naziv": "Tvrđava Maglaj",
+    "naziv_en": "Maglaj Fortress",
+    "osm": "relation/16514459",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 248,
   "foto_provera": "2026-12-26",
   "foto": {
@@ -5231,7 +5514,8 @@
     "tekst": "Tešanj je naseljeno mjesto u Bosni i Hercegovini, u opštini Tešanj, koje administrativno pripada Federaciji Bosne i Hercegovine.",
     "izvor": "https://sr.wikipedia.org/wiki/Тешањ"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Tuzla": {
   "en": "Tuzla",
@@ -5239,7 +5523,14 @@
   "kod": "ba",
   "lat": 44.5393,
   "lon": 18.6749,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Nekropola sa stećcima u Starim kućama",
+    "naziv_en": "Nekropola sa stećcima u Starim kućama",
+    "osm": "node/5246085407",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 232,
   "foto_provera": "2026-12-26",
   "foto": {
@@ -5261,7 +5552,8 @@
     "tekst": "Tuzla je treći grad po veličini u Bosni i Hercegovini i administrativni centar Tuzlanskog kantona u Federaciji Bosne i Hercegovine. Grad Tuzla je dom Panonskih jezera, jedinog slanog jezera u Evropi kao dio svog centralnog parka i ima više od 350.000 ljudi koji posjećuju njegove obale svake godine.",
     "izvor": "https://sr.wikipedia.org/wiki/Тузла"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Visoko": {
   "en": "Visoko",

@@ -205,6 +205,24 @@
   ]
  },
  {
+  "naziv": "Maraton u Bratislavi",
+  "datum": "2027-04-11",
+  "vreme": "",
+  "grad": "Bratislava",
+  "drzava": "sk",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:1b56a8e6-8dd1-462f-9ecb-d2955f566667",
+  "link": "https://bratislavamarathon.sk/",
+  "distance": [
+   "10 km",
+   "21,1 km",
+   "42,2 km"
+  ],
+  "vrsta": "ulica",
+  "start": "",
+  "za": "Maraton u Bratislavi"
+ },
+ {
   "naziv": "Rovinj Run - Popolana",
   "datum": "2027-04-11",
   "izvor": "Utrka.com",
