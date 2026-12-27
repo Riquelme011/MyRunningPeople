@@ -149,10 +149,34 @@ def partner(cfg, vrsta, url):
     sab = (cfg.get("partneri") or {}).get(vrsta) or ""
     return dict(url=sab.replace("{url_kodiran}", quote(url, safe="")).replace("{url}", url) if sab else url, placen=bool(sab))
 
-POLASCI = [   # gradovi iz kojih posetilac bira polazak: naziv, engleski naziv, zemlja, širina, dužina
-    ("Beograd", "Belgrade", "rs", 44.8176, 20.4569), ("Novi Sad", "Novi Sad", "rs", 45.2551, 19.8452), ("Niš", "Niš", "rs", 43.3209, 21.8958), ("Kragujevac", "Kragujevac", "rs", 44.0128, 20.9114),
-    ("Zagreb", "Zagreb", "hr", 45.8131, 15.9775), ("Split", "Split", "hr", 43.5081, 16.4402), ("Ljubljana", "Ljubljana", "si", 46.0514, 14.506), ("Sarajevo", "Sarajevo", "ba", 43.8563, 18.4131),
-    ("Banja Luka", "Banja Luka", "ba", 44.7721, 17.1918), ("Podgorica", "Podgorica", "me", 42.4304, 19.2594), ("Skoplje", "Skopje", "mk", 41.9965, 21.4314)]
+# gradovi iz kojih posetilac bira polazak: naziv, engleski naziv, zemlja, širina, dužina, vremenska zona po kojoj static/alati.js pogađa početni grad
+POLASCI = [
+    ("Beograd", "Belgrade", "rs", 44.8176, 20.4569, "Europe/Belgrade"), ("Novi Sad", "Novi Sad", "rs", 45.2551, 19.8452, ""), ("Niš", "Niš", "rs", 43.3209, 21.8958, ""), ("Kragujevac", "Kragujevac", "rs", 44.0128, 20.9114, ""),
+    ("Zagreb", "Zagreb", "hr", 45.8131, 15.9775, "Europe/Zagreb"), ("Split", "Split", "hr", 43.5081, 16.4402, ""), ("Ljubljana", "Ljubljana", "si", 46.0514, 14.506, "Europe/Ljubljana"), ("Sarajevo", "Sarajevo", "ba", 43.8563, 18.4131, "Europe/Sarajevo"),
+    ("Banja Luka", "Banja Luka", "ba", 44.7721, 17.1918, ""), ("Podgorica", "Podgorica", "me", 42.4304, 19.2594, "Europe/Podgorica"), ("Skoplje", "Skopje", "mk", 41.9965, 21.4314, "Europe/Skopje"),
+]
+POLASCI_EVROPA = [
+    ("Amsterdam", "Amsterdam", "nl", 52.3676, 4.9041, "Europe/Amsterdam"), ("Atina", "Athens", "gr", 37.9838, 23.7275, "Europe/Athens"), ("Barselona", "Barcelona", "es", 41.3874, 2.1686, ""), ("Bazel", "Basel", "ch", 47.5596, 7.5886, ""),
+    ("Beč", "Vienna", "at", 48.2082, 16.3738, "Europe/Vienna"), ("Berlin", "Berlin", "de", 52.52, 13.405, "Europe/Berlin"), ("Bratislava", "Bratislava", "sk", 48.1486, 17.1077, "Europe/Bratislava"), ("Brisel", "Brussels", "be", 50.8503, 4.3517, "Europe/Brussels"),
+    ("Budimpešta", "Budapest", "hu", 47.4979, 19.0402, "Europe/Budapest"), ("Bukurešt", "Bucharest", "ro", 44.4268, 26.1025, "Europe/Bucharest"), ("Cirih", "Zurich", "ch", 47.3769, 8.5417, "Europe/Zurich"), ("Dablin", "Dublin", "ie", 53.3498, -6.2603, "Europe/Dublin"),
+    ("Dizeldorf", "Düsseldorf", "de", 51.2277, 6.7735, ""), ("Frankfurt", "Frankfurt", "de", 50.1109, 8.6821, ""), ("Geteborg", "Gothenburg", "se", 57.7089, 11.9746, ""), ("Grac", "Graz", "at", 47.0707, 15.4395, ""),
+    ("Hamburg", "Hamburg", "de", 53.5511, 9.9937, ""), ("Helsinki", "Helsinki", "fi", 60.1699, 24.9384, "Europe/Helsinki"), ("Istanbul", "Istanbul", "tr", 41.0082, 28.9784, "Europe/Istanbul"), ("Kijev", "Kyiv", "ua", 50.4501, 30.5234, "Europe/Kyiv"),
+    ("Kopenhagen", "Copenhagen", "dk", 55.6761, 12.5683, "Europe/Copenhagen"), ("Krakov", "Krakow", "pl", 50.0647, 19.945, ""), ("Larnaka", "Larnaca", "cy", 34.9003, 33.6232, "Asia/Nicosia"), ("Linc", "Linz", "at", 48.3069, 14.2858, ""),
+    ("Lion", "Lyon", "fr", 45.764, 4.8357, ""), ("Lisabon", "Lisbon", "pt", 38.7223, -9.1393, "Europe/Lisbon"), ("London", "London", "gb", 51.5074, -0.1278, "Europe/London"), ("Luksemburg", "Luxembourg", "lu", 49.6116, 6.1319, "Europe/Luxembourg"),
+    ("Madrid", "Madrid", "es", 40.4168, -3.7038, "Europe/Madrid"), ("Malme", "Malmö", "se", 55.605, 13.0038, ""), ("Mančester", "Manchester", "gb", 53.4808, -2.2426, ""), ("Milano", "Milan", "it", 45.4642, 9.19, ""),
+    ("Minhen", "Munich", "de", 48.1351, 11.582, ""), ("Moskva", "Moscow", "ru", 55.7558, 37.6173, "Europe/Moscow"), ("Oslo", "Oslo", "no", 59.9139, 10.7522, "Europe/Oslo"), ("Pariz", "Paris", "fr", 48.8566, 2.3522, "Europe/Paris"),
+    ("Prag", "Prague", "cz", 50.0755, 14.4378, "Europe/Prague"), ("Riga", "Riga", "lv", 56.9496, 24.1052, "Europe/Riga"), ("Rim", "Rome", "it", 41.9028, 12.4964, "Europe/Rome"), ("Salcburg", "Salzburg", "at", 47.8095, 13.055, ""),
+    ("Sofija", "Sofia", "bg", 42.6977, 23.3219, "Europe/Sofia"), ("Solun", "Thessaloniki", "gr", 40.6401, 22.9444, ""), ("Stokholm", "Stockholm", "se", 59.3293, 18.0686, "Europe/Stockholm"), ("Štutgart", "Stuttgart", "de", 48.7758, 9.1829, ""),
+    ("Talin", "Tallinn", "ee", 59.437, 24.7536, "Europe/Tallinn"), ("Temišvar", "Timisoara", "ro", 45.7489, 21.2087, ""), ("Tirana", "Tirana", "al", 41.3275, 19.8187, "Europe/Tirane"), ("Valeta", "Malta", "mt", 35.8989, 14.5146, "Europe/Malta"),
+    ("Varšava", "Warsaw", "pl", 52.2297, 21.0122, "Europe/Warsaw"), ("Vilnjus", "Vilnius", "lt", 54.6872, 25.2797, "Europe/Vilnius"), ("Ženeva", "Geneva", "ch", 46.2044, 6.1432, ""),
+]
+POLASCI_SVET = [
+    ("Buenos Ajres", "Buenos Aires", "ar", -34.6037, -58.3816, "America/Argentina/Buenos_Aires"), ("Čikago", "Chicago", "us", 41.8781, -87.6298, "America/Chicago"), ("Delhi", "Delhi", "in", 28.6139, 77.209, "Asia/Kolkata"), ("Doha", "Doha", "qa", 25.2854, 51.531, "Asia/Qatar"),
+    ("Dubai", "Dubai", "ae", 25.2048, 55.2708, "Asia/Dubai"), ("Hongkong", "Hong Kong", "hk", 22.3193, 114.1694, "Asia/Hong_Kong"), ("Johanesburg", "Johannesburg", "za", -26.2041, 28.0473, "Africa/Johannesburg"), ("Kejptaun", "Cape Town", "za", -33.9249, 18.4241, ""),
+    ("Los Anđeles", "Los Angeles", "us", 34.0522, -118.2437, "America/Los_Angeles"), ("Majami", "Miami", "us", 25.7617, -80.1918, ""), ("Melburn", "Melbourne", "au", -37.8136, 144.9631, "Australia/Melbourne"), ("Njujork", "New York", "us", 40.7128, -74.006, "America/New_York"),
+    ("Sao Paulo", "São Paulo", "br", -23.5505, -46.6333, "America/Sao_Paulo"), ("Sidnej", "Sydney", "au", -33.8688, 151.2093, "Australia/Sydney"), ("Singapur", "Singapore", "sg", 1.3521, 103.8198, "Asia/Singapore"), ("Tel Aviv", "Tel Aviv", "il", 32.0853, 34.7818, "Asia/Jerusalem"),
+    ("Tokio", "Tokyo", "jp", 35.6762, 139.6503, "Asia/Tokyo"), ("Toronto", "Toronto", "ca", 43.6532, -79.3832, "America/Toronto"), ("Vankuver", "Vancouver", "ca", 49.2827, -123.1207, "America/Vancouver"),
+]
 VINJETA, PUTARINA = {"si", "hu", "at", "ch", "ro", "bg", "cz", "sk"}, {"rs", "hr", "ba", "mk", "it", "fr", "gr"}
 SAMO_AVION, OSTRVA = set(drzave.SVET) | {"am", "mt", "cy", "ru", "fo"}, {"gb", "ie", "is"}      # prvo: samo avionom; drugo: može i kolima, ali je avion prvi
 
@@ -167,17 +191,17 @@ def kako_do_trke(cfg, t, en):
     p = next(p for p in POLASCI if p[1] == cfg["polazak"])
     if razdaljina(p[3], p[4], g["lat"], g["lon"]) < 15: p = POLASCI[1]
     km = razdaljina(p[3], p[4], g["lat"], g["lon"]); cilj = f"{g['en']}, {DRZAVE_EN.get(g['drzava'], g['drzava'])}"
-    uvek = g["kod"] in SAMO_AVION or t["grad"] in {"Ibica", "Palma", "Funšal", "Rodos", "Hanja"}; ostrvo = g["kod"] in OSTRVA
+    otok = t["grad"] in {"Ibica", "Palma", "Magaluf", "Formentera", "Las Palmas", "Funšal", "Rodos", "Hanja", "Iraklion", "Krf", "Palermo", "Katanija", "Gozo"}; uvek = g["kod"] in SAMO_AVION or otok; ostrvo = g["kod"] in OSTRVA
     adrese = dict(auto="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=" + quote(cilj, safe="") + "&origin={A}",
                   prevoz="https://www.rome2rio.com/map/{A}/" + quote(g["en"], safe=""),
                   letovi="https://www.google.com/travel/flights?hl=" + ("en" if en else "sr") + "&q=" + quote(f"Flights from |A| to {g['en']} on {od} through {do}", safe="").replace("%7CA%7C", "{A}"))
     par = {k: (cfg.get("partneri") or {}).get(k) or "" for k in ("letovi", "prevoz", "automobil")}
     link = lambda k: partner(cfg, k, adrese[k].replace("{A}", quote(p[1], safe="")))
-    return dict(polasci=POLASCI, izabran=p[0], km=f"{km:,}" if en else f"{km:,}".replace(",", "."), avion=uvek or ostrvo or (km >= 400 and p[2] != g["kod"]), kopno=not uvek, prvo_avion=uvek or ostrvo or km >= 700, ostrvo=ostrvo,
+    return dict(polasci=[("Region", "", POLASCI), ("Evropa", "", POLASCI_EVROPA), ("Svet", "1", POLASCI_SVET)], izabran=p[0], km=f"{km:,}" if en else f"{km:,}".replace(",", "."), avion=uvek or ostrvo or (km >= 400 and p[2] != g["kod"]), kopno=not uvek, prvo_avion=uvek or ostrvo or km >= 700, ostrvo=ostrvo,
                 auto=link("auto"), prevoz=link("prevoz"), letovi=link("letovi"), automobil=partner(cfg, "automobil", "https://www.booking.com/cars/index.html") if gde_radi(cfg, "automobil", g["kod"]) else None,
                 transfer=gde_radi(cfg, "transfer", g["en"]), internet=gde_radi(cfg, "internet", g["kod"]),
                 kiwi=(cfg.get("partneri") or {}).get("kiwi") or None, cilj=g["en"], od=od, do=do, vinjeta=g["kod"] in VINJETA and not uvek, putarina=g["kod"] in PUTARINA,
-                podaci=json.dumps(dict(lat=g["lat"], lon=g["lon"], kod=g["kod"], uvek=uvek, ostrvo=ostrvo, adrese=adrese, partneri=par), ensure_ascii=False))
+                podaci=json.dumps(dict(lat=g["lat"], lon=g["lon"], kod=g["kod"], uvek=uvek, ostrvo=ostrvo, otok=otok, adrese=adrese, partneri=par), ensure_ascii=False))
 
 GDE = {k: set(v) for k, v in yml("podaci/partneri.yml").items()}
 gde_radi = lambda cfg, vrsta, mesto: (cfg.get("partneri") or {}).get(vrsta) if mesto in GDE[vrsta] else None

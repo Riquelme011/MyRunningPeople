@@ -188,3 +188,7 @@ Dve se menjaju same svakog ponedeljka: poruka nedelje (`podaci/story-poruke.yml`
 ## Slika od izabranih trka
 
 Na strani „Moja sezona“ posetilac bira trke, jedan od tri izgleda (Spisak, Gradovi, Startni broj) i oblik (Story ili Objava). Crta je `static/slika-sezone.js` u njegovom telefonu, ništa se ne šalje. Uz fotografije gradova uvek ide ime autora, jer to traži licenca.
+
+## Grad polaska
+
+Spisak je u `sajt.py` (`POLASCI`, `POLASCI_EVROPA`, `POLASCI_SVET`). Početni grad pogađa `static/alati.js` po vremenskoj zoni uređaja, bez pitanja za lokaciju. Izabrani grad ima prednost i pamti se na uređaju. Windows u regionu ume da prijavi Budimpeštu ili Varšavu, pa tada odlučuje jezik, a inače ostaje Beograd.

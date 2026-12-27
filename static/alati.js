@@ -79,11 +79,15 @@ const k=$('#nova-ekipa');if(k){const por=$('.poruka',k),d=$('button',k);
 // ---------- kako do trke (ista pravila kao kako_do_trke u sajt.py)
 const pt=$('#put');if(pt){const P=JSON.parse(pt.dataset.put),s=$('#polazak'),r=Math.PI/180,KP='mrp-polazak';
  const crtaj=()=>{const o=s.selectedOptions[0].dataset,a=+o.lat*r,b=+o.lon*r,c=P.lat*r,e=P.lon*r,km=Math.round(12742*Math.asin(Math.sqrt(Math.sin((c-a)/2)**2+Math.cos(a)*Math.cos(c)*Math.sin((e-b)/2)**2)));
-  const isti=km<15,prvo=P.uvek||P.ostrvo||km>=700,avion=prvo||km>=400&&o.kod!==P.kod;$('[data-km]',pt).textContent=km.toLocaleString(EN?'en':'sr-Latn');$('#put-savet').hidden=isti;$('#put-isti').hidden=!isti;
+  const svoja=o.kod===P.kod&&!P.otok,sam=['mt','cy'].includes(o.kod)||o.svet&&km>=700,uvek=!svoja&&(P.uvek||sam),isti=km<15,prvo=uvek||!svoja&&(P.ostrvo||['gb','ie'].includes(o.kod))||km>=700,avion=prvo||km>=400&&o.kod!==P.kod;$('[data-km]',pt).textContent=km.toLocaleString(EN?'en':'sr-Latn');$('#put-savet').hidden=isti;$('#put-isti').hidden=!isti;
   const v=prvo?'avion':avion?'oba':'kopno';$$('[data-savet]',pt).forEach(x=>x.hidden=x.dataset.savet!==v);$('.nacini',pt).hidden=isti;$('.nacini',pt).classList.toggle('avion-prvi',prvo);
-  $$('[data-nacin]',pt).forEach(x=>{const n=x.dataset.nacin;x.hidden=['letovi','kiwi','automobil','transfer'].includes(n)?!avion||isti:P.uvek;if(!P.adrese[n])return;const u=P.adrese[n].replace('{A}',encodeURIComponent(o.en)),m=P.partneri[n];x.href=m?m.replace('{url_kodiran}',encodeURIComponent(u)).replace('{url}',u):u});
-  const k=$('[data-kolima]',pt);if(k)k.hidden=isti||P.uvek};
- try{const z=localStorage.getItem(KP);if(z&&[...s.options].some(o=>o.value===z)){s.value=z;crtaj()}}catch{}
+  $$('[data-nacin]',pt).forEach(x=>{const n=x.dataset.nacin;x.hidden=['letovi','kiwi','automobil','transfer'].includes(n)?!avion||isti:uvek;if(!P.adrese[n])return;const u=P.adrese[n].replace('{A}',encodeURIComponent(o.en)),m=P.partneri[n];x.href=m?m.replace('{url_kodiran}',encodeURIComponent(u)).replace('{url}',u):u});
+  const k=$('[data-kolima]',pt);if(k)k.hidden=isti||uvek};
+ // Početni grad prema vremenskoj zoni uređaja, bez pitanja za lokaciju. Windows u našem regionu ume da prijavi Budimpeštu ili Varšavu, pa tu odlučuje jezik.
+ const pogodi=()=>{let t=Intl.DateTimeFormat().resolvedOptions().timeZone;t={'Europe/Kiev':'Europe/Kyiv','Asia/Calcutta':'Asia/Kolkata','Asia/Tel_Aviv':'Asia/Jerusalem','Asia/Famagusta':'Asia/Nicosia','America/Buenos_Aires':'America/Argentina/Buenos_Aires','America/Detroit':'America/New_York','Europe/Busingen':'Europe/Zurich'}[t]||t;
+  if(t==='Europe/Budapest'||t==='Europe/Warsaw'){const j=(navigator.languages||[navigator.language]).map(x=>x.slice(0,2)),n={hu:'Europe/Budapest',pl:'Europe/Warsaw',hr:'Europe/Zagreb',sl:'Europe/Ljubljana',bs:'Europe/Sarajevo',mk:'Europe/Skopje',sr:'Europe/Belgrade'};t=n[j.find(x=>n[x])]||'Europe/Belgrade'}
+  const o=[...s.options].find(o=>o.dataset.zona===t);if(o&&t!=='Europe/Belgrade'){s.value=o.value;crtaj()}};
+ try{const z=localStorage.getItem(KP);if(z&&[...s.options].some(o=>o.value===z)){s.value=z;crtaj()}else pogodi()}catch{}
  s.addEventListener('change',()=>{crtaj();try{localStorage.setItem(KP,s.value)}catch{}})}
 
 // ---------- podeli trku i dopuni podatke

@@ -256,6 +256,13 @@ def test_nazivi_latinicom():
     lose = [(k, z["naziv"]) for k, g in sajt.js("podaci/gradovi.json").items() for z in g["znamenitosti"] if not osvezi.citljivo(z["naziv"] + z.get("naziv_en", ""))]
     assert not lose and osvezi.citljivo("Đenova, Alcázar, São") and not osvezi.citljivo("एल्बर्ट हॉल")
 
+def test_polasci():
+    """Grad polaska: region, Evropa i svet, bez ponavljanja, a svaka vremenska zona vodi u jedan grad."""
+    svi = sajt.POLASCI + sajt.POLASCI_EVROPA + sajt.POLASCI_SVET; zone = [p[5] for p in svi if p[5]]
+    assert len(svi) >= 75 and len({p[0] for p in svi}) == len(svi) and len(set(zone)) == len(zone) and all(-60 < p[3] < 72 and -180 < p[4] < 180 for p in svi)
+    _, s = sajt.napravi(date(2026, 12, 28)); x = s["trka/maraton-u-rigi-2027/"]
+    assert x.count("<optgroup") == 3 and 'data-zona="Europe/Vienna"' in x and re.search(r'value="Beograd"[^>]* selected', x)
+
 def test_od_hip_hopa():
     """Priča o My People izlazi 18. februara, na oba jezika, sa slikama u tekstu."""
     _, a = sajt.napravi(date(2027, 2, 17)); _, b = sajt.napravi(date(2027, 2, 18)); p = "blog/od-hip-hopa-do-trcanja/"
