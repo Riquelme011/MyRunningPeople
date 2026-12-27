@@ -1,14 +1,24 @@
 // Priče koje šalju trkači. Tekst i slike čekaju u KV skladištu dok ih vlasnik ne odobri na /upravljanje/.
+import { DRZAVE } from './trke.js';
 import { J, isti, telo, previse, sredi, brana } from './prijava.js';
 const CEKA = 60 * 86400, NAJVISE = 150, UUID = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/;
 const tekst = s => String(s ?? '').normalize('NFC').replace(/\r\n?/g, '\n').replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, ' ').replace(/[ \t]+/g, ' ').replace(/ ?\n ?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
 
+const SAVETI = ['staza', 'start', 'smestaj', 'hrana', 'savet'];
+// Kratki saveti i veza sa trkom. trka_k je ključ iz kalendara; nova znači da trke kod nas još nema.
+function oTrci(x) {
+  const s = {}; for (const k of SAVETI) { const v = sredi(x.saveti?.[k]).slice(0, 240); if (v.length > 2) s[k] = v; }
+  const o = { trka_k: /^[a-z0-9-]{3,120}$/.test(x.trka_k) ? x.trka_k : '', kad: /^20\d\d(-(0[1-9]|1[0-2]))?$/.test(x.kad) ? x.kad : '', opet: x.opet === 'da' || x.opet === 'ne' ? x.opet : '', saveti: s, nova: null };
+  if (!o.trka_k && x.nova && sredi(x.trka).length > 3) { let l = sredi(x.nova.link).slice(0, 300); if (l && !/^https?:\/\//i.test(l)) l = 'https://' + l; try { l = l && new URL(l).href; } catch { l = ''; } o.nova = { drzava: DRZAVE.includes(x.nova.drzava) ? x.nova.drzava : '', link: l }; }
+  return o;
+}
 export function procitajPricu(x) {
   const ig = sredi(x.instagram).replace(/^https?:\/\/(www\.)?instagram\.com\//i, '').replace(/^@/, '').replace(/[/?].*$/, '');
-  const o = { naslov: sredi(x.naslov).slice(0, 90), ime: sredi(x.ime).slice(0, 60), trka: sredi(x.trka).slice(0, 80), grad: sredi(x.grad).slice(0, 60), instagram: ig, tekst: tekst(x.tekst) };
+  const o = { naslov: sredi(x.naslov).slice(0, 90), ime: sredi(x.ime).slice(0, 60), trka: sredi(x.trka).slice(0, 80), grad: sredi(x.grad).slice(0, 60), instagram: ig, tekst: tekst(x.tekst), ...oTrci(x) };
   if (o.naslov.length < 5) return { greska: 'naslov' };
   if (o.ime.length < 2) return { greska: 'ime' };
-  if (o.tekst.length < 300 || o.tekst.length > 8000) return { greska: 'tekst' };
+  if (o.nova && (!o.nova.drzava || o.grad.length < 2)) return { greska: o.nova.drzava ? 'grad' : 'drzava' };
+  if ((o.tekst.length < 300 && !(o.trka && Object.keys(o.saveti).length > 1)) || o.tekst.length > 8000) return { greska: 'tekst' };
   if (ig && !/^[A-Za-z0-9._]{1,30}$/.test(ig)) return { greska: 'instagram' };
   const f = Array.isArray(x.fotke) ? x.fotke : []; if (f.length > 4 || !f.every(i => UUID.test(i))) return { greska: 'fotke' };
   return { ...o, fotke: [...new Set(f)] };
@@ -30,7 +40,7 @@ export async function novaPrica(request, env) {
   if (!env.LJUDI) return J({ greska: 'nije-podeseno' }, 503);
   if (!isti(request)) return J({ greska: 'zabranjeno' }, 403);
   if (await previse(env, request, 'prica')) return J({ greska: 'previse' }, 429);
-  const x = await telo(request, 12000); if (!x) return J({ greska: 'telo' }, 400);
+  const x = await telo(request, 16000); if (!x) return J({ greska: 'telo' }, 400);
   if (x.sajt) return J({ ok: true });
   const o = procitajPricu(x); if (o.greska) return J(o, 400);
   const mejl = sredi(x.mejl).slice(0, 160); if (!/^\S+@\S+\.\S+$/.test(mejl)) return J({ greska: 'mejl' }, 400);
@@ -63,11 +73,11 @@ export async function priceUprava(request, env) {
   const slika = new URL(request.url).searchParams.get('slika');
   if (request.method === 'GET' && slika) { const b = UUID.test(slika) && await env.LJUDI.get('f:' + slika, 'arrayBuffer'); return b ? new Response(b, { headers: { 'content-type': 'image/jpeg', 'cache-control': 'no-store' } }) : J({ greska: 'nema' }, 404); }
   if (request.method === 'GET') return J(await svePrice(env));
-  const x = await telo(request, 12000); if (!x || !UUID.test(x.id)) return J({ greska: 'telo' }, 400);
+  const x = await telo(request, 16000); if (!x || !UUID.test(x.id)) return J({ greska: 'telo' }, 400);
   const stara = await env.LJUDI.get('s:' + x.id, 'json'); if (!stara) return J({ greska: 'nema' }, 404);
   if (request.method === 'DELETE') { for (const f of stara.fotke) await env.LJUDI.delete('f:' + f); await env.LJUDI.delete('s:' + x.id); return J({ ok: true }); }
   if (request.method === 'POST') {
-    const o = procitajPricu(x); if (o.greska) return J(o, 400);
+    const o = procitajPricu({ ...stara, ...x }); if (o.greska) return J(o, 400);
     if (!o.fotke.every(f => stara.fotke.includes(f))) return J({ greska: 'fotke' }, 400);
     const ostaju = [];
     for (const f of o.fotke) { const b = await env.LJUDI.get('f:' + f, 'arrayBuffer'); if (b) { await env.LJUDI.put('f:' + f, b, { metadata: { s: 'da' } }); ostaju.push(f); } }

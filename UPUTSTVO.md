@@ -165,3 +165,10 @@ Strane po zemlji, mesecu i dužini, vodiči kroz gradove i vreme na dan trke pra
 - Datum samo iz jednog izvora: `potvrdjeno: false`. Nova zemlja: red u `drzave.py`.
 - Trke dalje od 3000 km ne ulaze u nedeljni mejl ni na naslovnu, osim najvećih (`MAJORI` u `ideje.py`).
 - Trka za koju znamo da postoji, a nema datuma ili sigurnog izvora, ide u `podaci/kandidati.yml`. Nije u kalendaru; vlasnik je vidi na `/upravljanje/`, nađe podatke i doda je. Pri svakom osvežavanju na dve nedelje dopuni taj spisak novim trkama i izbaci one koje su u međuvremenu ušle u kalendar.
+
+## Iskustva trkača
+Uz priču trkač bira trku iz kalendara i popuni kratke savete (staza, do starta, gde spavati, gde jesti, savet). Od toga sajt sam pravi:
+stranu „Iskustva trkača“ u Idejama (čim trka ima dva saveta), izvod na strani trke i vodič za sledeću prijavu ispod priče.
+Trka koje nemamo ulazi u „Čekamo datum“ kad vlasnik odobri priču, ako je autor upisao mesec.
+
+Pri osvežavanju na dve nedelje: pročitaj odobrene priče (https://myrunningpeople.com/api/price i sadrzaj/blog/). Ako u tekstu priče ima korisnih saveta kojih nema u kratkim poljima, izdvoji ih u `podaci/iskustva.yml` po pravilima na vrhu tog fajla, i dodaj engleski prevod saveta koje je trkač sam upisao. Samo ono što u priči zaista piše. Mejlove, telefone i podatke o trećim licima ne prenosi.

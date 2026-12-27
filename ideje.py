@@ -3,6 +3,8 @@ from datetime import timedelta
 MORE = {"Maslenica", "Pula", "Rovinj", "Rijeka", "Šibenik", "Split", "Zadar", "Dubrovnik", "Tivat", "Kotor", "Budva", "Bar", "Barselona", "Nica", "Valensija", "Alikante", "Malta", "Ibica", "Lisabon", "Atina", "Solun", "Venecija", "Kopenhagen", "Kejptaun", "Rio de Žaneiro", "Sidnej", "Istanbul", "Opatija", "Umag", "Poreč", "Makarska", "Hvar", "Portorož", "Kopar", "Burgas", "Varna", "Konstanca", "Drač"}
 MAJORI = {"Tokio", "Boston", "London", "Berlin", "Čikago", "Njujork", "Sidnej"}
 from drzave import EXYU, VAN_EVROPE
+from iskustva import kljuc
+SUPERHALF = {"polumaraton-u-" + x for x in ("lisabonu", "pragu", "berlinu", "kopenhagenu", "kardifu", "valensiji")}
 nadohvat = lambda t: t["km"] is None or t["km"] <= 3000 or t["grad"] in MAJORI      # za mejl, naslovnu i nedeljni pregled: Evropa i okolina, a iz sveta samo najveće
 ulica = lambda t: t["vrsta"] == "ulica"
 evropa = lambda t: t["g"]["drzava"] and t["g"]["drzava"] not in VAN_EVROPE and t["g"]["drzava"] not in EXYU
@@ -53,6 +55,11 @@ IDEJE = [
   "Places and dates when the daytime high is usually between 10 and 19 degrees, with little rain. It can be colder at the start in the morning.",
   "Prosek nije prognoza. Pravu prognozu za dan trke naći ćeš na strani trke kad se datum približi.",
   "An average is not a forecast. The real forecast appears on the race page as the date gets close.", lambda t: ulica(t) and {"polu", "maraton"} & set(t["duz"]) and prijatno(t)),
+ ("superhalf", "superhalfs", "SuperHalf: šest polumaratona, jedna velika medalja", "SuperHalfs: six half marathons, one big medal",
+  "Lisabon, Prag, Berlin, Kopenhagen, Kardif i Valensija. Istrčiš svih šest i dobiješ još jednu medalju.",
+  "Lisbon, Prague, Berlin, Copenhagen, Cardiff and Valencia. Run all six and you get one more medal.",
+  "Ove trke se rasprodaju brzo. Kreni od one za koju prvo dobiješ startninu, a ostale slaži oko nje.",
+  "These races sell out fast. Start with the one you get into first and plan the rest around it.", lambda t: kljuc(t["slug"]) in SUPERHALF),
  ("svetski-majori", "world-marathon-majors", "Svetski majori", "World Marathon Majors",
   "Sedam najpoznatijih maratona na svetu: Tokio, Boston, London, Sidnej, Berlin, Čikago i Njujork. Ovde su oni koje imamo u kalendaru.",
   "The seven best-known marathons in the world: Tokyo, Boston, London, Sydney, Berlin, Chicago and New York. Here are the ones in our calendar.",

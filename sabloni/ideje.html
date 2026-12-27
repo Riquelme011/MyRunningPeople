@@ -1,2 +1,3 @@
 {% extends osnova %}{% block glavno %}<section class="staza mala"><div><h1>{{ _('Ideje za trku') }}</h1><p>{{ _('Ne znaš gde bi? Kreni od toga kakav put želiš. Spiskovi se svake noći prave iz kalendara.') }}</p></div><svg class="crtez" aria-hidden="true"><use href="#s-mapa"/></svg></section>
-<section class="uzak"><div class="clanci">{% for i in lista %}{% include "ideja-kartica.html" %}{% endfor %}</div></section>{% endblock %}
+{% if isk_strane %}<section class="uzak"><h2>{{ _('Iskustva trkača') }}</h2><p class="tiho">{{ _('Saveti iz priča koje ste nam poslali, složeni po trci.') }}</p><div class="clanci">{% for s in isk_strane %}{% include "iskustvo-kartica.html" %}{% endfor %}</div><p><a class="dugme" href="{{ u('napisi-pricu/') }}">{{ _('Dodaj iskustvo') }}</a></p></section>{% endif %}
+<section class="uzak"><h2>{{ _('Spiskovi iz kalendara') }}</h2><div class="clanci">{% for i in lista %}{% include "ideja-kartica.html" %}{% endfor %}</div></section>{% endblock %}

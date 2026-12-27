@@ -199,3 +199,18 @@ def test_zemlje_su_iste_svuda():
     server = set(" ".join(re.findall(r"'([a-z ]+)'", s.split("DRZAVE =")[1].split(".split")[0])).split())
     uprava = set(re.findall(r"'?(\w\w)'?:'", a.split("DRZ={")[1].split("}")[0]))
     assert server == uprava == set(sajt.DRZAVE_PRIJAVA)
+
+def test_price_i_iskustva(monkeypatch):
+    """Priča se vezuje za trku, saveti prave stranu, a trka koje nema ulazi u „Čekamo datum“."""
+    from datetime import date
+    import sajt
+    p = dict(ime="Test", instagram="", fotke=[], objavljeno="2027-01-05", poslato="2027-01-05", tekst="", nova=None, opet="da")
+    price = [dict(p, id="aaaa1111", naslov="Boka opet", trka="Bokeški maraton", trka_k="bokeski-maraton", grad="", kad="2026-12", saveti=dict(staza="Ravno <b>uz</b> more.", savet="Ponesi jaknu.")),
+             dict(p, id="bbbb2222", naslov="Trka oko jezera", trka="Trka oko izmišljenog jezera", trka_k="", grad="Izmišljeno", kad="2026-09", nova=dict(drzava="rs", link=""), saveti=dict(staza="Krug od 5 km.", hrana="Riba na obali."))]
+    monkeypatch.setattr(sajt, "price_trkaca", lambda cfg: price)
+    trke, strane = sajt.napravi(date(2027, 1, 6))
+    b = strane["ideje/iskustva-bokeski-maraton/"]
+    assert "Ponesi jaknu." in b and "Apartman Popović" in b and "Trčali bi opet: 2 od 2." in b and "<b>uz</b>" not in b
+    assert "očekuje se u septembru 2027." in strane[""] and "Trka oko izmišljenog jezera" in strane[""]
+    assert "Riba na obali." in strane["ideje/iskustva-trka-oko-izmisljenog-jezera/"] and "Očekuje se u septembru 2027." in strane["blog/trka-oko-jezera-bbbb/"]
+    assert "Sledeća prilika" in strane["blog/moja-trkacka-prica-8-maraton-u-atini/"]

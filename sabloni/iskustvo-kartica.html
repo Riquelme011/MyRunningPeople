@@ -1,0 +1,1 @@
+<a class="kartica" href="{{ u(s.put) }}">{% if s.slika %}<img src="{{ s.slika }}" alt="" loading="lazy">{% else %}<svg class="plocica t-blog" aria-hidden="true"><use href="#s-blog"/></svg>{% endif %}<strong>{{ s.naslov }}</strong><span>{{ s.uvod }}</span><small>{{ _('Priča: %s, saveta: %s', s.price|length, s.broj) }}</small></a>

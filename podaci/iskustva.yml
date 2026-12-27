@@ -1,0 +1,32 @@
+# Saveti izdvojeni iz priča sa sajta, po trci. Samo ono što u priči zaista piše, kratko (do 240 znakova), na oba jezika.
+# prica: poslednji deo adrese priče (/blog/OVO/). trka: naziv trke bez rednog broja i godine, kao u adresi trke. kad: godina ili godina-mesec. opet: da / ne, samo ako autor to jasno kaže.
+# Polja: staza, start, smestaj, hrana, savet, i ista sa _en. Od ovoga se same prave strane „Iskustva trkača“ u Idejama i izvod na strani trke.
+- prica: bokeski-polumaraton-2026
+  trka: bokeski-maraton
+  kad: 2026-12
+  opet: da
+  staza: "Uz zaliv od Tivta do Kotora, preko Donje Lastve, Veriga, Stoliva i Prčanja. Na polumaratonu ukupno samo 52 m uspona, a okrepa je na oko 5 km."
+  staza_en: "Along the bay from Tivat to Kotor, through Donja Lastva, Verige, Stoliv and Prčanj. Only 52 m of climbing in the half, with aid about every 5 km."
+  start: "Start je u 9:00 na Pinama u Tivtu, a cilj u Starom gradu u Kotoru. Prevoz do starta ili nazad sa cilja reši unapred."
+  start_en: "The start is at 9:00 at Pine in Tivat and the finish in Kotor Old Town. Sort out transport to the start, or back from the finish, in advance."
+  smestaj: "Apartman Popović, u srcu Starog grada u Kotoru. Tamo spavam svaki put, a posle trke tu svrate i mnogi moji prijatelji."
+  smestaj_en: "The Popović apartment, right in Kotor Old Town. I stay there every time, and many friends gather there after the race."
+  hrana: "Roštilj Tanjga u Kotoru. Ozbiljna preporuka."
+  hrana_en: "Tanjga in Kotor, for grilled meat. A serious recommendation."
+  savet: "Ovo nije trka za jurenje vremena, nego za zabavu. Dođi kao na ekskurziju."
+  savet_en: "Do not chase a time here, come for the fun. It feels like a school trip."
+- prica: moja-trkacka-prica-8-maraton-u-atini
+  trka: maraton-u-atini
+  kad: 2025
+  staza: "Autentična staza je teška i ima uzbrdica. Prva kriza mi je došla na 17. kilometru."
+  staza_en: "The authentic course is hard and has hills. My first crisis came at kilometre 17."
+  start: "Sa čekanjem na start, trkom i ciljem računaj na sedam do osam sati. Ode ceo dan."
+  start_en: "With the wait for the start, the race and the finish, plan for seven to eight hours. The whole day goes."
+  savet: "Kad mogu, trčim, a kad ne mogu, hodam. Svaku okrepu ispoštujem i vodu pijem u hodu. Ne jurim vreme, jurim samo cilj."
+  savet_en: "When I can, I run, and when I cannot, I walk. I stop at every aid station and drink while walking. I do not chase a time, only the finish."
+- {prica: moja-trkacka-prica-7-superhalf, trka: polumaraton-u-valensiji, kad: 2023, savet: "Prijavio sam se dok još nije bilo pomame za startninama. Danas se ove trke rasprodaju za dan, pa budi spreman kad se prijave otvore.", savet_en: "I entered before the rush for places. These races now sell out in a day, so be ready when entries open."}
+- {prica: moja-trkacka-prica-7-superhalf, trka: polumaraton-u-lisabonu, savet: "Startninu sam uplatio oko šest meseci unapred.", savet_en: "I paid for my entry about six months ahead."}
+- {prica: moja-trkacka-prica-7-superhalf, trka: polumaraton-u-kopenhagenu, savet: "Startninu sam uplatio oko šest meseci unapred.", savet_en: "I paid for my entry about six months ahead."}
+- {prica: moja-trkacka-prica-7-superhalf, trka: polumaraton-u-berlinu, kad: 2025, savet: "Do startnine je teško doći. Ako ne uspeš sam, domaće agencije je daju uz aranžman.", savet_en: "An entry is hard to get. If you cannot get one yourself, our local agencies include it with the trip."}
+- {prica: moja-trkacka-prica-7-superhalf, trka: polumaraton-u-kardifu, kad: 2025, start: "Za Vels nam treba i viza, pa je to ozbiljna logistika. Kreni na vreme.", start_en: "With a Serbian passport you also need a visa for Wales, so the logistics are serious. Start early.", savet: "Do startnine sam došao kroz humanitarni projekat Run Against Cancer.", savet_en: "I got my entry through the Run Against Cancer charity project."}
+- {prica: moja-trkacka-prica-2-prvi-polumaraton, trka: ljubljanski-maraton, kad: 2019, savet: "Idi sa društvom. Nas je iz firme išlo dvadesetoro, prava ekskurzija.", savet_en: "Go with friends. Twenty of us went from work, a proper school trip."}
