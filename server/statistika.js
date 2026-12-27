@@ -12,7 +12,7 @@ export function vrsta(p) {
   return !d ? 'Početna' : { trka: 'Strana trke', race: 'Strana trke', grad: 'Vodič kroz grad', city: 'Vodič kroz grad', trke: 'Spisak trka', races: 'Spisak trka', ideje: 'Ideje', ideas: 'Ideje', blog: 'Blog', oprema: 'Oprema', gear: 'Oprema', prijava: 'Prijava na mejl', newsletter: 'Prijava na mejl' }[d] || 'Ostalo';
 }
 export async function posete(env, danas) {
-  if (!env.STATISTIKA_KLJUC || !env.NALOG) return { stanje: 'nije-povezano' };
+  if (!env.STATISTIKA_KLJUC || !env.NALOG) return { stanje: 'nije-povezano', fali: ['STATISTIKA_KLJUC', 'NALOG'].filter(k => !env[k]), slicno: Object.keys(env).filter(k => /stat|klju|analit/i.test(k)) };   // samo imena, nikad vrednosti
   const juce = pomeri(danas, -1), n = pomeri(danas, -7), p1 = pomeri(danas, -14), p2 = pomeri(danas, -8), delovi = [deo('dani', pomeri(danas, -30), juce, 'date', 40)];
   for (const [ime, sta, k] of [['strane', 'requestPath', 60], ['izvori', 'refererHost', 25], ['zemlje', 'countryName', 15], ['uredjaji', 'deviceType', 6]])
     delovi.push(deo(ime + 'Juce', juce, juce, sta, k), deo(ime + '7', n, juce, sta, k), deo(ime + 'Pre', p1, p2, sta, k));
