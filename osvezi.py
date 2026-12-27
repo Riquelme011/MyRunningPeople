@@ -488,13 +488,17 @@ def main():
     for a in yaml.safe_load((P / "putovanja.yml").read_text("utf-8"))["agencije"] if CFG.get("putovanja") else []:
         if (date.today() - a["procitano"]).days > 21 and any(str(x["od"]) > danas for x in a["putovanja"]):
             upozorenja.append(f"Putovanja, {a['agencija']}: cene i slobodna mesta nisu provereni od {a['procitano']:%d.%m.%Y}. Pogledaj {a['sajt']} i ispravi podaci/putovanja.yml.")
-    granica = (date.today() - timedelta(days=30)).isoformat()
+    granica = (date.today() - timedelta(days=370)).isoformat()      # održane trke ostaju godinu dana, zbog strane „Prošle trke“
     trke = sorted((t for t in trke if t["datum"] >= granica), key=lambda t: (t["datum"], t["naziv"]))
     sacuvaj("automatski.json", trke)
 
     gradovi = ucitaj("gradovi.json"); rucne = yaml.safe_load((P / "trke.yml").read_text("utf-8")) or []
     drz = {t["grad"]: t["drzava"] for t in trke + rucne if t.get("drzava")}
-    for ime in sorted({t["grad"] for t in trke + rucne}):
+    prva = {}                                            # prvo gradovi čija je trka najbliža
+    for t in trke + rucne:
+        k = str(t.get("kraj", t["datum"])); k = k if k >= danas else "9999"; prva[t["grad"]] = min(k, prva.get(t["grad"], "9999"))
+    rok, padova = time.monotonic() + 15 * 60, 0          # karta ume da bude spora: najviše 15 minuta, ostalo sledeće noći
+    for ime in sorted(prva, key=lambda i: (prva[i], i)):
         try:
             if ime not in gradovi:
                 g = geokodiraj(ime, drz.get(ime))
@@ -502,8 +506,8 @@ def main():
                 gradovi[ime] = g
             g = gradovi[ime]
             star = g.get("osm_provera", "")
-            if not g["znamenitosti"] and star < (date.today() - timedelta(days=30)).isoformat():
-                g["znamenitosti"] = znamenitosti(g); g["osm_provera"] = danas
+            if not g["znamenitosti"] and time.monotonic() < rok and padova < 5 and star < (date.today() - timedelta(days=30)).isoformat():
+                padova += 1; g["znamenitosti"] = znamenitosti(g); g["osm_provera"] = danas; padova = 0
         except Exception as e:
             print("grad", ime, e)          # pokušaće ponovo sledeće noći
     imena = sorted({t["grad"] for t in trke + rucne if str(t.get("kraj", t["datum"])) >= danas})
