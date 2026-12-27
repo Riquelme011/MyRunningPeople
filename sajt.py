@@ -487,7 +487,7 @@ def napravi(danas=None, pregled=None):
             red = svez[:1] or [x for p in zip_longest([b for b in reversed(T["blog"]) if b["serijal"] and b["jezik"] == jez][::-1], ISK + IDE) for x in p if x]
             mejlovi[jez] = mejl.sastavi(trke, [(f"{_('Moja trkačka priča')}: {x['naslov']}" if x.get("serijal") else x["naslov"], x.get("opis") or x["uvod"], x.get("url") or x["put"], x.get("slika") if "slika" in x and not x.get("serijal") else f"/gradovi/{x['foto']['fajl']}" if x.get("foto") else "") for x in red],
                                         cfg, danas, vikendi(danas), lambda p, en=en: adresa_puta(p, en), en)
-        env.globals.update(poskupljuje=sorted((t for t in trke if t["cena"] and t["cena"]["dana"] and t["cena"]["dana"] <= 21), key=lambda t: (t["cena"]["dana"], t["datum"]))[:6], ideje=IDE, isk_strane=ISK, najave=najave(danas, en), ima_ekipa=bool(ekipe_sve))
+        env.globals.update(vesti=vesti if en else vesti_na_srpskom(vesti), poskupljuje=sorted((t for t in trke if t["cena"] and t["cena"]["dana"] and t["cena"]["dana"] <= 21), key=lambda t: (t["cena"]["dana"], t["datum"]))[:6], ideje=IDE, isk_strane=ISK, najave=najave(danas, en), ima_ekipa=bool(ekipe_sve))
         zemlje = sorted({t["drz"] for t in trke if t["drz"]}, key=slug)
         god = trke[-1]["datum"].year if trke else danas.year
         u_isk = {x["b"]["slug"] for x in sva_isk}; prave = [b for b in T["blog"] if b.get("poslata") or b.get("izazov") or b["slug"] in u_isk]
@@ -609,6 +609,11 @@ def napravi(danas=None, pregled=None):
     return sve_trke, strane
 
 TEME = {"patike": "Patike", "odeca": "Odeća i dodaci", "satovi": "Satovi i tehnika", "ishrana": "Ishrana", "trening": "Trening i zdravlje", "price": "Priče i trke"}
+def vesti_na_srpskom(v):
+    """Na srpskoj strani samo ono što ima srpski naslov (podaci/prevodi-vesti.yml), da niko ne naiđe na engleski naslov."""
+    p = yml("podaci/prevodi-vesti.yml") or {}; o = {k: [dict(x, naslov=p[x["link"]]["n"], opis=p[x["link"]].get("o", "")) for x in v[k] if x["link"] in p] for k in ("vesti", "oprema", "ishrana", "povrede")}
+    o["teme"] = [(k, n) for k, n in v["teme"] if any(x["tema"] == k for x in o["vesti"])]; return o
+
 def sredi_vesti(v):
     for k in ("vesti", "oprema", "ishrana", "povrede"):
         v[k] = [dict(dict(opis="", tema="price", datum=""), **x) for x in v.get(k) or []]

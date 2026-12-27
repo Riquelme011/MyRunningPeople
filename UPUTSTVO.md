@@ -175,3 +175,6 @@ Pri osvežavanju na dve nedelje: pročitaj odobrene priče (https://myrunningpeo
 
 ## Prošle trke
 Kad trka prođe, njena strana ostaje na istoj adresi godinu dana, sa pozivom da trkači dopišu iskustvo i procenom sledećeg datuma. Sve su na `/prosle-trke/`. Zato se održane trke **ne brišu** iz `podaci/trke.yml` ni iz `podaci/automatski.json`. Novo izdanje se upisuje kao nov red; ako je naziv isti (bez rednog broja i godine), stara strana sama vodi na novu.
+
+## Srpski naslovi u Opremi
+Vesti i naučni radovi stižu na engleskom. Srpski naslovi su u `podaci/prevodi-vesti.yml`, a šta još čeka prevod ispisuje `python3 alat/neprevedeno.py`. Na srpskoj strani se vidi samo ono što je prevedeno. Prevode svakog jutra dopunjava zakazani zadatak „MyRunningPeople: Oprema na srpskom“.

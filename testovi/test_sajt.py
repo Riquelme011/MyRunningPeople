@@ -249,3 +249,9 @@ def test_podeli_sajt():
     assert all('class="deli"' in s[p] for p in ("", "en/", "blog/", "shop/")) and s["podeli/"].count("data-story") == 3
     assert 'data-url="https://myrunningpeople.com/"' in s["podeli/"] and 'data-url="https://myrunningpeople.com/en/"' in s["en/share/"]
     assert {f.name for f in (sajt.K / "dist/slike/story/sajt").iterdir()} == {f"{v}{j}.jpg" for v in ("mapa", "moja-trka", "ponovi") for j in ("", "-en")}
+
+def test_oprema_na_srpskom():
+    """Na srpskoj strani nema vesti bez prevoda, a na engleskoj ostaje original."""
+    _, s = sajt.napravi(date(2026, 12, 28)); v = sajt.js("podaci/oprema.json"); p = sajt.yml("podaci/prevodi-vesti.yml")
+    for x in v["vesti"] + v["oprema"] + v["ishrana"] + v["povrede"]: assert (x["link"] in s["oprema/"]) == (x["link"] in p) and x["link"] in s["en/gear/"]
+    a = s["oprema/"]; assert a.index("Naslovi i kratke najave") < a.index("<section class=\"uzak")
