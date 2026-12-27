@@ -2751,7 +2751,29 @@
   "kod": "me",
   "lat": 42.4304,
   "lon": 19.2594,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 48,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "podgorica.webp",
+   "autor": "Savo Prelevic",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:P064720-426794_-_Panoramic_view_of_Podgorica.jpg",
+   "w": 1200,
+   "h": 850
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Podgorica is the capital and largest city of Montenegro. The city is located in central Montenegro, at the confluence of Ribnica and Morača rivers, where the southern foothills of Dinaric Alps meet the northernmost part of Zeta Plain. Following the Allied victory in World War II, Podgorica was renamed Titograd in 1946, and simultaneously designated as capital of Socialist Republic of Montenegro.",
+    "izvor": "https://en.wikipedia.org/wiki/Podgorica"
+   },
+   "sr": {
+    "tekst": "Podgorica je glavni i najveći grad Crne Gore. Nalazi se na ušću rijeke Ribnice u Moraču u Zetsko-bjelopavlićkoj ravnici, blizu zimskim centrima na sjeveru Crne Gore i ljetovalištima na Jadranskom moru. Podgorica se nalazi blizu ostataka rimskog grada Dokleje.",
+    "izvor": "https://sr.wikipedia.org/wiki/Подгорица"
+   }
+  }
  },
  "Bukurešt": {
   "en": "Bucharest",
@@ -5561,7 +5583,34 @@
   "kod": "ba",
   "lat": 43.9895,
   "lon": 18.1816,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Park “Ravne 2”",
+    "naziv_en": "Park Ravne 2",
+    "osm": "node/5568657138",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/visoko-park-ravne-2.webp",
+     "autor": "TheBIHLover",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bosnian_Sun_Pyramid_Lookout.jpg"
+    }
+   },
+   {
+    "naziv": "Visoki",
+    "naziv_en": "Visoki",
+    "osm": "way/181388997",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/visoko-visoki.webp",
+     "autor": "CJ",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Old_town_Visoki.jpg"
+    }
+   }
+  ],
   "visina": 423,
   "foto_provera": "2026-12-26",
   "foto": {
@@ -5583,7 +5632,8 @@
     "tekst": "Visoko je grad i sjedište istoimene jedinice lokalne samouprave u središnjem dijelu Bosne i Hercegovine, u Zeničko-dobojskom kantonu, u industrijskom regionu Sarajevo-Zenica. Visočka dolina bila je jedno od ranih političkih i privrednih središta Banovine Bosne, a do 15. vijeka postala je važno upravno područje Kraljevine Bosne.",
     "izvor": "https://sr.wikipedia.org/wiki/Високо"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Višegrad": {
   "en": "Višegrad",
@@ -5591,7 +5641,45 @@
   "kod": "ba",
   "lat": 43.7864,
   "lon": 19.2941,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Most Mehmed-paše Sokolovića",
+    "naziv_en": "Mehmed Paša Sokolović Bridge",
+    "osm": "way/372449147",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Andrićgrad",
+    "naziv_en": "Andrićgrad",
+    "osm": "relation/12841456",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/visegrad-andricgrad.webp",
+     "autor": "JankoSam",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D1%88%D0%B5%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0_%D1%9B%D1%83%D0%BF%D1%80%D0%B8%D1%98%D0%B0_%D1%81%D0%B0_%D0%90%D0%BD%D0%B4%D1%80%D0%B8%D1%9B%D0%B3%D1%80%D0%B0%D0%B4%D0%BE%D0%BC_2.jpg"
+    }
+   },
+   {
+    "naziv": "Crkva Svetog Cara Lazara",
+    "naziv_en": "Crkva Svetog Cara Lazara",
+    "osm": "way/495563079",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Spomen muzej Stari Brod",
+    "naziv_en": "Memorial museum Stari Brod",
+    "osm": "way/1041402947",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Равна стена",
+    "naziv_en": "Равна стена",
+    "osm": "node/7769392696",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 348,
   "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
@@ -5604,7 +5692,8 @@
     "tekst": "Višegrad je naseljeno mjesto i sjedište istoimene opštine koja se nalazi u kotlini rijeke Drine, na istoku Republike Srpske, BiH. Višegrad okružuju planine Dikava, Panos, Suva Gora, Lisičije stijene, Uzavničke planine, Sjemeć, Donja i Gornja lijeska i Babina gora.",
     "izvor": "https://sr.wikipedia.org/wiki/Вишеград"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Vranje": {
   "en": "Vranje",
@@ -5612,7 +5701,14 @@
   "kod": "rs",
   "lat": 42.5544,
   "lon": 21.8979,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Beli most",
+    "naziv_en": "Beli most",
+    "osm": "way/817224344",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 440,
   "foto_provera": "2026-12-26",
   "foto": {
@@ -5634,7 +5730,8 @@
     "tekst": "Vranje je gradsko naselje i sedište istoimene teritorijalne jedinice u Srbiji. Administrativni je centar Pčinjskog upravnog okruga i jedan od najvećih gradova u južnoj Srbiji. Nalazi se u severozapadnom delu Vranjske kotline u podnožju planine Pljačkovice i Krstilovice. Kroz grad protiče pet reka. Grad se nalazi na magistralnom i železničkom putu.",
     "izvor": "https://sr.wikipedia.org/wiki/Врање"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Vršac": {
   "en": "Vršac",
@@ -5642,7 +5739,45 @@
   "kod": "rs",
   "lat": 45.12,
   "lon": 21.2988,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Manastir Mesić",
+    "naziv_en": "Mesić monastery",
+    "osm": "way/167729936",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/vrsac-manastir-mesic.webp",
+     "autor": "Sara Tanasković",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D1%81%D0%B8%D1%9B.JPG"
+    }
+   },
+   {
+    "naziv": "Vršački zamak",
+    "naziv_en": "Vršački zamak",
+    "osm": "way/223584298",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Vatinski krugovi",
+    "naziv_en": "Vatin circles",
+    "osm": "way/1114852064",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Apoteka na stepenicama",
+    "naziv_en": "Apoteka na stepenicama",
+    "osm": "way/137029456",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Manastir Središte",
+    "naziv_en": "Manastir Središte",
+    "osm": "way/167736184",
+    "foto_provera": "2026-12-27"
+   }
+  ],
   "visina": 100,
   "foto_provera": "2026-12-26",
   "foto": {
@@ -5664,7 +5799,8 @@
     "tekst": "Vršac je gradsko naselje i sedište istoimene teritorijalne jedinice u Južnobanatskom okrugu, u Srbiji. Jedan je od najstarijih banatskih gradova koji se nalazi na jugoistočnom rubu Panonske nizije, u podnožju Vršačkih planina. Po ovome je Vršac drugi po veličini grad u okrugu, posle Pančeva, i najveći grad u Vojvodini bez statusa administrativnog centra okruga.",
     "izvor": "https://sr.wikipedia.org/wiki/Вршац"
    }
-  }
+  },
+  "osm_provera": "2026-12-27"
  },
  "Zenica": {
   "en": "Zenica",
@@ -5684,6 +5820,806 @@
    "sr": {
     "tekst": "Zenica je grad, administrativno i ekonomsko središte Zeničko-dobojskog kantona i istoimene jedinice lokalne samouprave u Federaciji BiH. Nalazi se u dolini rijeke Bosne, oko 70 kilometara sjeverozapadno od Sarajeva. Grad je poznat po željezari i drugoj teškoj industriji, ali i kao značajan univerzitetski centar. Grad Zenica je geografski smješten u srcu Bosne.",
     "izvor": "https://sr.wikipedia.org/wiki/Зеница_(град)"
+   }
+  }
+ },
+ "Bobija": {
+  "en": "Bobija",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.1967,
+  "lon": 19.5541,
+  "znamenitosti": [],
+  "osm_provera": "2026-12-27",
+  "visina": 1207,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "bobija.webp",
+   "autor": "Boris Dimitrov",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bobija_vrh.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Bobija is a mountain in western Serbia, near the town of Ljubovija. Its highest peak, Tornička Bobija, has an elevation of 1,272 m above sea level.",
+    "izvor": "https://en.wikipedia.org/wiki/Bobija"
+   },
+   "sr": {
+    "tekst": "Bobija je planina u Zapadnoj Srbiji u predelu pod nazivom Azbukovica, nalazi se između desne obale Drine, Sokolskih planina, Jablanika, Medvednika i kanjona Trešnjice. Bobija je udaljena 140 km od Beograda, od Ljubovije 30 km, a od Bajine Bašte i Valjeva koji kilometar više. Najviši vrh nosi naziv Tornička Bobija i visok je 1272 m. Bobiju krase četinarske i bukove šume, pašnjaci i proplanci.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бобија_(планина)"
+   }
+  }
+ },
+ "Herceg Novi": {
+  "en": "Herceg Novi",
+  "drzava": "Crna Gora",
+  "kod": "me",
+  "lat": 42.4518,
+  "lon": 18.5368,
+  "znamenitosti": [
+   {
+    "naziv": "Manastir Savina",
+    "naziv_en": "Savina monastery",
+    "osm": "way/147257044",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Tajno Brdo",
+    "naziv_en": "Tajno Brdo",
+    "osm": "node/4336602791",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "herceg-novi.webp",
+   "autor": "Zlatko at en.wikipedia",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Herceg_Novi_Sunset.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Herceg Novi is a town in Coastal region of Montenegro located at the Western entrance to the Bay of Kotor and at the foot of Mount Orjen. The town was founded as a fortress in 1382 by the King of Bosnia, Tvrtko I Kotromanić, and named after Saint Stephen but the name did not stick, instead it became known as Novi, also Castelnuovo in Italian.",
+    "izvor": "https://en.wikipedia.org/wiki/Herceg_Novi"
+   },
+   "sr": {
+    "tekst": "Herceg Novi je grad i sjedište istoimene opštine u Crnoj Gori. Herceg Novi je primorsko mjesto smješteno na ulazu u Boku kotorsku i podno planine Orjen.",
+    "izvor": "https://sr.wikipedia.org/wiki/Херцег_Нови"
+   }
+  }
+ },
+ "Hvar": {
+  "en": "Hvar",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 43.1739,
+  "lon": 16.5565,
+  "znamenitosti": [
+   {
+    "naziv": "Tvrđava Fortica",
+    "naziv_en": "Fortress Španjola / Fortica",
+    "osm": "way/164912693",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Grčka kula Tor",
+    "naziv_en": "Greek Watchtower Tor",
+    "osm": "way/434818236",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Mauzolej Šime Ljubića",
+    "naziv_en": "Mausoleum of Sime Ljubic",
+    "osm": "way/90992061",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Palača Užižić",
+    "naziv_en": "Palace Užižić",
+    "osm": "way/163628372",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Mirje",
+    "naziv_en": "Mirje",
+    "osm": "node/9158436294",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Palača Biankini",
+    "naziv_en": "Palača Biankini",
+    "osm": "way/90990375",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 100,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "hvar.webp",
+   "autor": "Bernard Gagnon",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:View_of_Hvar_02.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Hvar is a Croatian island in the Adriatic Sea, located off the Dalmatian coast, lying between the islands of Brač, Vis and Korčula. Approximately 68 kilometres long, with a high east–west ridge of Mesozoic limestone and dolomite, the island of Hvar is unusual in the area for having a large fertile coastal plain, and fresh water springs.",
+    "izvor": "https://en.wikipedia.org/wiki/Hvar"
+   },
+   "sr": {
+    "tekst": "Hvar je ostrvo u Jadranskom moru, koje pripada Republici Hrvatskoj. Površina ostrva je 297,37 km².",
+    "izvor": "https://sr.wikipedia.org/wiki/Hvar"
+   }
+  }
+ },
+ "Inđija": {
+  "en": "Inđija",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 45.0479,
+  "lon": 20.0807,
+  "znamenitosti": [
+   {
+    "naziv": "Хумка-тумул",
+    "naziv_en": "Хумка-тумул",
+    "osm": "node/9808929329",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 108,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "indjija.webp",
+   "autor": "Bjoertvedt",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Serbia_Indija_from_west_IMG_9198.JPG",
+   "w": 1200,
+   "h": 633
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Inđija is a town and a municipality located in the Srem District of the Autonomous Province of Vojvodina, Serbia. It is located in the geographical region of Syrmia.",
+    "izvor": "https://en.wikipedia.org/wiki/Inđija"
+   },
+   "sr": {
+    "tekst": "Inđija je gradsko naselje u Srbiji i sedište istoimene opštine u Sremskom upravnom okrugu. Nalazi se na istoku Srema, između Beograda i Novog Sada. Inđija administrativno pripada Sremskom okrugu u Vojvodini. Inđija je železnička raskrsnica Srema. Kroz Inđiju prolazi železnička pruga Beograd—Novi Sad—Subotica, te Beograd—Stara Pazova—Ruma—Sremska Mitrovica.",
+    "izvor": "https://sr.wikipedia.org/wiki/Инђија"
+   }
+  }
+ },
+ "Kraljevo": {
+  "en": "Kraljevo",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.7235,
+  "lon": 20.6871,
+  "znamenitosti": [
+   {
+    "naziv": "Manastir Žiča",
+    "naziv_en": "Zica Monastery",
+    "osm": "way/1307010900",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Spomenik srpskom vojniku",
+    "naziv_en": "Spomenik srpskom vojniku",
+    "osm": "way/284616546",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Adžića kuća",
+    "naziv_en": "Adžića kuća",
+    "osm": "way/507727619",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 198,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kraljevo.webp",
+   "autor": "Srđan Vulović",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Zgrada-O%C5%A0-IV-kraljeva%C4%8Dki-bataljon_04.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Kraljevo is a city and the administrative center of the Raška District in central Serbia. It is situated on the confluence of West Morava and Ibar, in the geographical region of Šumadija, between the mountains of Kotlenik in the north, and Stolovi in the south. With an area of 1530 km2, it is the largest municipality in Serbia by area.",
+    "izvor": "https://en.wikipedia.org/wiki/Kraljevo"
+   },
+   "sr": {
+    "tekst": "Kraljevo je gradsko naselje i sedište istoimene teritorijalne jedinice u Srbiji. Administrativni je centar Raškog upravnog okruga. Nalazi se u Šumadiji na trima rekama: Ibar, Zapadna Morava i Ribnica, kao i između planina Kotlenik na severu i Stolovi na jugu. Gradski grb se sastoji od sedam kruna, što simbolizuje sedam krunisanja kraljeva u manastiru Žiča, koji se nalazi na 5 km od centra grada.",
+    "izvor": "https://sr.wikipedia.org/wiki/Краљево"
+   }
+  }
+ },
+ "Mionica": {
+  "en": "Mionica",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.2527,
+  "lon": 20.0828,
+  "znamenitosti": [
+   {
+    "naziv": "Ribnička pećina",
+    "naziv_en": "Ribnička pećina",
+    "osm": "node/3202940011",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Muzej kamena",
+    "naziv_en": "Muzej kamena",
+    "osm": "way/424591365",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Rodna kuća vojvode Živojina Mišića",
+    "naziv_en": "Rodna kuća vojvode Živojina Mišića",
+    "osm": "way/852163223",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 183,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Mionica is a town and municipality located in the Kolubara District of western Serbia.",
+    "izvor": "https://en.wikipedia.org/wiki/Mionica"
+   },
+   "sr": {
+    "tekst": "Mionica je gradsko naselje u Srbiji i sedište istoimene opštine u Kolubarskom upravnom okrugu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мионица"
+   }
+  }
+ },
+ "Mokra Gora": {
+  "en": "Mokra Gora",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.7898,
+  "lon": 19.5031,
+  "znamenitosti": [
+   {
+    "naziv": "Mokra Gora",
+    "naziv_en": "Mokra Gora",
+    "osm": "node/454501320",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/mokra-gora-mokra-gora.webp",
+     "autor": "Herbert Ortner , Vienna, Austria",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:JZ-83-173_mokragora2.jpg"
+    }
+   },
+   {
+    "naziv": "Golubići",
+    "naziv_en": "Golubići",
+    "osm": "node/1419586639",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Jatare",
+    "naziv_en": "Jatare",
+    "osm": "node/1419586640",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Šargan Vitasi",
+    "naziv_en": "Šargan Vitasi",
+    "osm": "node/1419586643",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Spomen-dom proroka Tarabića",
+    "naziv_en": "Spomen-dom proroka Tarabića",
+    "osm": "way/236641504",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Равна стена",
+    "naziv_en": "Равна стена",
+    "osm": "node/7769392696",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 563,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "mokra-gora.webp",
+   "autor": "Herbert Ortner , Vienna, Austria",
+   "licenca": "CC BY 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:JZ-83-173_mokragora2.jpg",
+   "w": 1200,
+   "h": 780
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Mokra Gora is a village located in the city of Užice, southwestern Serbia. It is situated on the northern slopes of the Zlatibor Mountains. Emphasis on historical reconstruction has made it into a popular tourist center with unique attractions. Mokra Gora has become popular after 2003 reconstruction of a narrow gauge railway called Šargan Eight which is unique in the world.",
+    "izvor": "https://en.wikipedia.org/wiki/Mokra_Gora"
+   },
+   "sr": {
+    "tekst": "Mokra Gora je naseljeno mesto u gradu Užicu u Zlatiborskom okrugu. Ime selu je dao njegov aga Mustaj-beg iz Priboja. Kažu da je tu zakonačila neka vojska i ložila sirovu goru na vatru, pa su govorili: „ala je ova gora mokra”, pa je tako nastalo ime Mokra Gora.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мокра_Гора_(Ужице)"
+   }
+  }
+ },
+ "Mostar": {
+  "en": "Mostar",
+  "drzava": "Bosna i Hercegovina",
+  "kod": "ba",
+  "lat": 43.3436,
+  "lon": 17.8077,
+  "znamenitosti": [
+   {
+    "naziv": "Stari most",
+    "naziv_en": "Old bridge",
+    "osm": "way/444333266",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Milenijski križ",
+    "naziv_en": "Millennium cross",
+    "osm": "way/630755410",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Muzej Stari most",
+    "naziv_en": "Old bridge Museum",
+    "osm": "node/1350464721",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Koski Mehmed Pašina džamija",
+    "naziv_en": "Koski Mehmed Pasha Mosque",
+    "osm": "way/387178927",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Biskupska palača Mostar",
+    "naziv_en": "Bishop's Ordinariate",
+    "osm": "way/601316397",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/mostar-biskupska-palaca-mostar.webp",
+     "autor": "Bizutage",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bishop%E2%80%99s_Ordinariate_building_in_Mostar.jpg"
+    }
+   },
+   {
+    "naziv": "Kriva Ćuprija",
+    "naziv_en": "Crooked Bridge",
+    "osm": "way/33924632",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 62,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "mostar.webp",
+   "autor": "Bernard Gagnon",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Stari_Most_viewed_from_North.jpg",
+   "w": 1200,
+   "h": 434
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Mostar is a city and the administrative centre of Herzegovina-Neretva Canton of the Federation of Bosnia and Herzegovina, an entity of Bosnia and Herzegovina, and the historical capital of Herzegovina. Mostar is situated on the Neretva River and is the fifth-largest city in the country. It was named after the bridge keepers who guarded the Stari Most over the Neretva during the Ottoman era.",
+    "izvor": "https://en.wikipedia.org/wiki/Mostar"
+   },
+   "sr": {
+    "tekst": "Mostar je grad smješten na obalama rijeke Neretve usred Hercegovine u Bosni i Hercegovini. U Mostaru se nalazi upravno sjedište istoimene jedinice lokalne samouprave i Hercegovačko-neretvanskog kantona. Poznat je po čuvenom Starom mostu, izgrađenom u 16. vijeku, koji je srušen tokom rata 1993. zbog taktičkih razloga, da bi nakon rata bio izgrađen ponovo.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мостар"
+   }
+  }
+ },
+ "Odžaci": {
+  "en": "Odžaci",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 45.5059,
+  "lon": 19.2597,
+  "znamenitosti": [
+   {
+    "naziv": "Donja Branjevina",
+    "naziv_en": "Donja Branjevina",
+    "osm": "relation/15974632",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 83,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "odzaci.webp",
+   "autor": "Ванилица",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Wiki.Vojvodina_IX_Od%C5%BEaci_613.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Odžaci is a town and municipality located in the West Bačka District of the autonomous province of Vojvodina, Serbia.",
+    "izvor": "https://en.wikipedia.org/wiki/Odžaci"
+   },
+   "sr": {
+    "tekst": "Odžaci su gradsko naselje u Srbiji i sedište istoimene opštine u Zapadnobačkom upravnom okrugu. Nalazi se nalazi na zapadu Vojvodine, u Panonskoj niziji. Odžaci se prvi put pominju 1389. u zemljišnim knjigama kao Odos ili Hodos. Kasnije 1522. selo se pominje kao Kéménd. Odžaci su dugo vremena bili centar kudelje, zbog čega su dobili naziv Hanfhausen.",
+    "izvor": "https://sr.wikipedia.org/wiki/Оџаци"
+   }
+  }
+ },
+ "Povlen": {
+  "en": "Povlen",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.1303,
+  "lon": 19.7405,
+  "znamenitosti": [],
+  "visina": 1232,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "povlen.webp",
+   "autor": "Original uploader was sr:Корисник:Geologicharka at sr.wikipedia",
+   "licenca": "CC BY-SA 3.0 rs",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Veliki_Povlen.jpg",
+   "w": 1024,
+   "h": 768
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Povlen is a mountain in western Serbia, some 30 kilometers to the west of the city of Valjevo. It has several peaks, the three most important being Mali Povlen, Srednji Povlen and Veliki Povlen.",
+    "izvor": "https://en.wikipedia.org/wiki/Povlen"
+   },
+   "sr": {
+    "tekst": "Povlen je planina u zapadnoj Srbiji koja se nalazi na tridesetak kilometara jugozapadno od Valjeva. Čine je više vrhova, od kojih su tri najvažnija: najviši Mali Povlen, Srednji Povlen i Veliki Povlen. Pripada vencu valjevskih planina koje su produžetak starovlaške visije i pružaju se zapadno od Valjeva ka ravnoj Mačvi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Povlen"
+   }
+  }
+ },
+ "Split": {
+  "en": "Split",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 43.5116,
+  "lon": 16.44,
+  "znamenitosti": [],
+  "visina": 9,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27"
+ },
+ "Umag": {
+  "en": "Umag",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.4324,
+  "lon": 13.5224,
+  "znamenitosti": [
+   {
+    "naziv": "Pomorski muzej Piran - Palača Gabrielli",
+    "naziv_en": "Pomorski muzej Piran - Palača Gabrielli",
+    "osm": "node/1041154432",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Muzej solinarstva / Museo dei Salinai",
+    "naziv_en": "Muzej solinarstva / Museo dei Salinai",
+    "osm": "node/707125411",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Vila Piranesi",
+    "naziv_en": "Vila Piranesi",
+    "osm": "way/263964411",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 7,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "umag.webp",
+   "autor": "Sailko",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Umago,_chiesa_di_santa_maria_maggiore,_01.jpg",
+   "w": 1056,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Umag is a coastal town in Istria, Croatia. Located in the northwestern part of Croatia, near the border with Slovenia, situated on the Adriatic Sea in the county of Istria. Umag is known for its historic old town, Mediterranean climate, and tourism industry.",
+    "izvor": "https://en.wikipedia.org/wiki/Umag"
+   },
+   "sr": {
+    "tekst": "Umag je grad u Hrvatskoj u Istarskoj županiji. Umag se nalazi zapadnoj istarskoj obali, na samo 10 km od slovenačke granice i uz Savudriju najzapadnije je mjesto u Hrvatskoj. Poznat po ATP Croatia Open Tennis, turniru koji se održava od 1990. godine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Умаг"
+   }
+  }
+ },
+ "Valjevo": {
+  "en": "Valjevo",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.2709,
+  "lon": 19.8863,
+  "znamenitosti": [
+   {
+    "naziv": "Branig",
+    "naziv_en": "Branig",
+    "osm": "node/3204505136",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Degurićka pećina",
+    "naziv_en": "Degurićka pećina",
+    "osm": "node/4538116614",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Kula Nenadovića",
+    "naziv_en": "Kula Nenadovića",
+    "osm": "way/301897693",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Ilovačića vodenica",
+    "naziv_en": "Ilovačića vodenica",
+    "osm": "way/312979832",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Muselimov konak",
+    "naziv_en": "Muselimov konak",
+    "osm": "way/342560721",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 187,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "valjevo.webp",
+   "autor": "Pavle Marjanović",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Stara_%C4%8Dar%C5%A1ija_Te%C5%A1njar,_hotel_Grand.jpg",
+   "w": 1024,
+   "h": 600
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Valjevo is a city and the administrative center of the Kolubara District in western Serbia. The city is situated along the river Kolubara.",
+    "izvor": "https://en.wikipedia.org/wiki/Valjevo"
+   },
+   "sr": {
+    "tekst": "Valjevo je gradsko naselje i sedište istoimene teritorijalne jedinice u Srbiji. Administrativni je centar Kolubarskog upravnog okruga. Nalazi se u Šumadiji i zapadnoj Srbiji, na nepunih 100 km jugozapadno od Beograda. Gradsko jezgro smešteno je u kotlini kroz koju protiče reka Kolubara. Valjevo spada među veća i razvijenija naselja u Srbiji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ваљево"
+   }
+  }
+ },
+ "Vrnjačka Banja": {
+  "en": "Vrnjačka Banja",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.6222,
+  "lon": 20.8929,
+  "znamenitosti": [
+   {
+    "naziv": "Manastir Ljubostinja",
+    "naziv_en": "Ljubostinja Monastery",
+    "osm": "node/1978108741",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/vrnjacka-banja-manastir-ljubostinja.webp",
+     "autor": "Vladan Djordjevic",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_%D0%89%D1%83%D0%B1%D0%BE%D1%81%D1%82%D0%B8%D1%9A%D0%B0,_%D0%A2%D1%80%D1%81%D1%82%D0%B5%D0%BD%D0%B8%D0%BA.jpg"
+    }
+   },
+   {
+    "naziv": "Zamak Belimarković",
+    "naziv_en": "Chateau Belimarković",
+    "osm": "way/182923803",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Manastir Svete Petke",
+    "naziv_en": "Sveta Petka Monastery",
+    "osm": "way/1443532768",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Čajkino brdo",
+    "naziv_en": "Čajkino brdo",
+    "osm": "node/1940694249",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Neolitsko naselje Lađarište",
+    "naziv_en": "Neolitsko naselje Lađarište",
+    "osm": "node/11330637616",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Spomen-park Popina",
+    "naziv_en": "Spomen-park Popina",
+    "osm": "way/443802601",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 233,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "vrnjacka-banja.webp",
+   "autor": "Katarina Z",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Vrnja%C4%8Dka_Banja,_centar_005.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Vrnjačka Banja is a town and municipality located in the Raška District of central Serbia. Vrnjačka Banja is known as the spa town, on account of the many hot springs here with temperatures measuring exactly that of the human body. The town is located near the Goč mountain.",
+    "izvor": "https://en.wikipedia.org/wiki/Vrnjačka_Banja"
+   },
+   "sr": {
+    "tekst": "Vrnjačka Banja je gradsko naselje u Srbiji i sedište istoimene opštine u Raškom upravnom okrugu. Najveća je banja u Srbiji, kao i jedna od najposećenijih turističkih destinacija u državi. Vrnjačka Banja je poznata po termomineralnim izvorima, odnosno brojnim toplim izvorima sa temperaturom odgovarajućoj ljudskom telu. Grad se nalazi u blizini planine Goč.",
+    "izvor": "https://sr.wikipedia.org/wiki/Врњачка_Бања"
+   }
+  }
+ },
+ "Zadar": {
+  "en": "Zadar",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 44.1169,
+  "lon": 15.2353,
+  "znamenitosti": [
+   {
+    "naziv": "Crkva Sv. Donata",
+    "naziv_en": "Church of St. Donatus",
+    "osm": "way/146453816",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/zadar-crkva-sv-donata.webp",
+     "autor": "Pudelek (Marcin Szala)",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Church_of_St._Donatus_in_Zadar_(by_Pudelek).JPG"
+    }
+   },
+   {
+    "naziv": "Pozdrav suncu",
+    "naziv_en": "Greeting to the Sun",
+    "osm": "relation/8477184",
+    "foto_provera": "2026-12-27",
+    "foto": {
+     "fajl": "znam/zadar-pozdrav-suncu.webp",
+     "autor": "Hajotthu",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Zadar_Lichtspiel-Monument.jpg"
+    }
+   },
+   {
+    "naziv": "Arheološki muzej Zadar",
+    "naziv_en": "Archeological Museum Zadar",
+    "osm": "way/305269448",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Tvrđava sv. Mihovila",
+    "naziv_en": "Tvrđava sv. Mihovila",
+    "osm": "way/391660667",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Zlato i srebro Zadra",
+    "naziv_en": "Zlato i srebro Zadra",
+    "osm": "node/3839987919",
+    "foto_provera": "2026-12-27"
+   },
+   {
+    "naziv": "Samostan sv. Frane",
+    "naziv_en": "Samostan sv. Frane",
+    "osm": "way/363113433",
+    "foto_provera": "2026-12-27"
+   }
+  ],
+  "osm_provera": "2026-12-27",
+  "visina": 5,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "zadar.webp",
+   "autor": "dronepicr",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Roman_Forum_in_Zadar,_Croatia_(48607823862).jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Zadar, historically known as Zara, is the oldest continuously inhabited city in Croatia. It is situated on the Adriatic Sea, at the northwestern part of Ravni Kotari region. Zadar serves as the seat of Zadar County and of the wider northern Dalmatian region. Zadar traces its origins to the 9th century BC as a settlement of the Illyrian tribe of the Liburnians, called Iader.",
+    "izvor": "https://en.wikipedia.org/wiki/Zadar"
+   },
+   "sr": {
+    "tekst": "Zadar je grad u Hrvatskoj i administrativno središte Zadarske županije. Zadar je centar šire severne Dalmacije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Задар"
+   }
+  }
+ },
+ "Šid": {
+  "en": "Šid",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 45.1281,
+  "lon": 19.2264,
+  "znamenitosti": [],
+  "visina": 95,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "sid.webp",
+   "autor": "Ванилица",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ruski_dvor_u_%C5%A0idu_382.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Šid is a town and municipality located in the Srem District of the province of Vojvodina, Serbia. A border crossing between Serbia and Croatia is located in the town.",
+    "izvor": "https://en.wikipedia.org/wiki/Šid"
+   },
+   "sr": {
+    "tekst": "Šid je gradsko naselje u Srbiji i sedište istoimene opštine u Sremskom upravnom okrugu. Nalazi se na zapadu srpskog dela Srema, na padinama Fruške gore.",
+    "izvor": "https://sr.wikipedia.org/wiki/Шид"
    }
   }
  }

@@ -15,7 +15,8 @@
   "grad": "Beograd",
   "izvor": "RunTrace",
   "id": "runtrace:mrazaton2026",
-  "link": "https://runtrace.net/mrazaton2026"
+  "link": "https://runtrace.net/mrazaton2026",
+  "distance": []
  },
  {
   "naziv": "8. Christmas run powered by atletski klub Fit",
@@ -59,7 +60,12 @@
   "grad": "Smederevska Palanka",
   "izvor": "RunTrace",
   "id": "runtrace:bbkt2027",
-  "link": "https://runtrace.net/bbkt2027/reg"
+  "link": "https://runtrace.net/bbkt2027/reg",
+  "distance": [
+   "3 km",
+   "6 km",
+   "12 km"
+  ]
  },
  {
   "naziv": "23. Atletski polumaraton maslenica 2027",
@@ -94,7 +100,10 @@
   "grad": "Beograd",
   "izvor": "RunTrace",
   "id": "runtrace:10znp",
-  "link": "https://runtrace.net/10znp/reg"
+  "link": "https://runtrace.net/10znp/reg",
+  "distance": [
+   "21,1 km"
+  ]
  },
  {
   "naziv": "10. Decathlon Zimske varaždinske utrke",
@@ -127,7 +136,10 @@
   "grad": "Beograd",
   "izvor": "RunTrace",
   "id": "runtrace:zimskiradmilovac2027",
-  "link": "https://runtrace.net/zimskiradmilovac2027/reg"
+  "link": "https://runtrace.net/zimskiradmilovac2027/reg",
+  "distance": [
+   "5 km"
+  ]
  },
  {
   "naziv": "Love Run Beograd 2027",
@@ -136,7 +148,11 @@
   "grad": "Beograd",
   "izvor": "RunTrace",
   "id": "runtrace:loverun2027",
-  "link": "https://runtrace.net/loverun2027/reg"
+  "link": "https://runtrace.net/loverun2027/reg",
+  "distance": [
+   "5 km",
+   "10 km"
+  ]
  },
  {
   "naziv": "10. Polojska ultra",
@@ -158,7 +174,11 @@
   "grad": "Bačka Palanka",
   "izvor": "RunTrace",
   "id": "runtrace:tikvara2027",
-  "link": "https://runtrace.net/tikvara2027/reg"
+  "link": "https://runtrace.net/tikvara2027/reg",
+  "distance": [
+   "5 km",
+   "10 km"
+  ]
  },
  {
   "naziv": "10. Zagrebački proljetni cener",
@@ -179,7 +199,12 @@
   "grad": "Avala",
   "izvor": "RunTrace",
   "id": "runtrace:avala2027",
-  "link": "https://runtrace.net/avala2027/reg"
+  "link": "https://runtrace.net/avala2027/reg",
+  "distance": [
+   "7,5 km",
+   "12 km",
+   "18 km"
+  ]
  },
  {
   "naziv": "HalfYard Ultra Svetomartinska Mura",
@@ -272,7 +297,11 @@
   "grad": "Ugrinovci",
   "izvor": "RunTrace",
   "id": "runtrace:ugrin2027",
-  "link": "https://runtrace.net/ugrin2027"
+  "link": "https://runtrace.net/ugrin2027",
+  "distance": [
+   "5 km",
+   "10 km"
+  ]
  },
  {
   "naziv": "Dragutin Tomašević 2027",
@@ -281,7 +310,8 @@
   "grad": "Petrovac na Mlavi",
   "izvor": "RunTrace",
   "id": "runtrace:petrovac2027",
-  "link": "https://runtrace.net/petrovac2027"
+  "link": "https://runtrace.net/petrovac2027",
+  "distance": []
  },
  {
   "naziv": "B2Run Rijeka",
@@ -336,7 +366,10 @@
   "grad": "Crni vrh, Bor",
   "izvor": "RunTrace",
   "id": "runtrace:crnivrh2027",
-  "link": "https://runtrace.net/crnivrh2027"
+  "link": "https://runtrace.net/crnivrh2027",
+  "distance": [
+   "21,1 km"
+  ]
  },
  {
   "naziv": "Duga Resa GRIN Run 2027",
@@ -367,7 +400,8 @@
   "grad": "Prijepolje",
   "izvor": "RunTrace",
   "id": "runtrace:jadovnik2027",
-  "link": "https://runtrace.net/jadovnik2027"
+  "link": "https://runtrace.net/jadovnik2027",
+  "distance": []
  },
  {
   "naziv": "19. Modrožanska utrka - 24. Memorijal Marijan Lukina 2027",
