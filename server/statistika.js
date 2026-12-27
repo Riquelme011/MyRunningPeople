@@ -13,14 +13,13 @@ export function vrsta(p) {
 }
 export async function posete(env, danas) {
   if (!env.STATISTIKA_KLJUC || !env.NALOG) return { stanje: 'nije-povezano', fali: ['STATISTIKA_KLJUC', 'NALOG'].filter(k => !env[k]), slicno: Object.keys(env).filter(k => /stat|klju|analit/i.test(k)) };   // samo imena, nikad vrednosti
-  const juce = pomeri(danas, -1), n = pomeri(danas, -7), p1 = pomeri(danas, -14), p2 = pomeri(danas, -8), delovi = [deo('dani', pomeri(danas, -30), juce, 'date', 40)];
+  const juce = pomeri(danas, -1), n = pomeri(danas, -7), p1 = pomeri(danas, -14), p2 = pomeri(danas, -8), delovi = [deo('dani', pomeri(danas, -30), juce, 'date', 40), deo('daniPre', p1, p2, 'date', 10), deo('dani7', n, juce, 'date', 10)];   // za duži period Cloudflare zaokružuje, pa se poslednje dve nedelje čitaju posebno
   for (const [ime, sta, k] of [['strane', 'requestPath', 60], ['izvori', 'refererHost', 25], ['zemlje', 'countryName', 15], ['uredjaji', 'deviceType', 6]])
     delovi.push(deo(ime + 'Juce', juce, juce, sta, k), deo(ime + '7', n, juce, sta, k), deo(ime + 'Pre', p1, p2, sta, k));
-  delovi.push(`provera: ${G}(limit: 40, filter: { date_geq: "${danas}", requestHost: "${SAJT}", OR: [{ requestPath_like: "/proba-%" }, { requestPath: "/tim/" }] }) { ${P} dimensions { siteTag requestPath bot } }`);
   const r = await fetch((env.STATISTIKA_ADRESA || 'https://api.cloudflare.com') + '/client/v4/graphql', { method: 'POST', headers: { authorization: 'Bearer ' + env.STATISTIKA_KLJUC.trim(), 'content-type': 'application/json' }, body: JSON.stringify({ query: `query { viewer { accounts(filter: { accountTag: "${env.NALOG}" }) { ${delovi.join('\n')} } } }` }) });
   const o = await r.json().catch(() => ({})), a = o.data?.viewer?.accounts?.[0];
   if (!r.ok || o.errors?.length || !a) return { stanje: 'greska', poruka: String(o.errors?.[0]?.message || 'Cloudflare ' + r.status).slice(0, 300) };
-  const poDanu = Object.fromEntries(a.dani.map(x => [x.dimensions.date, x])), dani = [];
+  const poDanu = Object.fromEntries([...a.dani.filter(x => x.dimensions.date < p1), ...a.daniPre, ...a.dani7].map(x => [x.dimensions.date, x])), dani = [];
   for (let i = 30; i >= 1; i--) { const d = pomeri(danas, -i), x = poDanu[d]; dani.push([d, x?.count || 0, x?.sum.visits || 0]); }
   // red: [ime, pregledi juče, pregledi 7 dana, posete 7 dana, pregledi prethodnih 7 dana]
   const spoji = (ime, k, najvise, preimenuj) => {
@@ -28,7 +27,7 @@ export async function posete(env, danas) {
     uzmi(a[ime + 'Juce'], (r, x) => { r[1] += x.count; }); uzmi(a[ime + '7'], (r, x) => { r[2] += x.count; r[3] += x.sum.visits; }); uzmi(a[ime + 'Pre'], (r, x) => { r[4] += x.count; });
     return Object.values(z).sort((x, y) => y[2] - x[2] || y[4] - x[4]).slice(0, najvise);
   };
-  return { stanje: 'ok', provera: a.provera, dani, strane: spoji('strane', 'requestPath', 15), izvori: spoji('izvori', 'refererHost', 10), zemlje: spoji('zemlje', 'countryName', 8), uredjaji: spoji('uredjaji', 'deviceType', 4), delovi: spoji('strane', 'requestPath', 12, vrsta) };
+  return { stanje: 'ok', dani, strane: spoji('strane', 'requestPath', 15), izvori: spoji('izvori', 'refererHost', 10), zemlje: spoji('zemlje', 'countryName', 8), uredjaji: spoji('uredjaji', 'deviceType', 4), delovi: spoji('strane', 'requestPath', 12, vrsta) };
 }
 async function kljucevi(env, prefiks) { const k = []; let cursor; do { const l = await env.LJUDI.list({ prefix: prefiks, cursor }); k.push(...l.keys); cursor = l.list_complete ? null : l.cursor; } while (cursor); return k; }
 export async function izvestaj(put, request, env) {

@@ -6,15 +6,15 @@ from dashboard import napravi
 
 def odgovor():
     o = {'danas': '2027-01-10', 'mejl': {'ukupno': 5, 'engleski': 1, 'poDanu': [['2027-01-09', 2]], 'slanjeUkljuceno': False}, 'ceka': {'trke': 1, 'dopune': 2},
-         'posete': {'stanje': 'ok', 'dani': [['2026-12-20', 0, 0]] + [[f'2027-01-{d:02}', 20, 10] for d in range(1, 10)], 'strane': [['/', 5, 9, 4, 3]], 'izvori': [['l.instagram.com', 1, 2, 2, 0], ['instagram.com', 1, 3, 3, 0], ['myrunningpeople.com', 9, 9, 0, 0]], 'zemlje': [], 'uredjaji': [], 'delovi': [['Početna', 5, 9, 4, 3]]}}
+         'posete': {'stanje': 'ok', 'dani': [['2026-12-20', 0, 0], ['2026-12-26', 9, 9]] + [[f'2027-01-{d:02}', 20, 10] for d in range(1, 10)], 'strane': [['/', 5, 9, 4, 3]], 'izvori': [['l.instagram.com', 1, 2, 2, 0], ['instagram.com', 1, 3, 3, 0], ['myrunningpeople.com', 9, 9, 0, 0]], 'zemlje': [], 'uredjaji': [], 'delovi': [['Početna', 5, 9, 4, 3]]}}
     return {**o, 'kontrola': hashlib.sha256(json.dumps(o, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()[:12]}
 
 def test_zbirovi_i_istorija():
-    r = napravi(odgovor(), [], [{'dan': '2027-01-01', 'pregledi': 50, 'posete': 30, 'prijave': 1}])
+    r = napravi(odgovor(), [], [{'dan': '2026-12-27', 'pregledi': 50, 'posete': 30, 'prijave': 1}])
     b = r['brojevi'][0]
     assert (b['posete_juce'], b['posete_7'], b['posete_pre'], b['ceka'], b['prijave_7']) == (10, 70, None, 3, 2)
     assert [x for x in r['detalji'] if x['grupa'] == 'izvori'] == [{'grupa': 'izvori', 'ime': 'Instagram', 'juce': 2, 'sedam': 5, 'posete_7': 5, 'pre': None}]
-    assert r['dani'][0] == {'dan': '2027-01-01', 'pregledi': 50, 'posete': 30, 'prijave': 1} and r['dani'][-1]['prijave'] == 2
+    assert r['dani'][0] == {'dan': '2026-12-27', 'pregledi': 50, 'posete': 30, 'prijave': 1} and r['dani'][-1]['prijave'] == 2
 
 def test_pogresno_prepisano():
     o = odgovor(); o['posete']['dani'][3][1] = 21

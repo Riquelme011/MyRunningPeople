@@ -27,8 +27,8 @@ def napravi(o, zakljucci, stari=()):
     dani = {r['dan']: r for r in stari}
     for d, pregledi, posete in p.get('dani', []):
         if d >= '2026-12-27':                      # brojač je uključen 27. 12. 2026; pre toga nema podataka
-            s = dani.get(d, {})                     # Cloudflare s vremenom zaokružuje stare dane, pa ostaje veći zapisan broj
-            dani[d] = {'dan': d, 'pregledi': max(pregledi, s.get('pregledi', 0)), 'posete': max(posete, s.get('posete', 0)), 'prijave': s.get('prijave', 0)}
+            if d in dani and d < str(danas - dt.timedelta(14)): continue     # Cloudflare starije dane zaokružuje, pa ostaje ranije zapisan broj
+            dani[d] = {'dan': d, 'pregledi': pregledi, 'posete': posete, 'prijave': dani.get(d, {}).get('prijave', 0)}
     for d, n in o['mejl']['poDanu']:
         if d in dani: dani[d]['prijave'] = n
     red = sorted(dani.values(), key=lambda r: r['dan'])
