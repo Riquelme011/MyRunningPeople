@@ -6811,7 +6811,29 @@
   "kod": "th",
   "lat": 13.75,
   "lon": 100.5,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 11,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "bangkok.webp",
+   "autor": "Ninara from Helsinki, Finland",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_(33536795515).jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Bangkok, known in Thai as Krung Thep Maha Nakhon and colloquially as Krung Thep, is the capital and largest city of Thailand. Over 17.4 million people live within the surrounding Bangkok Metropolitan Region as of the 2021 estimate, making Bangkok a megacity and an extreme primate city, dwarfing Thailand's other urban centres in both size and importance to the national economy.",
+    "izvor": "https://en.wikipedia.org/wiki/Bangkok"
+   },
+   "sr": {
+    "tekst": "Bangkok je glavni i najveći grad Tajlanda. Grad ima poseban upravni status, a na njegovom čelu nalazi se guverner. Nalazi se na istočnoj obali reke Čao Praja nedaleko od Tajlandskog zaliva. Bangkok je jedan od ekonomsko najdinamičnijih i socijalno progresivnih gradova jugoistočne Azije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бангкок"
+   }
+  }
  },
  "Taipej": {
   "en": "Taipei",
@@ -6851,7 +6873,29 @@
   "kod": "qa",
   "lat": 25.29,
   "lon": 51.53,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 10,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "doha.webp",
+   "autor": "Alex Sergeev (www.asergeev.com)",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:The_Pearl_Marina_in_Nov_2013.jpg",
+   "w": 1200,
+   "h": 799
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Doha is the capital, largest city, and main financial hub of Qatar. Doha was founded in the 1820s as an offshoot of Al Bidda. It was officially declared as the country's capital in 3 September 1971, when Qatar gained independence from being a British protectorate.",
+    "izvor": "https://en.wikipedia.org/wiki/Doha"
+   },
+   "sr": {
+    "tekst": "Doha je glavni i najveći grad Katara. Nalazi se na istočnoj obali Katarskog poluostrva, na Persijskom zalivu. Doha je privredno središte zemlje i sedište istoimene opštine, jedne od osam u Kataru. Grad je osnovan dvadesetih godina 19. veka, a glavni grad postao je 1971. godine, kada je Katar stekao nezavisnost.",
+    "izvor": "https://sr.wikipedia.org/wiki/Доха"
+   }
+  }
  },
  "Hjuston": {
   "en": "Houston",
@@ -6859,7 +6903,29 @@
   "kod": "us",
   "lat": 29.76,
   "lon": -95.37,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 23,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "hjuston.webp",
+   "autor": "Katie Haugland Brown",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Texas_medical_center.jpg",
+   "w": 1200,
+   "h": 799
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Houston is the most populous city in the U.S. state of Texas and the Southern United States. Located in Southeast Texas near Galveston Bay and the Gulf of Mexico, Houston is the county seat of Harris County. Covering a total area of 640.4 square miles, it is the ninth largest city in the country and the largest whose municipal government is not consolidated with a county, parish, or borough.",
+    "izvor": "https://en.wikipedia.org/wiki/Houston"
+   },
+   "sr": {
+    "tekst": "Hjuston grad je u američkoj saveznoj državi Teksas. Hjuston je najveći grad u Teksasu i četvrti grad po veličini u SAD. Na širem gradskom području živi 4,7 miliona ljudi. Grad su osnovala braća Alen 30. avgusta 1836. godine. Ime je dobio po tadašnjem predsedniku Republike Teksas Semu Hjustonu. Populacija grada je naglo rasla cvetanjem industrije i otkrićem nafte 1901. godine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хјустон"
+   }
+  }
  },
  "Hongkong": {
   "en": "Hong Kong",
@@ -6867,7 +6933,20 @@
   "kod": "hk",
   "lat": 22.3,
   "lon": 114.17,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 15,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Hong Kong is a special administrative region of China. Situated on China's southern coast just south of Shenzhen, it consists of Hong Kong Island, Kowloon, and the New Territories. With 7.5 million residents in a 1,114-square-kilometre territory, Hong Kong is the fourth-most densely populated region in the world.",
+    "izvor": "https://en.wikipedia.org/wiki/Hong_Kong"
+   },
+   "sr": {
+    "tekst": "Hongkong ili Hong Kong, zvanično Hongkong specijalna administrativna oblast Narodne Republike Kine grad je koji je zajedno s Makaom, jedna od dve specijalne administrativne oblasti Narodne Republike Kine. Grad ima jednu od najliberalnijih privreda na svetu i veliki je međunarodni finansijski i trgovinski centar.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хонгконг"
+   }
+  }
  },
  "Mumbaj": {
   "en": "Mumbai",
@@ -6883,7 +6962,20 @@
   "kod": "ae",
   "lat": 25.2,
   "lon": 55.27,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 3,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Dubai is the most populous city in the United Arab Emirates and the capital of the Emirate of Dubai. It is on a creek on the southeastern coast of the Persian Gulf. Founded in the early 18th century as a pearling and fishing settlement, Dubai became a regional trade hub in the 20th century after declaring itself a free port and extending the Creek.",
+    "izvor": "https://en.wikipedia.org/wiki/Dubai"
+   },
+   "sr": {
+    "tekst": "Dubai je najveći grad Ujedinjenih Arapskih Emirata i glavni grad istoimenog emirata. Nalazi se na jugoistočnoj obali Persijskog zaliva. Bio je domaćin svetskog sajma Expo 2020. Dubai je postao globalni grad i poslovni centar Srednjeg istoka. On je isto tako jedan od glavnih transportnih centara za putnike i teret.",
+    "izvor": "https://sr.wikipedia.org/wiki/Дубаи"
+   }
+  }
  },
  "Buriram": {
   "en": "Buriram",
@@ -6891,7 +6983,19 @@
   "kod": "th",
   "lat": 14.99,
   "lon": 103.1,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 159,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "buriram.webp",
+   "autor": "Reversemos.sapanaht",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Administration_building,_Buriram_Hospital_-_%E0%B8%AD%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2_%E0%B8%A3%E0%B8%9E.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27"
  },
  "Nikozija": {
   "en": "Nicosia",
@@ -6931,7 +7035,29 @@
   "kod": "pt",
   "lat": 32.65,
   "lon": -16.91,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "funsal.webp",
+   "autor": "Dr. Thomas Liptak",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Funchal,_Jardins_da_Quinta_Vigia_(lookout).jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Funchal, officially the City of Funchal, is the capital, largest city and a municipality in Portugal's Autonomous Region of Madeira, bordered by the Atlantic Ocean. Because of its high cultural and historical value, Funchal is one of Portugal's main tourist attractions; it is also popular as a destination for New Year's Eve, and it is the leading Portuguese port on cruise liner dockings.",
+    "izvor": "https://en.wikipedia.org/wiki/Funchal"
+   },
+   "sr": {
+    "tekst": "Funšal je šesti po veličini grad u Portugaliji i glavni grad njene pokrajine Madeira. Funšal je najveći grad date pokrajine i ostrva, gde čini jednu od opština. Funšal je privredno, upravno i kulturno središte Madeire. To je i jedan od najbogatijih gradova u Portugaliji. U Funšalu se nalazi Univerzitet Madeira, jedini univerzitet na ostrvu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Фуншал"
+   }
+  }
  },
  "Osaka": {
   "en": "Osaka",
@@ -6971,7 +7097,29 @@
   "kod": "pt",
   "lat": 38.7,
   "lon": -9.42,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kaskais.webp",
+   "autor": "Jorge Franganillo",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cascais_-_Santa_Marta_(53854018150).jpg",
+   "w": 1200,
+   "h": 720
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Cascais is a town and municipality in the Lisbon District of Portugal, located on the Estoril Coast. Cascais is an important tourist destination. Its marina hosts events such as the America's Cup and the town of Estoril, part of the Cascais municipality, hosts conferences such as the Horasis Global Meeting.",
+    "izvor": "https://en.wikipedia.org/wiki/Cascais"
+   },
+   "sr": {
+    "tekst": "Kaskais je grad u jugozapadnoj Portugaliji, 30 km zapadno od Lisabona.",
+    "izvor": "https://sr.wikipedia.org/wiki/Каскаис"
+   }
+  }
  },
  "Verona": {
   "en": "Verona",
@@ -6987,7 +7135,29 @@
   "kod": "in",
   "lat": 26.91,
   "lon": 75.79,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 428,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "dzajpur.webp",
+   "autor": "Chainwit.",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Jaipur is the capital and largest city of the north-western Indian state of Rajasthan. Located 268 km from the national capital, New Delhi, Jaipur is also known as the Pink City due to the dominant colour scheme of its buildings in the old city. Jaipur was founded in 1727 by Sawai Jai Singh II, the Kachhwaha Rajput ruler of Amer, after whom the city was named.",
+    "izvor": "https://en.wikipedia.org/wiki/Jaipur"
+   },
+   "sr": {
+    "tekst": "Džajpur je glavni grad indijske države Radžastan. Džajpur je takođe poznat kao Rozi grad, zbog dominantne boje njegovih zgrada. Džajpur je udaljen 268 km od indijske prestonice Nju Delhija. Džajpur je 1727. osnovao Savaj Džej Sing, kačvahski vladar Amera, po kome je grad i dobio ime. To je jedan od najranijih planiranih gradova moderne Indije, koji je dizajnirao Vidjadar Batačarija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Џајпур"
+   }
+  }
  },
  "Avasa": {
   "en": "Hawassa",
@@ -6995,7 +7165,16 @@
   "kod": "et",
   "lat": 7.06,
   "lon": 38.48,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1711,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Hawassa, known historically as Adare, is a city in Ethiopia, on the shores of Lake Hawassa in the Great Rift Valley. It is 273 km south of Addis Ababa via Bishoftu, 130 km east of Sodo, and 75 km north of Dilla. The town serves as the capital of the Sidama Region.",
+    "izvor": "https://en.wikipedia.org/wiki/Hawassa"
+   }
+  }
  },
  "Ostin": {
   "en": "Austin",
@@ -7011,7 +7190,28 @@
   "kod": "jp",
   "lat": 35.01,
   "lon": 135.77,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kjoto.webp",
+   "autor": "Martin Falbisoner",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+   "w": 1200,
+   "h": 792
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Kyoto, officially Kyoto City, is the capital city of Kyoto Prefecture in the Kansai region of Japan's largest and most populous island of Honshu. The city is the cultural anchor of the substantially larger Greater Kyoto, a metropolitan statistical area home to approximately 3.8 million people. It is also part of the even larger Keihanshin metropolitan area, along with Osaka and Kobe.",
+    "izvor": "https://en.wikipedia.org/wiki/Kyoto"
+   },
+   "sr": {
+    "tekst": "Kjoto grad je u Japanu u prefekturi Kjoto. Ranije je bio carska prestonica Japana, a danas je glavni grad Prefekture Kjoto. Ovaj grad je ranije na zapadu bio poznat kao Meako.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кјото"
+   }
+  }
  },
  "Sevilja": {
   "en": "Seville",
@@ -7035,7 +7235,29 @@
   "kod": "mx",
   "lat": 20.67,
   "lon": -103.35,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1546,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "gvadalahara.webp",
+   "autor": "Isacdaavid",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_Guadalajara_desde_edificio_Bansi_hacia_norte_(cropped).jpg",
+   "w": 1200,
+   "h": 625
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Guadalajara is the capital and most populous city of the western Mexican state of Jalisco, as well as the most densely populated municipality in Jalisco. Within Mexico, Guadalajara is a center of business, arts and culture, technology and tourism, as well as the economic center of the Bajío region. It usually ranks among the 100 most productive and globally competitive cities in the world.",
+    "izvor": "https://en.wikipedia.org/wiki/Guadalajara"
+   },
+   "sr": {
+    "tekst": "Gvadalahara je grad u Meksiku i glavni grad savezne države Halisko. Nalazi se na zapadu visoravni Meksika, nekih 500 km zapadno od glavnog grada Meksika. U širem gradskom području živi 5.499.678 ljudi. Grad je poznat po velikom broju crkava, i drugom po starosti univerzitetu Meksika, osnovanom 1792. Danas u gradu deluju još tri državna i dva privatna univerziteta.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гвадалахара_(Халиско)"
+   }
+  }
  },
  "Karakas": {
   "en": "Caracas",
@@ -7043,7 +7265,29 @@
   "kod": "ve",
   "lat": 10.48,
   "lon": -66.9,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 882,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "karakas.webp",
+   "autor": "Olga Berrios",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Caracas, officially Santiago de León de Caracas, is the capital and largest city of Venezuela, and the center of the Metropolitan Region of Caracas. It is located along the Guaire River in the northern part of Venezuela, within the Caracas Valley of the Venezuelan coastal mountain range.",
+    "izvor": "https://en.wikipedia.org/wiki/Caracas"
+   },
+   "sr": {
+    "tekst": "Santijago de Leon de Karakas je najveći i glavni grad Venecuele. Nalazi se u kotlini na reci Guaire. Karakas se uvećava stihijski izgradnjom bariosa na brdima oko grada. Karakas je 25. jula 1567. godine osnovao Dijego de Lozada pod imenom Santijago de Leon de Karakas.",
+    "izvor": "https://sr.wikipedia.org/wiki/Каракас"
+   }
+  }
  },
  "Kolkata": {
   "en": "Kolkata",
@@ -7051,7 +7295,28 @@
   "kod": "in",
   "lat": 22.57,
   "lon": 88.36,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kolkata.webp",
+   "autor": "NalGup20",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kolkata_maidan.jpg",
+   "w": 1200,
+   "h": 685
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Kolkata, also known as Calcutta, is the capital and largest city of the Indian state of West Bengal. It lies on the eastern bank of the Hooghly River, 80 km west of the border with Bangladesh. It is the primary financial and commercial centre of eastern India and one of the gateways to northeastern India.",
+    "izvor": "https://en.wikipedia.org/wiki/Kolkata"
+   },
+   "sr": {
+    "tekst": "Kolkata je glavni grad indijske države Zapadni Bengal. Kolkata je bila glavni grad Britanske Indije do 1911. Nakon 1947. Kolkata je ekonomski stagnirala, a od 2000. grad ponovo ekonomski jača. Kolkata se suočava sa problemima urbanizacije, kao što su siromaštvo, zagađenost i saobraćajno zagušenje.",
+    "izvor": "https://sr.wikipedia.org/wiki/Колката"
+   }
+  }
  },
  "Ahmedabad": {
   "en": "Ahmedabad",
@@ -7059,7 +7324,29 @@
   "kod": "in",
   "lat": 23.02,
   "lon": 72.57,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 48,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "ahmedabad.webp",
+   "autor": "Tarun802",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sabarmati_riverside.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Ahmedabad, also spelt Amdavad and historically known as Karnavati, is the most populous city in the Indian state of Gujarat. It is the administrative headquarters of the Ahmedabad district and the seat of the Gujarat High Court. Ahmedabad is located near the banks of the Sabarmati River, 25 km from the capital of Gujarat, Gandhinagar, also known as its twin city.",
+    "izvor": "https://en.wikipedia.org/wiki/Ahmedabad"
+   },
+   "sr": {
+    "tekst": "Ahmedabad je najveći grad u indijskoj državi Gudžarat. Ahmedabad je poslovni i trgovački centar Gudžarata. Grad je pod britanskom upravom dobio naziv „Mančester Istoka“ zbog svoje izuzetno razvijene tekstilne industrije. Ahmedabad je postao važan ekonomski i industrijski centar Indije. On je drugi po veličini proizvonje pamuka u Indiji, i njegova berza je druga po starosti u Indiji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ахмедабад"
+   }
+  }
  },
  "Tel Aviv": {
   "en": "Tel Aviv",
@@ -7123,7 +7410,29 @@
   "kod": "in",
   "lat": 22.72,
   "lon": 75.86,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 552,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "indor.webp",
+   "autor": "DeepakNigam",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Indore_Rajwada01.jpg",
+   "w": 1200,
+   "h": 824
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Indore is the largest city of the Indian state of Madhya Pradesh where it serves as the capital and the administrative headquarters of the eponymous district and division. Modern-day Indore was established on the banks of the Kanh and Saraswati rivers and traces its roots to its 16th-century founding as a trading hub between the Deccan Plateau and Delhi.",
+    "izvor": "https://en.wikipedia.org/wiki/Indore"
+   },
+   "sr": {
+    "tekst": "Indor je grad u Indiji u državi Madja Pradeš.",
+    "izvor": "https://sr.wikipedia.org/wiki/Индор"
+   }
+  }
  },
  "Jerusalim": {
   "en": "Jerusalem",
@@ -7131,7 +7440,29 @@
   "kod": "il",
   "lat": 31.78,
   "lon": 35.22,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 793,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "jerusalim.webp",
+   "autor": "askii",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg",
+   "w": 1200,
+   "h": 608
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Jerusalem is a city in the Southern Levant, on a plateau in the Judaean Mountains between the Mediterranean and the Dead Sea. It is one of the oldest cities in the world and is considered a holy city to the three major Abrahamic religions: Judaism, Christianity and Islam.",
+    "izvor": "https://en.wikipedia.org/wiki/Jerusalem"
+   },
+   "sr": {
+    "tekst": "Jerusalim jeste grad u jugozapadnoj Aziji, između Sredozemnog i Mrtvog mora. Jedan je od najstarijih gradova na svetu i smatra se svetim za tri glavne avramske religije — judaizam, hrišćanstvo i islam. I Izrael i Palestina smatraju Jerusalim svojim glavnim gradom, s tim da Izrael ima kontrolu nad gradom. Međutim, nijedna pozicija nije međunarodno priznata.",
+    "izvor": "https://sr.wikipedia.org/wiki/Јерусалим"
+   }
+  }
  },
  "Vašington": {
   "en": "Washington, D.C.",
@@ -7155,7 +7486,29 @@
   "kod": "vn",
   "lat": 16.05,
   "lon": 108.21,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 9,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "da-nang.webp",
+   "autor": "Somerset999",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Dragon_Bridge,_Da_Nang_during_day_-_20230819_(cropped).jpg",
+   "w": 1200,
+   "h": 628
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Da Nang, also written unspaced as Danang, is the fourth largest city in Vietnam by population and the second largest by geographical area and located in the South Central Coast and Central Highlands. As one of the country's nine centrally-governed cities, it falls under the administration of the central government.",
+    "izvor": "https://en.wikipedia.org/wiki/Da_Nang"
+   },
+   "sr": {
+    "tekst": "Da Nang je grad u Vijetnamu i jedna od najvažnijih lučkih gradova uz Ho Ši Min i Hajfonga. Nalazu se na obali Južnog kineskog mora, na ušću reke Han. Da Nang je trgovački i obrazovni centar Centralnog Vijetnama, sa dobro zaklonjenom i pristupačnom lukom. Njegov položaj na raskršću Nacionalnog puta A1 i železnice Sever-Jug ga čini važnim saobraćajnim čvorom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Да_Нанг"
+   }
+  }
  },
  "Novi Taipej": {
   "en": "New Taipei City",
@@ -7171,7 +7524,19 @@
   "kod": "lk",
   "lat": 6.93,
   "lon": 79.85,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Colombo is Sri Lanka's executive and judicial capital, as well as the country's most populous city. It is also the financial centre of the island and a tourist destination. It is located on the west coast of the island. It is also the administrative capital of the Western Province and the district capital of Colombo District.",
+    "izvor": "https://en.wikipedia.org/wiki/Colombo"
+   },
+   "sr": {
+    "tekst": "Kolombo je najveći grad, ekonomska i poslovna prestonica Šri Lanke. To je finansijski centar ostrva i turističko odredište. Nalazi se na zapadnoj obali ostrva i u pored područja šireg Kolomba koje obuhvata Sri Džajavardenepura Kote, zakonodavnu prestonicu Šri Lanke i Dehivala-Maunt Laviniju.",
+    "izvor": "https://sr.wikipedia.org/wiki/Коломбо"
+   }
+  }
  },
  "Fes": {
   "en": "Fez",
@@ -7179,7 +7544,10 @@
   "kod": "ma",
   "lat": 34.03,
   "lon": -5.0,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 409,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27"
  },
  "Antalija": {
   "en": "Antalya",
@@ -7187,7 +7555,29 @@
   "kod": "tr",
   "lat": 36.9,
   "lon": 30.7,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 56,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "antalija.webp",
+   "autor": "Esginmurat",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Falezlerden_Antalya_Konyaalt%C4%B1_Plaj%C4%B1na_do%C4%9Fru_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Antalya is one of the largest cities in Turkey and the capital of Antalya Province, the fifth-most populous province. Recognized as the \"capital of tourism\" in Turkey and a pivotal part of the Turkish Riviera, Antalya sits on Anatolia's southwest coast, flanked by the Taurus Mountains. The city was formerly known as Attaleia, founded around 200 BC by King Attalus II of Pergamon.",
+    "izvor": "https://en.wikipedia.org/wiki/Antalya"
+   },
+   "sr": {
+    "tekst": "Antalija je grad u Turskoj u vilajetu Antalija. Nalazi se na mediteranskoj obali. To je glavni grad plodne primorske ravnice na jugozapadu Male Azije. Danas je ovo područje zbog bogate i organizovane turističke ponude poznato kao „Turska rivijera“. Grad je 158. godine p. n. e. osnovao kralj Atal II od Pergamona. Po njemu je grad dobio ime Ataleja.",
+    "izvor": "https://sr.wikipedia.org/wiki/Анталија"
+   }
+  }
  },
  "Mrtvo more": {
   "en": "Dead Sea",
@@ -7203,7 +7593,17 @@
   "kod": "cy",
   "lat": 34.68,
   "lon": 33.04,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "limasol.webp",
+   "autor": "Στέφανος Νικολάου",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Skyscrapers_in_Limassol.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Solun": {
   "en": "Thessaloniki",
@@ -7219,7 +7619,29 @@
   "kod": "au",
   "lat": -42.88,
   "lon": 147.33,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 5,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "hobart.webp",
+   "autor": "File:Franklin Wharf 2015.jpg : Michael fromholtz derivative work: Geor",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Franklin_Wharf_2015_b_(cropped).jpg",
+   "w": 1200,
+   "h": 636
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Hobart is the capital and most populous city of the island state of Tasmania, Australia. Located in Tasmania's south-east on the estuary of the River Derwent, it is the southernmost capital city in Australia.",
+    "izvor": "https://en.wikipedia.org/wiki/Hobart"
+   },
+   "sr": {
+    "tekst": "Hobart je glavni grad australijske države Tasmanije. Osnovan je 1804. i drugi je najstariji grad u Australiji. Hobart se nalazi na ušću reke Dervent na jugoistoku ostrva. Prostire se na površini od 1,357 km² Grad se prvobitno zvao Hobarton i nazvan je po Lordu Hobartu. Njih su ubrzo proterali nadolazeći kolonisti i osuđenici.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хобарт"
+   }
+  }
  },
  "Brajton": {
   "en": "Brighton",
@@ -7227,7 +7649,29 @@
   "kod": "gb",
   "lat": 50.82,
   "lon": -0.14,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 0,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "brajton.webp",
+   "autor": "Photograph by Mike Peel ( www.mikepeel.net ).",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:At_Brighton,_East_Sussex_2024_019.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Brighton is a seaside resort in the city of Brighton and Hove, in East Sussex, England, 47 miles south of London. Archaeological evidence of settlement in the area dates back to the Bronze Age, Roman and Anglo-Saxon periods. The ancient settlement of \"Brighthelmstone\" was documented in the Domesday Book.",
+    "izvor": "https://en.wikipedia.org/wiki/Brighton"
+   },
+   "sr": {
+    "tekst": "Brajton je grad u Ujedinjenom Kraljevstvu u Engleskoj. Nalazi se na južnoj obali Engleske, južno od Londona, i zajedno sa mestom Houv čini grad Brajton i Houv. Brajton je jedno od omiljenih engleskih letovališta.",
+    "izvor": "https://sr.wikipedia.org/wiki/Брајтон"
+   }
+  }
  },
  "Sao Paulo": {
   "en": "São Paulo",
@@ -7251,7 +7695,29 @@
   "kod": "au",
   "lat": -35.28,
   "lon": 149.13,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 567,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kanbera.webp",
+   "autor": "The 3B's",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Canberra_panorama_from_Mount_Ainslie.jpg",
+   "w": 1200,
+   "h": 530
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Canberra is the capital city of Australia and the largest population centre in the Australian Capital Territory. The city occupies most of the northern quadrant of the Australian Capital Territory, and its urban sprawl borders the state of New South Wales to the northwest, northeast and southeast.",
+    "izvor": "https://en.wikipedia.org/wiki/Canberra"
+   },
+   "sr": {
+    "tekst": "Kanbera je glavni grad Australije. Smešten je u Australijskoj prestoničkoj teritoriji, 300 km južno od Sidneja i 650 km severoistočno od Melburna. Za prestonicu Australije izabran je 1908. kao kompromisno rešenje između Sidneja i Melburna.",
+    "izvor": "https://sr.wikipedia.org/wiki/Канбера"
+   }
+  }
  },
  "Kluž-Napoka": {
   "en": "Cluj-Napoca",
@@ -7259,7 +7725,28 @@
   "kod": "ro",
   "lat": 46.77,
   "lon": 23.59,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kluz-napoka.webp",
+   "autor": "Robert Puțeanu",
+   "licenca": "CC BY-SA 3.0 ro",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/ro/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Biserica_romano-catolic%C4%83_%22Sf%C3%A2ntul_Mihail%22.jpg",
+   "w": 1200,
+   "h": 795
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Cluj-Napoca, or simply Cluj, is a city in northwestern Romania. Geographically, it is roughly equidistant from Bucharest, Budapest and Belgrade. Located in the Someșul Mic river valley, the city is considered the unofficial capital of the historical province of Transylvania.",
+    "izvor": "https://en.wikipedia.org/wiki/Cluj-Napoca"
+   },
+   "sr": {
+    "tekst": "Kluž-Napoka, ili samo Kluž grad je u Rumuniji. On se nalazi u središnjem delu zemlje, u istorijskoj pokrajini Transilvanija, čiji je najveći grad. Do 1974. grad se zvao samo Kluž. Kluž-Napoka je upravno središte istoimenog okruga Kluž. Kluž je gotovo podjednako udaljen od Bukurešta, Budimpešte i Beograda.",
+    "izvor": "https://sr.wikipedia.org/wiki/Клуж-Напока"
+   }
+  }
  },
  "Cirih": {
   "en": "Zurich",
@@ -7267,7 +7754,29 @@
   "kod": "ch",
   "lat": 47.38,
   "lon": 8.54,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 451,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "cirih.webp",
+   "autor": "Thomas Wolf , www.foto-tw.de",
+   "licenca": "CC BY-SA 3.0 de",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Altstadt_Z%C3%BCrich_2015.jpg",
+   "w": 1200,
+   "h": 654
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Zurich is the largest city in Switzerland and the capital of the canton of Zurich. It is in north-central Switzerland, at the northwestern tip of Lake Zurich. Zurich is a hub for railways, roads, and air traffic. Both Zurich Airport and Zurich's main railway station are the largest and busiest in the country. Zurich is a cosmopolitan city.",
+    "izvor": "https://en.wikipedia.org/wiki/Zurich"
+   },
+   "sr": {
+    "tekst": "Cirih je najveći grad u Švajcarskoj, u njenom severnom, nemačkom delu. Cirih je i glavni grad istoimenog kantona. Takođe grad je ekonomsko i saobraćajno središte države, a na polju bankarstva Cirih je važan na svetskom nivou.",
+    "izvor": "https://sr.wikipedia.org/wiki/Цирих"
+   }
+  }
  },
  "Hanover": {
   "en": "Hanover",
@@ -7275,7 +7784,29 @@
   "kod": "de",
   "lat": 52.37,
   "lon": 9.73,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 56,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "hanover.webp",
+   "autor": "H. Helmlechner",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Hannover_Blick_Neues_Rathaus_01.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Hanover or Hannover is the capital and largest city of the German state of Lower Saxony. Before it became the capital of Lower Saxony in 1946, Hanover was the capital of the Principality of Calenberg, the Electorate of Hanover, the Kingdom of Hanover, the Province of Hanover of the Kingdom of Prussia, the Province of Hanover of the Free State of Prussia and of the State of Hanover.",
+    "izvor": "https://en.wikipedia.org/wiki/Hanover"
+   },
+   "sr": {
+    "tekst": "Hanover opština je u nemačkoj saveznoj državi Donja Saksonija. Jedno je od 21 opštinskog središta okruga Region Hanover. Posjeduje regionalnu šifru 3241001. Ovaj grad sa više visokoškolskih ustanova je i industrijski, trgovinski i centar uslužnih delatnosti cele pokrajine. Kao sajamski grad uživa veliki ugled u poslovnom svetu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хановер"
+   }
+  }
  },
  "Poznanj": {
   "en": "Poznań",
@@ -7291,7 +7822,29 @@
   "kod": "gr",
   "lat": 35.51,
   "lon": 24.02,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 13,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "hanja.webp",
+   "autor": "dronepicr",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Old_Venetian_Harbour_in_Chania,_Greece.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Chania, also sometimes romanized as Hania, is a city in Greece and the capital of the Chania regional unit. It lies along the north west coast of the island Crete, about 70 km west of Rethymno and 145 km west of Heraklion. This consists of the city of Chania and several nearby areas, including Kounoupidiana, Mournies, Souda, Nerokouros, Daratsos, Perivolia, Galatas and Aroni.",
+    "izvor": "https://en.wikipedia.org/wiki/Chania"
+   },
+   "sr": {
+    "tekst": "Hanija je glavni grad istoimenog okruga Hanija, periferije Krit. To je jedan od najvažnijih i najvećih gradova južne Grčke i drugi po veličini grad na ostrvu Krit.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ханија"
+   }
+  }
  },
  "Patra": {
   "en": "Patras",
@@ -7307,7 +7860,29 @@
   "kod": "nl",
   "lat": 52.22,
   "lon": 6.9,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 47,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "enshede.webp",
+   "autor": "Archangel12",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Aerial_Twente_(6921572223).jpg",
+   "w": 1200,
+   "h": 798
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Enschede is a city and municipality in the province of Overijssel and the Twente region of the eastern Netherlands. The east of the urban area reaches the border of the German town of Gronau.",
+    "izvor": "https://en.wikipedia.org/wiki/Enschede"
+   },
+   "sr": {
+    "tekst": "Enshede je najveći grad provincije Overejsel. Nalazi se na istoku Holandije uz samu granicu sa Nemačkom. Krajem 2010. Enshede je imao 157.797 stanvonika. Regija u kojoj se nalazi Enshede zove se Tvente, a to ime nosi i lokalni fudbalski klub.",
+    "izvor": "https://sr.wikipedia.org/wiki/Енсхеде"
+   }
+  }
  },
  "Lođ": {
   "en": "Łódź",
@@ -7323,7 +7898,29 @@
   "kod": "tj",
   "lat": 38.56,
   "lon": 68.79,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 804,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "dusanbe.webp",
+   "autor": "Adam Harangozó",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Panorama_with_buildings,_Dushanbe.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Dushanbe is the capital and largest city of Tajikistan. Until 1929, the city was known in Russian as Dyushambe, and from 1929 to 1961 as Stalinabad, after Joseph Stalin.",
+    "izvor": "https://en.wikipedia.org/wiki/Dushanbe"
+   },
+   "sr": {
+    "tekst": "Dušanbe je glavni grad Tadžikistana. Grad se nalazi na reci Dušanbinka u gusto naseljenoj dolini Gisar. Etnički sastav grada činili su: Tadžici - 73,4%, Uzbeci - 20,1%, Rusi - 5,1%, ostali - 2,4%. Ime grada je izvedeno iz persijske reči koja znači ponedeljak i odnosi se na to da je ponedeljkom bio pijačni, trgovački dan.",
+    "izvor": "https://sr.wikipedia.org/wiki/Душанбе"
+   }
+  }
  },
  "Moskva": {
   "en": "Moscow",
@@ -7339,7 +7936,29 @@
   "kod": "kz",
   "lat": 43.24,
   "lon": 76.89,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 819,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "almati.webp",
+   "autor": "Dauren Nabijan",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Almaty_K%C3%B6k_T%C3%B6be.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Almaty is the most populous city in Kazakhstan, with more than two million residents.",
+    "izvor": "https://en.wikipedia.org/wiki/Almaty"
+   },
+   "sr": {
+    "tekst": "Almati ili Alma Ata, do 1921. zvao se Vernij je najveći grad u Kazahstanu. Bio je glavni grad Kazahstana i prethodne Kazaške SSR od 1929. godine do 1997. godine. Almati više nije glavni grad Kazahstana, ali je ostao glavni komercijalni centar Kazahstana. U vreme carske Rusije zvao se Vernij.",
+    "izvor": "https://sr.wikipedia.org/wiki/Алмати"
+   }
+  }
  },
  "Krakov": {
   "en": "Kraków",
@@ -7347,7 +7966,17 @@
   "kod": "pl",
   "lat": 50.06,
   "lon": 19.94,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "krakov.webp",
+   "autor": "Andrzej Otrębski",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Krakow_Rynek_Glowny_panorama_2.jpg",
+   "w": 1200,
+   "h": 590
+  }
  },
  "Nagano": {
   "en": "Nagano",
@@ -7395,7 +8024,29 @@
   "kod": "no",
   "lat": 60.39,
   "lon": 5.32,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 7,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "bergen.webp",
+   "autor": "TomasEE",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bergen_panorama_at_night_-_panoramio_(1).jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Bergen is a city and municipality in the Vestland county on the west coast of Norway. Bergen is the second-largest city in Norway after the capital, Oslo. The municipality covers 465 square kilometres and is on the peninsula of Bergenshalvøyen. The city centre and northern neighbourhoods are on Byfjorden, 'the city fjord'.",
+    "izvor": "https://en.wikipedia.org/wiki/Bergen"
+   },
+   "sr": {
+    "tekst": "Bergen je po veličini i značaju drugi grad u Norveškoj. Grad je najveći grad pokrajine Zapadne Norveške i sedište okruga Vestland. Bergen je u prošlosti bio poznat kao jedna od najvažnijih luka Hanzeatske Lige. I danas je Bergen važna luka, najveća u državi. Grad je i važno privredno, kulturno i političko središte države.",
+    "izvor": "https://sr.wikipedia.org/wiki/Берген"
+   }
+  }
  },
  "Gdinja": {
   "en": "Gdynia",
@@ -7403,7 +8054,29 @@
   "kod": "pl",
   "lat": 54.52,
   "lon": 18.53,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 23,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "gdinja.webp",
+   "autor": "Kontrola",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:00_sea_towers_(April_2018).jpg",
+   "w": 1165,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Gdynia is a city in northern Poland and a seaport on the Baltic Sea coast. Gdynia is the largest city in Poland not to be a voivodeship capital. Historically and culturally part of Kashubia and Eastern Pomerania, Gdynia for centuries remained a small fishing village. By the 20th-century it attracted visitors as a seaside resort town.",
+    "izvor": "https://en.wikipedia.org/wiki/Gdynia"
+   },
+   "sr": {
+    "tekst": "Gdinja je lučki grad u Pomorskom Vojvodstvu u Poljskoj. Nalazi se na obali Gdanjskog zaliva na Baltiku. Zajedno sa gradovima Gdanjsk i Sopot čini šire gradsko područje Trojmjasto. Gdinja je drugi po veličini grad u Vojvodstvu, posle Gdanjska.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гдиња"
+   }
+  }
  },
  "Lagos": {
   "en": "Lagos",
@@ -7411,7 +8084,17 @@
   "kod": "ng",
   "lat": 6.52,
   "lon": 3.38,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "lagos.webp",
+   "autor": "FrankvEck",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Lagos-centre-from-executive-lounge-Continental-hotel-2026-IMG_7970.jpg",
+   "w": 1200,
+   "h": 896
+  }
  },
  "Hamburg": {
   "en": "Hamburg",
@@ -7419,7 +8102,29 @@
   "kod": "de",
   "lat": 53.55,
   "lon": 9.99,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 9,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "hamburg.webp",
+   "autor": "Dietmar Rabich",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Hamburg,_Landungsbr%C3%BCcken_--_2016_--_3131-7.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Hamburg, officially the Free and Hanseatic City of Hamburg, is the second-largest city in Germany after Berlin and sixth-largest city in the European Union, with a population of over 1.9 million. At the base of the Jutland Peninsula, the 110 km-long Elbe estuary begins in Hamburg, at the confluence of the Alster and Bille.",
+    "izvor": "https://en.wikipedia.org/wiki/Hamburg"
+   },
+   "sr": {
+    "tekst": "Hamburg, zvanično Slobodni i hanzeatski grad Hamburg, grad je i država u Nemačkoj, i drugi po veličini nemački grad, posle Berlina. Osim toga, on je sedmi po veličini grad u Evropskoj uniji sa populacijom od preko 1,84 miliona. Hamburg je središte metropolitanske regije Hamburg, jedne od ukupno jedanaest takvih regija u Nemačkoj.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хамбург"
+   }
+  }
  },
  "Kaunas": {
   "en": "Kaunas",
@@ -7427,7 +8132,29 @@
   "kod": "lt",
   "lat": 54.9,
   "lon": 23.9,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 30,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kaunas.webp",
+   "autor": "BigHead",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kauno_senamiestis_by_Augustas_Didzgalvis.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Kaunas is the second-largest city in Lithuania, the fourth-largest city in the Baltic states, and an important centre of Lithuanian economic, academic, and cultural life.",
+    "izvor": "https://en.wikipedia.org/wiki/Kaunas"
+   },
+   "sr": {
+    "tekst": "Kaunas je drugi grad po veličini u Litvaniji, smešten u njenom središnjem delu. Između dva svetska rata to je bio glavni grad Litvanije. Grad je upravno središte istoimenog Kaunas okruga.",
+    "izvor": "https://sr.wikipedia.org/wiki/Каунас"
+   }
+  }
  },
  "Big Sur": {
   "en": "Big Sur",
@@ -7435,7 +8162,25 @@
   "kod": "us",
   "lat": 36.27,
   "lon": -121.81,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 196,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "big-sur.webp",
+   "autor": "Diliff",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Central_Californian_Coastline,_Big_Sur_-_May_2013.jpg",
+   "w": 1200,
+   "h": 782
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Big Sur is a rugged and mountainous section of the Central Coast of the U.S. state of California, between Carmel Highlands and San Simeon, where the Santa Lucia Mountains rise abruptly from the Pacific Ocean. It is frequently praised for its dramatic scenery.",
+    "izvor": "https://en.wikipedia.org/wiki/Big_Sur"
+   }
+  }
  },
  "Kali": {
   "en": "Cali",
@@ -7443,7 +8188,29 @@
   "kod": "co",
   "lat": 3.45,
   "lon": -76.53,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 981,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kali.webp",
+   "autor": "Aleko | David Alejandro Rendón ©",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Santiago_de_Cali.jpg",
+   "w": 1200,
+   "h": 797
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Santiago de Cali, or Cali, is the capital of the Valle del Cauca department, and the most populous city in southwest Colombia, with an estimated 2.3 million residents in 2026. The city spans 560.3 km2 with 120.9 km2 of urban area, making Cali the second-largest city in the country by area and the third most populous.",
+    "izvor": "https://en.wikipedia.org/wiki/Cali"
+   },
+   "sr": {
+    "tekst": "Kali je sa 2 miliona stanovnika treći po veličini grad u Kolumbiji i glavni grad departmana Dolina Kauke. Grad se prostire na 560,3 km² sa 120,9 km² urbanog područja. Grad se nalazi u zapadnom delu zemlje, u udolini na reci Kauka.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кали"
+   }
+  }
  },
  "Daljen": {
   "en": "Dalian",
@@ -7451,7 +8218,29 @@
   "kod": "cn",
   "lat": 38.91,
   "lon": 121.61,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 62,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "daljen.webp",
+   "autor": "Fumihiko Ueno",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Xigang,_Dalian,_Liaoning,_China_-_panoramio_(18).jpg",
+   "w": 1200,
+   "h": 797
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Dalian is a major prefecture-level, sub-provincial port city in Liaoning province, People's Republic of China, and is Liaoning's second largest city and the third-most populous city of Northeast China. Located on the southern tip of the Liaodong peninsula, it is the southernmost city in both Liaoning and the entire Northeast.",
+    "izvor": "https://en.wikipedia.org/wiki/Dalian"
+   },
+   "sr": {
+    "tekst": "Daljen grad je Kini u pokrajini Ljaoning.",
+    "izvor": "https://sr.wikipedia.org/wiki/Даљен"
+   }
+  }
  },
  "Gifu": {
   "en": "Gifu",
@@ -7459,7 +8248,29 @@
   "kod": "jp",
   "lat": 35.42,
   "lon": 136.76,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 15,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "gifu.webp",
+   "autor": "Alpsdake",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Gifu_City_Tower_43_and_Gifu_Sky_Wing_37_from_Twinarch138.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Gifu is a city located in the south-central portion of Gifu Prefecture, Japan, and serves as the prefectural capital. The city has played an important strategic role in Japan's history because of its location in the middle of the country. During the Sengoku period, various warlords used the area as a base in their efforts to unify and control Japan.",
+    "izvor": "https://en.wikipedia.org/wiki/Gifu"
+   },
+   "sr": {
+    "tekst": "Gifu grad je u Japanu u prefekturi Gifu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гифу"
+   }
+  }
  },
  "Kazanj": {
   "en": "Kazan",
@@ -7467,7 +8278,29 @@
   "kod": "ru",
   "lat": 55.8,
   "lon": 49.11,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 74,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kazanj.webp",
+   "autor": "Vitaly Ilyin",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D1%86%D0%B5%D0%B22.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Kazan is the capital and largest city of Tatarstan, Russia. Historically, Kazan was the capital of the Khanate of Kazan, and was conquered by Ivan the Terrible in the 16th century, at which point the city became a part of the Tsardom of Russia. The city was seized during Pugachev's Rebellion, but was later rebuilt during the reign of Catherine the Great.",
+    "izvor": "https://en.wikipedia.org/wiki/Kazan"
+   },
+   "sr": {
+    "tekst": "Kazanj grad je u Rusiji i glavni grad Tatarstana. Nalazi se na istoku evropskog dela Ruske Federacije, na ušću reke Kazanjka u reku Volga. Kazanj je centar islama u Rusiji, kao i značajan centar mašinske industrije i komunikacija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Казањ"
+   }
+  }
  },
  "Adelejd": {
   "en": "Adelaide",
@@ -7475,7 +8308,29 @@
   "kod": "au",
   "lat": -34.93,
   "lon": 138.6,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 51,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "adelejd.webp",
+   "autor": "File:Adelaide skyline, December 2022.jpg : Ardash Muradian from Austra",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Adelaide_skyline,_December_2022_b.jpg",
+   "w": 1200,
+   "h": 576
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Adelaide is the capital and most populous city of South Australia, as well as the fifth-most populous city in Australia. The name \"Adelaide\" may refer to either Greater Adelaide or the Adelaide central business district; the demonym Adelaidean is used to denote the city and the residents of Adelaide.",
+    "izvor": "https://en.wikipedia.org/wiki/Adelaide"
+   },
+   "sr": {
+    "tekst": "Adelejd je administrativni centar i najnaseljeniji grad Južne Australije, jedne od australijskih država. Nalazi se na obali Indijskog okeana i ime je dobio po nemačkoj princezi Adelaidi i supruzi britanskog kralja Vilijama IV.",
+    "izvor": "https://sr.wikipedia.org/wiki/Аделејд"
+   }
+  }
  },
  "Belfast": {
   "en": "Belfast",
@@ -7483,7 +8338,20 @@
   "kod": "gb",
   "lat": 54.6,
   "lon": -5.93,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 9,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Belfast is the capital, largest city and main port of Northern Ireland. It stands on the banks of the River Lagan, and is connected to the open sea through Belfast Lough and the North Channel. While chartered as an English settlement in 1613, the town's early growth was driven by an influx of Scottish Presbyterians.",
+    "izvor": "https://en.wikipedia.org/wiki/Belfast"
+   },
+   "sr": {
+    "tekst": "Belfast je grad u Ujedinjenom Kraljevstvu u Severnoj Irskoj. Grad je smešten na ušću reke Lagan i nalazi se na mestu idealnom za trgovinu koja je proslavila Belfast. Okružuju ga brda Kastlre i Antrim. Grad leži na granici okruga Antrim i Daun. Najveći je grad u Severnoj Irskoj i u provinciji Alster, a drugi je po veličini grad na Irskom ostrvu posle Dablina.",
+    "izvor": "https://sr.wikipedia.org/wiki/Белфаст"
+   }
+  }
  },
  "Mendosa": {
   "en": "Mendoza",
@@ -7515,7 +8383,29 @@
   "kod": "za",
   "lat": -29.86,
   "lon": 31.02,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 11,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "durban.webp",
+   "autor": "Dennis Sylvester Hurd",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Durban_from_the_Balcony_(Dennis_Sylvester_Hurd)_1.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Durban is the third-most populous city in South Africa, after Johannesburg and Cape Town, and the largest city in the province of KwaZulu-Natal. Situated on the east coast of South Africa, on the Natal Bay of the Indian Ocean, Durban is the busiest port city in sub-Saharan Africa and was formerly named Port Natal.",
+    "izvor": "https://en.wikipedia.org/wiki/Durban"
+   },
+   "sr": {
+    "tekst": "Durban, s nadimkom Durbs, je treći grad u Južnoafričkoj Republici po broju stanovnika nakon Johanezburga i Kejptauna i najveći turistički centar u ovoj zemlji. On je najveći grad u pokrajini Kvazulu-Natal, poznat je po tome što ima najprometniju luku u Africi i jedan je od glavnih turističkih centara zbog tople suptropske klime i plaža.",
+    "izvor": "https://sr.wikipedia.org/wiki/Дурбан"
+   }
+  }
  },
  "Helsinki": {
   "en": "Helsinki",
@@ -7523,7 +8413,29 @@
   "kod": "fi",
   "lat": 60.17,
   "lon": 24.94,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 40,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "helsinki.webp",
+   "autor": "Michal Pise, Michal.Pise",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Suomenlinna_(cropped).jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Helsinki, until about 1930 known in English by its Swedish name of Helsingfors, is the capital of and most populous city in Finland. It is on the shore of the Gulf of Finland and is the seat of southern Finland's Uusimaa region. About 694,000 people live in the municipality, with 1.3 million in the capital region and 1.6 million in the metropolitan area.",
+    "izvor": "https://en.wikipedia.org/wiki/Helsinki"
+   },
+   "sr": {
+    "tekst": "Helsinki je glavni i najveći grad Finske. Helsinki je takođe sedište okruga Nova Zemlja, gde čini jednu opštinu. Grad Helsinki je političko, privredno i upravno središte Finske. Takođe, to je jedan od gradova svetskog i evropskog značaja, a u oblasti Skandinavije to je jedan od pet najvećih gradova.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хелсинки"
+   }
+  }
  },
  "Lajden": {
   "en": "Leiden",
@@ -7531,7 +8443,17 @@
   "kod": "nl",
   "lat": 52.16,
   "lon": 4.49,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "lajden.webp",
+   "autor": "Roger Veringmeier",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Rapenburg_Leiden_Centrum.jpg",
+   "w": 1200,
+   "h": 798
+  }
  },
  "Ženeva": {
   "en": "Geneva",
@@ -7547,7 +8469,28 @@
   "kod": "my",
   "lat": 5.98,
   "lon": 116.07,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kota-kinabalu.webp",
+   "autor": "FILMR Production",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Kota_Kinabalu_City.jpg",
+   "w": 1200,
+   "h": 676
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Kota Kinabalu, colloquially referred to as KK, is the state capital of Sabah, Malaysia. It is also the capital of the Kota Kinabalu District as well as the West Coast Division of Sabah. The city is located on the northwest coast of Borneo facing the South China Sea. The Tunku Abdul Rahman National Park lies to its west and Mount Kinabalu, which gave the city its name, is located to its east.",
+    "izvor": "https://en.wikipedia.org/wiki/Kota_Kinabalu"
+   },
+   "sr": {
+    "tekst": "Kota Kinabalu glavni grad je države Sabah u Maleziji. Takođe je glavni grad okruga Kota Kinabalu, kao i divizije zapadne obale Sabah. Grad se nalazi na severozapadnoj obali Bornea okrenut prema Južno kineskom moru. Nacionalni park Tunku Abdul Rahman leži na njegovom zapadu, a planina Kinabalu po kojoj je grad dobio ime, nalazi se na istoku.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кота_Кинабалу"
+   }
+  }
  },
  "Gaborone": {
   "en": "Gaborone",
@@ -7555,7 +8498,29 @@
   "kod": "bw",
   "lat": -24.65,
   "lon": 25.91,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1011,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "gaborone.webp",
+   "autor": "CNJerem",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:View_from_I-Tower_SE_20200712.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Gaborone is the capital and largest city of Botswana. It was formerly spelled as Gaberones during the colonial era, a name occasionally used in older English texts and maps. Gaborone is situated between Kgale Hill and Oodi Hill, near the confluence of the Notwane River and Segoditshane River in the southeastern corner of Botswana, within 15 kilometres from the South African border.",
+    "izvor": "https://en.wikipedia.org/wiki/Gaborone"
+   },
+   "sr": {
+    "tekst": "Gaborone je glavni grad države Bocvane, osnovan 1964. godine. On leži u jugoistočnom rubnom delu države na železničkoj pruzi, koja ga povezuje sa lukom Kejptaun u Južnoafričkoj Republici i preko Zimbabvea sa lukom Beirom u Mozambiku. Pre Gaborona glavni grad Bocvane je bio Mafeking.",
+    "izvor": "https://sr.wikipedia.org/wiki/Габороне"
+   }
+  }
  },
  "Peking": {
   "en": "Beijing",
@@ -7579,7 +8544,17 @@
   "kod": "pe",
   "lat": -12.05,
   "lon": -77.04,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "lima.webp",
+   "autor": "David Felipe Ruiz Hoyos",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_(cropped).jpg",
+   "w": 1200,
+   "h": 811
+  }
  },
  "Salcburg": {
   "en": "Salzburg",
@@ -7603,7 +8578,17 @@
   "kod": "cn",
   "lat": 36.06,
   "lon": 103.83,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "landzou.webp",
+   "autor": "Megalizard29",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Skyline_Lanzhou_August_2025.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Stokholm": {
   "en": "Stockholm",
@@ -7635,7 +8620,29 @@
   "kod": "gb",
   "lat": 55.95,
   "lon": -3.19,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 86,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "edinburg.webp",
+   "autor": "Andrew Colin",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Skyline_of_Edinburgh.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Edinburgh is the capital city of Scotland and one of its 32 council areas. It is located in southeast Scotland and is bounded to the north by the Firth of Forth and to the south by the Pentland Hills.",
+    "izvor": "https://en.wikipedia.org/wiki/Edinburgh"
+   },
+   "sr": {
+    "tekst": "Edinburg je grad u Ujedinjenom Kraljevstvu i glavni je grad Škotske. Smešten je u Lotijan dolini, na južnoj obali reke Fert ov Fort. Edinburg je prestonica Škotske još od 1437. i sedište je škotske samoupravne vlade. On je takođe i centar Generalne skupštine škotskih crkava i dom nacionalnih ustanova, kao što su Nacionalni muzej Škotske, Nacionalna biblioteka i Nacionalna galerija Škotske.",
+    "izvor": "https://sr.wikipedia.org/wiki/Единбург"
+   }
+  }
  },
  "Brizbejn": {
   "en": "Brisbane",
@@ -7643,7 +8650,29 @@
   "kod": "au",
   "lat": -27.47,
   "lon": 153.03,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 9,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "brizbejn.webp",
+   "autor": "Chris Olszewski",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Brisbane_CBD_seen_from_Kangaroo_Point,_2024,_01_(2).jpg",
+   "w": 1200,
+   "h": 582
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Brisbane is the capital and most populous city of the Australian state of Queensland and the third-most populous city in Australia, with a population of about 2.8 million. Greater Brisbane sprawls across the hilly floodplain of the Brisbane River Valley between the Pacific Ocean and the Taylor and D'Aguilar mountain ranges, encompassing several local government areas.",
+    "izvor": "https://en.wikipedia.org/wiki/Brisbane"
+   },
+   "sr": {
+    "tekst": "Brizbejn je glavni grad i ujedno najnaseljeniji grad australijske države Kvinslend. On je treći grad u Australiji po broju žitelja. Brizbejn je jedan od najznačajnijih gradova Australije. Nalazi se između ravnice Brizbejnske reke i Velikog okeana, na jugoistoku Kvinslenda.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бризбејн"
+   }
+  }
  },
  "Astana": {
   "en": "Astana",
@@ -7651,7 +8680,29 @@
   "kod": "kz",
   "lat": 51.17,
   "lon": 71.43,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 351,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "astana.webp",
+   "autor": "Dauren Nabijan",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Astana_Esil_view.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Astana is the capital city of Kazakhstan. Initially founded as Aqmoly in 1830, the city was later renamed Akmolinsk, Tselinograd, and Aqmola before adopting the name Astana in 1998, or \"capital\" in Kazakh.",
+    "izvor": "https://en.wikipedia.org/wiki/Astana"
+   },
+   "sr": {
+    "tekst": "Astana, glavni je grad Kazahstana od 1997. godine. Iako se nalazio u srcu Kazahstana, grad dugo nije bio od većeg značaja. Godine 1997. predsednik Nursultan Nazarbajev ga je proglasio za novu prestonicu umesto tadašnjeg grada Almatija. Po tome je Astana drugi grad po veličini u Kazahstanu, posle Almatija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Астана"
+   }
+  }
  },
  "Kork": {
   "en": "Cork",
@@ -7659,7 +8710,9 @@
   "kod": "ie",
   "lat": 51.9,
   "lon": -8.47,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27"
  },
  "Oranjestad": {
   "en": "Oranjestad",
@@ -7707,7 +8760,28 @@
   "kod": "rw",
   "lat": -1.95,
   "lon": 30.06,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kigali.webp",
+   "autor": "Emmanuelkwizera",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:High_Angle_View_Of_Kigali_City_Street_on_November_29,_2018._Emmanuel_Kwizera.jpg",
+   "w": 1200,
+   "h": 826
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Kigali, officially the City of Kigali and also known as Kigali City, is the capital, largest city, and a province-level administrative unit of Rwanda. It is located near the country's geographic centre, in a landscape of rolling hills marked by valleys and ridges connected by steep slopes. As Rwanda's primary city, Kigali is a relatively young urban centre.",
+    "izvor": "https://en.wikipedia.org/wiki/Kigali"
+   },
+   "sr": {
+    "tekst": "Kigali je glavni i najveći grad Ruande. Nalazi se blizu geografskog centra zemlje u blago brdovitom regionu, sa nizom dolina. Kao glavni grad, Kigali je relativno nov grad. Bio je ekonomski, kulturni i saobraćajni centar Ruande od osnivanja kao administrativnog uporišta 1907. godine, a postao je glavni grad zemlje pri nezavisnosti 1962. godine, preusmeravajući fokus sa Butarea.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кигали"
+   }
+  }
  },
  "Pnom Pen": {
   "en": "Phnom Penh",
@@ -7723,7 +8797,28 @@
   "kod": "ec",
   "lat": -0.18,
   "lon": -78.47,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kito.webp",
+   "autor": "Asamblea Nacional del Ecuador",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:FACHADA_ASAMBLEA_NACIONAL._QUITO,_20_DE_FEBRERO_2020._01.jpg",
+   "w": 1200,
+   "h": 585
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Quito, officially San Francisco de Quito, is the capital of Ecuador, and the province of Pichincha. Quito is in a valley on the eastern slopes of Pichincha, an active stratovolcano in the Andes. Quito's elevation of 2,850 meters makes it either the highest or the second-highest national capital city in the world.",
+    "izvor": "https://en.wikipedia.org/wiki/Quito"
+   },
+   "sr": {
+    "tekst": "San Fransisko de Kito je glavni i najveći grad Ekvadora u severozapadnoj Južnoj Americi. Nalazi se u severnom delu Ekvadora u dolini reke Gvajljabamba na istočnim padinama vulkana Pičinča, aktivnom stratovulkanu u planinama Anda. Na nadmorskoj visini od 2.850 m, izmerenoj na Trgu nezavisnosti, Kito je drugi najviši glavni grad na svetu. Površina Kita je oko 290 km².",
+    "izvor": "https://sr.wikipedia.org/wiki/Кито"
+   }
+  }
  },
  "Džakarta": {
   "en": "Jakarta",
@@ -7731,7 +8826,29 @@
   "kod": "id",
   "lat": -6.21,
   "lon": 106.85,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 13,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "dzakarta.webp",
+   "autor": "Medelam",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bundaran_Hotel_Indonesia_(2025)_(cropped).jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Jakarta, officially the Special Capital Region of Jakarta, is the capital and largest city of Indonesia, a country in Southeast Asia. The city has administrative status equivalent to a province. It lies on the northwestern coast of Java, bordering West Java and Banten and facing the Java Sea. The area around present-day Jakarta was long associated with Sunda Kelapa, the port of the Sunda Kingdom.",
+    "izvor": "https://en.wikipedia.org/wiki/Jakarta"
+   },
+   "sr": {
+    "tekst": "Džakarta glavni je i najveći grad Indonezije. Poslovne mogućnosti Džakarte, kao i mogućnosti ponude višeg životnog standarda, privlače migrante sa celog indonežanskog arhipelaga, čineći grad epicentrom mnogih zajednica i kultura. Kopnena površina grada je 664 km², sa vodenim površinama 740.28 km². Grad se nalazi u severozapadnom delu ostrva Java.",
+    "izvor": "https://sr.wikipedia.org/wiki/Џакарта"
+   }
+  }
  },
  "Džokjakarta": {
   "en": "Yogyakarta",
@@ -7739,7 +8856,29 @@
   "kod": "id",
   "lat": -7.8,
   "lon": 110.36,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 105,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "dzokjakarta.webp",
+   "autor": "Chainwit.",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Jogja_-_Tugu_Monument_(2025)_-_img_06.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Yogyakarta is the capital city of the Special Region of Yogyakarta in Indonesia, in the south-central part of the island of Java. As the only Indonesian royal city still ruled by a monarchy, Yogyakarta is regarded as an important centre for classical Javanese fine arts and culture such as ballet, batik textiles, drama, literature, music, poetry, silversmithing, visual arts, and wayang puppetry.",
+    "izvor": "https://en.wikipedia.org/wiki/Yogyakarta"
+   },
+   "sr": {
+    "tekst": "Jogjakarta grad je u istoimenom posebnom regionu na indonežanskom ostrvu Java. Grad je stecište javanske kulture i značajan turistički i univerzitetski centar. Tokom rata za nezavisnost Indonezije Jogjakarta je bila njen glavni grad. Jogjakarta je poznata kao „grad gudega“, a duž ulica mogu se naći brojni restorani specijalizovani za ovo jelo, poznati kao „gudeg kuće“.",
+    "izvor": "https://sr.wikipedia.org/wiki/Јогјакарта"
+   }
+  }
  },
  "San Luis Potosi": {
   "en": "San Luis Potosí",
@@ -7755,7 +8894,20 @@
   "kod": "ch",
   "lat": 46.02,
   "lon": 7.75,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1912,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Zermatt is a municipality in the district of Visp in the German-speaking section of the canton of Valais in Switzerland. It lies at the upper end of Mattertal at an elevation of 1,620 m, at the foot of Switzerland's highest peaks. It lies about 10 km from the over 3,292 m high Theodul Pass bordering Italy. Zermatt is the southernmost commune of the German Sprachraum.",
+    "izvor": "https://en.wikipedia.org/wiki/Zermatt"
+   },
+   "sr": {
+    "tekst": "Cermat je opština u okrugu Vispa sa nemačkim govornim područjem kantona Valis u Švajcarskoj. Grad se nalazi na gornjem kraju Matertala na nadmorskoj visini od 1.620 m, u podnožju najviših vrhova Švajcarske. Udaljen je oko 10 km od Teodulovog prolaza koji je visok 3.291,84 m i predstavlja granicu sa Italijom. Cermat je poznat po planinarenju i skijalištima u švajcarskim Alpima.",
+    "izvor": "https://sr.wikipedia.org/wiki/Цермат"
+   }
+  }
  },
  "Gold Koust": {
   "en": "Gold Coast",
@@ -7763,7 +8915,10 @@
   "kod": "au",
   "lat": -28.02,
   "lon": 153.4,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 3,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27"
  },
  "Viktorijini vodopadi": {
   "en": "Victoria Falls",
@@ -7787,7 +8942,29 @@
   "kod": "au",
   "lat": -16.92,
   "lon": 145.77,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 8,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kerns.webp",
+   "autor": "Bernard Gagnon",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cairns_(Queensland)_(cropped).jpg",
+   "w": 1200,
+   "h": 594
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Cairns is a city in the Cairns Region, Queensland, Australia, on the tropical northeast coast of Far North Queensland. The city was founded in 1876 and named after Sir William Wellington Cairns, following the discovery of gold in the Hodgkinson River. During World War II, the city became a staging ground for the Allied Forces in the Battle of the Coral Sea.",
+    "izvor": "https://en.wikipedia.org/wiki/Cairns"
+   },
+   "sr": {
+    "tekst": "Kerns je grad Australiji u saveznoj državi Kvinslend.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кернс"
+   }
+  }
  },
  "Bogota": {
   "en": "Bogotá",
@@ -7795,7 +8972,29 @@
   "kod": "co",
   "lat": 4.71,
   "lon": -74.07,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 2550,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "bogota.webp",
+   "autor": "Pedro Szekely from Los Angeles, USA",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bogota,_Colombia_(36668708290).jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Bogotá is the capital and largest city of Colombia. The city is administered as the Capital District, as well as the capital of, though not politically part of, the surrounding department of Cundinamarca. Bogotá is a territorial entity of the first order, with the same administrative status as the departments of Colombia.",
+    "izvor": "https://en.wikipedia.org/wiki/Bogotá"
+   },
+   "sr": {
+    "tekst": "Bogota je glavni grad Kolumbije i kolumbijskog departmana Kundinamarka. Administrativno ima status prestoničkog okruga Kolumbije. Po površini područja, Bogota je takođe najveće područje u Kolumbiji, a s nadmorskom visinom od 2.640 m zauzima treće mesto među svim svetskim glavnim gradovima, nakon La Paza i Kita. Kulturni život grada je na visokom nivou.",
+    "izvor": "https://sr.wikipedia.org/wiki/Богота"
+   }
+  }
  },
  "San Francisko": {
   "en": "San Francisco",
@@ -7851,7 +9050,29 @@
   "kod": "in",
   "lat": 17.39,
   "lon": 78.49,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 495,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "hajderabad.webp",
+   "autor": "iMahesh",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Durgam_cheruvu_and_Hitech_CIty.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Hyderabad is the capital and largest city of the Indian state of Telangana. It occupies 650 km2 on the Deccan Plateau along the banks of the Musi River, in the northern part of Southern India. With an average altitude of 536 m, much of Hyderabad is situated on hilly terrain around artificial lakes, including the Hussain Sagar lake, predating the city's founding, in the north of the city centre.",
+    "izvor": "https://en.wikipedia.org/wiki/Hyderabad"
+   },
+   "sr": {
+    "tekst": "Hajderabad je glavni grad indijske države Andra Pradeš i nalazi se u oblasti Telangana. Hajderabad je poznat po svojoj bogatoj istoriji, autentičnoj kulturi i arhitekturi zbog svog položaja između arijevskog severa i dravidskog juga. Hajderabad je jedno od retkih gradova gde hindusi i muslimani žive u miru vekovima.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хајдерабад_(Индија)"
+   }
+  }
  },
  "Stavanger": {
   "en": "Stavanger",
@@ -7875,7 +9096,29 @@
   "kod": "py",
   "lat": -25.26,
   "lon": -57.58,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 90,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "asunsion.webp",
+   "autor": "MosheA",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Palacio_de_los_L%C3%B3pez_Asunci%C3%B3n_2.jpg",
+   "w": 1126,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Asunción is the capital and largest city of Paraguay. The city lies on the eastern bank of the Paraguay River, immediately north northeast of the confluence where it is joined by the Pilcomayo River. The Paraguay River separates Asunción from the Occidental Region of Paraguay to the northwest, and from Argentina to the southwest. The eastern part of the city is surrounded by the Central Department.",
+    "izvor": "https://en.wikipedia.org/wiki/Asunción"
+   },
+   "sr": {
+    "tekst": "Nuestra Senjora Santa Marija de la Asunsion je glavni grad Paragvaja u Južnoj Americi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Асунсион"
+   }
+  }
  },
  "Pojak": {
   "en": "Pauillac",
@@ -7899,7 +9142,17 @@
   "kod": "in",
   "lat": 34.15,
   "lon": 77.58,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "leh.webp",
+   "autor": "Anirvan Shukla",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Leh_City_seen_from_Shanti_Stupa.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Talin": {
   "en": "Tallinn",
@@ -7955,7 +9208,29 @@
   "kod": "be",
   "lat": 51.22,
   "lon": 4.4,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 9,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "antverpen.webp",
+   "autor": "LBM1948",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Amberes;_vistas_MAS_2.jpg",
+   "w": 1200,
+   "h": 819
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Antwerp is a city and a municipality in the Flemish Region of Belgium. It is the capital and largest city of Antwerp Province, and the third-largest municipality in Belgium by area at 208.22 km2. The river Scheldt flows through Antwerp, linking it to the North Sea by the river's Westerschelde estuary. Antwerp is about 40 km north of Brussels, and about 15 km south of the Dutch border.",
+    "izvor": "https://en.wikipedia.org/wiki/Antwerp"
+   },
+   "sr": {
+    "tekst": "Antverpen ili Anvers je opština u Belgiji u regionu Flandrija u pokrajini Antverpen. Nalazi se na obali reke Šelda,88 kilometara pre ušća u Severno more. Antverpen je glavni grad istoimene pokrajine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Антверпен"
+   }
+  }
  },
  "Buenos Ajres": {
   "en": "Buenos Aires",
@@ -7963,7 +9238,29 @@
   "kod": "ar",
   "lat": -34.6,
   "lon": -58.38,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 37,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "buenos-ajres.webp",
+   "autor": "Deensel",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Puerto_Madero,_Buenos_Aires_(40689219792)_(cropped).jpg",
+   "w": 1200,
+   "h": 490
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Buenos Aires, officially the Autonomous City of Buenos Aires, is the capital and largest city of Argentina. It is located on the southwest of the Río de la Plata. Buenos Aires is classified as an Alpha− global city, according to the GaWC 2024 ranking. It is known for its preserved eclectic European architecture and rich cultural life.",
+    "izvor": "https://en.wikipedia.org/wiki/Buenos_Aires"
+   },
+   "sr": {
+    "tekst": "Buenos Ajres je glavni i najveći grad Argentine. Glavni je politički, ekonomski i kulturni centar zemlje. Druga najveća metropolitanska zona u Južnoj Americi nakon Sao Paula, smešten na južnoj obali La Plate, na jugozapadu kontinenta, grad Buenos Ajres nije deo, niti je glavni grad Provincije Buenos Ajres, već autonomni federalni distrikt.",
+    "izvor": "https://sr.wikipedia.org/wiki/Буенос_Ајрес"
+   }
+  }
  },
  "Porto": {
   "en": "Porto",
@@ -7987,7 +9284,29 @@
   "kod": "in",
   "lat": 12.97,
   "lon": 77.59,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 903,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "bangalor.webp",
+   "autor": "Gpkp",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:UB_City_towers,_Bangalore_(2025).jpg",
+   "w": 1195,
+   "h": 900
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Bengaluru, also known as Bangalore, is the capital and largest city of the southern Indian state of Karnataka. It is located towards the southern end of the Deccan Plateau, at an altitude of 900 m above sea level. The city is known as India's \"Garden City\", due to its parks and greenery. Archaeological artefacts indicate that the human settlement in the region happened as early as 4000 BCE.",
+    "izvor": "https://en.wikipedia.org/wiki/Bengaluru"
+   },
+   "sr": {
+    "tekst": "Bangalor je glavni grad indijske države Karnataka. Grad je lociran u južnoj Indiji na Dekanskom platou na nadmorskoj visini od preko 900 m, što je najviše među indijskim većim gradovima. Bangalor se smatra „Silikonskom dolinom Indije“ jer izvozi 35% indijskog izvoza softvera, koji iznosi 9 milijardi $ za celu Indiju.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бангалор"
+   }
+  }
  },
  "Kišinjev": {
   "en": "Chișinău",
@@ -7995,7 +9314,28 @@
   "kod": "md",
   "lat": 47.01,
   "lon": 28.86,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kisinjev.webp",
+   "autor": "Rodion Gavriloi",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Consiliul_Municipal_Chi%C8%99in%C4%83u_(cropped).jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Chișinău is the capital and largest city of Moldova by area and population. The city is Moldova's main industrial and commercial centre. It is situated in the middle of the country, on the river Bîc, a tributary of the Dniester. Chișinău is the most economically prosperous locality in Moldova and the country's largest transport hub.",
+    "izvor": "https://en.wikipedia.org/wiki/Chișinău"
+   },
+   "sr": {
+    "tekst": "Kišinjev je glavni grad Republike Moldavije. Grad se nalazi na Biku, pritoci Dnjestra. Podeljen je u pet administrativnih okruga i prostire se na 565 km². Osnovan je 1436. kao grad-manastir. Sve do 19. veka Kišinjev je bio malo mesto.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кишињев"
+   }
+  }
  },
  "Katmandu": {
   "en": "Kathmandu",
@@ -8003,7 +9343,29 @@
   "kod": "np",
   "lat": 27.72,
   "lon": 85.32,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1311,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "katmandu.webp",
+   "autor": "Gerd Eichmann",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kathmandu-Durbar_Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg",
+   "w": 1200,
+   "h": 743
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Kathmandu is the capital and largest city of Nepal, situated in the central part of the country within the Kathmandu Valley. The city is in Kathmandu District. Kathmandu is the main governmental, financial, industrial, and cultural centre of Nepal. The city stands at an elevation of 1,324 metres above sea level.",
+    "izvor": "https://en.wikipedia.org/wiki/Kathmandu"
+   },
+   "sr": {
+    "tekst": "Katmandu je glavni grad i najveći grad Nepala. Katmandu je političko, privredno, turističko i kulturno središte Nepala, kao i važno hinduističko i budističko hodočasničko mesto. U starom delu grada ističe se kraljevska palata Hanuman Doka sa hramom Taledžu iz 16. veka. U gradu su sačuvani brojni tradicionalni zanati.",
+    "izvor": "https://sr.wikipedia.org/wiki/Катманду"
+   }
+  }
  },
  "Lugano": {
   "en": "Lugano",
@@ -8027,7 +9389,8 @@
   "kod": "at",
   "lat": 48.41,
   "lon": 15.61,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27"
  },
  "Trento": {
   "en": "Trento",
@@ -8051,7 +9414,29 @@
   "kod": "de",
   "lat": 50.94,
   "lon": 6.96,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 50,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "keln.webp",
+   "autor": "Martin Falbisoner",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kranh%C3%A4user_Cologne,_April_2018_-01.jpg",
+   "w": 1200,
+   "h": 663
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Cologne is the fourth-most populous city of Germany and the largest city of the German state of North Rhine-Westphalia with over one million inhabitants in the city proper and over 3.1 million people in the Cologne Bonn urban region. Cologne is also part of the Rhine-Ruhr metropolitan region, the second biggest metropolitan region by GDP in the European Union.",
+    "izvor": "https://en.wikipedia.org/wiki/Cologne"
+   },
+   "sr": {
+    "tekst": "Keln grad je u nemačkoj saveznoj državi Severna Rajna-Vestfalija. Poseduje regionalnu šifru 5315000, NUTS i LOCODE. Keln se nalazi na obali reke Rajne, dve strane grada spaja sedam mostova. Keln je oko 45 km jugoistočno od Diseldorfa, prestonice Severne Rajne-Vestfalije, i 25 km severozapadno od Bona. On je najveći grad u oblastima srednjofrankonskih i ripuarskih dijalekata.",
+    "izvor": "https://sr.wikipedia.org/wiki/Келн"
+   }
+  }
  },
  "Košice": {
   "en": "Košice",
@@ -8059,7 +9444,19 @@
   "kod": "sk",
   "lat": 48.72,
   "lon": 21.26,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Košice is the largest city in eastern Slovakia. It is situated on the river Hornád at the eastern reaches of the Slovak Ore Mountains, near the border with Hungary and Ukraine.",
+    "izvor": "https://en.wikipedia.org/wiki/Košice"
+   },
+   "sr": {
+    "tekst": "Košice je drugi po veličini grad u Slovačkoj i kulturno i privredno središte istočnog dela države. Košice i upravno središte istoimenog Košičkog kraja. Košice su poznate kao slovački grad sa najvećim starim gradskim jezgrom. Košice su prvi evropski grad koji je dobio svoj grb, a 2013. proglašen je zaevropsku prestonicu kulture.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кошице"
+   }
+  }
  },
  "Katovice": {
   "en": "Katowice",
@@ -8067,7 +9464,29 @@
   "kod": "pl",
   "lat": 50.26,
   "lon": 19.02,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 282,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "katovice.webp",
+   "autor": "Rhododendrites",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Katowice_(50021).jpg",
+   "w": 1200,
+   "h": 847
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Katowice is the capital city of the Silesian Voivodeship in southern Poland and the central city of the Katowice urban area. Katowice was founded as a village in the 16th century, whereas several modern districts of Katowice were founded as villages in the Middle Ages. Throughout the mid-18th century, Katowice grew following the discovery of rich coal reserves in the area.",
+    "izvor": "https://en.wikipedia.org/wiki/Katowice"
+   },
+   "sr": {
+    "tekst": "Katovice je grad u Poljskoj u Vojvodstvu Šleskom. Nalazi se u istorijskom delu Gornje Šlezije u južnoj Poljskoj između reka Klodnica i Rava. Glavni je grad Šleskog vojvodstva. Udaljen je 70 kilometara severozapadno od Krakova. U široj regiji živi oko 3,5 miliona ljudi. Grad je poznat od 1598.. Veoma se razvio u 19. veku zahvaljujući eksploataciji kamenog uglja.",
+    "izvor": "https://sr.wikipedia.org/wiki/Катовице"
+   }
+  }
  },
  "Ajndhoven": {
   "en": "Eindhoven",
@@ -8075,7 +9494,29 @@
   "kod": "nl",
   "lat": 51.44,
   "lon": 5.48,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 19,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "ajndhoven.webp",
+   "autor": "Rosemoon",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Lichttoren_Eindhoven_1_-_Cropped.jpg",
+   "w": 1200,
+   "h": 798
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Eindhoven is a city and municipality in the Netherlands. It is the largest city in the southern province of North Brabant, and is located in the Dutch part of the Campine natural region. Eindhoven was originally located at the confluence of the Dommel and the Gender. A municipality since the 13th century, Eindhoven witnessed rapid growth starting in the 1900s by textile and tobacco industries.",
+    "izvor": "https://en.wikipedia.org/wiki/Eindhoven"
+   },
+   "sr": {
+    "tekst": "Ajndhoven je grad na jugoistoku Holandije u provinciji Severni Brabant. Grad je poznat po fudbalskom klubu PSV Ajndhoven, višestrukom prvaku Holandije, pobedniku Lige evropskih šampiona 1988. i kupa UEFA 1978.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ајндховен"
+   }
+  }
  },
  "Bregenc": {
   "en": "Bregenz",
@@ -8083,7 +9524,29 @@
   "kod": "at",
   "lat": 47.5,
   "lon": 9.75,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 519,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "bregenc.webp",
+   "autor": "Feel free to use my photos, but please mention me as the author and if",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bregenz_am_Morgen_vom_Seibel,_B%C3%B6hringer.jpg",
+   "w": 1200,
+   "h": 607
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Bregenz is the capital of Vorarlberg, the westernmost state of Austria. The city lies on the east and southeast shores of Lake Constance, the third-largest freshwater lake in Central Europe, between Switzerland in the west and Germany in the northwest and big forests in the east - the Bregenzerwald.",
+    "izvor": "https://en.wikipedia.org/wiki/Bregenz"
+   },
+   "sr": {
+    "tekst": "Bregenc grad je u Austriji, smešten u krajnje zapadnom delu države. Bregenc je, mada nije najveće naselje pokrajine Forarlberg, njen glavni grad. Bregenc je i sedište istoimenog okruga Bregenc. Sa drugih značajnim gradom pokrajine, Dornbirnom, udaljenim svega 10 km, pravi konurbaciju „Forarlberg“.",
+    "izvor": "https://sr.wikipedia.org/wiki/Брегенц"
+   }
+  }
  },
  "Viktorija": {
   "en": "Victoria, British Columbia",
@@ -8115,7 +9578,17 @@
   "kod": "my",
   "lat": 1.55,
   "lon": 110.35,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "kucing.webp",
+   "autor": "Mike86 at English Wikipedia",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kuching_Skyline.jpg",
+   "w": 491,
+   "h": 280
+  }
  },
  "Dablin": {
   "en": "Dublin",
@@ -8123,7 +9596,29 @@
   "kod": "ie",
   "lat": 53.35,
   "lon": -6.26,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 10,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "dablin.webp",
+   "autor": "瑞丽江的河水",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Dublin is the capital and largest city of Ireland. Situated on Dublin Bay at the mouth of the River Liffey, it is in the province of Leinster, and is bordered on the south by the Dublin Mountains, part of the Wicklow Mountains range. Various definitions of a metropolitan Greater Dublin Area exist.",
+    "izvor": "https://en.wikipedia.org/wiki/Dublin"
+   },
+   "sr": {
+    "tekst": "Dablin je glavni i najveći grad Republike Irske i najveći grad ostrva Irske. Dablin je istovremeno i samostalni gradski okrug u okviru države, ali je nekada bio u okviru istoimenog okruga Dablin. Dablin je privredno, kulturno i saobraćajno središte Republike Irske, a spada i u red gradova od svetskog značaja.",
+    "izvor": "https://sr.wikipedia.org/wiki/Даблин"
+   }
+  }
  },
  "Lozana": {
   "en": "Lausanne",
@@ -8139,7 +9634,29 @@
   "kod": "et",
   "lat": 9.03,
   "lon": 38.74,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 2421,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "adis-abeba.webp",
+   "autor": "Abshewaga",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Addis_in_night.jpg",
+   "w": 1200,
+   "h": 743
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Addis Ababa is the capital and largest city of Ethiopia. At an elevation of 2,355 metres, it is the fourth-highest capital city in the world and the highest capital in Africa. Addis Ababa is a highly developed and important cultural, artistic, financial and administrative center of Ethiopia.",
+    "izvor": "https://en.wikipedia.org/wiki/Addis_Ababa"
+   },
+   "sr": {
+    "tekst": "Adis Abeba je glavni i najveći grad Etiopije. Kao grad-država, Adis Abeba uživa status i grada, i države. To je mesto osnivanja i nekada redovnog zasedanja Organizacije afričkog jedinstva, a danas međunarodne organizacije Afričke unije. Takođe, u Adis Abebi je sedište Ekonomske komisije Ujedinjenih nacija za Afriku i brojnih drugih međunarodnih organizacija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Адис_Абеба"
+   }
+  }
  },
  "Amsterdam": {
   "en": "Amsterdam",
@@ -8147,7 +9664,20 @@
   "kod": "nl",
   "lat": 52.37,
   "lon": 4.9,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 6,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Amsterdam is the capital and largest city of the Netherlands. Located in the Dutch province of North Holland, Amsterdam is colloquially referred to as the \"Venice of the North\", for its large number of canals, now a UNESCO World Heritage Site. Although Amsterdam is the capital of the Netherlands, it is not the seat of government.",
+    "izvor": "https://en.wikipedia.org/wiki/Amsterdam"
+   },
+   "sr": {
+    "tekst": "Amsterdam glavni je i najveći grad u Holandiji. Osnovan je krajem 12. veka kao malo ribarsko mesto na obali reke Amstel. Danas je najveći grad u državi i finansijski i kulturni centar. Iako je glavni grad Holandije, sedište vlade ne nalazi se u Amsterdamu već u Hagu. Staro jezgro grada, jedno je od najvećih u Evropi, izgrađeno je u 17. veku. Oblik je definisan kružnim vodenim kanalima.",
+    "izvor": "https://sr.wikipedia.org/wiki/Амстердам"
+   }
+  }
  },
  "Frankfurt": {
   "en": "Frankfurt",
@@ -8155,7 +9685,29 @@
   "kod": "de",
   "lat": 50.11,
   "lon": 8.68,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 104,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "frankfurt.webp",
+   "autor": "Dr. Thomas Liptak",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Central_business_district_(2024).jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Frankfurt am Main, usually shortened to Frankfurt, is the most populous city in the German state of Hesse. Home to the European Central Bank, the city serves as one of the four institutional seats of the European Union. Frankfurt is classified by the GaWC as an Alpha world city.",
+    "izvor": "https://en.wikipedia.org/wiki/Frankfurt"
+   },
+   "sr": {
+    "tekst": "Frankfurt na Majni opština je u nemačkoj saveznoj državi Hesen. Poseduje regionalnu šifru 6412000, NUTS i LOCODE kod. Izgradnja grada se proširila daleko izvan usko povučenih prvobitnih granica. Frankfurt je i sedište Evropske centralne banke i najvažniji finansijski centar Nemačke. Kao sajamski grad, Frankfurt ima svetski značaj. Uz to je i jedan od najvažnijih saobraćajnih čvorova Evrope.",
+    "izvor": "https://sr.wikipedia.org/wiki/Франкфурт_на_Мајни"
+   }
+  }
  },
  "Lucern": {
   "en": "Lucerne",
@@ -8203,7 +9755,8 @@
   "kod": "cy",
   "lat": 34.92,
   "lon": 33.63,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-27"
  },
  "Brazilija": {
   "en": "Brasília",
@@ -8211,7 +9764,29 @@
   "kod": "br",
   "lat": -15.79,
   "lon": -47.88,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1088,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "brazilija.webp",
+   "autor": "Arturdiasr",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Planalto_Central_(cropped).jpg",
+   "w": 1200,
+   "h": 575
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Brasília is the capital city of Brazil and the Federal District. Located in the Brazilian Highlands in the country's Central-West region, it was founded by President Juscelino Kubitschek on 21 April 1960, to replace Rio de Janeiro as the national capital. Among major Latin American cities, it has the highest GDP per capita.",
+    "izvor": "https://en.wikipedia.org/wiki/Brasília"
+   },
+   "sr": {
+    "tekst": "Za naselje u opštini Beočin, videti članak: Brazilija Brazilija je federalni glavni grad Brazila i sedište Vlade Saveznog distrikta. Grad je lociran na Brazilskoj visoravni u centralno-zapadnom regionu zemlje. Grad je osnovan 21. aprila 1960, da služi kao nova nacionalna prestonica. Do 1972. ovde su preseljene sve državne institucije Brazila i strane ambasade.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бразилија"
+   }
+  }
  },
  "Firenca": {
   "en": "Florence",
@@ -8219,7 +9794,29 @@
   "kod": "it",
   "lat": 43.77,
   "lon": 11.26,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 78,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "firenca.webp",
+   "autor": "Giorgio Galeotti",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg",
+   "w": 1200,
+   "h": 801
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Florence is the capital and most populous city of the Italian region of Tuscany, and, as of 2026, with a population of 361,625, the 8th most populous city in the country. The Metropolitan Area of Florence, Prato and Pistoia, constituted in 2000 over an area of roughly 4,800 square kilometres, is home to 1.5 million people.",
+    "izvor": "https://en.wikipedia.org/wiki/Florence"
+   },
+   "sr": {
+    "tekst": "Firenca je veliki grad u centralnoj Italiji, koji je oktobra 2009. imao 371.060 stanovnika. U širem području Firenca-Prato-Pistoja živi 1,5 miliona ljudi. Firenca je glavni grad istoimenog okruga i glavni grad pokrajine Toskana. U srednjem veku Firenca je postala važno ekonomsko, kulturno i finansijsko središte.",
+    "izvor": "https://sr.wikipedia.org/wiki/Фиренца"
+   }
+  }
  },
  "Bejrut": {
   "en": "Beirut",
@@ -8227,7 +9824,29 @@
   "kod": "lb",
   "lat": 33.89,
   "lon": 35.5,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 73,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "bejrut.webp",
+   "autor": "Richardsaad75",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
+   "w": 1200,
+   "h": 657
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Beirut is the capital and largest city of Lebanon. The city is situated on a peninsula at the midpoint of Lebanon's Mediterranean coast. Beirut has been inhabited for more than 5,000 years, making it one of the oldest cities in the world. Beirut is Lebanon's seat of government and plays a central role in the Lebanese economy, with many banks and corporations based in the city.",
+    "izvor": "https://en.wikipedia.org/wiki/Beirut"
+   },
+   "sr": {
+    "tekst": "Bejrut je glavni, najveći grad i najveća luka Libana. Bejrut je komercijalni centar regiona i smatra se Parizom Bliskog istoka zbog svoje kosmopolitske atmosfere, posebno pre početka Libanskog građanskog rata. Kancelarija Ujedinjenih nacija za Ekonomska i socijalna pitanja za region Zapadne Azije smeštena je u Bejrutu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бејрут"
+   }
+  }
  },
  "Vilemstad": {
   "en": "Willemstad",
@@ -8291,7 +9910,10 @@
   "kod": "ky",
   "lat": 19.29,
   "lon": -81.38,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 6,
+  "foto_provera": "2026-12-27",
+  "opis_provera": "2026-12-27"
  },
  "Šangaj": {
   "en": "Shanghai",
@@ -8315,7 +9937,29 @@
   "kod": "us",
   "lat": 21.31,
   "lon": -157.86,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 12,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "honolulu.webp",
+   "autor": "Farragutful",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:2022_Views_from_Diamond_Head_02.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Honolulu is the capital and most populous city of the U.S. state of Hawaii, located in the Pacific Ocean. It is the county seat of the consolidated City and County of Honolulu, situated along the southeast coast of the island of Oʻahu.",
+    "izvor": "https://en.wikipedia.org/wiki/Honolulu"
+   },
+   "sr": {
+    "tekst": "Honolulu glavni i najveći je grad u američkoj saveznoj državi Havaji. Honolulu je najjužniji veliki grad u SAD. Iako se ime Honolulu odnosi na urbanu oblast na jugoistočnu obalu ostrva Oahu, grad i okrug su objedinjeni u Okrug Honolulu koji pokriva celo ostrvo. To je neinkorporirani deo i okružno sedište grada i okruga Honolulu duž južne obale ostrva Oahu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хонолулу"
+   }
+  }
  },
  "Abu Dabi": {
   "en": "Abu Dhabi",
@@ -8323,7 +9967,29 @@
   "kod": "ae",
   "lat": 24.45,
   "lon": 54.38,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 7,
+  "foto_provera": "2026-12-27",
+  "foto": {
+   "fajl": "abu-dabi.webp",
+   "autor": "Wadiia",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
+   "w": 1200,
+   "h": 659
+  },
+  "opis_provera": "2026-12-27",
+  "opis": {
+   "en": {
+    "tekst": "Abu Dhabi is the capital city of the United Arab Emirates, and of the Emirate of Abu Dhabi, the seat of the Abu Dhabi Central Capital District and the UAE's second-most populous city, after Dubai. Situated on a T-shaped island, Abu Dhabi extends into the Persian Gulf from the central-western coast of the UAE. Abu Dhabi is located on an island in the Persian Gulf, off the Central West Coast.",
+    "izvor": "https://en.wikipedia.org/wiki/Abu_Dhabi"
+   },
+   "sr": {
+    "tekst": "Abu Dabi je glavni grad Ujedinjenih Arapskih Emirata i istoimenog emirata. U Abu Dabiju se nalaze institucije saveznih organa vlasti, sedište Vlade Ujedinjenih Arapskih Emirata, dom dinastije Emiri porodice i predsednika Ujedinjenih Arapskih Emirata, koji pripada ovoj porodici.",
+    "izvor": "https://sr.wikipedia.org/wiki/Абу_Даби"
+   }
+  }
  },
  "Čijang Maj": {
   "en": "Chiang Mai",
