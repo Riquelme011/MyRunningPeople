@@ -54,6 +54,23 @@
   ]
  },
  {
+  "naziv": "57. Novogodišnja atletska trka Mrsać",
+  "datum": "2027-01-02",
+  "vreme": "11:00",
+  "grad": "Kraljevo",
+  "drzava": "rs",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:2ecef3a9-ac16-48d7-b604-c1f1a2263dac",
+  "link": "",
+  "distance": [
+   "3,4 km",
+   "6,8 km"
+  ],
+  "vrsta": "ulica",
+  "start": "",
+  "za": "57. Novogodišnja atletska trka Mrsać"
+ },
+ {
   "naziv": "BBKT 2027",
   "datum": "2027-01-10",
   "vreme": "12:00",
@@ -66,6 +83,24 @@
    "6 km",
    "12 km"
   ]
+ },
+ {
+  "naziv": "14. Šidski novogodišnji maraton",
+  "datum": "2027-01-14",
+  "vreme": "",
+  "grad": "Šid",
+  "drzava": "rs",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:82bc93fe-791f-466c-97f2-816b70ab58d3",
+  "link": "",
+  "distance": [
+   "17,3 km",
+   "32,9 km",
+   "43 km"
+  ],
+  "vrsta": "trail",
+  "start": "Sportski centar Šid (hala), Matije Gupca 3, Šid",
+  "za": "14. Šidski novogodišnji maraton"
  },
  {
   "naziv": "23. Atletski polumaraton maslenica 2027",
