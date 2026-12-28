@@ -262,7 +262,7 @@ def osvezi_opremu(danas):
     sacuvaj("oprema.json", stanje)
 
 def slike_gradova(gradovi, imena, najvise=90):
-    """Glavna fotografija članka na engleskoj Vikipediji, samo slobodne licence, uz autora."""
+    """Glavna fotografija članka na engleskoj Vikipediji, samo slobodne licence, uz autora. Ako je na članku o gradu grb, mapa ili kolaž, proba redom foto_clanci, pa znamenitosti."""
     from io import BytesIO
     from PIL import Image, ImageOps
     (P / "slike").mkdir(exist_ok=True); nove = 0
@@ -271,7 +271,7 @@ def slike_gradova(gradovi, imena, najvise=90):
         g = gradovi.get(ime)
         if not g or g.get("foto") or g.get("foto_provera", "") > (date.today() - timedelta(days=60)).isoformat() or nove >= najvise: continue
         nove += 1; g["foto_provera"] = date.today().isoformat()
-        for clanak in dict.fromkeys([g.get("foto_clanak") or g["en"], g["en"]]):
+        for clanak in dict.fromkeys([g.get("foto_clanak") or g["en"], g["en"], *g.get("foto_clanci", []), *[z["naziv_en"] for z in g["znamenitosti"][:4] if z.get("naziv_en")]]):
             try:
                 time.sleep(1); fajl = api("en.wikipedia.org", titles=clanak, prop="pageimages", piprop="name", pilicense="free").get("pageimage")
                 if not fajl or not re.search(r"\.jpe?g$", fajl, re.I): continue

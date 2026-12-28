@@ -333,6 +333,10 @@
     "naziv": "Kanjon Matka",
     "naziv_en": "Matka Canyon"
    }
+  ],
+  "foto_clanci": [
+   "Stone Bridge (Skopje)",
+   "Matka Canyon"
   ]
  },
  "Lisabon": {
@@ -1711,9 +1715,11 @@
    }
   ],
   "osm_provera": "2026-12-26",
-  "foto_provera": "2026-12-26",
   "visina": 73,
-  "opis_provera": "2026-12-26"
+  "opis_provera": "2026-12-26",
+  "foto_clanci": [
+   "Museum of Aviation (Belgrade)"
+  ]
  },
  "Petrovac na Mlavi": {
   "en": "Petrovac na Mlavi",
@@ -1730,7 +1736,6 @@
    }
   ],
   "osm_provera": "2026-12-26",
-  "foto_provera": "2026-12-26",
   "visina": 124,
   "opis_provera": "2026-12-26",
   "opis": {
@@ -1763,9 +1768,13 @@
    }
   ],
   "prikaz_en": "Crni Vrh, Bor",
-  "foto_provera": "2026-12-26",
   "visina": 364,
-  "opis_provera": "2026-12-26"
+  "opis_provera": "2026-12-26",
+  "foto_clanci": [
+   "Crni Vrh (Bor)",
+   "Bor, Serbia",
+   "Lake Bor"
+  ]
  },
  "Prijepolje": {
   "en": "Prijepolje",
@@ -2508,6 +2517,9 @@
     "naziv": "Veliki slap",
     "naziv_en": "Great Waterfall"
    }
+  ],
+  "foto_clanci": [
+   "Plitvice Lakes National Park"
   ]
  },
  "Fruška gora": {
@@ -3798,9 +3810,13 @@
    }
   ],
   "osm_provera": "2026-12-26",
-  "foto_provera": "2026-12-26",
   "visina": 235,
-  "opis_provera": "2026-12-26"
+  "opis_provera": "2026-12-26",
+  "foto_clanci": [
+   "Hrvatsko Zagorje",
+   "Gornja Stubica",
+   "Oršić Castle"
+  ]
  },
  "Zaprešić": {
   "en": "Zaprešić",
@@ -3861,7 +3877,6 @@
    }
   ],
   "osm_provera": "2026-12-26",
-  "foto_provera": "2026-12-26",
   "visina": 127,
   "opis_provera": "2026-12-26",
   "opis": {
@@ -3873,7 +3888,11 @@
     "tekst": "Zaprešić je grad u Hrvatskoj, u Zagrebačkoj županiji.",
     "izvor": "https://sr.wikipedia.org/wiki/Запрешић"
    }
-  }
+  },
+  "foto_clanci": [
+   "Zaprešić",
+   "Lužnica Castle"
+  ]
  },
  "Alikante": {
   "en": "Alicante",
@@ -4490,9 +4509,12 @@
    }
   ],
   "visina": 75,
-  "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
-  "osm_provera": "2026-12-27"
+  "osm_provera": "2026-12-27",
+  "foto_clanci": [
+   "Zasavica (bog)",
+   "Zasavica Special Nature Reserve"
+  ]
  },
  "Divčibare": {
   "en": "Divčibare",
@@ -4541,7 +4563,6 @@
   "znamenitosti": [],
   "osm_provera": "2026-12-26",
   "visina": 1242,
-  "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
@@ -4552,7 +4573,10 @@
     "tekst": "Rtanj je planina koja se nalazi u istočnoj Srbiji, oko 200 km jugoistočno od Beograda, nadomak Boljevca. Pripada Karpatskim planinama, a najviši vrh Šiljak predstavlja prirodni fenomen kraškog reljefa. Specifičan raspored stena kraškog reljefa nije uticao samo na biljni pokrivač, na vode i izvore Rtnja, već i na njegov oblik.",
     "izvor": "https://sr.wikipedia.org/wiki/Ртањ"
    }
-  }
+  },
+  "foto_clanci": [
+   "Rtanj"
+  ]
  },
  "Ovčar Banja": {
   "en": "Ovčar Banja",
@@ -4662,9 +4686,13 @@
    }
   ],
   "visina": 1176,
-  "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
-  "osm_provera": "2026-12-27"
+  "osm_provera": "2026-12-27",
+  "foto_clanci": [
+   "Tara National Park (Serbia)",
+   "Tara (Drina)",
+   "Tara (mountain)"
+  ]
  },
  "Stara planina": {
   "en": "Stara planina",
@@ -4681,9 +4709,13 @@
    }
   ],
   "visina": 1309,
-  "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
-  "osm_provera": "2026-12-27"
+  "osm_provera": "2026-12-27",
+  "foto_clanci": [
+   "Stara Planina Nature Park",
+   "Midžor",
+   "Balkan Mountains"
+  ]
  },
  "Gledićke planine": {
   "en": "Gledićke planine",
@@ -4825,7 +4857,6 @@
   ],
   "osm_provera": "2026-12-26",
   "visina": 76,
-  "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
@@ -4836,7 +4867,12 @@
     "tekst": "Bečej je gradsko naselje u Srbiji i sedište istoimene opštine u Južnobačkom upravnom okrugu. Ekonomski je centar na srednjem toku Tise kroz Srbiju. Nalazi se na važnom putu koji povezuje Novi Sad i Suboticu. Grad se prvi put spominje 1091. godine.",
     "izvor": "https://sr.wikipedia.org/wiki/Бечеј"
    }
-  }
+  },
+  "foto_clanci": [
+   "Bečej",
+   "Bogdan Dunđerski",
+   "Fantast Castle"
+  ]
  },
  "Crepaja": {
   "en": "Crepaja",
@@ -4847,7 +4883,6 @@
   "znamenitosti": [],
   "osm_provera": "2026-12-26",
   "visina": 77,
-  "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
@@ -4888,7 +4923,6 @@
   ],
   "osm_provera": "2026-12-26",
   "visina": 359,
-  "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
@@ -4899,7 +4933,11 @@
     "tekst": "Goražde je gradsko naselje i sjedište istoimenog grada u istočnom dijelu Federacije Bosne i Hercegovine. Glavni je grad Bosansko-podrinjskog kantona. Nalazi se na obali reke Drine.",
     "izvor": "https://sr.wikipedia.org/wiki/Горажде"
    }
-  }
+  },
+  "foto_clanci": [
+   "Goražde",
+   "Drina"
+  ]
  },
  "Ilidža": {
   "en": "Ilidža",
@@ -5337,8 +5375,11 @@
   ],
   "osm_provera": "2026-12-26",
   "visina": 841,
-  "foto_provera": "2026-12-26",
-  "opis_provera": "2026-12-26"
+  "opis_provera": "2026-12-26",
+  "foto_clanci": [
+   "Pale, Bosnia and Herzegovina",
+   "Jahorina"
+  ]
  },
  "Prilep": {
   "en": "Prilep",
@@ -5431,7 +5472,6 @@
   ],
   "osm_provera": "2026-12-26",
   "visina": 81,
-  "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
@@ -5442,7 +5482,11 @@
     "tekst": "Senta je gradsko naselje u Srbiji i sedište istoimene opštine u Severnobanatskom upravnom okrugu.",
     "izvor": "https://sr.wikipedia.org/wiki/Сента"
    }
-  }
+  },
+  "foto_clanci": [
+   "Senta",
+   "Senta City Hall"
+  ]
  },
  "Sombor": {
   "en": "Sombor",
@@ -5757,7 +5801,6 @@
    }
   ],
   "visina": 348,
-  "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
@@ -5769,7 +5812,11 @@
     "izvor": "https://sr.wikipedia.org/wiki/Вишеград"
    }
   },
-  "osm_provera": "2026-12-27"
+  "osm_provera": "2026-12-27",
+  "foto_clanci": [
+   "Mehmed Paša Sokolović Bridge",
+   "Andrićgrad"
+  ]
  },
  "Vranje": {
   "en": "Vranje",
@@ -5900,7 +5947,6 @@
    }
   ],
   "visina": 328,
-  "foto_provera": "2026-12-26",
   "opis_provera": "2026-12-26",
   "opis": {
    "en": {
@@ -5912,7 +5958,12 @@
     "izvor": "https://sr.wikipedia.org/wiki/Зеница_(град)"
    }
   },
-  "osm_provera": "2026-12-27"
+  "osm_provera": "2026-12-27",
+  "foto_clanci": [
+   "Zenica",
+   "Vranduk Fortress",
+   "Vranduk, Zenica"
+  ]
  },
  "Bobija": {
   "en": "Bobija",
@@ -6173,7 +6224,6 @@
   ],
   "osm_provera": "2026-12-27",
   "visina": 183,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -6184,7 +6234,11 @@
     "tekst": "Mionica je gradsko naselje u Srbiji i sedište istoimene opštine u Kolubarskom upravnom okrugu.",
     "izvor": "https://sr.wikipedia.org/wiki/Мионица"
    }
-  }
+  },
+  "foto_clanci": [
+   "Mionica",
+   "Divčibare"
+  ]
  },
  "Mokra Gora": {
   "en": "Mokra Gora",
@@ -7282,8 +7336,12 @@
   ],
   "osm_provera": "2026-12-27",
   "visina": 12,
-  "foto_provera": "2026-12-27",
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "foto_clanci": [
+   "Mérida, Yucatán",
+   "Mérida Cathedral",
+   "Paseo de Montejo"
+  ]
  },
  "Doha": {
   "en": "Doha",
@@ -7522,7 +7580,6 @@
    }
   ],
   "visina": 15,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -7534,7 +7591,12 @@
     "izvor": "https://sr.wikipedia.org/wiki/Хонгконг"
    }
   },
-  "osm_provera": "2026-12-27"
+  "osm_provera": "2026-12-27",
+  "foto_clanci": [
+   "Victoria Harbour",
+   "Victoria Peak",
+   "Central, Hong Kong"
+  ]
  },
  "Mumbaj": {
   "en": "Mumbai",
@@ -7663,7 +7725,6 @@
    }
   ],
   "visina": 3,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -7675,7 +7736,12 @@
     "izvor": "https://sr.wikipedia.org/wiki/Дубаи"
    }
   },
-  "osm_provera": "2026-12-27"
+  "osm_provera": "2026-12-27",
+  "foto_clanci": [
+   "Burj Khalifa",
+   "Dubai Marina",
+   "Downtown Dubai"
+  ]
  },
  "Buriram": {
   "en": "Buriram",
@@ -8320,9 +8386,12 @@
   "lon": 37.34,
   "znamenitosti": [],
   "visina": 805,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
-  "osm_provera": "2026-12-27"
+  "osm_provera": "2026-12-27",
+  "foto_clanci": [
+   "Mount Kilimanjaro",
+   "Moshi, Tanzania"
+  ]
  },
  "Kaskais": {
   "en": "Cascais",
@@ -8582,7 +8651,6 @@
   "lon": 38.48,
   "znamenitosti": [],
   "visina": 1711,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -8590,7 +8658,11 @@
     "izvor": "https://en.wikipedia.org/wiki/Hawassa"
    }
   },
-  "osm_provera": "2026-12-27"
+  "osm_provera": "2026-12-27",
+  "foto_clanci": [
+   "Lake Hawassa",
+   "Lake Awasa"
+  ]
  },
  "Ostin": {
   "en": "Austin",
@@ -8672,9 +8744,13 @@
    }
   ],
   "visina": 146,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
-  "osm_provera": "2026-12-27"
+  "osm_provera": "2026-12-27",
+  "foto_clanci": [
+   "Texas State Capitol",
+   "Lady Bird Lake",
+   "Downtown Austin"
+  ]
  },
  "Kjoto": {
   "en": "Kyoto",
@@ -9419,7 +9495,6 @@
   "lat": 35.87,
   "lon": 128.6,
   "znamenitosti": [],
-  "foto_provera": "2026-12-27",
   "osm_provera": "2026-12-27",
   "visina": 50,
   "opis_provera": "2026-12-27",
@@ -9432,7 +9507,12 @@
     "tekst": "Tegu je sa 2.461.002 stanovnika četvrti po veličini grad Južne Koreje. Nalazi se na jugoistoku zemlje i regionalni je administrativni, privredni i kulturni centar. Tegu je glavni grad korejske provincije Severni Kjonsan, ali joj sam ne pripada, već ima status autonomnog grada.",
     "izvor": "https://sr.wikipedia.org/wiki/Тегу"
    }
-  }
+  },
+  "foto_clanci": [
+   "Palgongsan",
+   "Donghwasa",
+   "Dalseong Park"
+  ]
  },
  "Nju Delhi": {
   "en": "New Delhi",
@@ -9653,7 +9733,6 @@
    }
   ],
   "visina": 174,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -9665,7 +9744,11 @@
     "izvor": "https://sr.wikipedia.org/wiki/Вијентијан"
    }
   },
-  "osm_provera": "2026-12-27"
+  "osm_provera": "2026-12-27",
+  "foto_clanci": [
+   "Patuxai",
+   "Pha That Luang"
+  ]
  },
  "Nagoja": {
   "en": "Nagoya",
@@ -9911,7 +9994,6 @@
   "lat": 38.91,
   "lon": -77.04,
   "znamenitosti": [],
-  "foto_provera": "2026-12-27",
   "visina": 33,
   "opis_provera": "2026-12-27",
   "opis": {
@@ -9923,7 +10005,13 @@
     "tekst": "Vašington, Okrug Kolumbija, formalno Okrug Kolumbija, je glavni grad i federalni okrug Sjedinjenih Američkih Država. Grad se nalazi na reci Potomak, preko puta Virdžinije, i deli kopnene granice sa Merilendom na severu i istoku. Ime je dobio po Džordžu Vašingtonu, prvom predsedniku Sjedinjenih Američkih Država, dok je distrikt nazvan po Kolumbiji, ženskoj personifikaciji nacije.",
     "izvor": "https://sr.wikipedia.org/wiki/Вашингтон"
    }
-  }
+  },
+  "foto_clanci": [
+   "United States Capitol",
+   "Lincoln Memorial",
+   "National Mall",
+   "Washington Monument"
+  ]
  },
  "Seul": {
   "en": "Seoul",
@@ -10022,7 +10110,6 @@
   "lat": 6.93,
   "lon": 79.85,
   "znamenitosti": [],
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -10034,7 +10121,13 @@
     "izvor": "https://sr.wikipedia.org/wiki/Коломбо"
    }
   },
-  "visina": 7
+  "visina": 7,
+  "foto_clanci": [
+   "Galle Face Green",
+   "Colombo Fort (Sri Lanka)",
+   "Gangaramaya Temple",
+   "Lotus Tower"
+  ]
  },
  "Fes": {
   "en": "Fez",
@@ -10044,8 +10137,12 @@
   "lon": -5.0,
   "znamenitosti": [],
   "visina": 409,
-  "foto_provera": "2026-12-27",
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "foto_clanci": [
+   "Fes el Bali",
+   "Chouara Tannery",
+   "Bab Bou Jeloud"
+  ]
  },
  "Antalija": {
   "en": "Antalya",
@@ -10566,7 +10663,6 @@
    }
   ],
   "visina": 24,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -10577,7 +10673,10 @@
     "tekst": "Patra ili Patras je treći po veličini grad u Grčkoj i glavni grad periferije Zapadna Grčka, okruga Ahaja i opštine Patra/Patras. Smješten je u sjevernom dijelu poluostrva Peloponez, na obali Patraskog zaliva, 215 kilometara zapadno od prestonice Atine. Patras je proglašen za Evropski grad kulture 2006. Ovde se nalazi KK Promiteas Patra.",
     "izvor": "https://sr.wikipedia.org/wiki/Патра"
    }
-  }
+  },
+  "foto_clanci": [
+   "Rio–Antirrio Bridge"
+  ]
  },
  "Enshede": {
   "en": "Enschede",
@@ -10767,8 +10866,10 @@
   "lon": 138.18,
   "znamenitosti": [],
   "visina": 367,
-  "foto_provera": "2026-12-27",
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "foto_clanci": [
+   "Zenkō-ji"
+  ]
  },
  "Padova": {
   "en": "Padua",
@@ -10867,9 +10968,14 @@
     "foto_provera": "2026-12-27"
    }
   ],
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
-  "visina": 40
+  "visina": 40,
+  "foto_clanci": [
+   "Medieval City of Rhodes",
+   "Fortifications of Rhodes",
+   "Mandraki Harbour",
+   "Rhodes (city)"
+  ]
  },
  "Rimini": {
   "en": "Rimini",
@@ -11290,7 +11396,6 @@
   "lon": -5.93,
   "znamenitosti": [],
   "visina": 9,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -11301,7 +11406,12 @@
     "tekst": "Belfast je grad u Ujedinjenom Kraljevstvu u Severnoj Irskoj. Grad je smešten na ušću reke Lagan i nalazi se na mestu idealnom za trgovinu koja je proslavila Belfast. Okružuju ga brda Kastlre i Antrim. Grad leži na granici okruga Antrim i Daun. Najveći je grad u Severnoj Irskoj i u provinciji Alster, a drugi je po veličini grad na Irskom ostrvu posle Dablina.",
     "izvor": "https://sr.wikipedia.org/wiki/Белфаст"
    }
-  }
+  },
+  "foto_clanci": [
+   "Belfast City Hall",
+   "Titanic Belfast",
+   "Queen's University Belfast"
+  ]
  },
  "Mendosa": {
   "en": "Mendoza",
@@ -11311,8 +11421,12 @@
   "lon": -68.84,
   "znamenitosti": [],
   "visina": 776,
-  "foto_provera": "2026-12-27",
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "foto_clanci": [
+   "Mendoza, Argentina",
+   "General San Martín Park",
+   "Aconcagua"
+  ]
  },
  "Toronto": {
   "en": "Toronto",
@@ -11768,14 +11882,18 @@
   "lon": 86.71,
   "znamenitosti": [],
   "visina": 3500,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
     "tekst": "Namche Bazaar is a town in Ward 5 of Khumbu Pasanglhamu Rural Municipality in Solukhumbu District of Koshi Province in northeastern Nepal. It is located within the Khumbu area at 3,440 metres at its low point, populating the sides of a hill. Most Sherpa in the tourism business hail from the Namche area. Namche is also the main trading center and hub for the Lanjey region.",
     "izvor": "https://en.wikipedia.org/wiki/Namche_Bazaar"
    }
-  }
+  },
+  "foto_clanci": [
+   "Namche Bazaar",
+   "Ama Dablam",
+   "Sagarmatha National Park"
+  ]
  },
  "Otava": {
   "en": "Ottawa",
@@ -11904,9 +12022,13 @@
   "lat": 51.9,
   "lon": -8.47,
   "znamenitosti": [],
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
-  "visina": 6
+  "visina": 6,
+  "foto_clanci": [
+   "Cork (city)",
+   "Saint Fin Barre's Cathedral",
+   "St. Patrick's Street"
+  ]
  },
  "Oranjestad": {
   "en": "Oranjestad",
@@ -11916,7 +12038,6 @@
   "lon": -70.03,
   "znamenitosti": [],
   "visina": 7,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -11927,7 +12048,12 @@
     "tekst": "Oranjestad je glavni grad nizozemskog karipskog ostrva Aruba, koji njegovi stanovnici skraćeno nazivaju Plaja. Oranjestad se nalazi na južnoj obali blizu zapadnog kraja ostrva zemlje. Naziv je dobio prema holandskoj kraljevskoj porodici. Nalazi se u zavetrini na jugozapadnoj strani ostrva.",
     "izvor": "https://sr.wikipedia.org/wiki/Орањестад"
    }
-  }
+  },
+  "foto_clanci": [
+   "Oranjestad, Aruba",
+   "Eagle Beach",
+   "Fort Zoutman"
+  ]
  },
  "Toršavn": {
   "en": "Tórshavn",
@@ -12227,7 +12353,6 @@
   "lon": 7.75,
   "znamenitosti": [],
   "visina": 1912,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -12238,7 +12363,11 @@
     "tekst": "Cermat je opština u okrugu Vispa sa nemačkim govornim područjem kantona Valis u Švajcarskoj. Grad se nalazi na gornjem kraju Matertala na nadmorskoj visini od 1.620 m, u podnožju najviših vrhova Švajcarske. Udaljen je oko 10 km od Teodulovog prolaza koji je visok 3.291,84 m i predstavlja granicu sa Italijom. Cermat je poznat po planinarenju i skijalištima u švajcarskim Alpima.",
     "izvor": "https://sr.wikipedia.org/wiki/Цермат"
    }
-  }
+  },
+  "foto_clanci": [
+   "Matterhorn",
+   "Zermatt"
+  ]
  },
  "Gold Koust": {
   "en": "Gold Coast",
@@ -12248,8 +12377,12 @@
   "lon": 153.4,
   "znamenitosti": [],
   "visina": 3,
-  "foto_provera": "2026-12-27",
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "foto_clanci": [
+   "Surfers Paradise, Queensland",
+   "Gold Coast, Queensland",
+   "Burleigh Heads, Queensland"
+  ]
  },
  "Viktorijini vodopadi": {
   "en": "Victoria Falls",
@@ -12259,7 +12392,6 @@
   "lon": 25.83,
   "znamenitosti": [],
   "visina": 930,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -12270,7 +12402,10 @@
     "tekst": "Viktorijini vodopadi spadaju među najlepše vodopade na svetu. Nalaze se na Zambeziji, graničnoj reci između Zambije i Zimbabvea. Vodopadi su široki preko 1,5 km sa padom od 128 metara. Dejvid Livingston, škotski istraživač, otkrio je vodopade 1855. godine i nazvao ih po kraljici Viktoriji, iako je lokalno ime vodopada “Dim koji grmi”.",
     "izvor": "https://sr.wikipedia.org/wiki/Викторијини_водопади"
    }
-  }
+  },
+  "foto_clanci": [
+   "Victoria Falls"
+  ]
  },
  "Sankt Peterburg": {
   "en": "Saint Petersburg",
@@ -12279,7 +12414,6 @@
   "lat": 59.93,
   "lon": 30.34,
   "znamenitosti": [],
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -12291,7 +12425,13 @@
     "izvor": "https://sr.wikipedia.org/wiki/Санкт_Петербург"
    }
   },
-  "visina": 19
+  "visina": 19,
+  "foto_clanci": [
+   "Palace Square",
+   "Winter Palace",
+   "Church of the Savior on Blood",
+   "Saint Isaac's Cathedral"
+  ]
  },
  "Kerns": {
   "en": "Cairns",
@@ -12867,8 +13007,12 @@
   "lon": -1.61,
   "znamenitosti": [],
   "visina": 47,
-  "foto_provera": "2026-12-27",
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "foto_clanci": [
+   "Tyne Bridge",
+   "Gateshead Millennium Bridge",
+   "Quayside"
+  ]
  },
  "Oslo": {
   "en": "Oslo",
@@ -12997,7 +13141,6 @@
   "lat": 46.06,
   "lon": 13.24,
   "znamenitosti": [],
-  "foto_provera": "2026-12-27",
   "visina": 106,
   "opis_provera": "2026-12-27",
   "opis": {
@@ -13009,7 +13152,12 @@
     "tekst": "Udine je važan grad u severnoj Italiji. Grad je središte istoimenog okruga Udine i drugi je po značaju grad u okviru italijanske pokrajine Furlanija-Julijska krajina. Grad Udine je središte istorijske oblasti Frijuli i glavno mesto gde se priča frijulski jezik.",
     "izvor": "https://sr.wikipedia.org/wiki/Удине"
    }
-  }
+  },
+  "foto_clanci": [
+   "Udine Castle",
+   "Piazza della Libertà, Udine",
+   "Udine Cathedral"
+  ]
  },
  "Bangalor": {
   "en": "Bengaluru",
@@ -13139,7 +13287,6 @@
   "lon": 10.4,
   "znamenitosti": [],
   "visina": 11,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -13150,7 +13297,12 @@
     "tekst": "Odense je treći po veličini grad u Danskoj i najveći grad na ostrvu Fin. Grad je najveći grad pokrajine Južne Danske, gde sa okolnim naseljima čini jednu od opština, Opštinu Odense. Odense je poznat po svom najpoznatijem žitelju, čuvenom piscu Hansu Kristijanu Andersenu.",
     "izvor": "https://sr.wikipedia.org/wiki/Оденсе"
    }
-  }
+  },
+  "foto_clanci": [
+   "St. Canute's Cathedral, Odense",
+   "Odense City Hall",
+   "Funen Village"
+  ]
  },
  "Krems": {
   "en": "Krems",
@@ -13159,9 +13311,13 @@
   "lat": 48.41,
   "lon": 15.61,
   "znamenitosti": [],
-  "foto_provera": "2026-12-27",
   "visina": 194,
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "foto_clanci": [
+   "Krems an der Donau",
+   "Wachau",
+   "Dürnstein"
+  ]
  },
  "Trento": {
   "en": "Trento",
@@ -13260,7 +13416,6 @@
   "lat": 48.72,
   "lon": 21.26,
   "znamenitosti": [],
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -13272,7 +13427,12 @@
     "izvor": "https://sr.wikipedia.org/wiki/Кошице"
    }
   },
-  "visina": 204
+  "visina": 204,
+  "foto_clanci": [
+   "St. Elisabeth Cathedral",
+   "State Theatre (Košice)",
+   "Hlavná ulica (Košice)"
+  ]
  },
  "Katovice": {
   "en": "Katowice",
@@ -13457,8 +13617,12 @@
    }
   ],
   "visina": 0,
-  "foto_provera": "2026-12-27",
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "foto_clanci": [
+   "Palma Cathedral",
+   "Bellver Castle",
+   "Royal Palace of La Almudaina"
+  ]
  },
  "Kučing": {
   "en": "Kuching",
@@ -13528,7 +13692,6 @@
   "lon": 6.63,
   "znamenitosti": [],
   "visina": 436,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -13539,7 +13702,12 @@
     "tekst": "Lozana je grad u Švajcarskoj, četvrti po veličini u državi. Lozana je i glavni grad i najveće naselje istoimenog Kantona Vo. To je grad na brdovitom predelu, smešten na obali Ženevskog jezera, otprilike na pola puta između planina Jura i Alpa, nasuprot grada Evian le Ben sa druge strane jezera.",
     "izvor": "https://sr.wikipedia.org/wiki/Лозана"
    }
-  }
+  },
+  "foto_clanci": [
+   "Lausanne Cathedral",
+   "Ouchy",
+   "Olympic Museum"
+  ]
  },
  "Adis Abeba": {
   "en": "Addis Ababa",
@@ -13579,7 +13747,6 @@
   "lon": 4.9,
   "znamenitosti": [],
   "visina": 6,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -13590,7 +13757,13 @@
     "tekst": "Amsterdam glavni je i najveći grad u Holandiji. Osnovan je krajem 12. veka kao malo ribarsko mesto na obali reke Amstel. Danas je najveći grad u državi i finansijski i kulturni centar. Iako je glavni grad Holandije, sedište vlade ne nalazi se u Amsterdamu već u Hagu. Staro jezgro grada, jedno je od najvećih u Evropi, izgrađeno je u 17. veku. Oblik je definisan kružnim vodenim kanalima.",
     "izvor": "https://sr.wikipedia.org/wiki/Амстердам"
    }
-  }
+  },
+  "foto_clanci": [
+   "Canals of Amsterdam",
+   "Rijksmuseum",
+   "Prinsengracht",
+   "Keizersgracht"
+  ]
  },
  "Frankfurt": {
   "en": "Frankfurt",
@@ -13834,7 +14007,6 @@
     }
    }
   ],
-  "foto_provera": "2026-12-27",
   "visina": 4,
   "opis_provera": "2026-12-27",
   "opis": {
@@ -13846,7 +14018,12 @@
     "tekst": "Larnaka je treći po veličini i značaju grad na Kipru, na njegovoj jugoistočnoj obali. Pored grada se nalazi najveći međunarodni aerodrom Kipra — Međunarodni aerodrom Larnaka. U antička vremena Larnaka se zvala Kition, a biblijsko ime grada Kitim se koristilo za celi Kipar.",
     "izvor": "https://sr.wikipedia.org/wiki/Ларнака"
    }
-  }
+  },
+  "foto_clanci": [
+   "Hala Sultan Tekke",
+   "Larnaca Salt Lake",
+   "Larnaca Castle"
+  ]
  },
  "Brazilija": {
   "en": "Brasília",
@@ -14018,7 +14195,6 @@
   "lon": 39.2,
   "znamenitosti": [],
   "visina": 10,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -14029,7 +14205,12 @@
     "tekst": "Zanzibar je polu-autonomna oblast i ostrvo u Indijskom okeanu uz istočnu obalu Afrike, koje je sastavni deo Tanzanije. Najveći grad ovog ostrva je istoimeni Zanzibar i nalazi se na zapadnom delu ostrva. U okviru njega je Stoun Taun. Ostrvo Zanzibar je administrativno podeljeno na tri regiona: severni, južni i zapadni. U sastav ove oblasti, pored Zanzibara, ulazi i ostrvo Pemba i niz manjih ostrva.",
     "izvor": "https://sr.wikipedia.org/wiki/Занзибар"
    }
-  }
+  },
+  "foto_clanci": [
+   "Stone Town",
+   "Nungwi",
+   "Zanzibar City"
+  ]
  },
  "Sijetl": {
   "en": "Seattle",
@@ -14128,9 +14309,13 @@
   "lat": 9.93,
   "lon": -84.08,
   "znamenitosti": [],
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
-  "visina": 1154
+  "visina": 1154,
+  "foto_clanci": [
+   "National Theatre of Costa Rica",
+   "San José, Costa Rica",
+   "La Sabana Metropolitan Park"
+  ]
  },
  "Negril": {
   "en": "Negril",
@@ -14166,8 +14351,13 @@
   "lon": -81.38,
   "znamenitosti": [],
   "visina": 6,
-  "foto_provera": "2026-12-27",
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "foto_clanci": [
+   "George Town, Penang",
+   "Kek Lok Si",
+   "Penang Hill",
+   "Khoo Kongsi"
+  ]
  },
  "Šangaj": {
   "en": "Shanghai",
@@ -14325,7 +14515,11 @@
   "kod": "jp",
   "lat": 43.06,
   "lon": 141.35,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Odori Park",
+   "Sapporo Clock Tower"
+  ]
  },
  "Čengdu": {
   "en": "Chengdu",
@@ -14333,7 +14527,11 @@
   "kod": "cn",
   "lat": 30.57,
   "lon": 104.07,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Anshun Bridge",
+   "Jinli"
+  ]
  },
  "Hanoj": {
   "en": "Hanoi",
@@ -14341,7 +14539,11 @@
   "kod": "vn",
   "lat": 21.03,
   "lon": 105.85,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Hoàn Kiếm Lake",
+   "Temple of Literature, Hanoi"
+  ]
  },
  "Kanazava": {
   "en": "Kanazawa",
@@ -14349,7 +14551,11 @@
   "kod": "jp",
   "lat": 36.56,
   "lon": 136.66,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Kenroku-en",
+   "Kanazawa Castle"
+  ]
  },
  "Kuala Lumpur": {
   "en": "Kuala Lumpur",
@@ -14357,7 +14563,11 @@
   "kod": "my",
   "lat": 3.14,
   "lon": 101.69,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Petronas Towers",
+   "Merdeka Square, Kuala Lumpur"
+  ]
  },
  "Minhen": {
   "en": "Munich",
@@ -14365,7 +14575,12 @@
   "kod": "de",
   "lat": 48.14,
   "lon": 11.58,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Marienplatz",
+   "Nymphenburg Palace",
+   "Olympiapark, Munich"
+  ]
  },
  "Jerevan": {
   "en": "Yerevan",
@@ -14373,7 +14588,11 @@
   "kod": "am",
   "lat": 40.18,
   "lon": 44.51,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Republic Square, Yerevan",
+   "Yerevan Cascade"
+  ]
  },
  "Hangdžou": {
   "en": "Hangzhou",
@@ -14381,7 +14600,10 @@
   "kod": "cn",
   "lat": 30.27,
   "lon": 120.16,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "West Lake"
+  ]
  },
  "Kobe": {
   "en": "Kobe",
@@ -14389,7 +14611,11 @@
   "kod": "jp",
   "lat": 34.69,
   "lon": 135.2,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Port of Kobe",
+   "Meriken Park"
+  ]
  },
  "Havana": {
   "en": "Havana",
@@ -14397,7 +14623,12 @@
   "kod": "cu",
   "lat": 23.11,
   "lon": -82.37,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Malecón, Havana",
+   "Old Havana",
+   "El Capitolio"
+  ]
  },
  "Okland": {
   "en": "Auckland",
@@ -14405,7 +14636,11 @@
   "kod": "nz",
   "lat": -36.85,
   "lon": 174.76,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Sky Tower (Auckland)",
+   "Auckland Harbour Bridge"
+  ]
  },
  "Kuvajt": {
   "en": "Kuwait City",
@@ -14413,7 +14648,10 @@
   "kod": "kw",
   "lat": 29.38,
   "lon": 47.98,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Kuwait Towers"
+  ]
  },
  "Magelang": {
   "en": "Magelang",
@@ -14421,7 +14659,10 @@
   "kod": "id",
   "lat": -7.48,
   "lon": 110.22,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Borobudur"
+  ]
  },
  "Singapur": {
   "en": "Singapore",
@@ -14429,7 +14670,11 @@
   "kod": "sg",
   "lat": 1.29,
   "lon": 103.85,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Marina Bay, Singapore",
+   "Marina Bay Sands"
+  ]
  },
  "Fukuoka": {
   "en": "Fukuoka",
@@ -14437,7 +14682,11 @@
   "kod": "jp",
   "lat": 33.59,
   "lon": 130.4,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Ohori Park",
+   "Fukuoka Castle"
+  ]
  },
  "Guangdžou": {
   "en": "Guangzhou",
@@ -14445,7 +14694,11 @@
   "kod": "cn",
   "lat": 23.13,
   "lon": 113.26,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Canton Tower",
+   "Zhujiang New Town"
+  ]
  },
  "Ho Ši Min": {
   "en": "Ho Chi Minh City",
@@ -14453,7 +14706,11 @@
   "kod": "vn",
   "lat": 10.78,
   "lon": 106.7,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Ho Chi Minh City Hall",
+   "Notre-Dame Cathedral Basilica of Saigon"
+  ]
  },
  "Makao": {
   "en": "Macao",
@@ -14461,7 +14718,11 @@
   "kod": "mo",
   "lat": 22.2,
   "lon": 113.55,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_clanci": [
+   "Ruins of Saint Paul's",
+   "Senado Square"
+  ]
  },
  "Kravica, Bratunac": {
   "en": "Kravica, Bratunac",
@@ -14471,7 +14732,6 @@
   "lon": 19.2,
   "znamenitosti": [],
   "visina": 464,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27"
  },
  "Apatin": {
@@ -15118,7 +15378,6 @@
    }
   ],
   "visina": 16,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -15129,7 +15388,12 @@
     "tekst": "Trevizo grad je u severoistočnoj Italiji. Grad je središte istoimenog okruga Trevizo u okviru italijanske pokrajine Veneto. Grad Trevizo poznat je kao sedište poznate kompanije Beneton.",
     "izvor": "https://sr.wikipedia.org/wiki/Тревизо"
    }
-  }
+  },
+  "foto_clanci": [
+   "Piazza dei Signori (Treviso)",
+   "Treviso Cathedral",
+   "Sile (river)"
+  ]
  },
  "Piza": {
   "en": "Pisa",
@@ -15241,7 +15505,6 @@
    }
   ],
   "visina": 29,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -15252,7 +15515,12 @@
     "tekst": "Palermo je peti po veličini grad Italije, središte Okruga Palermo, glavni grad istoimene pokrajine i autonomne regije Sicilije u jugozapadnoj Italiji. Palermo je poznat kao središte Sicilije i važno uporište italijanske mafije.",
     "izvor": "https://sr.wikipedia.org/wiki/Палермо"
    }
-  }
+  },
+  "foto_clanci": [
+   "Palermo Cathedral",
+   "Teatro Massimo",
+   "Mondello"
+  ]
  },
  "Palmanova": {
   "en": "Palmanova",
@@ -15273,7 +15541,6 @@
    }
   ],
   "visina": 28,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -15284,7 +15551,11 @@
     "tekst": "Palmanova grad je u severoistočnoj Italiji. To je poznati gradić okruga Udine u okviru italijanske pokrajine Furlanija-Julijska krajina. Palmanova je poznata kao jedini po načelima renesanse potpuno izveden grad na svetu. Grad ima idealni oblik pravilnog devetougla sa prostranim trgom u samom geometrijskom središtu.",
     "izvor": "https://sr.wikipedia.org/wiki/Палманова"
    }
-  }
+  },
+  "foto_clanci": [
+   "Palmanova",
+   "Venetian Works of Defence between the 16th and 17th centuries: Stato da Terra – western Stato da Mar"
+  ]
  },
  "Komo": {
   "en": "Como",
@@ -15502,7 +15773,6 @@
    }
   ],
   "visina": 170,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -15513,7 +15783,11 @@
     "tekst": "Granoljers grad je u Španiji u autonomnoj zajednici Katalonija u pokrajini Barselona.",
     "izvor": "https://sr.wikipedia.org/wiki/Гранољерс"
    }
-  }
+  },
+  "foto_clanci": [
+   "Granollers",
+   "Porxada de Granollers"
+  ]
  },
  "Las Palmas": {
   "en": "Las Palmas de Gran Canaria",
@@ -15594,7 +15868,6 @@
    }
   ],
   "visina": 37,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -15605,7 +15878,12 @@
     "tekst": "Kasteljon de la Plana grad je u španskoj autonomnoj zajednici Valensija i glavni je grad istoimene pokrajine Kasteljon.",
     "izvor": "https://sr.wikipedia.org/wiki/Кастељон_де_ла_Плана"
    }
-  }
+  },
+  "foto_clanci": [
+   "Co-cathedral of Saint Mary (Castelló de la Plana)",
+   "Castellón de la Plana",
+   "Desert de les Palmes"
+  ]
  },
  "Mursija": {
   "en": "Murcia",
@@ -16190,7 +16468,6 @@
    }
   ],
   "visina": 445,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -16201,7 +16478,13 @@
     "tekst": "Pamplona ili na baskijskom, Irunja je glavni grad španske jednopokrajinalne autonomne zajednice Navara i nalazi se u centralnom delu kotline Pamplona. Prostire se na obe obale reke Arga. Pamplona je finansijski i administrativni centar Navare.",
     "izvor": "https://sr.wikipedia.org/wiki/Памплона"
    }
-  }
+  },
+  "foto_clanci": [
+   "Plaza del Castillo",
+   "Pamplona Cathedral",
+   "Citadel of Pamplona",
+   "Pamplona City Hall"
+  ]
  },
  "Formentera": {
   "en": "Formentera",
@@ -16222,7 +16505,6 @@
    }
   ],
   "visina": 33,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -16233,7 +16515,12 @@
     "tekst": "Formentera je najmanje i najjužnije ostrvo arhipelaga Balearska ostrva, koje pripada Španiji. Dugo je 19 km, a nalazi se oko 3 nautičke milje južno od Ibize u Sredozemnom moru. Veća sela su Sant Francesc Xavier, Sant Ferran de ses Roques, El Pilar de la Mola i La Savina.",
     "izvor": "https://sr.wikipedia.org/wiki/Форментера"
    }
-  }
+  },
+  "foto_clanci": [
+   "Espalmador",
+   "Es Vedrà",
+   "Cap de Barbaria"
+  ]
  },
  "Vitorija": {
   "en": "Vitoria-Gasteiz",
@@ -16376,7 +16663,6 @@
    }
   ],
   "visina": 26,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -16387,7 +16673,12 @@
     "tekst": "Bilbao, jedan od najvažnijih industrijskih i turističkih gradova Španije. Najveći je grad Autonomne zajednice Baskije kao i industrijsko središte sa rafinerijama i razvijenom hemijskom industrijom. Ne samo da je jedna od najvažnijih španskih luka, nego i jedno od najznačajnijih kulturnih središta na Pirinejskom poluostrvu, zahvaljujući svojoj savremenoj arhitekturi.",
     "izvor": "https://sr.wikipedia.org/wiki/Билбао"
    }
-  }
+  },
+  "foto_clanci": [
+   "Guggenheim Museum Bilbao",
+   "Zubizuri",
+   "Bilbao City Hall"
+  ]
  },
  "Katerini": {
   "en": "Katerini",
@@ -16741,7 +17032,6 @@
    }
   ],
   "visina": 490,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -16752,7 +17042,12 @@
     "tekst": "Janjina grad je u severozapadnoj Grčkoj i upravno središte i okruga Janjina i periferije Epir. Janjina je od prestonice Atine udaljena 450 km, a od Soluna 290 km. Janjina je svekoliko središte Epira i cele severozapadne Grčke na svim poljima, jer u gradu postoje dve velike bolnice, kao i Univerzitet Epira i Tehnološki institut Epira.",
     "izvor": "https://sr.wikipedia.org/wiki/Јањина"
    }
-  }
+  },
+  "foto_clanci": [
+   "Lake Pamvotis",
+   "Ioannina Castle",
+   "Aslan Pasha Mosque"
+  ]
  },
  "Iraklion": {
   "en": "Heraklion",
@@ -16785,7 +17080,6 @@
    }
   ],
   "visina": 28,
-  "foto_provera": "2026-12-27",
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -16796,7 +17090,12 @@
     "tekst": "Iraklion ili Heraklion ili Iraklio je glavni grad istoimenog okruga Iraklion u okviru periferije Krit. To je najveći grad južne Grčke i njenog najvećeg i najznačajnijeg ostrva Krita.",
     "izvor": "https://sr.wikipedia.org/wiki/Ираклион"
    }
-  }
+  },
+  "foto_clanci": [
+   "Koules Fortress",
+   "Knossos",
+   "Morosini Fountain"
+  ]
  },
  "Aja Napa": {
   "en": "Ayia Napa",
@@ -16942,8 +17241,12 @@
    }
   ],
   "visina": 1596,
-  "foto_provera": "2026-12-27",
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "foto_clanci": [
+   "Troodos Mountains",
+   "Mount Olympus (Cyprus)",
+   "Kykkos Monastery"
+  ]
  },
  "Valeta": {
   "en": "Valletta",
