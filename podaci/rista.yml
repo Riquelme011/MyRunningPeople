@@ -9,9 +9,9 @@ trcao:
 - {trka: krusevacki-polumaraton, kada: [[2023, "10", "8740049729"], [2026, "10", "17729181994"]], prica: krusevac-moja-prica, rec: "Preporuka za jednodnevni izlet, i kad nema trke.", rec_en: "Worth a day trip, even when there is no race."}
 - {trka: polumaraton-u-temisvaru, kada: [[2023, "10", "8778259378"]], prica: temisvar-moja-prica, rec: "Ovakav put preporučujem i ako ideš sam: sigurno nađeš novog drugara za trčanje.", rec_en: "I recommend a trip like this even if you go alone: you are sure to find a new running friend."}
 - {trka: becejska-desetka, kada: [[2023, "10", "8893809945"]], prica: becej-moja-prica, rec: "Prolaziš kroz dva parka, uz reku, pored sojenica i nekoliko dobrih kafića.", rec_en: "You pass through two parks, along the river, past stilt houses and a few good cafés."}
-- {trka: maraton-u-madridu, kada: [[2023, "21,1", "8942260325"]]}
-- {trka: polumaraton-u-bukurestu, kada: [[2023, "21,1", "9068038159"]]}
-- {trka: dragutin-tomasevic, kada: [[2023, "10", "9107830685"]]}
+- {trka: maraton-u-madridu, kada: [[2023, "21,1", "8942260325"]], prica: madrid-moja-prica, rec: "Staza ima dosta uspona i spustova, ali obiđeš bukvalno sve.", rec_en: "The course has plenty of ups and downs, but you see literally everything."}
+- {trka: polumaraton-u-bukurestu, kada: [[2023, "21,1", "9068038159"]], prica: bukurest-moja-prica, rec: "Jedina trka koju nikad nisam završio, 2019. Zato sam se vratio.", rec_en: "The only race I never finished, in 2019. That is why I went back."}
+- {trka: dragutin-tomasevic, kada: [[2023, "10", "9107830685"]], prica: dragutin-tomasevic-moja-prica, rec: "Idi da upoznaš našu trkačku istoriju i zbog druženja posle.", rec_en: "Go to get to know our running history, and for the company afterwards."}
 - {trka: gradac-vidra-trail, kada: [[2023, "15", "9288935260"]]}
 - {trka: tara-ultra-trail, kada: [[2023, "12", "9367060656"]]}
 - {trka: suboticki-polumaraton, kada: [[2023, "5", "9728462795"]]}
