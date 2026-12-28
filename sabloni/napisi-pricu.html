@@ -14,6 +14,7 @@
 <label class="ceo">{{ _('Tvoja priča') }}<textarea name="tekst" rows="14" required maxlength="8000"></textarea><small class="tiho" id="broj-znakova"></small></label>
 <label class="ceo">{{ _('Slike, najviše 4') }}<input name="slike" type="file" accept="image/*" multiple></label><div class="ceo slike-izbor" id="slike-izbor"></div>
 <label>{{ _('Kako da te potpišemo') }}<input name="ime" autocomplete="name" required maxlength="60"></label><label>{{ _('Tvoj Instagram, ako želiš') }}<input name="instagram" maxlength="60" placeholder="@"></label>
+<label class="ceo">{{ _('Tvoje trčanje na Stravi, ako želiš') }}<input name="strava" maxlength="400" autocomplete="off" placeholder="https://strava.app.link/…"><small class="tiho">{{ _('U aplikaciji otvori to trčanje, pritisni deljenje i kopiraj link. Ko klikne vidi ono što si na Stravi podesio da se vidi: ime, stazu, vreme i slike.') }}</small></label>
 <label class="ceo">{{ _('Tvoj mejl. Ne objavljujemo ga, služi da ti javimo kad je priča na sajtu') }}<input name="mejl" type="email" autocomplete="email" required maxlength="160"></label>
 <label class="medeno" aria-hidden="true">Website<input name="sajt" tabindex="-1" autocomplete="off"></label>
 <label class="kvak"><input type="checkbox" name="saglasnost" required><span>{{ _('Tekst i slike su moji ili imam dozvolu, ljudi na slikama su saglasni, i pristajem da ih objavite na sajtu uz moj potpis i da iz njih izdvojite savete za druge trkače.') }} <a href="{{ u('privatnost/') }}">{{ _('Kako čuvamo podatke') }}</a></span></label>

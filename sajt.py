@@ -308,7 +308,7 @@ def prica_u_tekst(p):
     s = f"{slug(p['naslov'])[:60].strip('-') or 'prica'}-{p['id'][:4]}"; slike = [f"/prica-slika/{f}.jpg" for f in p["fotke"]]
     return dict(naslov=p["naslov"], autor=p["ime"], grad=p.get("grad") or "", datum=dat, tekst=datum_tekst(dat, dat), slika=slike[0] if slike else "", foto=None, ukratko=[dict(ime="Trka", ime_en="Race", v=p["trka"], v_en=p["trka"])] if p.get("trka") else [], nova_trka=dict(naziv=p["trka"], naziv_en="", grad=p.get("grad") or "", drzava=p["nova"].get("drzava") or "", slug="") if p.get("nova") else None, mapa="",
                 slika_opis="", medija=[dict(fajl=f, opis="", klip=False) for f in slike[1:]], opis=skrati(cist) or skrati(" ".join(v for v in (p.get("saveti") or {}).values() if v)), html=Markup(html), slug=s, skica=False, prevod=None, kategorija="", gost="", trajanje="", youtube="", spotify="", plejer=None,
-                vrsta="blog", url=f"blog/{s}/", isk=iskustva.iz_price(p, slug), minuta=max(1, round(len(cist.split()) / 200)), instagram=p.get("instagram") or "", poslata=True, serijal="", epizoda=0, snimak="", sekundi=0)
+                vrsta="blog", url=f"blog/{s}/", isk=iskustva.iz_price(p, slug), minuta=max(1, round(len(cist.split()) / 200)), instagram=p.get("instagram") or "", strava=[dict(ime="", ime_en="", link=p["strava"])] if re.fullmatch(r"https://(www\.strava\.com/activities/\d+|strava\.app\.link/\w+)", p.get("strava") or "") else [], poslata=True, serijal="", epizoda=0, snimak="", sekundi=0)
 
 def grupisi(trke, en=False):
     out = []

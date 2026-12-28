@@ -111,7 +111,9 @@ def test_prijavljene():
     assert (t["grad"], t["distance"], t["izvor"]) == ("Novi Sad", ["5 km", "21,1 km"], "Prijava organizatora")
 
 def test_prica_trkaca():
-    b = sajt.prica_u_tekst(dict(id="ab12cd", naslov="Moja <i>prva</i> trka", ime="Ana", trka="", grad="Niš", instagram="ana.run", tekst="Prvi <script>pasus</script>.\nRed.\n\nDrugi.", fotke=["x", "y"], objavljeno="2027-01-05"))
+    b = sajt.prica_u_tekst(dict(id="ab12cd", naslov="Moja <i>prva</i> trka", ime="Ana", trka="", grad="Niš", instagram="ana.run", strava="https://strava.app.link/Ab12cd", tekst="Prvi <script>pasus</script>.\nRed.\n\nDrugi.", fotke=["x", "y"], objavljeno="2027-01-05"))
+    assert b["strava"][0]["link"] == "https://strava.app.link/Ab12cd"
+    assert not sajt.prica_u_tekst(dict(id="ab12cd", naslov="Trka", ime="Ana", trka="", tekst="x", fotke=[], strava='https://zlo.com/"', objavljeno="2027-01-05"))["strava"]
     assert "<script>" not in b["html"] and b["html"].count("<p>") == 2 and "<br>" in b["html"]
     assert b["slika"] == "/prica-slika/x.jpg" and len(b["medija"]) == 1 and b["url"].endswith("-ab12/")
 

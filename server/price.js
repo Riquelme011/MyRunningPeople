@@ -5,6 +5,8 @@ import { J, isti, telo, previse, sredi, brana } from './prijava.js';
 const CEKA = 60 * 86400, NAJVISE = 150, UUID = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/;
 const tekst = s => String(s ?? '').normalize('NFC').replace(/\r\n?/g, '\n').replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, ' ').replace(/[ \t]+/g, ' ').replace(/ ?\n ?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
 
+// Link do trčanja na Stravi. Aplikacija uz link kopira i rečenicu, pa ga vadimo iz teksta. Prazno = nije upisan, null = nije link do trčanja.
+export const strava = s => { s = sredi(s).slice(0, 400); if (!s) return ''; const a = /strava\.com\/activities\/(\d{5,20})(?!\d)/i.exec(s), k = /(?:^|[\s/])strava\.app\.link\/([A-Za-z0-9]{4,30})(?![A-Za-z0-9])/i.exec(s); return a ? 'https://www.strava.com/activities/' + a[1] : k ? 'https://strava.app.link/' + k[1] : null; };
 const SAVETI = ['staza', 'start', 'smestaj', 'hrana', 'savet'];
 // Kratki saveti i veza sa trkom. trka_k je ključ iz kalendara; nova znači da trke kod nas još nema.
 function oTrci(x) {
@@ -15,12 +17,13 @@ function oTrci(x) {
 }
 export function procitajPricu(x) {
   const ig = sredi(x.instagram).replace(/^https?:\/\/(www\.)?instagram\.com\//i, '').replace(/^@/, '').replace(/[/?].*$/, '');
-  const o = { naslov: sredi(x.naslov).slice(0, 90), ime: sredi(x.ime).slice(0, 60), trka: sredi(x.trka).slice(0, 80), grad: sredi(x.grad).slice(0, 60), instagram: ig, tekst: tekst(x.tekst), ...oTrci(x) };
+  const o = { naslov: sredi(x.naslov).slice(0, 90), ime: sredi(x.ime).slice(0, 60), trka: sredi(x.trka).slice(0, 80), grad: sredi(x.grad).slice(0, 60), instagram: ig, strava: strava(x.strava), tekst: tekst(x.tekst), ...oTrci(x) };
   if (o.naslov.length < 5) return { greska: 'naslov' };
   if (o.ime.length < 2) return { greska: 'ime' };
   if (o.nova && (!o.nova.drzava || o.grad.length < 2)) return { greska: o.nova.drzava ? 'grad' : 'drzava' };
   if ((o.tekst.length < 300 && !(o.trka && Object.keys(o.saveti).length > 1)) || o.tekst.length > 8000) return { greska: 'tekst' };
   if (ig && !/^[A-Za-z0-9._]{1,30}$/.test(ig)) return { greska: 'instagram' };
+  if (o.strava === null) return { greska: 'strava' };
   const f = Array.isArray(x.fotke) ? x.fotke : []; if (f.length > 4 || !f.every(i => UUID.test(i))) return { greska: 'fotke' };
   return { ...o, fotke: [...new Set(f)] };
 }
