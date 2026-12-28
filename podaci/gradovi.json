@@ -1719,7 +1719,17 @@
   "opis_provera": "2026-12-26",
   "foto_clanci": [
    "Museum of Aviation (Belgrade)"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "ugrinovci.webp",
+   "autor": "Dungodung",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Belgrade-avio-museum.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Petrovac na Mlavi": {
   "en": "Petrovac na Mlavi",
@@ -1747,7 +1757,8 @@
     "tekst": "Petrovac na Mlavi je gradsko naselje u Srbiji i sedište istoimene opštine u Braničevskom okrugu. Do 2007. godine zvaničan naziv naselja je bio Petrovac. Nalazi se na reci Mlavi.",
     "izvor": "https://sr.wikipedia.org/wiki/Петровац_на_Млави"
    }
-  }
+  },
+  "foto_provera": "2026-12-28"
  },
  "Crni vrh, Bor": {
   "en": "Bor",
@@ -1774,7 +1785,17 @@
    "Crni Vrh (Bor)",
    "Bor, Serbia",
    "Lake Bor"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "crni-vrh-bor.webp",
+   "autor": "Nenabor",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Zicara_Crni_vrh.jpg",
+   "w": 915,
+   "h": 665
+  }
  },
  "Prijepolje": {
   "en": "Prijepolje",
@@ -3816,7 +3837,17 @@
    "Hrvatsko Zagorje",
    "Gornja Stubica",
    "Oršić Castle"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "modrovec.webp",
+   "autor": "Denoir at English Wikipedia",
+   "licenca": "CC BY 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Zagorje.jpg",
+   "w": 1024,
+   "h": 683
+  }
  },
  "Zaprešić": {
   "en": "Zaprešić",
@@ -4514,7 +4545,17 @@
   "foto_clanci": [
    "Zasavica (bog)",
    "Zasavica Special Nature Reserve"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "zasavica.webp",
+   "autor": "Remi Jouan",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Zasavica_(3).JPG",
+   "w": 1200,
+   "h": 801
+  }
  },
  "Divčibare": {
   "en": "Divčibare",
@@ -4576,7 +4617,8 @@
   },
   "foto_clanci": [
    "Rtanj"
-  ]
+  ],
+  "foto_provera": "2026-12-28"
  },
  "Ovčar Banja": {
   "en": "Ovčar Banja",
@@ -4692,7 +4734,17 @@
    "Tara National Park (Serbia)",
    "Tara (Drina)",
    "Tara (mountain)"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "tara.webp",
+   "autor": "Vladimir Mijailović",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Tarski_pejza%C5%BE,_jezero_Spaji%C4%87i,_Nacionalni_park_Tara.jpg",
+   "w": 1200,
+   "h": 795
+  }
  },
  "Stara planina": {
   "en": "Stara planina",
@@ -4715,7 +4767,17 @@
    "Stara Planina Nature Park",
    "Midžor",
    "Balkan Mountains"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "stara-planina.webp",
+   "autor": "Petkovic Boris",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Stara_planina,_vrh_Mid%C5%BEor.jpg",
+   "w": 1200,
+   "h": 797
+  }
  },
  "Gledićke planine": {
   "en": "Gledićke planine",
@@ -4872,7 +4934,17 @@
    "Bečej",
    "Bogdan Dunđerski",
    "Fantast Castle"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "becej.webp",
+   "autor": "Manedj",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Dvorac_Fantast_13.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Crepaja": {
   "en": "Crepaja",
@@ -4893,7 +4965,8 @@
     "tekst": "Crepaja je naselje u opštini Kovačica, u Južnobanatskom okrugu, u Srbiji. Nalazi se na prometnom putu Pančevo - Kovačica, i železničkoj pruzi Zrenjanin - Pančevo. Urbano je naselje, sa svim pogodnostima za život, koje se intenzivno razvija. Ovde se nalaze Vodica Sv. Vrača u Crepaji i Vodica Usekovanja glave sv. Jovana Krstitelja u Crepaji.",
     "izvor": "https://sr.wikipedia.org/wiki/Црепаја"
    }
-  }
+  },
+  "foto_provera": "2026-12-28"
  },
  "Goražde": {
   "en": "Goražde",
@@ -4937,7 +5010,17 @@
   "foto_clanci": [
    "Goražde",
    "Drina"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "gorazde.webp",
+   "autor": "Earlywho",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%9A%D0%BE%D0%BD_%D0%94%D1%80%D0%B8%D0%BD%D0%B5_-_%D0%93%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Ilidža": {
   "en": "Ilidža",
@@ -5379,7 +5462,17 @@
   "foto_clanci": [
    "Pale, Bosnia and Herzegovina",
    "Jahorina"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "pale.webp",
+   "autor": "Original uploader was Vlado85 at sr.wikipedia",
+   "licenca": "CC BY-SA 3.0 rs",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pale_RS.jpg",
+   "w": 1024,
+   "h": 576
+  }
  },
  "Prilep": {
   "en": "Prilep",
@@ -5486,7 +5579,17 @@
   "foto_clanci": [
    "Senta",
    "Senta City Hall"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "senta.webp",
+   "autor": "Suicasmo",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Musei_Capitolini_20150812.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Sombor": {
   "en": "Sombor",
@@ -5816,7 +5919,17 @@
   "foto_clanci": [
    "Mehmed Paša Sokolović Bridge",
    "Andrićgrad"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "visegrad.webp",
+   "autor": "Branevgd",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bridge_on_the_Drina,_januar_2018.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Vranje": {
   "en": "Vranje",
@@ -5963,7 +6076,17 @@
    "Zenica",
    "Vranduk Fortress",
    "Vranduk, Zenica"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "zenica.webp",
+   "autor": "Assetta",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Vranduk_1.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Bobija": {
   "en": "Bobija",
@@ -6238,7 +6361,17 @@
   "foto_clanci": [
    "Mionica",
    "Divčibare"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "mionica.webp",
+   "autor": "Boksi",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Div%C4%8Dibare_view_from_the_ski_slopes.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Mokra Gora": {
   "en": "Mokra Gora",
@@ -7341,7 +7474,17 @@
    "Mérida, Yucatán",
    "Mérida Cathedral",
    "Paseo de Montejo"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "merida.webp",
+   "autor": "Nicklasmark",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Catedral_de_Yucat%C3%A1n.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Doha": {
   "en": "Doha",
@@ -7596,7 +7739,17 @@
    "Victoria Harbour",
    "Victoria Peak",
    "Central, Hong Kong"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "hongkong.webp",
+   "autor": "War Office",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:1957_map_of_Victoria_Harbour_by_the_British_War_Office.jpg",
+   "w": 1180,
+   "h": 900
+  }
  },
  "Mumbaj": {
   "en": "Mumbai",
@@ -7741,7 +7894,17 @@
    "Burj Khalifa",
    "Dubai Marina",
    "Downtown Dubai"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "dubai.webp",
+   "autor": "imran shahabuddin",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg",
+   "w": 1200,
+   "h": 802
+  }
  },
  "Buriram": {
   "en": "Buriram",
@@ -8391,7 +8554,17 @@
   "foto_clanci": [
    "Mount Kilimanjaro",
    "Moshi, Tanzania"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "mosi.webp",
+   "autor": "Sergey Pesterev",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+   "w": 1200,
+   "h": 803
+  }
  },
  "Kaskais": {
   "en": "Cascais",
@@ -8662,7 +8835,17 @@
   "foto_clanci": [
    "Lake Hawassa",
    "Lake Awasa"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "avasa.webp",
+   "autor": "MauritsV",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:LakeAwasa1.jpg",
+   "w": 1200,
+   "h": 801
+  }
  },
  "Ostin": {
   "en": "Austin",
@@ -8750,7 +8933,17 @@
    "Texas State Capitol",
    "Lady Bird Lake",
    "Downtown Austin"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "ostin.webp",
+   "autor": "LoneStarMike",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:TexasStateCapitol-2010-01.JPG",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Kjoto": {
   "en": "Kyoto",
@@ -9512,7 +9705,17 @@
    "Palgongsan",
    "Donghwasa",
    "Dalseong Park"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "tegu.webp",
+   "autor": "mumutia",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Korea-Daegu-Palgongsan-01.jpg",
+   "w": 1024,
+   "h": 772
+  }
  },
  "Nju Delhi": {
   "en": "New Delhi",
@@ -9748,7 +9951,17 @@
   "foto_clanci": [
    "Patuxai",
    "Pha That Luang"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "vijentijan.webp",
+   "autor": "Coalfruit1012",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pha_That_Luang,_July_2023.jpg",
+   "w": 1200,
+   "h": 583
+  }
  },
  "Nagoja": {
   "en": "Nagoya",
@@ -10011,7 +10224,17 @@
    "Lincoln Memorial",
    "National Mall",
    "Washington Monument"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "vasington.webp",
+   "autor": "Martin Falbisoner",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+   "w": 1200,
+   "h": 638
+  }
  },
  "Seul": {
   "en": "Seoul",
@@ -10127,7 +10350,17 @@
    "Colombo Fort (Sri Lanka)",
    "Gangaramaya Temple",
    "Lotus Tower"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "kolombo.webp",
+   "autor": "Mayakaru at English Wikipedia",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Colombo_-_Galle_Face.jpg",
+   "w": 604,
+   "h": 453
+  }
  },
  "Fes": {
   "en": "Fez",
@@ -10142,7 +10375,17 @@
    "Fes el Bali",
    "Chouara Tannery",
    "Bab Bou Jeloud"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "fes.webp",
+   "autor": "Bjørn Christian Tørrissen",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Fes_Bab_Bou_Jeloud_2011.jpg",
+   "w": 1126,
+   "h": 900
+  }
  },
  "Antalija": {
   "en": "Antalya",
@@ -10676,7 +10919,17 @@
   },
   "foto_clanci": [
    "Rio–Antirrio Bridge"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "patra.webp",
+   "autor": "Annatsach",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cathedral_Agios_Andreas,_Patra_-_2.jpg",
+   "w": 1200,
+   "h": 801
+  }
  },
  "Enshede": {
   "en": "Enschede",
@@ -10869,7 +11122,17 @@
   "opis_provera": "2026-12-27",
   "foto_clanci": [
    "Zenkō-ji"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "nagano.webp",
+   "autor": "663highland",
+   "licenca": "CC BY 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:160501_Zenkoji_Nagano_Japan06s3.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Padova": {
   "en": "Padua",
@@ -10975,7 +11238,17 @@
    "Fortifications of Rhodes",
    "Mandraki Harbour",
    "Rhodes (city)"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "rodos.webp",
+   "autor": "Julian Lupyan",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg",
+   "w": 1200,
+   "h": 736
+  }
  },
  "Rimini": {
   "en": "Rimini",
@@ -11411,7 +11684,17 @@
    "Belfast City Hall",
    "Titanic Belfast",
    "Queen's University Belfast"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "belfast.webp",
+   "autor": "Giorgio Galeotti",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Belfast_City_Hall_-_Belfast,_Northern_Ireland,_UK_-_August_13,_2017_-_01.jpg",
+   "w": 1200,
+   "h": 549
+  }
  },
  "Mendosa": {
   "en": "Mendoza",
@@ -11426,7 +11709,17 @@
    "Mendoza, Argentina",
    "General San Martín Park",
    "Aconcagua"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "mendosa.webp",
+   "autor": "MacAllenBrothers",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Mendoza_-_Park_gate.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Toronto": {
   "en": "Toronto",
@@ -11893,7 +12186,17 @@
    "Namche Bazaar",
    "Ama Dablam",
    "Sagarmatha National Park"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "namce-bazar.webp",
+   "autor": "Vyacheslav Argenberg",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Himalayas,_Ama_Dablam,_Nepal.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Otava": {
   "en": "Ottawa",
@@ -12028,7 +12331,17 @@
    "Cork (city)",
    "Saint Fin Barre's Cathedral",
    "St. Patrick's Street"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "kork.webp",
+   "autor": "Darius Whelan",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:University_College_Cork_-_Quad_during_Eclipse_2015_(16684104050).jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Oranjestad": {
   "en": "Oranjestad",
@@ -12053,7 +12366,17 @@
    "Oranjestad, Aruba",
    "Eagle Beach",
    "Fort Zoutman"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "oranjestad.webp",
+   "autor": "SIryn",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Mangrove_tree_(Conocarpus_erectus)_at_Eagle_Beach,_Aruba_2019.jpg",
+   "w": 1200,
+   "h": 822
+  }
  },
  "Toršavn": {
   "en": "Tórshavn",
@@ -12367,7 +12690,17 @@
   "foto_clanci": [
    "Matterhorn",
    "Zermatt"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "cermat.webp",
+   "autor": "Photo: chil, on Camptocamp.org Derivative work: Zacharie Grossen",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Matterhorn_from_Domh%C3%BCtte_-_2.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Gold Koust": {
   "en": "Gold Coast",
@@ -12382,7 +12715,17 @@
    "Surfers Paradise, Queensland",
    "Gold Coast, Queensland",
    "Burleigh Heads, Queensland"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "gold-koust.webp",
+   "autor": "chillmimi",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Surfers_Paradise,_QLD_skyline.jpg",
+   "w": 1200,
+   "h": 758
+  }
  },
  "Viktorijini vodopadi": {
   "en": "Victoria Falls",
@@ -12405,7 +12748,8 @@
   },
   "foto_clanci": [
    "Victoria Falls"
-  ]
+  ],
+  "foto_provera": "2026-12-28"
  },
  "Sankt Peterburg": {
   "en": "Saint Petersburg",
@@ -12431,7 +12775,17 @@
    "Winter Palace",
    "Church of the Savior on Blood",
    "Saint Isaac's Cathedral"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "sankt-peterburg.webp",
+   "autor": "Godot13",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Winter_Palace.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Kerns": {
   "en": "Cairns",
@@ -13012,7 +13366,17 @@
    "Tyne Bridge",
    "Gateshead Millennium Bridge",
    "Quayside"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "njukasl.webp",
+   "autor": "Bob Castle",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Tyne_Bridge.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Oslo": {
   "en": "Oslo",
@@ -13157,7 +13521,17 @@
    "Udine Castle",
    "Piazza della Libertà, Udine",
    "Udine Cathedral"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "udine.webp",
+   "autor": "Sebi1",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:UdineCastelloparteanteriore.jpg",
+   "w": 1200,
+   "h": 899
+  }
  },
  "Bangalor": {
   "en": "Bengaluru",
@@ -13302,7 +13676,17 @@
    "St. Canute's Cathedral, Odense",
    "Odense City Hall",
    "Funen Village"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "odense.webp",
+   "autor": "Bjoertvedt",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Odense_R%C3%A5dhus_01.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Krems": {
   "en": "Krems",
@@ -13317,7 +13701,17 @@
    "Krems an der Donau",
    "Wachau",
    "Dürnstein"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "krems.webp",
+   "autor": "Haeferl",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Krems_an_der_Donau_-_Ortsansicht.jpg",
+   "w": 1200,
+   "h": 675
+  }
  },
  "Trento": {
   "en": "Trento",
@@ -13432,7 +13826,17 @@
    "St. Elisabeth Cathedral",
    "State Theatre (Košice)",
    "Hlavná ulica (Košice)"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "kosice.webp",
+   "autor": "Ingo Mehling",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:St_Elisabeth_Cathedral_Kosice.jpeg",
+   "w": 1186,
+   "h": 900
+  }
  },
  "Katovice": {
   "en": "Katowice",
@@ -13622,7 +14026,17 @@
    "Palma Cathedral",
    "Bellver Castle",
    "Royal Palace of La Almudaina"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "palma.webp",
+   "autor": "Thomas Wolf , www.foto-tw.de",
+   "licenca": "CC BY-SA 3.0 de",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kathedrale_von_Palma_II.jpg",
+   "w": 1162,
+   "h": 900
+  }
  },
  "Kučing": {
   "en": "Kuching",
@@ -13707,7 +14121,17 @@
    "Lausanne Cathedral",
    "Ouchy",
    "Olympic Museum"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "lozana.webp",
+   "autor": "Sailko",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Losanna,_museo_olimpico,_ext..JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Adis Abeba": {
   "en": "Addis Ababa",
@@ -13763,7 +14187,17 @@
    "Rijksmuseum",
    "Prinsengracht",
    "Keizersgracht"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "amsterdam.webp",
+   "autor": "Trougnouf (Benoit Brummer)",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_Rijksmuseum_Amsterdam_(DSCF0528).jpg",
+   "w": 1200,
+   "h": 874
+  }
  },
  "Frankfurt": {
   "en": "Frankfurt",
@@ -14023,7 +14457,17 @@
    "Hala Sultan Tekke",
    "Larnaca Salt Lake",
    "Larnaca Castle"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "larnaka.webp",
+   "autor": "Dickelbers",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Hala_Sultan_Tekke_Larnaca_1.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Brazilija": {
   "en": "Brasília",
@@ -14210,7 +14654,17 @@
    "Stone Town",
    "Nungwi",
    "Zanzibar City"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "zanzibar.webp",
+   "autor": "No machine-readable author provided. Mbz1 assumed (based on copyright ",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Zanzibar_sultan_palace.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Sijetl": {
   "en": "Seattle",
@@ -14315,7 +14769,17 @@
    "National Theatre of Costa Rica",
    "San José, Costa Rica",
    "La Sabana Metropolitan Park"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "san-hose.webp",
+   "autor": "AndSalx95",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:National_Theatre_of_Costa_Rica_-_October_2023.jpg",
+   "w": 1200,
+   "h": 675
+  }
  },
  "Negril": {
   "en": "Negril",
@@ -14357,7 +14821,17 @@
    "Kek Lok Si",
    "Penang Hill",
    "Khoo Kongsi"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "dzordztaun.webp",
+   "autor": "HundenvonPenang",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Skyline_of_George_Town,_Penang_at_night_Nov2024-29-17.jpg",
+   "w": 1200,
+   "h": 675
+  }
  },
  "Šangaj": {
   "en": "Shanghai",
@@ -14732,7 +15206,8 @@
   "lon": 19.2,
   "znamenitosti": [],
   "visina": 464,
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "foto_provera": "2026-12-28"
  },
  "Apatin": {
   "en": "Apatin",
@@ -15393,7 +15868,17 @@
    "Piazza dei Signori (Treviso)",
    "Treviso Cathedral",
    "Sile (river)"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "trevizo.webp",
+   "autor": "Didier Descouens",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Treviso_-_Duomo_-_facciata.jpg",
+   "w": 1200,
+   "h": 790
+  }
  },
  "Piza": {
   "en": "Pisa",
@@ -15520,7 +16005,17 @@
    "Palermo Cathedral",
    "Teatro Massimo",
    "Mondello"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "palermo.webp",
+   "autor": "Julian Lupyan",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Palermo_Cathedral_Facade.jpg",
+   "w": 1200,
+   "h": 693
+  }
  },
  "Palmanova": {
   "en": "Palmanova",
@@ -15555,7 +16050,8 @@
   "foto_clanci": [
    "Palmanova",
    "Venetian Works of Defence between the 16th and 17th centuries: Stato da Terra – western Stato da Mar"
-  ]
+  ],
+  "foto_provera": "2026-12-28"
  },
  "Komo": {
   "en": "Como",
@@ -15787,7 +16283,17 @@
   "foto_clanci": [
    "Granollers",
    "Porxada de Granollers"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "granoljers.webp",
+   "autor": "Toniher 20:49, 8 November 2005 (UTC)",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Porxada_Granollers-1.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Las Palmas": {
   "en": "Las Palmas de Gran Canaria",
@@ -15883,7 +16389,17 @@
    "Co-cathedral of Saint Mary (Castelló de la Plana)",
    "Castellón de la Plana",
    "Desert de les Palmes"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "kasteljon.webp",
+   "autor": "Xufanc",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Desert_de_les_palmes7.JPG",
+   "w": 1200,
+   "h": 484
+  }
  },
  "Mursija": {
   "en": "Murcia",
@@ -16484,7 +17000,17 @@
    "Pamplona Cathedral",
    "Citadel of Pamplona",
    "Pamplona City Hall"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "pamplona.webp",
+   "autor": "Fernando",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pamplona_2022_-_west_facade_front.jpg",
+   "w": 1125,
+   "h": 900
+  }
  },
  "Formentera": {
   "en": "Formentera",
@@ -16520,7 +17046,17 @@
    "Espalmador",
    "Es Vedrà",
    "Cap de Barbaria"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "formentera.webp",
+   "autor": "sky_hlv",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Formentera_(Spain)_-_50528828612.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Vitorija": {
   "en": "Vitoria-Gasteiz",
@@ -16678,7 +17214,17 @@
    "Guggenheim Museum Bilbao",
    "Zubizuri",
    "Bilbao City Hall"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "bilbao.webp",
+   "autor": "Naotake Murayama",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Katerini": {
   "en": "Katerini",
@@ -17047,7 +17593,17 @@
    "Lake Pamvotis",
    "Ioannina Castle",
    "Aslan Pasha Mosque"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "janjina.webp",
+   "autor": "Tsironis",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Lake_pamvotis_1.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Iraklion": {
   "en": "Heraklion",
@@ -17095,7 +17651,17 @@
    "Koules Fortress",
    "Knossos",
    "Morosini Fountain"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "iraklion.webp",
+   "autor": "PeterWikiSK",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Venetian_Fortress_of_Koules.jpg",
+   "w": 1200,
+   "h": 798
+  }
  },
  "Aja Napa": {
   "en": "Ayia Napa",
@@ -17246,7 +17812,17 @@
    "Troodos Mountains",
    "Mount Olympus (Cyprus)",
    "Kykkos Monastery"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "trodos.webp",
+   "autor": "Chneophytou",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Chionistra_winter_1.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Valeta": {
   "en": "Valletta",
@@ -17372,6 +17948,36 @@
    "sr": {
     "tekst": "Goco je ostrvo u centralnom delu Sredozemnog mora i drugo po veličini ostrvo Malteškog arhipelaga. Stanovnici se nazivaju Gocitancima ili Audešanima. Administrativni centar ostrva, a ujedno i najveći grad je Viktorija. Ostrvo je uglavnom ruralnog karaktera i brežuljkastog reljefa maksimalne nadmorske visine do 190 metara.",
     "izvor": "https://sr.wikipedia.org/wiki/Гоцо"
+   }
+  }
+ },
+ "Mošćenička Draga": {
+  "en": "Mošćenička Draga",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.2389,
+  "lon": 14.2531,
+  "znamenitosti": [],
+  "visina": 19,
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "moscenicka-draga.webp",
+   "autor": "Mario Fajt",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:MoscenickaDraga_3.jpg",
+   "w": 956,
+   "h": 598
+  },
+  "opis_provera": "2026-12-28",
+  "opis": {
+   "en": {
+    "tekst": "Mošćenička Draga is a municipality in Primorje-Gorski Kotar County, Croatia. It is situated southwest of Opatija under Mt. Učka.",
+    "izvor": "https://en.wikipedia.org/wiki/Mošćenička_Draga"
+   },
+   "sr": {
+    "tekst": "Mošćenička Draga je naseljeno mesto i sedište opštine u Primorsko-goranskoj županiji, Republika Hrvatska.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мошћеничка_Драга"
    }
   }
  }
