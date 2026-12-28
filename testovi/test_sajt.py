@@ -231,6 +231,8 @@ def test_40_za_40():
     assert "blog/vezirac-trail/" not in a and a["40-za-40/"].count("<li") >= 40
     for p in ("blog/vezirac-trail/", "en/blog/vezirac-trail/", "blog/becej-moja-prica/", "en/blog/becej-moja-prica/"): assert p in b
     assert "/blog/malta-moja-prica/" in b["40-za-40/"] and "/blog/becej-moja-prica/" in b[""]
+    assert "/trka/10-zimski-nocni-polumaraton-2027/" in a["40-za-40/"] and "/en/race/10-zimski-nocni-polumaraton-2027/" in a["en/40-for-40/"]
+    _, c = sajt.napravi(date(2027, 2, 10)); assert "zimski-nocni-polumaraton-2027" not in c["40-za-40/"]      # posle trke link nestaje
 
 def test_italija():
     """Najvažnije trke u Italiji su u kalendaru, a nalaze se i po italijanskom imenu grada."""

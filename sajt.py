@@ -243,7 +243,7 @@ def ucitaj_tekstove(vrsta, skice=False, danas=None):
         if (z.get("skica") and not skice) or not z.get("naslov"): continue
         dat = d(z.get("datum") or date.today())
         if danas and dat > danas and not skice: continue
-        html = u_html(m[2]); foto = (mesta.get(z.get("mesto")) or {}).get("foto") or (js("podaci/gradovi.json").get(z.get("grad"), {}).get("foto") if z.get("izazov") else None)
+        html = u_html(m[2]); foto = (mesta.get(z.get("mesto")) or {}).get("foto") or (js("podaci/gradovi.json").get(z.get("grad"), {}).get("foto") if z.get("izazov") or z.get("foto_grada") else None)
         cist = golo(html); en = None
         if z.get("naslov_en") and z.get("tekst_en"):
             he = u_html(z["tekst_en"]); en = dict(naslov=z["naslov_en"], opis=z.get("opis_en") or skrati(golo(he)), html=Markup(he), slika_opis=z.get("slika_opis_en") or "")
@@ -553,7 +553,8 @@ def napravi(danas=None, pregled=None):
             dodaj("prosle-trke/", "prosle.html", f"{_('Prošle trke')} | {naz}", _("Trčao si? Dodaj dva saveta za one koji idu sledeći put."), meseci=list(meseci.items()), ceka=ceka)
         if not pregled:                                   # „40 za 40“: svih 40 trka i priče koje su do sada objavljene
             pr = {b.get("izazov"): b for b in T["blog"] if b.get("izazov")}
-            red40 = [dict(x, prica=pr.get(x["br"]), drz=DRZAVE_EN.get(n, n) if en else n) for x in yml("podaci/izazov-40.yml") for n in [(drzave.IMENA | DRZAVE_PRIJAVA).get(x["drzava"], "")]]
+            sledeca = {iskustva.kljuc(t["slug"]): t for t in reversed(trke)}      # najbliže sledeće izdanje iste trke
+            red40 = [dict(x, prica=pr.get(x["br"]), sledeca=sledeca.get(x.get("trka")), drz=DRZAVE_EN.get(n, n) if en else n) for x in yml("podaci/izazov-40.yml") for n in [(drzave.IMENA | DRZAVE_PRIJAVA).get(x["drzava"], "")]]
             dodaj("40-za-40/", "izazov-40.html", f"{_('40 trka za 40. rođendan')} | {naz}", _("Četrdeset zvaničnih trka u jednoj godini, u sedam zemalja: spisak i priče."), red40=red40, price40=[pr[k] for k in sorted(pr)])
         if not pregled:
             poruke = yml("podaci/story-poruke.yml"); por, _n = podeli.poruka_nedelje(poruke, danas); vik = trke_za_story(sve_trke, danas, en, _); story[en] = (poruke, vik)
