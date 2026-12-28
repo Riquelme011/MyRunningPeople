@@ -5558,7 +5558,7 @@
   "znamenitosti": [
    {
     "naziv": "Gradska kuća",
-    "naziv_en": "Town hall",
+    "naziv_en": "Senta Town Hall",
     "osm": "way/110566802",
     "foto_provera": "2026-12-26"
    }
@@ -5580,16 +5580,7 @@
    "Senta",
    "Senta City Hall"
   ],
-  "foto_provera": "2026-12-28",
-  "foto": {
-   "fajl": "senta.webp",
-   "autor": "Suicasmo",
-   "licenca": "CC BY-SA 4.0",
-   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "izvor": "https://commons.wikimedia.org/wiki/File:Musei_Capitolini_20150812.jpg",
-   "w": 1200,
-   "h": 800
-  }
+  "foto_provera": "2099-01-01"
  },
  "Sombor": {
   "en": "Sombor",
@@ -6077,16 +6068,7 @@
    "Vranduk Fortress",
    "Vranduk, Zenica"
   ],
-  "foto_provera": "2026-12-28",
-  "foto": {
-   "fajl": "zenica.webp",
-   "autor": "Assetta",
-   "licenca": "CC BY-SA 3.0",
-   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "izvor": "https://commons.wikimedia.org/wiki/File:Vranduk_1.jpg",
-   "w": 1200,
-   "h": 800
-  }
+  "foto_provera": "2099-01-01"
  },
  "Bobija": {
   "en": "Bobija",
@@ -7736,20 +7718,11 @@
   },
   "osm_provera": "2026-12-27",
   "foto_clanci": [
-   "Victoria Harbour",
    "Victoria Peak",
-   "Central, Hong Kong"
-  ],
-  "foto_provera": "2026-12-28",
-  "foto": {
-   "fajl": "hongkong.webp",
-   "autor": "War Office",
-   "licenca": "Public domain",
-   "licenca_url": "",
-   "izvor": "https://commons.wikimedia.org/wiki/File:1957_map_of_Victoria_Harbour_by_the_British_War_Office.jpg",
-   "w": 1180,
-   "h": 900
-  }
+   "Tsim Sha Tsui",
+   "Kowloon",
+   "Star Ferry"
+  ]
  },
  "Mumbaj": {
   "en": "Mumbai",
