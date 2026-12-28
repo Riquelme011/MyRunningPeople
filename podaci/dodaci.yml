@@ -68,3 +68,10 @@ maraton-u-barseloni-2027:
   rasprodato: ["42,2 km"]
 polumaraton-u-barseloni-2027:
   rasprodato: ["21,1 km"]
+rijeka-run-2027:
+  cene: {valuta: "€", izvor: "https://www.rijeka.run/en/startnine", provereno: 2026-12-28, periodi: [{do: 2027-03-01, "21,1 km": 40}, {do: 2027-04-05, "21,1 km": 45}]}
+ucka-trail-ultra-2027:
+  visina: {"13 km": 650, "22 km": 1200, "42 km": 2200, "85 km": 4600}
+  cene: {valuta: "€", izvor: "https://rika.hr/ucka-trail-ultra/", provereno: 2026-12-28, periodi: [{do: 2027-05-05, "13 km": 35, "22 km": 45, "42 km": 60, "85 km": 85}]}
+run-the-wall-trka-zidinama-dubrovnika-2027:
+  rasprodato: ["2,5 km"]

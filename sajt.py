@@ -491,10 +491,11 @@ def napravi(danas=None, pregled=None):
             km = [(x, float(x.split()[0].replace(",", "."))) for x in t["distance"]] if t["vrsta"] == "ulica" else []
             t["kalk"] = [(n, {21.1: 21.0975, 42.2: 42.195}.get(k, k)) for n, k in km if k >= 3][:4]
         for t in trke: t["klima"] = vreme_trke(vreme, t, danas); t["vodic"] = t["vodic"] if t["grad"] in vodici else None
-        gradovi_foto, istaknute = set(), []
-        for t in trke:                                    # četiri sledeće veće trke, svaka iz drugog grada
-            if t["foto"] and t["potvrdjeno"] and ideje.nadohvat(t) and {"polu", "maraton"} & set(t["duz"]) and (t["datum"] - danas).days >= 10 and t["grad"] not in gradovi_foto and len(istaknute) < 4:
-                gradovi_foto.add(t["grad"]); istaknute.append(t)
+        po_gradu = {}
+        for t in trke:                                    # četiri sledeće veće trke, svaka iz drugog grada, od toga bar dve iz Srbije
+            if t["foto"] and t["potvrdjeno"] and ideje.nadohvat(t) and {"polu", "maraton"} & set(t["duz"]) and (t["datum"] - danas).days >= 10: po_gradu.setdefault(t["grad"], t)
+        domace = [t for t in po_gradu.values() if t["g"]["kod"] == "rs"][:2]
+        istaknute = sorted(domace + [t for t in po_gradu.values() if t not in domace][:4 - len(domace)], key=lambda t: t["datum"])
         fotke = sorted({t["mesto"]: t["foto"] for t in trke if t["foto"]}.items())
         T = {v: [tekst_na_jeziku(b, en) for b in lista] for v, lista in tekstovi.items()}
         TB = {b["slug"]: b for b in T["blog"]}
