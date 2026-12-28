@@ -254,7 +254,7 @@ def ucitaj_tekstove(vrsta, skice=False, danas=None):
                         slika=z.get("slika") or (f"/gradovi/{foto['fajl']}" if foto else ""), foto=foto if foto and not z.get("slika") else None, ukratko=z.get("ukratko") or [], mapa=z.get("mapa") or "", slika_opis=z.get("slika_opis") or "", medija=[dict(x, klip=str(x["fajl"]).endswith(".mp4")) for x in z.get("medija") or [] if x.get("fajl")], opis=z.get("opis") or skrati(cist),
                         html=Markup(html), slug=s, skica=bool(z.get("skica")), prevod=en, kategorija=z.get("kategorija") if z.get("kategorija") in ("Patike", "Odeća i dodaci", "Istraživanja", "Ishrana") else "", gost=z.get("gost") or "", trajanje=z.get("trajanje") or "", youtube=z.get("youtube") or "", spotify=z.get("spotify") or "",
                         plejer=plejer(z.get("youtube")) or plejer(z.get("spotify")), vrsta=vrsta, url=f"{vrsta}/{s}/", minuta=max(1, round(len(cist.split()) / 200)), instagram="", poslata=False,
-                        izazov=z.get("izazov") or 0, strava=z.get("strava") or ([dict(ime="", ime_en="", id=staze40[z["izazov"]])] if staze40.get(z.get("izazov")) else []), serijal=z.get("serijal") or "", epizoda=z.get("epizoda") or 0, snimak=z.get("snimak") or "", sekundi=int(z.get("snimak_sekundi") or 0)))
+                        izazov=z.get("izazov") or 0, strava=z.get("strava") or ([dict(ime="", ime_en="", id=staze40[z["izazov"]])] if staze40.get(z.get("izazov")) else []), serijal=z.get("serijal") or "", epizoda=z.get("epizoda") or 0, glas=z.get("glas") or "", snimak=z.get("snimak") or "", sekundi=int(z.get("snimak_sekundi") or 0)))
     return sorted(out, key=lambda b: b["datum"], reverse=True)
 
 def sa_sajta(cfg, put, kljuc):

@@ -194,3 +194,9 @@ Na strani „Moja sezona“ posetilac bira trke, jedan od tri izgleda (Spisak, G
 ## Grad polaska
 
 Spisak je u `sajt.py` (`POLASCI`, `POLASCI_EVROPA`, `POLASCI_SVET`). Početni grad pogađa `static/alati.js` po vremenskoj zoni uređaja, bez pitanja za lokaciju. Izabrani grad ima prednost i pamti se na uređaju. Windows u regionu ume da prijavi Budimpeštu ili Varšavu, pa tada odlučuje jezik, a inače ostaje Beograd.
+
+## Lični pečat
+- `podaci/rista.yml`: „Trčao sam ovde“ na strani trke (godine sa linkom ka Stravi, jedna rečenica iz njegovih tekstova, priča). Kad istrči trku, dodaj godinu ili red.
+- „Idem i ja. Vidimo se na startu!“ pravi se sam iz spiska `sledece` u `podaci/moje-trke.yml`.
+- `glas:` u zaglavlju priče = kratak snimak njegovog glasa (AAC u .mp4, u `sadrzaj/slike/`, do pola minuta). Objavljuje se tek kad ga on presluša i odobri.
+- Pravo ime ne sme da se pojavi na sajtu, zato Stravu nikad ne ugrađuj, samo link.
