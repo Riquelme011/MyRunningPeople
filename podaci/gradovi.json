@@ -18855,5 +18855,21 @@
     "izvor": "https://sr.wikipedia.org/wiki/Велико_Градиште"
    }
   }
+ },
+ "Um el Kajvajn": {
+  "en": "Umm Al Quwain",
+  "drzava": "Ujedinjeni Arapski Emirati",
+  "kod": "ae",
+  "lat": 25.56,
+  "lon": 55.55,
+  "znamenitosti": []
+ },
+ "Masfut": {
+  "en": "Masfout",
+  "drzava": "Ujedinjeni Arapski Emirati",
+  "kod": "ae",
+  "lat": 24.83,
+  "lon": 56.05,
+  "znamenitosti": []
  }
 }
