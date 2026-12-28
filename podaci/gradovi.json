@@ -8429,19 +8429,37 @@
   "znamenitosti": [
    {
     "naziv": "Arena u Veroni",
-    "naziv_en": "Verona Arena"
+    "naziv_en": "Verona Arena",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/verona-arena-u-veroni.webp",
+     "autor": "Claconvr",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Arena-XE3F2406a.jpg"
+    }
    },
    {
     "naziv": "Julijin balkon",
-    "naziv_en": "Juliet's House"
+    "naziv_en": "Juliet's House",
+    "foto_provera": "2026-12-28"
    },
    {
     "naziv": "Trg Erbe",
-    "naziv_en": "Piazza delle Erbe"
+    "naziv_en": "Piazza delle Erbe",
+    "foto_provera": "2026-12-28"
    },
    {
     "naziv": "Kula Lamberti",
-    "naziv_en": "Torre dei Lamberti"
+    "naziv_en": "Torre dei Lamberti",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/verona-kula-lamberti.webp",
+     "autor": "Oliver Twentyman",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:A_view_of_Torre_dei_Lamberti_from_the_city_streets,_July_2011.JPG"
+    }
    }
   ],
   "foto_provera": "2026-12-27",
@@ -9604,17 +9622,34 @@
    {
     "naziv": "Kapija pobede Patuksaj",
     "naziv_en": "Patuxai",
-    "osm": "way/41566774"
+    "osm": "way/41566774",
+    "foto_provera": "2026-12-28"
    },
    {
     "naziv": "Zlatna stupa Tat Luang",
     "naziv_en": "That Luang",
-    "osm": "relation/273288"
+    "osm": "relation/273288",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/vijentijan-zlatna-stupa-tat-luang.webp",
+     "autor": "Coalfruit1012",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Pha_That_Luang,_July_2023.jpg"
+    }
    },
    {
     "naziv": "Nacionalni muzej Laosa",
     "naziv_en": "Lao National Museum",
-    "osm": "way/549654627"
+    "osm": "way/549654627",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/vijentijan-nacionalni-muzej-laosa.webp",
+     "autor": "shankar s. from Dubai, united arab emirates",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Vientaine_museum-_it_was_about_to_close_(14339450957).jpg"
+    }
    }
   ],
   "visina": 174,
@@ -14859,19 +14894,30 @@
   "znamenitosti": [
    {
     "naziv": "Akvarijum",
-    "naziv_en": "Aquarium of Genoa"
+    "naziv_en": "Aquarium of Genoa",
+    "foto_provera": "2026-12-28"
    },
    {
     "naziv": "Stara luka",
-    "naziv_en": "Old Port"
+    "naziv_en": "Old Port",
+    "foto_provera": "2026-12-28"
    },
    {
     "naziv": "Bokadase",
-    "naziv_en": "Boccadasse"
+    "naziv_en": "Boccadasse",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/djenova-bokadase.webp",
+     "autor": "Frabckpckr96",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Boccadasse_e_Portofino_all%27Alba.jpg"
+    }
    },
    {
     "naziv": "Ulica Garibaldi",
-    "naziv_en": "Via Garibaldi"
+    "naziv_en": "Via Garibaldi",
+    "foto_provera": "2026-12-28"
    }
   ],
   "visina": 14,
@@ -15877,11 +15923,20 @@
   "znamenitosti": [
    {
     "naziv": "Ostrva Sijes",
-    "naziv_en": "Cíes Islands"
+    "naziv_en": "Cíes Islands",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/vigo-ostrva-sijes.webp",
+     "autor": "Henrique Pereira",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Illas_Cies_Praia.jpg"
+    }
    },
    {
     "naziv": "Brdo Kastro",
-    "naziv_en": "Monte do Castro"
+    "naziv_en": "Monte do Castro",
+    "foto_provera": "2026-12-28"
    }
   ],
   "visina": 33,
@@ -16010,15 +16065,25 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala u Đironi",
-    "naziv_en": "Girona Cathedral"
+    "naziv_en": "Girona Cathedral",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/djirona-katedrala-u-djironi.webp",
+     "autor": "Fernando",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Girona_Cathedral_2020.jpg"
+    }
    },
    {
     "naziv": "Jevrejska četvrt",
-    "naziv_en": "El Call"
+    "naziv_en": "El Call",
+    "foto_provera": "2026-12-28"
    },
    {
     "naziv": "Kuće na reci Onjar",
-    "naziv_en": "Cases de l'Onyar"
+    "naziv_en": "Cases de l'Onyar",
+    "foto_provera": "2026-12-28"
    }
   ],
   "visina": 91,
@@ -16179,11 +16244,27 @@
   "znamenitosti": [
    {
     "naziv": "Stara katedrala",
-    "naziv_en": "Cathedral of Santa María de Vitoria"
+    "naziv_en": "Cathedral of Santa María de Vitoria",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/vitorija-stara-katedrala.webp",
+     "autor": "Fernando",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gasteiz_2021_-_main_fa%C3%A7ade.jpg"
+    }
    },
    {
     "naziv": "Močvare Salburua",
-    "naziv_en": "Salburua"
+    "naziv_en": "Salburua",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/vitorija-mocvare-salburua.webp",
+     "autor": "No machine-readable author provided. Yrithinnd assumed (base",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Salburua_4.jpg"
+    }
    }
   ],
   "visina": 532,
@@ -16432,15 +16513,32 @@
   "znamenitosti": [
    {
     "naziv": "Pelion",
-    "naziv_en": "Pelion"
+    "naziv_en": "Pelion",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/volos-pelion.webp",
+     "autor": "Heidi B",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Pilion_with_monastery_pau.JPG"
+    }
    },
    {
     "naziv": "Selo Makrinica",
-    "naziv_en": "Makrinitsa"
+    "naziv_en": "Makrinitsa",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/volos-selo-makrinica.webp",
+     "autor": "Apaleutos25 (Giorgos Voudouris)",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%B1%CE%BA%CF%81%CF%85%CE%BD%CE%AF%CF%84%CF%83%CE%B1.jpg"
+    }
    },
    {
     "naziv": "Šetalište Argonauta",
-    "naziv_en": "Volos waterfront"
+    "naziv_en": "Volos waterfront",
+    "foto_provera": "2026-12-28"
    }
   ],
   "visina": 0,
@@ -16868,11 +16966,20 @@
    },
    {
     "naziv": "Gornja Baraka",
-    "naziv_en": "Upper Barrakka Gardens"
+    "naziv_en": "Upper Barrakka Gardens",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/valeta-gornja-baraka.webp",
+     "autor": "C T Johansson",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Upper_barrakka_gardens-IMG_1670.jpg"
+    }
    },
    {
     "naziv": "Tri grada",
-    "naziv_en": "Three Cities"
+    "naziv_en": "Three Cities",
+    "foto_provera": "2026-12-28"
    }
   ],
   "visina": 0,

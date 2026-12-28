@@ -1,10 +1,19 @@
 {
- "osvezeno": "2026-12-27",
+ "osvezeno": "2026-12-28",
  "izvori": {
-  "RunTrace": 11,
-  "Utrka.com": 26
+  "RunTrace": 10,
+  "Utrka.com": 25
  },
  "upozorenja": [
+  "Sajt se ne otvara: Jungfrau maraton (https://www.jungfrau-marathon.ch/)",
+  "Sajt se ne otvara: Maraton u Rigi (https://rimirigamarathon.com/en/)",
+  "Sajt se ne otvara: 12. Kruševački polumaraton (https://krusevackipolumaraton.rs/)",
+  "Sajt se ne otvara: Maraton u Breši (https://bresciamarathon.it/)",
+  "Sajt se ne otvara: Polumaraton u Đenovi (https://lamezzadigenova.it/)",
+  "Sajt se ne otvara: Trst 21K (https://www.trieste21k.com/)",
+  "Sajt se ne otvara: Polumaraton u Trevizu (https://www.lamezzaditreviso.com/)",
+  "Sajt se ne otvara: Polumaraton na Ibici (https://ibizamediamaraton.com/)",
+  "Sajt se ne otvara: Polumaraton na Formenteri (https://marato-formentera.com/)",
   "Datum još nije potvrđen, a trka je blizu: Ko je smestio Zeki trejleru, Inđija",
   "Datum još nije potvrđen, a trka je blizu: Maraton u Majamiju",
   "Datum još nije potvrđen, a trka je blizu: Maraton u Ostinu",
