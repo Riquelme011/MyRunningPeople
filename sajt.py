@@ -84,12 +84,13 @@ def ucitaj_trke(danas, prosle=None):
         zauzeto.add(s)
         x = dodaci.pop(s, None) or {}
         if x.get("duzine"): t["distance"] = x["duzine"]
-        t.update({k: x[k] for k in ("vreme", "start", "napomena", "napomena_en", "link") if x.get(k)}, visina=x.get("visina") or {}, rasprodato=x.get("rasprodato") or [], cene=x.get("cene"))
+        t.update({k: x[k] for k in ("vreme", "start", "start_en", "napomena", "napomena_en", "link") if x.get(k)}, visina=x.get("visina") or {}, rasprodato=x.get("rasprodato") or [], cene=x.get("cene"))
         dop = dopune.get(s) or {}                       # podaci koje je vlasnik odobrio na /upravljanje/
         if dop.get("skloni"): continue
         if x.get("naziv"): t["naziv"] = x["naziv"]         # samo ispravka pisanja, adresa ostaje ista
         if dop.get("datum"): n = d(dop["datum"]); t["kraj"] += n - t["datum"]; t.update(datum=n, potvrdjeno=True)
         if dop.get("duzine"): t["distance"] = [f"{k:g} km".replace(".", ",") for k in dop["duzine"]]
+        if dop.get("start"): t.pop("start_en", None)
         t.update({k: dop[k] for k in ("vreme", "start", "link") if dop.get(k)})
         dist = t.get("distance") or []
         if not dist and "polumaraton" in s: dist = ["21,1 km"]
@@ -209,7 +210,7 @@ gde_radi = lambda cfg, vrsta, mesto: (cfg.get("partneri") or {}).get(vrsta) if m
 def linkovi(cfg, t, en=False):
     od, do, g = t["datum"] - timedelta(1), t["kraj"] + timedelta(1), t["g"]
     grad = f"{g['en']}, {DRZAVE_EN.get(g['drzava'], g['drzava'])}"
-    mesto = f"{t['start']}, {g['en']}" if t.get("start") else grad
+    mesto = f"{t.get('start_en') or t['start']}, {g['en']}" if t.get("start") else grad
     b = lambda m: "https://www.booking.com/searchresults." + ("en-gb" if en else "sr") + ".html?" + urlencode(dict(ss=m, checkin=od, checkout=do, group_adults=2, no_rooms=1))
     gm = lambda q: "https://www.google.com/maps/search/?" + urlencode(dict(api=1, query=q))
     x = dict(od=od, do=do, noci=(do - od).days, blizu=partner(cfg, "smestaj", b(mesto)) if t.get("start") else None,
@@ -415,7 +416,7 @@ def na_jeziku(t, cfg, en, danas=None):
     t["puno"] = [k.replace(",", ".") if en else k for k in t.get("rasprodato") or []]
     if en:
         t.update(ime=t.get("naziv_en") or t["naziv"], mesto=g.get("prikaz_en") or g["en"], drz=DRZAVE_EN.get(g["drzava"], g["drzava"]), tekst=datum_tekst(t["datum"], t["kraj"], True), dan=DAYS[t["datum"].weekday()],
-                 napomena=t.get("napomena_en"), distance=[x.replace(",", ".") for x in t["distance"]], bib=f"{t['datum'].day} {MONTHS[t['datum'].month-1][:3]}")
+                 napomena=t.get("napomena_en"), start=t.get("start_en") or t.get("start"), distance=[x.replace(",", ".") for x in t["distance"]], bib=f"{t['datum'].day} {MONTHS[t['datum'].month-1][:3]}")
     return t
 
 def tekst_na_jeziku(b, en):
