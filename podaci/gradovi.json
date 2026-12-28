@@ -7722,7 +7722,17 @@
    "Tsim Sha Tsui",
    "Kowloon",
    "Star Ferry"
-  ]
+  ],
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "hongkong.webp",
+   "autor": "Daniel Case",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Mumbaj": {
   "en": "Mumbai",
