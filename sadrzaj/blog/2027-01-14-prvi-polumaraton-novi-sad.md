@@ -1,7 +1,7 @@
 ---
 naslov: "Prvi polumaraton: Novi Sad, 21. mart"
 autor: My Running People
-datum: 2027-01-16
+datum: 2027-01-14
 grad: Novi Sad
 foto_grada: da
 opis: "Start u centru grada i limit od tri sata: prijava, startni broj, smeštaj i šta obući."
