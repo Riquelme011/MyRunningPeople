@@ -75,3 +75,5 @@ ucka-trail-ultra-2027:
   cene: {valuta: "€", izvor: "https://rika.hr/ucka-trail-ultra/", provereno: 2026-12-28, periodi: [{do: 2027-05-05, "13 km": 35, "22 km": 45, "42 km": 60, "85 km": 85}]}
 run-the-wall-trka-zidinama-dubrovnika-2027:
   rasprodato: ["2,5 km"]
+egipatski-maraton-u-luksoru-2027:
+  cene: {valuta: "€", izvor: "https://egyptianmarathon.com/events/EgyptianLuxorMarathon2027", provereno: 2026-12-28, periodi: [{do: 2027-01-01, "5 km": 80, "12 km": 100, "21,1 km": 100, "42,2 km": 100}]}

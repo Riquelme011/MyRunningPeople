@@ -17963,5 +17963,13 @@
     "izvor": "https://sr.wikipedia.org/wiki/Мошћеничка_Драга"
    }
   }
+ },
+ "Luksor": {
+  "en": "Luxor",
+  "drzava": "Egipat",
+  "kod": "eg",
+  "lat": 25.7,
+  "lon": 32.64,
+  "znamenitosti": []
  }
 }
