@@ -10698,7 +10698,58 @@
   "kod": "tr",
   "lat": 36.9,
   "lon": 30.7,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Hadrian Kapısı",
+    "naziv_en": "Hadrian's Gate",
+    "osm": "way/91728341",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/antalija-hadrian-kaps.webp",
+     "autor": "Joe Wallace",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:P9271452_Hadrians_Gate.jpg"
+    }
+   },
+   {
+    "naziv": "Aşağı Düden Şelalesi",
+    "naziv_en": "Lower Duden Waterfall",
+    "osm": "node/27597250",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Saat Kulesi",
+    "naziv_en": "Clock Tower",
+    "osm": "way/431455145",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Suna & İnan Kıraç Kaleiçi Museum",
+    "naziv_en": "Mediterranean Civilizations Museum",
+    "osm": "node/4446644395",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Hıdırlık Kulesi",
+    "naziv_en": "Hıdırlık Tower",
+    "osm": "way/110321832",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/antalija-hdrlk-kulesi.webp",
+     "autor": "Bernard Gagnon",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:H%C4%B1d%C4%B1rl%C4%B1k_Tower_01.jpg"
+    }
+   },
+   {
+    "naziv": "Antalya Arkeoloji Müzesi (Museum)",
+    "naziv_en": "Antalya Archeological Museum",
+    "osm": "way/435948613",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 56,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10720,7 +10771,8 @@
     "tekst": "Antalija je grad u Turskoj u vilajetu Antalija. Nalazi se na mediteranskoj obali. To je glavni grad plodne primorske ravnice na jugozapadu Male Azije. Danas je ovo područje zbog bogate i organizovane turističke ponude poznato kao „Turska rivijera“. Grad je 158. godine p. n. e. osnovao kralj Atal II od Pergamona. Po njemu je grad dobio ime Ataleja.",
     "izvor": "https://sr.wikipedia.org/wiki/Анталија"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Mrtvo more": {
   "en": "Dead Sea",
@@ -10740,7 +10792,8 @@
    "w": 1200,
    "h": 900
   },
-  "opis_provera": "2026-12-27"
+  "opis_provera": "2026-12-27",
+  "osm_provera": "2026-12-28"
  },
  "Limasol": {
   "en": "Limassol",
@@ -10868,7 +10921,58 @@
   "kod": "au",
   "lat": -42.88,
   "lon": 147.33,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Self portrait, Louis and Joe",
+    "naziv_en": "Self portrait, Louis and Joe",
+    "osm": "node/2283911616",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Museum of Old and New Art (MONA)",
+    "naziv_en": "Museum of Old and New Art (MONA)",
+    "osm": "way/148015865",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Tasmanian Museum and Art Gallery",
+    "naziv_en": "Tasmanian Museum and Art Gallery",
+    "osm": "way/187550737",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Maritime Museum of Tasmania",
+    "naziv_en": "Maritime Museum of Tasmania",
+    "osm": "way/205290144",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/hobart-maritime-museum-of-tasmania.webp",
+     "autor": "Canley",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Maritime_Museum_of_Tasmania_(2023).jpg"
+    }
+   },
+   {
+    "naziv": "Army Museum of Tasmania",
+    "naziv_en": "Army Museum of Tasmania",
+    "osm": "way/385937280",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/hobart-army-museum-of-tasmania.webp",
+     "autor": "Nick-D",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Military_Museum_of_Tasmania_2010.JPG"
+    }
+   },
+   {
+    "naziv": "Narryna Heritage Museum",
+    "naziv_en": "Narryna Heritage Museum",
+    "osm": "way/729906613",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 5,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10890,7 +10994,8 @@
     "tekst": "Hobart je glavni grad australijske države Tasmanije. Osnovan je 1804. i drugi je najstariji grad u Australiji. Hobart se nalazi na ušću reke Dervent na jugoistoku ostrva. Prostire se na površini od 1,357 km² Grad se prvobitno zvao Hobarton i nazvan je po Lordu Hobartu. Njih su ubrzo proterali nadolazeći kolonisti i osuđenici.",
     "izvor": "https://sr.wikipedia.org/wiki/Хобарт"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Brajton": {
   "en": "Brighton",
@@ -10898,7 +11003,65 @@
   "kod": "gb",
   "lat": 50.82,
   "lon": -0.14,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Pepper Pot",
+    "naziv_en": "Pepper Pot",
+    "osm": "node/21429524",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Ditchling Beacon",
+    "naziv_en": "Ditchling Beacon",
+    "osm": "node/33825466",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/brajton-ditchling-beacon.webp",
+     "autor": "Hassocks5489 at English Wikipedia",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:D_Beacon_(N_from_Summit).jpg"
+    }
+   },
+   {
+    "naziv": "Brighton Fishing Museum",
+    "naziv_en": "Brighton Fishing Museum",
+    "osm": "node/90615739",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/brajton-brighton-fishing-museum.webp",
+     "autor": "Simon Burchell",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Brighton_Fishing_Museum.jpg"
+    }
+   },
+   {
+    "naziv": "Booth Museum of Natural History",
+    "naziv_en": "Booth Museum of Natural History",
+    "osm": "node/559471342",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/brajton-booth-museum-of-natural-history.webp",
+     "autor": "The Voice of Hassocks",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Booth_Museum_of_Natural_History,_Dyke_Road,_Brighton_(IoE_Code_480614).JPG"
+    }
+   },
+   {
+    "naziv": "Blackcap",
+    "naziv_en": "Blackcap",
+    "osm": "node/1097935544",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "South African War Memorial",
+    "naziv_en": "South African War Memorial",
+    "osm": "node/1510317776",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 0,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10920,7 +11083,8 @@
     "tekst": "Brajton je grad u Ujedinjenom Kraljevstvu u Engleskoj. Nalazi se na južnoj obali Engleske, južno od Londona, i zajedno sa mestom Houv čini grad Brajton i Houv. Brajton je jedno od omiljenih engleskih letovališta.",
     "izvor": "https://sr.wikipedia.org/wiki/Брајтон"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Sao Paulo": {
   "en": "São Paulo",
@@ -11031,7 +11195,58 @@
   "kod": "nl",
   "lat": 51.92,
   "lon": 4.48,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Maritiem Museum",
+    "naziv_en": "Maritime Museum",
+    "osm": "node/540223438",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Markthal",
+    "naziv_en": "Market Hall",
+    "osm": "node/4355663292",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Huis Sonneveld",
+    "naziv_en": "Sonneveld House",
+    "osm": "node/34051015",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/roterdam-huis-sonneveld.webp",
+     "autor": "Wouter Hagens",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Huis_Sonneveld_exterieur.jpg"
+    }
+   },
+   {
+    "naziv": "De Koninklijke Porceleyne Fles",
+    "naziv_en": "Royal Delft",
+    "osm": "node/6381874972",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Nationaal Jenevermuseum",
+    "naziv_en": "The Distilleries Museum",
+    "osm": "node/34050612",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Wereldmuseum Rotterdam",
+    "naziv_en": "Wereldmuseum Rotterdam",
+    "osm": "node/34050614",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/roterdam-wereldmuseum-rotterdam.webp",
+     "autor": "F.Eveleens",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Rotterdam_wereldmuseum.jpg"
+    }
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "roterdam.webp",
@@ -11053,7 +11268,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Ротердам"
    }
   },
-  "visina": 0
+  "visina": 0,
+  "osm_provera": "2026-12-28"
  },
  "Kanbera": {
   "en": "Canberra",
@@ -11718,7 +11934,52 @@
   "kod": "tj",
   "lat": 38.56,
   "lon": 68.79,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Palace of Nations",
+    "naziv_en": "Palace of Nations",
+    "osm": "way/520892164",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Botaničeskij sad Iram",
+    "naziv_en": "Botanical Garden",
+    "osm": "way/521605259",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Ismail Somoni Monument",
+    "naziv_en": "Ismail Somoni Monument",
+    "osm": "way/1375034135",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Ayni Opera and Ballet Theatre",
+    "naziv_en": "Ayni Opera and Ballet Theatre",
+    "osm": "way/1582118154",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/dusanbe-ayni-opera-and-ballet-theatre.webp",
+     "autor": "Яков Федоров",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ayni_Opera_Theatre_in_Dushanbe.JPG"
+    }
+   },
+   {
+    "naziv": "Dushanbe Flagpole",
+    "naziv_en": "Dushanbe Flagpole",
+    "osm": "node/2418169686",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/dusanbe-dushanbe-flagpole.webp",
+     "autor": "Khwahan",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Flag_TJ_Bagh-i_Rudaki.jpg"
+    }
+   }
+  ],
   "visina": 804,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -11740,7 +12001,8 @@
     "tekst": "Dušanbe je glavni grad Tadžikistana. Grad se nalazi na reci Dušanbinka u gusto naseljenoj dolini Gisar. Etnički sastav grada činili su: Tadžici - 73,4%, Uzbeci - 20,1%, Rusi - 5,1%, ostali - 2,4%. Ime grada je izvedeno iz persijske reči koja znači ponedeljak i odnosi se na to da je ponedeljkom bio pijačni, trgovački dan.",
     "izvor": "https://sr.wikipedia.org/wiki/Душанбе"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Moskva": {
   "en": "Moscow",
@@ -11838,7 +12100,34 @@
   "kod": "jp",
   "lat": 36.65,
   "lon": 138.18,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Matsushiro Castle",
+    "naziv_en": "Matsushiro Castle",
+    "osm": "node/5217915021",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/nagano-matsushiro-castle.webp",
+     "autor": "baku13",
+     "licenca": "CC BY-SA 2.1 jp",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Matsushiro_Castle_20100919-03.jpg"
+    }
+   },
+   {
+    "naziv": "Nagano Prefectural Art Museum",
+    "naziv_en": "Nagano Prefectural Art Museum",
+    "osm": "way/220350604",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/nagano-nagano-prefectural-art-museum.webp",
+     "autor": "photo: Qurren ( talk ) Taken with Canon PowerShot G9 X",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nagano_Prefectural_Art_Museum_2021-12_1.jpg"
+    }
+   }
+  ],
   "visina": 367,
   "opis_provera": "2026-12-27",
   "foto_clanci": [
@@ -11853,7 +12142,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:160501_Zenkoji_Nagano_Japan06s3.jpg",
    "w": 1200,
    "h": 800
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Padova": {
   "en": "Padua",
@@ -12062,7 +12352,51 @@
   "kod": "no",
   "lat": 60.39,
   "lon": 5.32,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "De kulturhistoriske samlinger (Universitetsmuseet – Kulturhistorie)",
+    "naziv_en": "University Museum of Bergen – Cultural History",
+    "osm": "way/417611105",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "De naturhistoriske samlinger (Universitetsmuseet – Naturhistorie)",
+    "naziv_en": "University Museum of Bergen – Natural History",
+    "osm": "way/419311417",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Bryggen",
+    "naziv_en": "Bryggen Hanseatic Wharf",
+    "osm": "node/32669193",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Gestapomuseet",
+    "naziv_en": "Gestapo Museum",
+    "osm": "node/12174967083",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Thetamuseet",
+    "naziv_en": "Theta museum",
+    "osm": "node/4843738045",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Håkonshallen",
+    "naziv_en": "Haakon's Hall",
+    "osm": "way/26249100",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/bergen-hakonshallen.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "CC BY-SA 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bergenhus.2.JPG"
+    }
+   }
+  ],
   "visina": 7,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12084,7 +12418,8 @@
     "tekst": "Bergen je po veličini i značaju drugi grad u Norveškoj. Grad je najveći grad pokrajine Zapadne Norveške i sedište okruga Vestland. Bergen je u prošlosti bio poznat kao jedna od najvažnijih luka Hanzeatske Lige. I danas je Bergen važna luka, najveća u državi. Grad je i važno privredno, kulturno i političko središte države.",
     "izvor": "https://sr.wikipedia.org/wiki/Берген"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Gdinja": {
   "en": "Gdynia",
@@ -12092,7 +12427,51 @@
   "kod": "pl",
   "lat": 54.52,
   "lon": 18.53,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Molo w Sopocie",
+    "naziv_en": "Sopot Pier",
+    "osm": "way/172671466",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/gdinja-molo-w-sopocie.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Muelle_de_Sopot,_Polonia,_2013-05-22,_DD_21.jpg"
+    }
+   },
+   {
+    "naziv": "Centrum Nauki Experyment",
+    "naziv_en": "Experyment Science Centre",
+    "osm": "node/5108811093",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Wzgórze Augusty",
+    "naziv_en": "Wzgórze Augusty",
+    "osm": "node/1781635965",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Lisie Wzgórze",
+    "naziv_en": "Lisie Wzgórze",
+    "osm": "node/6210132724",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Wieża widokowa w Kolibkach",
+    "naziv_en": "Wieża widokowa w Kolibkach",
+    "osm": "way/159986844",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Skansen Archeologiczny Grodzisko - Oddział Muzeum Archeologicznego w Gdańsku",
+    "naziv_en": "Skansen Archeologiczny Grodzisko - Oddział Muzeum Archeologicznego w Gdańsku",
+    "osm": "way/300954437",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 23,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12114,7 +12493,8 @@
     "tekst": "Gdinja je lučki grad u Pomorskom Vojvodstvu u Poljskoj. Nalazi se na obali Gdanjskog zaliva na Baltiku. Zajedno sa gradovima Gdanjsk i Sopot čini šire gradsko područje Trojmjasto. Gdinja je drugi po veličini grad u Vojvodstvu, posle Gdanjska.",
     "izvor": "https://sr.wikipedia.org/wiki/Гдиња"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Lagos": {
   "en": "Lagos",
@@ -12122,7 +12502,20 @@
   "kod": "ng",
   "lat": 6.52,
   "lon": 3.38,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "New Afrika Shrine",
+    "naziv_en": "New Afrika Shrine",
+    "osm": "way/610011158",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "National Museum",
+    "naziv_en": "National Museum",
+    "osm": "way/671991295",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "lagos.webp",
@@ -12144,7 +12537,8 @@
     "tekst": "Lagos {engl. Lagos; jor. Do decembra 1991. bio je glavni grad Nigerije, pre odluke Vlade da glavni grad postane Abudža koji se nalazi u središtu države. Jedan je od najbrže rastućih gradova na svetu, Lagos je jedan od značajnijih finansijskih centara u Africi; ovaj megagrad ima najviši BDP, i isto tako je domaćin jedne od najvećih i naprometnijih luka na kontinentu.",
     "izvor": "https://sr.wikipedia.org/wiki/Лагос"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Hamburg": {
   "en": "Hamburg",
@@ -12152,7 +12546,65 @@
   "kod": "de",
   "lat": 53.55,
   "lon": 9.99,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Miniatur Wunderland",
+    "naziv_en": "Miniature Wonderland",
+    "osm": "node/10946039386",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/hamburg-miniatur-wunderland.webp",
+     "autor": "Bildersindtoll",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Miniatur_wunderland.jpg"
+    }
+   },
+   {
+    "naziv": "Museum der Arbeit",
+    "naziv_en": "Museum of Work",
+    "osm": "way/24062815",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "St. Pauli-Elbtunnel",
+    "naziv_en": "St. Pauli Elbe Tunnel",
+    "osm": "way/48361392",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/hamburg-st-pauli-elbtunnel.webp",
+     "autor": "Thomas Wolf , www.foto-tw.de",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Alter_Elbtunnel_Hamburg_menschenleer.jpg"
+    }
+   },
+   {
+    "naziv": "Archäologisches Museum Hamburg",
+    "naziv_en": "Hamburg Archaeological Museum",
+    "osm": "way/91784862",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Hauptkirche St. Michaelis",
+    "naziv_en": "Church of St. Michael",
+    "osm": "way/22731336",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Elbphilharmonie",
+    "naziv_en": "Elbe Philharmonic Hall",
+    "osm": "way/24981342",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/hamburg-elbphilharmonie.webp",
+     "autor": "Evgenii Salganik",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie_2025.jpg"
+    }
+   }
+  ],
   "visina": 9,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12174,7 +12626,8 @@
     "tekst": "Hamburg, zvanično Slobodni i hanzeatski grad Hamburg, grad je i država u Nemačkoj, i drugi po veličini nemački grad, posle Berlina. Osim toga, on je sedmi po veličini grad u Evropskoj uniji sa populacijom od preko 1,84 miliona. Hamburg je središte metropolitanske regije Hamburg, jedne od ukupno jedanaest takvih regija u Nemačkoj.",
     "izvor": "https://sr.wikipedia.org/wiki/Хамбург"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Kaunas": {
   "en": "Kaunas",
@@ -12230,7 +12683,8 @@
     "tekst": "Big Sur is a rugged and mountainous section of the Central Coast of the U.S. state of California, between Carmel Highlands and San Simeon, where the Santa Lucia Mountains rise abruptly from the Pacific Ocean. It is frequently praised for its dramatic scenery.",
     "izvor": "https://en.wikipedia.org/wiki/Big_Sur"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Kali": {
   "en": "Cali",
@@ -12268,7 +12722,21 @@
   "kod": "cn",
   "lat": 38.91,
   "lon": 121.61,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Zhongshan Square",
+    "naziv_en": "Zhongshan Square",
+    "osm": "way/971609007",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/daljen-zhongshan-square.webp",
+     "autor": "kanegen",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%BF%9E%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF.jpg"
+    }
+   }
+  ],
   "visina": 62,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12290,7 +12758,8 @@
     "tekst": "Daljen grad je Kini u pokrajini Ljaoning.",
     "izvor": "https://sr.wikipedia.org/wiki/Даљен"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Gifu": {
   "en": "Gifu",
@@ -12298,7 +12767,72 @@
   "kod": "jp",
   "lat": 35.42,
   "lon": 136.76,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Gifu City Museum of History",
+    "naziv_en": "Gifu City Museum of History",
+    "osm": "way/247199137",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/gifu-gifu-city-museum-of-history.webp",
+     "autor": "Douggers at English Wikipedia",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gifushirekishi.JPG"
+    }
+   },
+   {
+    "naziv": "Gifu Castle",
+    "naziv_en": "Gifu Castle",
+    "osm": "way/363719558",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/gifu-gifu-castle.webp",
+     "autor": "Alpsdake",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gifu_Castle.jpg"
+    }
+   },
+   {
+    "naziv": "The Museum of Fine Arts, Gifu",
+    "naziv_en": "The Museum of Fine Arts, Gifu",
+    "osm": "node/1420982551",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Gifu City Science Museum",
+    "naziv_en": "Gifu City Science Museum",
+    "osm": "way/617629142",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/gifu-gifu-city-science-museum.webp",
+     "autor": "663highland",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:151219_Gifu_City_Science_Museum_Japan01s3.jpg"
+    }
+   },
+   {
+    "naziv": "Nawa Insect Museum",
+    "naziv_en": "Nawa Insect Museum",
+    "osm": "way/724299726",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/gifu-nawa-insect-museum.webp",
+     "autor": "Hide-sp",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nawa_Insect_Museum_1.JPG"
+    }
+   },
+   {
+    "naziv": "Gifu-Kakamigahara air and space museum",
+    "naziv_en": "Gifu-Kakamigahara air and space museum",
+    "osm": "way/1521383623",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 15,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12320,7 +12854,8 @@
     "tekst": "Gifu grad je u Japanu u prefekturi Gifu.",
     "izvor": "https://sr.wikipedia.org/wiki/Гифу"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Kazanj": {
   "en": "Kazan",
@@ -18862,7 +19397,37 @@
   "kod": "ae",
   "lat": 25.56,
   "lon": 55.55,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Tell Abraq",
+    "naziv_en": "Tell Abraq",
+    "osm": "way/1126391869",
+    "foto_provera": "2026-12-28"
+   }
+  ],
+  "osm_provera": "2026-12-28",
+  "visina": 2,
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "um-el-kajvajn.webp",
+   "autor": "Peter Dowley from Dubai, United Arab Emirates",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Umm_Al_Quwain_mangroves_(7267363924).jpg",
+   "w": 1200,
+   "h": 833
+  },
+  "opis_provera": "2026-12-28",
+  "opis": {
+   "en": {
+    "tekst": "Umm Al Quwain is the capital and largest city of the Emirate of Umm Al Quwain in the United Arab Emirates. The city is situated on the peninsula of Khor Al Bidiyah, with its nearest major cities being Sharjah to the southwest and Ras Al Khaimah to the northeast. The city's economy is primarily based on fishing and tourism, with some industrial activities and trade.",
+    "izvor": "https://en.wikipedia.org/wiki/Umm_Al_Quwain"
+   },
+   "sr": {
+    "tekst": "Um el Kajvejn je grad na severozapadu Ujedinjenih Arapskih Emirata i glavni grad istoimenog emirata. Blizu njega je jugozapadno Šardža i severoistočno Ras el Hajma. Gradska ekonomija se prvenstveno zasniva na ribarstvu i turizmu, uz neke industrijske aktivnosti i trgovinu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ум_ел_Кајвејн"
+   }
+  }
  },
  "Masfut": {
   "en": "Masfout",
@@ -18870,6 +19435,39 @@
   "kod": "ae",
   "lat": 24.83,
   "lon": 56.05,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Hatta Heritage Village",
+    "naziv_en": "Hatta Heritage Village",
+    "osm": "way/664607663",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/masfut-hatta-heritage-village.webp",
+     "autor": "CultureArts",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Hatta_Heritage_Village.jpg"
+    }
+   }
+  ],
+  "osm_provera": "2026-12-28",
+  "visina": 372,
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "masfut.webp",
+   "autor": "IbrahimKumar",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Masfut_and_Hatta_-_Panoramic_view_from_Al_Bomah_Tower.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-28",
+  "opis": {
+   "en": {
+    "tekst": "Masfout is a village that forms part of the eponymous exclave of Masfout in the Emirate of Ajman, one of the seven emirates forming the United Arab Emirates. It is surrounded by Ras Al Khaimah, the Dubai exclave of Hatta and Oman. It is only accessible from Ajman itself by crossing territories of Sharjah, Ras Al Khaimah, and Oman.",
+    "izvor": "https://en.wikipedia.org/wiki/Masfout"
+   }
+  }
  }
 }
