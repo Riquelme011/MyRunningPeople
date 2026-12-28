@@ -19,3 +19,12 @@ def test_zbirovi_i_istorija():
 def test_pogresno_prepisano():
     o = odgovor(); o['posete']['dani'][3][1] = 21
     with pytest.raises(SystemExit): napravi(o, [])
+
+def test_danas_je_odvojen():
+    o = odgovor(); del o['kontrola']
+    o['posete']['danas'] = {'ukupno': [['2027-01-10', 12, 7]], 'strane': [['/', 8, 5]], 'izvori': [['myrunningpeople.com', 5, 0], ['l.instagram.com', 1, 1], ['instagram.com', 3, 3]], 'zemlje': [], 'uredjaji': []}
+    o['kontrola'] = hashlib.sha256(json.dumps(o, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()[:12]
+    r = napravi(o, [], presek='13:00')
+    assert r['danas'][0] == {'grupa': 'ukupno', 'ime': 'Ukupno', 'pregledi': 12, 'posete': 7, 'dan': '2027-01-10', 'presek': '13:00', 'prijave': 0}
+    assert r['danas'][1] == {'grupa': 'izvori', 'ime': 'Instagram', 'pregledi': 4, 'posete': 4} and len(r['danas']) == 3
+    assert r['brojevi'][0]['posete_7'] == 70 and r['dani'][-1]['dan'] == '2027-01-09' and 'danas' not in napravi(odgovor(), [])
