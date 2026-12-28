@@ -9,6 +9,8 @@ epizoda: 2
 snimak: /slike/moja-trkacka-prica/2.mp4
 snimak_sekundi: 262
 slika: /slike/moja-trkacka-prica/2.jpg
+strava:
+- {ime: "Prvi polumaraton, Beograd 2019", ime_en: "First half marathon, Belgrade 2019", id: "2871034369"}
 opis: "2019: prvi polumaraton u svom gradu i prva putovanja zbog trke."
 opis_en: "2019: a first half marathon in my own city, and the first trips for a race."
 tekst_en: |

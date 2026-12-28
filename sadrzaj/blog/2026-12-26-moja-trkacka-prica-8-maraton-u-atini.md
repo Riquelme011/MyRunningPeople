@@ -9,6 +9,8 @@ epizoda: 8
 snimak: /slike/moja-trkacka-prica/8.mp4
 snimak_sekundi: 476
 slika: /slike/moja-trkacka-prica/8.jpg
+strava:
+- {ime: "Maraton u Atini 2025", ime_en: "Athens Marathon 2025", id: "16404055348"}
 opis: "42 for 42: prvi, a možda i jedini maraton, na autentičnoj stazi."
 opis_en: "42 for 42: my first and maybe only marathon, on the authentic course."
 tekst_en: |

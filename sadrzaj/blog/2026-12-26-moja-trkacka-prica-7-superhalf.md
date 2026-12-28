@@ -8,6 +8,13 @@ epizoda: 7
 snimak: /slike/moja-trkacka-prica/7.mp4
 snimak_sekundi: 547
 slika: /slike/moja-trkacka-prica/7.jpg
+strava:
+- {ime: "Valensija 2023", ime_en: "Valencia 2023", id: "10083005285"}
+- {ime: "Lisabon 2024", ime_en: "Lisbon 2024", id: "10979047118"}
+- {ime: "Prag 2024", ime_en: "Prague 2024", id: "11118370068"}
+- {ime: "Kopenhagen 2024", ime_en: "Copenhagen 2024", id: "12414510947"}
+- {ime: "Berlin 2025", ime_en: "Berlin 2025", id: "14095549175"}
+- {ime: "Kardif 2025", ime_en: "Cardiff 2025", id: "16040463779"}
 opis: "Šest polumaratona, šest gradova i jedna velika medalja za manje od dve godine."
 opis_en: "Six half marathons, six cities and one big medal in under two years."
 tekst_en: |

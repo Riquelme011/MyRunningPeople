@@ -1,42 +1,43 @@
 # 40 zvaničnih trka u 2023, iz autorove evidencije. Prikazuju se na /40-za-40/. Priča se vezuje preko polja "izazov" u tekstu na blogu.
+# strava: broj autorovog trčanja; samo link, nikad ugrađen prozorčić (u njemu se vidi pravo ime, a autor to ne želi na sajtu).
 # trka: ista trka u današnjem kalendaru (kraj adrese bez rednog broja i godine). Link ka sledećem izdanju se pojavi i nestane sam.
-- {br: 1, kad: "22.01", ime: "Vezirac trail", grad: "Petrovaradin", drzava: rs, km: "16"}
-- {br: 2, kad: "04.02", ime: "Zimski noćni polumaraton", grad: "Beograd", drzava: rs, km: "7", trka: zimski-nocni-polumaraton}
-- {br: 3, kad: "26.02", ime: "Polumaraton na Malti", grad: "Sliema", drzava: mt, km: "21,1", trka: maraton-na-malti}
-- {br: 4, kad: "05.03", ime: "Inđija trail", grad: "Inđija", drzava: rs, km: "9", trka: ko-je-smestio-zeki-trejleru-indjija}
-- {br: 5, kad: "11.03", ime: "VPŠ trka, Kamenički park", grad: "Novi Sad", drzava: rs, km: "10"}
-- {br: 6, kad: "12.03", ime: "Čičak trail", grad: "Beograd", drzava: rs, km: "7,4"}
-- {br: 7, kad: "19.03", ime: "Kruševački polumaraton", grad: "Kruševac", drzava: rs, km: "10", trka: krusevacki-polumaraton}
-- {br: 8, kad: "25.03", ime: "Temišvar", grad: "Temišvar", drzava: ro, km: "10", trka: polumaraton-u-temisvaru}
-- {br: 9, kad: "15.04", ime: "Bečej", grad: "Bečej", drzava: rs, km: "10", trka: becejska-desetka}
-- {br: 10, kad: "23.04", ime: "Madrid", grad: "Madrid", drzava: es, km: "21,1", trka: maraton-u-madridu}
-- {br: 11, kad: "14.05", ime: "Bukurešt", grad: "Bukurešt", drzava: ro, km: "21,1", trka: polumaraton-u-bukurestu}
-- {br: 12, kad: "20.05", ime: "Dragutin Tomašević", grad: "Petrovac na Mlavi", drzava: rs, km: "10", trka: dragutin-tomasevic}
-- {br: 13, kad: "27.05", ime: "Košutnjak", grad: "Beograd", drzava: rs, km: "7"}
-- {br: 14, kad: "28.05", ime: "Zrenjanin", grad: "Zrenjanin", drzava: rs, km: "7"}
-- {br: 15, kad: "04.06", ime: "Ohrid", grad: "Ohrid", drzava: mk, km: "21,1"}
-- {br: 16, kad: "11.06", ime: "Color Run Arilje", grad: "Arilje", drzava: rs, km: "7"}
-- {br: 17, kad: "17.06", ime: "Kula", grad: "Kula", drzava: rs, km: "10"}
-- {br: 18, kad: "18.06", ime: "Gradac trail", grad: "Valjevo", drzava: rs, km: "15", trka: gradac-vidra-trail}
-- {br: 19, kad: "24.06", ime: "Noćni minimaraton", grad: "Novi Sad", drzava: rs, km: "5"}
-- {br: 20, kad: "01.07", ime: "Tara Ultra Trail", grad: "Tara", drzava: rs, km: "12", trka: tara-ultra-trail}
-- {br: 21, kad: "29.07", ime: "Pančevo", grad: "Pančevo", drzava: rs, km: "5"}
-- {br: 22, kad: "12.08", ime: "Mangulica trail", grad: "", drzava: rs, km: "10"}
-- {br: 23, kad: "", ime: "Fruška gora", grad: "Fruška gora", drzava: rs, km: "7"}
-- {br: 24, kad: "27.08", ime: "Subotica", grad: "Subotica", drzava: rs, km: "5", trka: suboticki-polumaraton}
-- {br: 25, kad: "03.09", ime: "Jagodina", grad: "Jagodina", drzava: rs, km: "10", trka: jagodinski-polumaraton}
-- {br: 26, kad: "09.09", ime: "Kostolac", grad: "Kostolac", drzava: rs, km: "10", trka: kostolacki-polumaraton}
-- {br: 27, kad: "09.09", ime: "Beograd 10K", grad: "Beograd", drzava: rs, km: "10", trka: 10k-belgrade}
-- {br: 28, kad: "10.09", ime: "Zemun", grad: "Beograd", drzava: rs, km: "7", trka: zemunski-polumaraton}
-- {br: 29, kad: "23.09", ime: "Pula", grad: "Pula", drzava: hr, km: "10", trka: pula-marathon}
-- {br: 30, kad: "01.10", ime: "Marbelja", grad: "Marbelja", drzava: es, km: "21,1"}
-- {br: 31, kad: "07.10", ime: "Kovin", grad: "Kovin", drzava: rs, km: "5"}
-- {br: 32, kad: "08.10", ime: "Trka Lazaro Kardenasa", grad: "Beograd", drzava: rs, km: "5", trka: trka-lazaro-kardenasa}
-- {br: 33, kad: "14.10", ime: "Trka za osmeh", grad: "", drzava: rs, km: "7,7"}
-- {br: 34, kad: "22.10", ime: "Valensija", grad: "Valensija", drzava: es, km: "21,1", trka: polumaraton-u-valensiji}
-- {br: 35, kad: "04.11", ime: "Trka za Vasilija", grad: "", drzava: rs, km: "7,7"}
-- {br: 36, kad: "12.11", ime: "Plavi krug", grad: "", drzava: rs, km: "7,7"}
-- {br: 37, kad: "19.11", ime: "Podgorica", grad: "Podgorica", drzava: me, km: "10"}
-- {br: 38, kad: "26.11", ime: "Beograd", grad: "Beograd", drzava: rs, km: "10"}
-- {br: 39, kad: "02.12", ime: "Viking", grad: "", drzava: rs, km: "8,5"}
-- {br: 40, kad: "17.12", ime: "Bokeški polumaraton", grad: "Kotor", drzava: me, km: "21,1", trka: bokeski-maraton}
+- {br: 1, kad: "22.01", ime: "Vezirac trail", grad: "Petrovaradin", drzava: rs, km: "16", strava: "8432960422"}
+- {br: 2, kad: "04.02", ime: "Zimski noćni polumaraton", grad: "Beograd", drzava: rs, km: "7", trka: zimski-nocni-polumaraton, strava: "8505081697"}
+- {br: 3, kad: "26.02", ime: "Polumaraton na Malti", grad: "Sliema", drzava: mt, km: "21,1", trka: maraton-na-malti, strava: "8623802226"}
+- {br: 4, kad: "05.03", ime: "Inđija trail", grad: "Inđija", drzava: rs, km: "9", trka: ko-je-smestio-zeki-trejleru-indjija, strava: "8662824460"}
+- {br: 5, kad: "11.03", ime: "VPŠ trka, Kamenički park", grad: "Novi Sad", drzava: rs, km: "10", strava: "8695300440"}
+- {br: 6, kad: "12.03", ime: "Čičak trail", grad: "Beograd", drzava: rs, km: "7,4", strava: "8700831261"}
+- {br: 7, kad: "19.03", ime: "Kruševački polumaraton", grad: "Kruševac", drzava: rs, km: "10", trka: krusevacki-polumaraton, strava: "8740049729"}
+- {br: 8, kad: "26.03", ime: "Temišvar", grad: "Temišvar", drzava: ro, km: "10", trka: polumaraton-u-temisvaru, strava: "8778259378"}
+- {br: 9, kad: "15.04", ime: "Bečej", grad: "Bečej", drzava: rs, km: "10", trka: becejska-desetka, strava: "8893809945"}
+- {br: 10, kad: "23.04", ime: "Madrid", grad: "Madrid", drzava: es, km: "21,1", trka: maraton-u-madridu, strava: "8942260325"}
+- {br: 11, kad: "14.05", ime: "Bukurešt", grad: "Bukurešt", drzava: ro, km: "21,1", trka: polumaraton-u-bukurestu, strava: "9068038159"}
+- {br: 12, kad: "20.05", ime: "Dragutin Tomašević", grad: "Petrovac na Mlavi", drzava: rs, km: "10", trka: dragutin-tomasevic, strava: "9107830685"}
+- {br: 13, kad: "27.05", ime: "Košutnjak", grad: "Beograd", drzava: rs, km: "7", strava: "9149308496"}
+- {br: 14, kad: "28.05", ime: "Zrenjanin", grad: "Zrenjanin", drzava: rs, km: "7", strava: "9155171504"}
+- {br: 15, kad: "04.06", ime: "Ohrid", grad: "Ohrid", drzava: mk, km: "21,1", strava: "9199122454"}
+- {br: 16, kad: "11.06", ime: "Color Run Arilje", grad: "Arilje", drzava: rs, km: "7", strava: "9243474589"}
+- {br: 17, kad: "17.06", ime: "Kula", grad: "Kula", drzava: rs, km: "10", strava: "9284102302"}
+- {br: 18, kad: "18.06", ime: "Gradac trail", grad: "Valjevo", drzava: rs, km: "15", trka: gradac-vidra-trail, strava: "9288935260"}
+- {br: 19, kad: "24.06", ime: "Noćni minimaraton", grad: "Novi Sad", drzava: rs, km: "5", strava: "9327332408"}
+- {br: 20, kad: "01.07", ime: "Tara Ultra Trail", grad: "Tara", drzava: rs, km: "12", trka: tara-ultra-trail, strava: "9367060656"}
+- {br: 21, kad: "29.07", ime: "Pančevo", grad: "Pančevo", drzava: rs, km: "5", strava: "9544714494"}
+- {br: 22, kad: "12.08", ime: "Mangulica trail", grad: "", drzava: rs, km: "10", strava: "9631284318"}
+- {br: 23, kad: "12.08", ime: "Fruška gora", grad: "Fruška gora", drzava: rs, km: "7", strava: "9635212330"}
+- {br: 24, kad: "27.08", ime: "Subotica", grad: "Subotica", drzava: rs, km: "5", trka: suboticki-polumaraton, strava: "9728462795"}
+- {br: 25, kad: "03.09", ime: "Jagodina", grad: "Jagodina", drzava: rs, km: "10", trka: jagodinski-polumaraton, strava: "9773263479"}
+- {br: 26, kad: "09.09", ime: "Kostolac", grad: "Kostolac", drzava: rs, km: "10", trka: kostolacki-polumaraton, strava: "9812955273"}
+- {br: 27, kad: "09.09", ime: "Beograd 10K", grad: "Beograd", drzava: rs, km: "10", trka: 10k-belgrade, strava: "9816290652"}
+- {br: 28, kad: "10.09", ime: "Zemun", grad: "Beograd", drzava: rs, km: "7", trka: zemunski-polumaraton, strava: "9819550416"}
+- {br: 29, kad: "23.09", ime: "Pula", grad: "Pula", drzava: hr, km: "10", trka: pula-marathon, strava: "9907455953"}
+- {br: 30, kad: "01.10", ime: "Marbelja", grad: "Marbelja", drzava: es, km: "21,1", strava: "9954443463"}
+- {br: 31, kad: "07.10", ime: "Kovin", grad: "Kovin", drzava: rs, km: "5", strava: "9992371990"}
+- {br: 32, kad: "08.10", ime: "Trka Lazaro Kardenasa", grad: "Beograd", drzava: rs, km: "5", trka: trka-lazaro-kardenasa, strava: "9999059801"}
+- {br: 33, kad: "14.10", ime: "Trka za osmeh", grad: "", drzava: rs, km: "7,7", strava: "10035074914"}
+- {br: 34, kad: "22.10", ime: "Valensija", grad: "Valensija", drzava: es, km: "21,1", trka: polumaraton-u-valensiji, strava: "10083005285"}
+- {br: 35, kad: "04.11", ime: "Trka za Vasilija", grad: "", drzava: rs, km: "7,7", strava: "10157275652"}
+- {br: 36, kad: "12.11", ime: "Plavi krug", grad: "", drzava: rs, km: "7,7", strava: "10205075915"}
+- {br: 37, kad: "19.11", ime: "Podgorica", grad: "Podgorica", drzava: me, km: "10", strava: "10244027629"}
+- {br: 38, kad: "26.11", ime: "Beograd", grad: "Beograd", drzava: rs, km: "10", strava: "10283211643"}
+- {br: 39, kad: "02.12", ime: "Viking", grad: "", drzava: rs, km: "8,5", strava: "10315811713"}
+- {br: 40, kad: "17.12", ime: "Bokeški polumaraton", grad: "Kotor", drzava: me, km: "21,1", trka: bokeski-maraton, strava: "10393521179"}

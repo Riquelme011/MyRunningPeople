@@ -5,7 +5,7 @@ datum: 2027-01-14
 grad: Temišvar
 izazov: 8
 ukratko:
-- {"ime": "Kada", "ime_en": "When", "v": "25. mart 2023.", "v_en": "25 March 2023"}
+- {"ime": "Kada", "ime_en": "When", "v": "26. mart 2023.", "v_en": "26 March 2023"}
 - {"ime": "Dužina", "ime_en": "Distance", "v": "10 km", "v_en": "10 km"}
 - {"ime": "Vreme", "ime_en": "Weather", "v": "sunčano", "v_en": "sunny"}
 - {"ime": "Teren", "ime_en": "Course", "v": "ravno, par uspona", "v_en": "flat, a few climbs"}

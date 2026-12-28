@@ -8,6 +8,10 @@ epizoda: 5
 snimak: /slike/moja-trkacka-prica/5.mp4
 snimak_sekundi: 285
 slika: /slike/moja-trkacka-prica/5.jpg
+strava:
+- {ime: "Split 2022", ime_en: "Split 2022", id: "6744813663"}
+- {ime: "Dubrovnik 2022", ime_en: "Dubrovnik 2022", id: "7069014910"}
+- {ime: "Beograd 2022", ime_en: "Belgrade 2022", id: "7144791096"}
 opis: "Zašto sam se gasio na 17. kilometru i kako mi je pomoglo brojanje unazad."
 opis_en: "Why I kept fading at kilometre 17, and how counting backwards helped."
 tekst_en: |

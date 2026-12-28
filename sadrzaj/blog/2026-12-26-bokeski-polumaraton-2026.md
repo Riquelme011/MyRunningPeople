@@ -6,6 +6,8 @@ grad: Tivat
 slika: /slike/bokeski-2026/trka.jpg
 slika_opis: Trkač u narandžastoj majici podiže obe ruke i pozdravlja publiku pored staze
 slika_opis_en: A runner in an orange top raises both arms to greet people beside the course
+strava:
+- {ime: "Bokeški polumaraton 2026", ime_en: "Boka Half Marathon 2026", id: "21329320718"}
 opis: Dobar city break, trka koja raste iz godine u godinu i osećaj kao na ekskurziji.
 naslov_en: "Boka Half Marathon: the race I run for fun"
 opis_en: A good city break, a race that grows every year and a feeling like a school trip.

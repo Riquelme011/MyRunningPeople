@@ -237,6 +237,7 @@ skrati = lambda t: t[:150].rsplit(" ", 1)[0] + "…" if len(t) > 150 else t
 def ucitaj_tekstove(vrsta, skice=False, danas=None):
     """Tekst sa budućim datumom čeka svoj dan: noćno osvežavanje ga tada samo objavi."""
     out = []; mesta = js("podaci/mesta.json") if (K / "podaci/mesta.json").exists() else {}
+    staze40 = {x["br"]: x.get("strava", "") for x in yml("podaci/izazov-40.yml")}
     for f in sorted((K / "sadrzaj" / vrsta).glob("*.md")):
         m = re.match(r"---\s*\n(.*?)\n---\s*\n(.*)", f.read_text("utf-8"), re.S)
         if not m: print(f"PRESKOČEN tekst bez zaglavlja: {f.name}"); continue
@@ -253,7 +254,7 @@ def ucitaj_tekstove(vrsta, skice=False, danas=None):
                         slika=z.get("slika") or (f"/gradovi/{foto['fajl']}" if foto else ""), foto=foto if foto and not z.get("slika") else None, ukratko=z.get("ukratko") or [], mapa=z.get("mapa") or "", slika_opis=z.get("slika_opis") or "", medija=[dict(x, klip=str(x["fajl"]).endswith(".mp4")) for x in z.get("medija") or [] if x.get("fajl")], opis=z.get("opis") or skrati(cist),
                         html=Markup(html), slug=s, skica=bool(z.get("skica")), prevod=en, kategorija=z.get("kategorija") if z.get("kategorija") in ("Patike", "Odeća i dodaci", "Istraživanja", "Ishrana") else "", gost=z.get("gost") or "", trajanje=z.get("trajanje") or "", youtube=z.get("youtube") or "", spotify=z.get("spotify") or "",
                         plejer=plejer(z.get("youtube")) or plejer(z.get("spotify")), vrsta=vrsta, url=f"{vrsta}/{s}/", minuta=max(1, round(len(cist.split()) / 200)), instagram="", poslata=False,
-                        izazov=z.get("izazov") or 0, serijal=z.get("serijal") or "", epizoda=z.get("epizoda") or 0, snimak=z.get("snimak") or "", sekundi=int(z.get("snimak_sekundi") or 0)))
+                        izazov=z.get("izazov") or 0, strava=z.get("strava") or ([dict(ime="", ime_en="", id=staze40[z["izazov"]])] if staze40.get(z.get("izazov")) else []), serijal=z.get("serijal") or "", epizoda=z.get("epizoda") or 0, snimak=z.get("snimak") or "", sekundi=int(z.get("snimak_sekundi") or 0)))
     return sorted(out, key=lambda b: b["datum"], reverse=True)
 
 def sa_sajta(cfg, put, kljuc):
@@ -339,10 +340,10 @@ def moje_trke(trke, en, _):
     def sta(x):
         if not x["polu"]: return _("maraton") if x["km"] == "42,2" else (x["km"].replace(",", ".") if en else x["km"]) + " km"
         n = x["polu"]; return f"{n} half marathon{'s' * (n > 1)}" if en else f"{n} polumaraton{'' if n == 1 else 'a'}"
-    zemlje = [dict(x, drz=drz(x["kod"]), imena=[ime(n) for n in x["mesta"]], sta=sta(x)) for x in m["zemlje"]]
+    zemlje = [dict(x, drz=drz(x["kod"]), imena=[(ime(n), m["strava"].get(n)) for n in x["mesta"]], sta=sta(x)) for x in m["zemlje"]]
     sled = [dict(x, drz=drz(x["kod"]), ime=ime(x["grad"]), kad=datum_tekst(d(x["datum"]), d(x["datum"]), en), url=next((t["url"] for t in trke if t["grad"] == x["grad"] and t["datum"] <= d(x["datum"]) <= t["kraj"]), None)) for x in m["sledece"]]
     polu = sum(x["polu"] for x in m["zemlje"] + m["van_evrope"])
-    return dict(zemlje=zemlje, sledece=sled, brojke=[(len(zemlje), _("zemlje Evrope")), (polu, _("polumaratona")), (1, _("maraton")), (sum(not x.get("vec") for x in sled), _("novih zemalja 2027."))],
+    return dict(marakes=m["strava"]["Marakeš"], zemlje=zemlje, sledece=sled, brojke=[(len(zemlje), _("zemlje Evrope")), (polu, _("polumaratona")), (1, _("maraton")), (sum(not x.get("vec") for x in sled), _("novih zemalja 2027."))],
                 visina=round(1375 * (Y(j) - Y(s)) / ((i - z) / 180 * pi)), tacke=[tacka(n, "bio") for x in m["zemlje"] + m["van_evrope"] for n in x["mesta"]] + [tacka(x["grad"], "idem") for x in m["sledece"]])
 NATPISI = {"Madrid", "Lisabon", "Kardif", "Pariz", "Amsterdam", "Berlin", "Kopenhagen", "Stokholm", "Atina", "Istanbul", "Limasol", "Marakeš", "Malta", "Bukurešt", "Barselona"}
 
