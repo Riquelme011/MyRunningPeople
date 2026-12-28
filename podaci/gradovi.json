@@ -10189,7 +10189,79 @@
   "kod": "us",
   "lat": 38.91,
   "lon": -77.04,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kapitol Sjedinjenih Američkih Država",
+    "naziv_en": "United States Capitol",
+    "osm": "way/66418809",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/vasington-kapitol-sjedinjenih-americkih-drzava.webp",
+     "autor": "Martin Falbisoner",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG"
+    }
+   },
+   {
+    "naziv": "National Air and Space Museum",
+    "naziv_en": "National Air and Space Museum",
+    "osm": "relation/16159112",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/vasington-national-air-and-space-museum.webp",
+     "autor": "ajay_suresh",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:National_Air_and_Space_Museum_(55256212753).jpg"
+    }
+   },
+   {
+    "naziv": "Lincoln Memorial",
+    "naziv_en": "Lincoln Memorial",
+    "osm": "way/398769543",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/vasington-lincoln-memorial.webp",
+     "autor": "Martin Falbisoner",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_east_side.JPG"
+    }
+   },
+   {
+    "naziv": "National Museum of Natural History",
+    "naziv_en": "National Museum of Natural History",
+    "osm": "way/66418787",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/vasington-national-museum-of-natural-history.webp",
+     "autor": "ajay_suresh",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Natural_History_-_2026_(55255088887).jpg"
+    }
+   },
+   {
+    "naziv": "United States National Archives",
+    "naziv_en": "United States National Archives",
+    "osm": "way/66418953",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "National Museum of American History",
+    "naziv_en": "National Museum of American History",
+    "osm": "way/445808462",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/vasington-national-museum-of-american-history.webp",
+     "autor": "Carol M. Highsmith",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_National_Museum_of_American_History.jpg"
+    }
+   }
+  ],
   "visina": 33,
   "opis_provera": "2026-12-27",
   "opis": {
@@ -10217,7 +10289,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
    "w": 1200,
    "h": 638
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Seul": {
   "en": "Seoul",
@@ -10225,7 +10298,51 @@
   "kod": "kr",
   "lat": 37.57,
   "lon": 126.98,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Seoul National Cemetery",
+    "naziv_en": "Seoul National Cemetery",
+    "osm": "relation/2074768",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/seul-seoul-national-cemetery.webp",
+     "autor": "Korea.net / Korean Culture and Information Service (Jeon Han",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:KOCIS_KoreanWar_Veterans_Korea_20130726_01_(9376560142).jpg"
+    }
+   },
+   {
+    "naziv": "Changdeokgung",
+    "naziv_en": "Changdeokgung",
+    "osm": "way/789965985",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Gyeongbokgung Palace",
+    "naziv_en": "Gyeongbokgung Palace",
+    "osm": "relation/5501517",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Deoksugung Palace",
+    "naziv_en": "Deoksugung Palace",
+    "osm": "way/26658458",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Kim Koo Museum & Library",
+    "naziv_en": "Kim Koo Museum & Library",
+    "osm": "way/402093782",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "National Museum of Korean Contemporary History",
+    "naziv_en": "National Museum of Korean Contemporary History",
+    "osm": "way/141957171",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "seul.webp",
@@ -10247,7 +10364,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Сеул"
    }
   },
-  "visina": 53
+  "visina": 53,
+  "osm_provera": "2026-12-28"
  },
  "Da Nang": {
   "en": "Da Nang",
@@ -10255,7 +10373,26 @@
   "kod": "vn",
   "lat": 16.05,
   "lon": 108.21,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Cầu Rồng",
+    "naziv_en": "Dragon Bridge",
+    "osm": "way/694831926",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Bảo tàng Nghệ thuật Điêu khắc Chăm Đà Nẵng",
+    "naziv_en": "Đà Nẵng Museum of Cham Sculpture",
+    "osm": "way/302872188",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Ngũ Hành Sơn",
+    "naziv_en": "Marble Mountains",
+    "osm": "relation/8552348",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 9,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10277,7 +10414,8 @@
     "tekst": "Da Nang je grad u Vijetnamu i jedna od najvažnijih lučkih gradova uz Ho Ši Min i Hajfonga. Nalazu se na obali Južnog kineskog mora, na ušću reke Han. Da Nang je trgovački i obrazovni centar Centralnog Vijetnama, sa dobro zaklonjenom i pristupačnom lukom. Njegov položaj na raskršću Nacionalnog puta A1 i železnice Sever-Jug ga čini važnim saobraćajnim čvorom.",
     "izvor": "https://sr.wikipedia.org/wiki/Да_Нанг"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Novi Taipej": {
   "en": "New Taipei City",
@@ -10285,7 +10423,65 @@
   "kod": "tw",
   "lat": 25.17,
   "lon": 121.44,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Thermal Valley",
+    "naziv_en": "Thermal Valley",
+    "osm": "way/223069053",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "National Taiwan Science Education Center",
+    "naziv_en": "National Taiwan Science Education Center",
+    "osm": "way/327088319",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Ketagalan Culture Center",
+    "naziv_en": "Ketagalan Culture Center",
+    "osm": "way/223069049",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/novi-taipej-ketagalan-culture-center.webp",
+     "autor": "SSR2000",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ketagalan_Culture_Center.JPG"
+    }
+   },
+   {
+    "naziv": "Beitou Hot Spring Museum",
+    "naziv_en": "Beitou Hot Spring Museum",
+    "osm": "way/256190307",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/novi-taipej-beitou-hot-spring-museum.webp",
+     "autor": "Wing1990hk",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Beitou_Hotspring_Museum_2015.jpg"
+    }
+   },
+   {
+    "naziv": "Fort Santo Domingo",
+    "naziv_en": "Fort Santo Domingo",
+    "osm": "relation/3986680",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/novi-taipej-fort-santo-domingo.webp",
+     "autor": "Ralff Nestor Nacor",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Fort_Santo_Domingo,_New_Taipei,_Jan_2025_(3).jpg"
+    }
+   },
+   {
+    "naziv": "Cannon Rock",
+    "naziv_en": "Cannon Rock",
+    "osm": "node/3646948929",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 0,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10307,7 +10503,8 @@
     "tekst": "Sinbej, poznat i kao Novi Tajpej, predstavlja specijalnu opštinu i najnaseljeniji grad Republike Kine.",
     "izvor": "https://sr.wikipedia.org/wiki/Синбеј"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Kolombo": {
   "en": "Colombo",
@@ -10315,7 +10512,51 @@
   "kod": "lk",
   "lat": 6.93,
   "lon": 79.85,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Jami Ul Alfar Mosque",
+    "naziv_en": "Red Mosque",
+    "osm": "relation/20279441",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "St. Lucia Church",
+    "naziv_en": "St. Lucia Church",
+    "osm": "node/4304782810",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "National Art Gallery",
+    "naziv_en": "National Art Gallery",
+    "osm": "node/662919724",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "National Museum of Natural History",
+    "naziv_en": "National Museum of Natural History",
+    "osm": "way/138991603",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "National Museum of Colombo",
+    "naziv_en": "National Museum of Colombo",
+    "osm": "way/138991604",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Pettah Floating Market",
+    "naziv_en": "Pettah Floating Market",
+    "osm": "way/303907118",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/kolombo-pettah-floating-market.webp",
+     "autor": "Dan arndt",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Pettah_Floating_Market_2.jpg"
+    }
+   }
+  ],
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -10343,7 +10584,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Colombo_-_Galle_Face.jpg",
    "w": 604,
    "h": 453
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Fes": {
   "en": "Fez",
@@ -10351,7 +10593,86 @@
   "kod": "ma",
   "lat": 34.03,
   "lon": -5.0,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Bou Inania Madrasa",
+    "naziv_en": "Bou Inania Madrasa",
+    "osm": "node/13727084754",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/fes-bou-inania-madrasa.webp",
+     "autor": "This Photo was taken by Timothy A. Gonsalves . Feel free to ",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Courtyard_Minaret_Bou_Inania_Fes_Nov25_A7CR_09138-42_HDR3.jpg"
+    }
+   },
+   {
+    "naziv": "Dar al-Magana",
+    "naziv_en": "Dar al-Magana",
+    "osm": "node/10820421405",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/fes-dar-al-magana.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dar_al-Magana.jpg"
+    }
+   },
+   {
+    "naziv": "Dar Glaoui",
+    "naziv_en": "Dar Glaoui",
+    "osm": "node/2312523477",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/fes-dar-glaoui.webp",
+     "autor": "R Prazeres",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dar_Glaoui_Fes_DSCF4279.jpg"
+    }
+   },
+   {
+    "naziv": "Dar Moqri",
+    "naziv_en": "Dar Moqri",
+    "osm": "node/13275735053",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/fes-dar-moqri.webp",
+     "autor": "nathalie_r",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Fez,_Morocco_(3636868446).jpg"
+    }
+   },
+   {
+    "naziv": "Funduq al-Najjarin",
+    "naziv_en": "Funduq al-Najjarin",
+    "osm": "way/315627077",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/fes-funduq-al-najjarin.webp",
+     "autor": "Josep Renalias",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Fes_-_Fondouk_el-Nejjarine.jpg"
+    }
+   },
+   {
+    "naziv": "Borj Nord",
+    "naziv_en": "Borj Nord",
+    "osm": "way/468305418",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/fes-borj-nord.webp",
+     "autor": "Jerzystrzelecki",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kasbah_Cherarda(js).jpg"
+    }
+   }
+  ],
   "visina": 409,
   "opis_provera": "2026-12-27",
   "foto_clanci": [
@@ -10368,7 +10689,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Fes_Bab_Bou_Jeloud_2011.jpg",
    "w": 1126,
    "h": 900
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Antalija": {
   "en": "Antalya",
@@ -10606,7 +10928,79 @@
   "kod": "br",
   "lat": -23.55,
   "lon": -46.63,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Parque Ibirapuera",
+    "naziv_en": "Ibirapuera Park",
+    "osm": "way/125450993",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/sao-paulo-parque-ibirapuera.webp",
+     "autor": "Fernando Stankuns",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Parque_do_ibirapuera_visto_do_c%C3%A9u.jpg"
+    }
+   },
+   {
+    "naziv": "Edifício Altino Arantes",
+    "naziv_en": "Altino Arantes Building",
+    "osm": "way/191607149",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/sao-paulo-edificio-altino-arantes.webp",
+     "autor": "Dornicke",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Altino_Arantes_Building.jpg"
+    }
+   },
+   {
+    "naziv": "Edifício Itália",
+    "naziv_en": "Edifício Itália",
+    "osm": "way/251211619",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/sao-paulo-edificio-italia.webp",
+     "autor": "Paul R. Burley",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_It%C3%A1lia-12151.jpg"
+    }
+   },
+   {
+    "naziv": "Catedral da Sé",
+    "naziv_en": "São Paulo Cathedral",
+    "osm": "way/8093737",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/sao-paulo-catedral-da-se.webp",
+     "autor": "Wilfredo Rodríguez (Wilfredor)",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Catedral_da_S%C3%A9_em_S%C3%A3o_Paulo.jpg"
+    }
+   },
+   {
+    "naziv": "Mercado Municipal de São Paulo",
+    "naziv_en": "Municipal Market of São Paulo",
+    "osm": "relation/4602996",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/sao-paulo-mercado-municipal-de-sao-paulo.webp",
+     "autor": "Webysther",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Webysther_20190304135214_-_Mercado_Municipal_de_S%C3%A3o_Paulo.jpg"
+    }
+   },
+   {
+    "naziv": "Praça da Sé",
+    "naziv_en": "Sé Square",
+    "osm": "way/75488634",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "sao-paulo.webp",
@@ -10628,7 +11022,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Сао_Пауло"
    }
   },
-  "visina": 738
+  "visina": 738,
+  "osm_provera": "2026-12-28"
  },
  "Roterdam": {
   "en": "Rotterdam",
@@ -10666,7 +11061,51 @@
   "kod": "au",
   "lat": -35.28,
   "lon": 149.13,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Parliament House",
+    "naziv_en": "Parliament House",
+    "osm": "node/2213711850",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Australian National Botanic Gardens",
+    "naziv_en": "Australian National Botanic Gardens",
+    "osm": "way/20289807",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Canberra Museum and Gallery",
+    "naziv_en": "Canberra Museum and Gallery",
+    "osm": "relation/72659",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/kanbera-canberra-museum-and-gallery.webp",
+     "autor": "Canberra Museum and Gallery",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:CMAGFront_smaller.jpg"
+    }
+   },
+   {
+    "naziv": "General Bridges Grave",
+    "naziv_en": "General Bridges Grave",
+    "osm": "node/1329560137",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Australians of the Year Walk",
+    "naziv_en": "Australians of the Year Walk",
+    "osm": "node/2170153942",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Aboriginal Tent Embassy",
+    "naziv_en": "Aboriginal Tent Embassy",
+    "osm": "node/2184943087",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 567,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10688,7 +11127,8 @@
     "tekst": "Kanbera je glavni grad Australije. Smešten je u Australijskoj prestoničkoj teritoriji, 300 km južno od Sidneja i 650 km severoistočno od Melburna. Za prestonicu Australije izabran je 1908. kao kompromisno rešenje između Sidneja i Melburna.",
     "izvor": "https://sr.wikipedia.org/wiki/Канбера"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Kluž-Napoka": {
   "en": "Cluj-Napoca",
@@ -10696,7 +11136,65 @@
   "kod": "ro",
   "lat": 46.77,
   "lon": 23.59,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Muzeul Etnografic al Transilvaniei",
+    "naziv_en": "Ethnographic Museum of Transylvania",
+    "osm": "node/2634652314",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/kluz-napoka-muzeul-etnografic-al-transilvaniei.webp",
+     "autor": "Attila Terbócs",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kolozsv%C3%A1r_Redut.jpg"
+    }
+   },
+   {
+    "naziv": "Biserica Romano-Catolică Sfântul Mihail",
+    "naziv_en": "Saint Michael Church",
+    "osm": "relation/12141980",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Catedrala Mitropolitană",
+    "naziv_en": "Metropolitan Cathedral",
+    "osm": "way/202370084",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Muzeul Național de Istorie a Transilvaniei",
+    "naziv_en": "National Museum of Transylvanian History",
+    "osm": "way/237823690",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/kluz-napoka-muzeul-national-de-istorie-a-transilvaniei.webp",
+     "autor": "CristianChirita",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Transylvanian_History_Museum_1.JPG"
+    }
+   },
+   {
+    "naziv": "Mănăstirea și Biserica Franciscană",
+    "naziv_en": "Cluj-Napoca Franciscan Church",
+    "osm": "way/247586362",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/kluz-napoka-manastirea-si-biserica-franciscana.webp",
+     "autor": "Jaba1977",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Franciscan_church_Cluj-Napoca_06.jpg"
+    }
+   },
+   {
+    "naziv": "Matei Corvin",
+    "naziv_en": "Matthias Corvinus",
+    "osm": "way/1145050479",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "kluz-napoka.webp",
@@ -10718,7 +11216,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Клуж-Напока"
    }
   },
-  "visina": 390
+  "visina": 390,
+  "osm_provera": "2026-12-28"
  },
  "Cirih": {
   "en": "Zurich",
@@ -10726,7 +11225,72 @@
   "kod": "ch",
   "lat": 47.38,
   "lon": 8.54,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "FIFA Museum",
+    "naziv_en": "FIFA Museum",
+    "osm": "node/3856298289",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/cirih-fifa-museum.webp",
+     "autor": "Mister No",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:FIFA_World_Football_Museum_-_panoramio.jpg"
+    }
+   },
+   {
+    "naziv": "Stiftung Sapa",
+    "naziv_en": "Sapa Foundation",
+    "osm": "node/4191882104",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Museum Rietberg",
+    "naziv_en": "Rietberg Museum",
+    "osm": "node/451722224",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/cirih-museum-rietberg.webp",
+     "autor": "Ikiwaner",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Zuerich_Villa_Wesendonck.jpg"
+    }
+   },
+   {
+    "naziv": "Haus Konstruktiv",
+    "naziv_en": "Haus Konstruktiv",
+    "osm": "node/540307935",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/cirih-haus-konstruktiv.webp",
+     "autor": "Roland zh",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:B%C3%B6rse_%26_EWZ_Unterwerk_Selnau_(Haus_Konstruktiv)_-_Sihlbr%C3%BCcke_2011-08-13_19-58-22_ShiftN.jpg"
+    }
+   },
+   {
+    "naziv": "Tram-Museum Zürich",
+    "naziv_en": "Zürich Tram Museum",
+    "osm": "way/11943734",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/cirih-tram-museum-zurich.webp",
+     "autor": "Roland zh",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tramdepot_(Tram-Museum)_Burgwies_in_Z%C3%BCrich-Burgwies_2013-06-13_14-02-54.JPG"
+    }
+   },
+   {
+    "naziv": "Museum für Gestaltung",
+    "naziv_en": "Museum für Gestaltung",
+    "osm": "node/140392627",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 451,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10748,7 +11312,8 @@
     "tekst": "Cirih je najveći grad u Švajcarskoj, u njenom severnom, nemačkom delu. Cirih je i glavni grad istoimenog kantona. Takođe grad je ekonomsko i saobraćajno središte države, a na polju bankarstva Cirih je važan na svetskom nivou.",
     "izvor": "https://sr.wikipedia.org/wiki/Цирих"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Hanover": {
   "en": "Hanover",
@@ -10756,7 +11321,65 @@
   "kod": "de",
   "lat": 52.37,
   "lon": 9.73,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Museum August Kestner",
+    "naziv_en": "Museum August Kestner",
+    "osm": "way/4816460",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/hanover-museum-august-kestner.webp",
+     "autor": "ChristianSchd",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Museum_August_Kestner_Trammplatz_Hanover_Germany.jpg"
+    }
+   },
+   {
+    "naziv": "Welfenmausoleum",
+    "naziv_en": "Welf family mausoleum",
+    "osm": "way/31359756",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Sprengel Museum Hannover",
+    "naziv_en": "Sprengel Museum",
+    "osm": "way/560955703",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/hanover-sprengel-museum-hannover.webp",
+     "autor": "Christian A. Schröder ( ChristianSchd )",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sprengel_Museum_Hannover_entrance_Kurt-Schwitters-Platz_Suedstadt_Hannover_Germany_02.jpg"
+    }
+   },
+   {
+    "naziv": "Leibniztempel",
+    "naziv_en": "Leibniztempel",
+    "osm": "way/174015648",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Herrenhäuser Gärten",
+    "naziv_en": "Herrenhausen Gardens",
+    "osm": "relation/2514727",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/hanover-herrenhauser-garten.webp",
+     "autor": "Unknown author Unknown author",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Unbekannt,_Maison_de_Plaisir_d%27Herrenhausen,_c1708..jpg"
+    }
+   },
+   {
+    "naziv": "Kröpcke-Uhr",
+    "naziv_en": "Kröpcke Clock",
+    "osm": "node/348155428",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 56,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10778,7 +11401,8 @@
     "tekst": "Hanover opština je u nemačkoj saveznoj državi Donja Saksonija. Jedno je od 21 opštinskog središta okruga Region Hanover. Posjeduje regionalnu šifru 3241001. Ovaj grad sa više visokoškolskih ustanova je i industrijski, trgovinski i centar uslužnih delatnosti cele pokrajine. Kao sajamski grad uživa veliki ugled u poslovnom svetu.",
     "izvor": "https://sr.wikipedia.org/wiki/Хановер"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Poznanj": {
   "en": "Poznań",
@@ -10786,7 +11410,44 @@
   "kod": "pl",
   "lat": 52.41,
   "lon": 16.93,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Zamek Królewski",
+    "naziv_en": "Royal Castle",
+    "osm": "way/363747422",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Zamek Cesarski",
+    "naziv_en": "The Imperial Castle",
+    "osm": "relation/1483520",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Pręgierz",
+    "naziv_en": "Pillory",
+    "osm": "node/413478644",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Park Cytadela",
+    "naziv_en": "Citadel Park",
+    "osm": "way/23003645",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Muzeum Narodowe",
+    "naziv_en": "National Museum",
+    "osm": "way/35276947",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Muzeum Sztuk Użytkowych",
+    "naziv_en": "Museum of Applied Arts",
+    "osm": "way/101514294",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 60,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10808,7 +11469,8 @@
     "tekst": "Poznanj grad je na zapadu centralne Poljske sa 540.146 stanovnika. Nalazi se na reci Varti. Jedan je od najstarijih gradova u Poljskoj i važan je istorijski, kao i aktivan trgovinski, privredni i obrazovni centar. Poznanj je peti najveći grad u Poljskoj i četvrti najveći industrijski centar. Takođe je administrativni centar Velikopoljskog vojvodstva.",
     "izvor": "https://sr.wikipedia.org/wiki/Познањ"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Hanja": {
   "en": "Chania",
@@ -10920,7 +11582,44 @@
   "kod": "nl",
   "lat": 52.22,
   "lon": 6.9,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Uitkijktoren",
+    "naziv_en": "Uitkijktoren",
+    "osm": "node/257429024",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Museum Hengelo",
+    "naziv_en": "Museum Hengelo",
+    "osm": "node/1337637268",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Museum Electro-Radio-Nostalgie",
+    "naziv_en": "Museum Electro-Radio-Nostalgie",
+    "osm": "node/2782214594",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Harrevelderschans",
+    "naziv_en": "Harrevelderschans",
+    "osm": "node/12582632997",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Rock'n'Popmuseum",
+    "naziv_en": "Rock'n'Popmuseum",
+    "osm": "way/123184931",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Seinhuisje",
+    "naziv_en": "Seinhuisje",
+    "osm": "way/271082774",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 47,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10942,7 +11641,8 @@
     "tekst": "Enshede je najveći grad provincije Overejsel. Nalazi se na istoku Holandije uz samu granicu sa Nemačkom. Krajem 2010. Enshede je imao 157.797 stanvonika. Regija u kojoj se nalazi Enshede zove se Tvente, a to ime nosi i lokalni fudbalski klub.",
     "izvor": "https://sr.wikipedia.org/wiki/Енсхеде"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Lođ": {
   "en": "Łódź",
@@ -10950,7 +11650,44 @@
   "kod": "pl",
   "lat": 51.76,
   "lon": 19.46,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Muzeum Miasta Łodzi",
+    "naziv_en": "Museum of the City of Lodz",
+    "osm": "node/432504799",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Pałac Izraela Poznańskiego w Łodzi",
+    "naziv_en": "Museum of the City of Lodz",
+    "osm": "way/37550695",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Pałac Maksymiliana Goldfedera",
+    "naziv_en": "Pałac Maksymiliana Goldfedera",
+    "osm": "way/101293559",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Muzeum Fabryki",
+    "naziv_en": "Muzeum Fabryki",
+    "osm": "node/432504801",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Muzeum Tradycji Niepodległościowych, oddz. \"Radogoszcz\", EKSPOZYCJA MUZEALNA",
+    "naziv_en": "Muzeum Tradycji Niepodległościowych, oddz. \"Radogoszcz\", EKSPOZYCJA MUZEALNA",
+    "osm": "node/722376994",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Beczki Grohmana",
+    "naziv_en": "Beczki Grohmana",
+    "osm": "node/748070588",
+    "foto_provera": "2026-12-28"
+   }
+  ],
   "visina": 200,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -10972,7 +11709,8 @@
     "tekst": "Lođ je grad u centralnoj Poljskoj, po veličini treći grad Poljske i glavni grad istoimenog vojvodstva. Nalazi se u centralnom delu zemlje, oko 120 km jugozapadno od Varšave. Predstavlja poljski centar tekstilne, elektronske kao i industrije igračaka.",
     "izvor": "https://sr.wikipedia.org/wiki/Лођ"
    }
-  }
+  },
+  "osm_provera": "2026-12-28"
  },
  "Dušanbe": {
   "en": "Dushanbe",
@@ -17970,6 +18708,165 @@
   "kod": "eg",
   "lat": 25.7,
   "lon": 32.64,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Mortuary Temple of Hatshepsut",
+    "naziv_en": "Mortuary Temple of Hatshepsut",
+    "osm": "node/2609000208",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/luksor-mortuary-temple-of-hatshepsut.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Luxor,_Egipto,_2022-04-03,_DD_13.jpg"
+    }
+   },
+   {
+    "naziv": "Luxor Temple",
+    "naziv_en": "Luxor Temple",
+    "osm": "way/1079039494",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/luksor-luxor-temple.webp",
+     "autor": "Holger Uwe Schmitt",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:1550_bis_1070_v._Chr._ca._wurde_der_Tempel_von_Luxor_erbaut._01.jpg"
+    }
+   },
+   {
+    "naziv": "Valley of the Kings",
+    "naziv_en": "Valley of the Kings",
+    "osm": "way/115773400",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/luksor-valley-of-the-kings.webp",
+     "autor": "Fotograf/Photographer: Peter J. Bubenik (1995)",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Luxor,_Tal_der_K%C3%B6nige_(1995,_860x605).jpg"
+    }
+   },
+   {
+    "naziv": "Medinet Habu",
+    "naziv_en": "Medinet Habu",
+    "osm": "way/89828345",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/luksor-medinet-habu.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Rams%C3%A9s_III,_Luxor,_Egipto,_2022-04-03,_DD_22.jpg"
+    }
+   },
+   {
+    "naziv": "Colossi of Memnon",
+    "naziv_en": "Colossi of Memnon",
+    "osm": "way/115780911",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/luksor-colossi-of-memnon.webp",
+     "autor": "MusikAnimal",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Colossi_of_Memnon_May_2015_2.JPG"
+    }
+   },
+   {
+    "naziv": "Deir el-Bahari",
+    "naziv_en": "Deir el-Bahari",
+    "osm": "way/479529031",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/luksor-deir-el-bahari.webp",
+     "autor": "Nowic talk",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tempel_der_Hatschepsut_(Deir_el-Bahari).jpg"
+    }
+   }
+  ],
+  "osm_provera": "2026-12-28",
+  "visina": 85,
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "luksor.webp",
+   "autor": "Roland Unger",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:LuxorHotelsIbnWalidSt.jpg",
+   "w": 800,
+   "h": 530
+  },
+  "opis_provera": "2026-12-28",
+  "opis": {
+   "en": {
+    "tekst": "Luxor is a city in Upper Egypt. Nicknamed the City of a Hundred Gates or the City of the Sun, formerly known as Thebes. It was one of the capitals of Ancient Egypt. The city is among the oldest continuously inhabited cities in the world.",
+    "izvor": "https://en.wikipedia.org/wiki/Luxor"
+   },
+   "sr": {
+    "tekst": "Luksor je grad u Egiptu u guvernoratu Luksor. Luksor se nalazi na reci Nil. U i oko Luksora nalaze se neka od najvažnijih arheoloških nalazišta Egipta. Drevni Egipćani su Luksor zvali Vaset. Grci su ovaj grad nazvali Teba. Zbog velikog i značajnog arheološkog nalazišta turizam je najznačajnija privredna delatnost. Kod grada postoji međunarodni aerodrom za čarter letove.",
+    "izvor": "https://sr.wikipedia.org/wiki/Луксор"
+   }
+  }
+ },
+ "Veliko Gradište": {
+  "en": "Veliko Gradište",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.7629,
+  "lon": 21.5162,
+  "znamenitosti": [
+   {
+    "naziv": "Lokalitet Pinkum",
+    "naziv_en": "Lokalitet Pinkum",
+    "osm": "node/11330637588",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Castrul roman de la Pojejena",
+    "naziv_en": "Castrul roman de la Pojejena",
+    "osm": "node/12329599407",
+    "foto_provera": "2026-12-28"
+   },
+   {
+    "naziv": "Mănăstirea Baziaș",
+    "naziv_en": "Baziaș Monastery",
+    "osm": "way/545248846",
+    "foto_provera": "2026-12-28",
+    "foto": {
+     "fajl": "znam/veliko-gradiste-manastirea-bazias.webp",
+     "autor": "Gelu05",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:3.Manastirea_sarbeasca_%22Sfantul_Sava%22_-_sat_Bazias.jpg"
+    }
+   }
+  ],
+  "osm_provera": "2026-12-28",
+  "visina": 73,
+  "foto_provera": "2026-12-28",
+  "foto": {
+   "fajl": "veliko-gradiste.webp",
+   "autor": "Mazbln",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Veliko_Gradiste_Church_2006.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-28",
+  "opis": {
+   "en": {
+    "tekst": "Veliko Gradište is a town and municipality located in the Braničevo District of eastern Serbia. It is located on the right bank of the Danube River and left bank of the Pek River.",
+    "izvor": "https://en.wikipedia.org/wiki/Veliko_Gradište"
+   },
+   "sr": {
+    "tekst": "Veliko Gradište je gradsko naselje u Srbiji i sedište istoimene opštine u Braničevskom upravnom okrugu. Nalazi se u blizini Srebrnog jezera. Gradište se prvi put pominje u Ravaničkoj povelji od 1381. godine, kojom knez Lazar ostavlja 13 sela u Peku manastiru Ravanici, među kojima i Gradište. U Velikom Gradištu se održavaju Carevčevi dani.",
+    "izvor": "https://sr.wikipedia.org/wiki/Велико_Градиште"
+   }
+  }
  }
 }

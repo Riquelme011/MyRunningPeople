@@ -203,6 +203,18 @@
   ]
  },
  {
+  "naziv": "Srebrno jezero 2027",
+  "datum": "2027-03-06",
+  "vreme": "12:00",
+  "grad": "Veliko Gradište",
+  "izvor": "RunTrace",
+  "id": "runtrace:srebrnojezero2027",
+  "link": "https://runtrace.net/srebrnojezero2027/reg",
+  "distance": [
+   "21,1 km"
+  ]
+ },
+ {
   "naziv": "Trka Jezera Tikvara",
   "datum": "2027-03-07",
   "vreme": "11:00",

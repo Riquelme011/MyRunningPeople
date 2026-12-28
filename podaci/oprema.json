@@ -1,12 +1,36 @@
 {
  "vesti": [
   {
+   "naslov": "Here's what makes the Saucony Guide 20 a top pick for walkers",
+   "link": "https://believeintherun.com/shoe-reviews/saucony-guide-20-review/",
+   "datum": "2026-12-28",
+   "izvor": "Believe in the Run",
+   "tema": "patike",
+   "opis": ""
+  },
+  {
    "naslov": "Say Hello To Speed on the Trails",
    "link": "https://www.irunfar.com/say-hello-to-speed-on-the-trails",
    "datum": "2026-12-28",
    "izvor": "iRunFar",
    "tema": "price",
    "opis": ""
+  },
+  {
+   "naslov": "Ultrarunner stripped of 100K win in China over missing charging cable",
+   "link": "https://runningmagazine.ca/trail-running/ultrarunner-stripped-of-100k-win-in-china-over-missing-charging-cable/",
+   "datum": "2026-12-28",
+   "izvor": "Canadian Running",
+   "tema": "price",
+   "opis": "China's Chen Lin is challenging her disqualification, arguing that she passed three previous mandatory gear checks during the event"
+  },
+  {
+   "naslov": "Patrick Dever and Louise Small win Ribble Valley 10km",
+   "link": "https://athleticsweekly.com/news/patrick-dever-and-louise-small-win-ribble-valley-10km-1040014720/",
+   "datum": "2026-12-28",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "Marathon man takes the North of England title on his return to racing, while a 15-year-old leads the way in"
   },
   {
    "naslov": "Remembering the athletics figures who died in 2026",
@@ -31,6 +55,14 @@
    "izvor": "RoadTrailRun",
    "tema": "patike",
    "opis": ""
+  },
+  {
+   "naslov": "South Korea restricts trail races in national parks for 10 years",
+   "link": "https://runningmagazine.ca/the-scene/south-korea-restricts-trail-races-in-national-parks-for-10-years/",
+   "datum": "2026-12-27",
+   "izvor": "Canadian Running",
+   "tema": "price",
+   "opis": "Starting Jan. 1, organized trail races will be restricted to protect wildlife and sensitive ecosystems"
   },
   {
    "naslov": "2026 review: the best of endurance running on the track",
@@ -201,14 +233,6 @@
    "opis": "The women's 1,500m at the New Balance Indoor Grand Prix on Feb. 6 will carry the name of the Irish runner, who signed with New Balance at 18 and set…"
   },
   {
-   "naslov": "2026 review: the best of the speed events",
-   "link": "https://athleticsweekly.com/news/2026-review-the-best-of-the-speed-events-1040014548/",
-   "datum": "2026-12-24",
-   "izvor": "Athletics Weekly",
-   "tema": "price",
-   "opis": "Two world records in one night in Zurich, a hurdles world record at the NCAA Championships and four European golds"
-  },
-  {
    "naslov": "Injinji Ultra Run Wool Mini-Crew Toesocks Review",
    "link": "https://www.roadtrailrun.com/2026/12/injinji-ultra-run-wool-mini-crew.html",
    "datum": "2026-12-23",
@@ -247,14 +271,6 @@
    "izvor": "Canadian Running",
    "tema": "price",
    "opis": "It was a year of national records, world leads, World Championship qualification and more for Canadian stars, making it no easy task to narrow down…"
-  },
-  {
-   "naslov": "Prestigious race renamed in honour of the late Ciara Mageean",
-   "link": "https://runningmagazine.ca/the-scene/late-ciara-mageean-honoured-as-race-renamed-in-her-memory/",
-   "datum": "2026-12-23",
-   "izvor": "Canadian Running",
-   "tema": "price",
-   "opis": "Women’s 1,500m race at the New Balance Indoor Grand Prix is paying tribute to the former European Champion"
   },
   {
    "naslov": "The Massive 2026 Sportswatch Year in Review with DesFit",
@@ -326,14 +342,6 @@
    "datum": "2026-12-17",
    "izvor": "Believe in the Run",
    "tema": "price",
-   "opis": ""
-  },
-  {
-   "naslov": "Here's how to pick a Diadora daily trainer",
-   "link": "https://believeintherun.com/shoe-reviews/diadora-nucleo-3-vs-diadora-corsa/",
-   "datum": "2026-12-17",
-   "izvor": "Believe in the Run",
-   "tema": "trening",
    "opis": ""
   },
   {
