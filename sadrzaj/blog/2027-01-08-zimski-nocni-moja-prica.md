@@ -11,6 +11,7 @@ ukratko:
 - {"ime": "Teren", "ime_en": "Course", "v": "klizav kej", "v_en": "slippery riverside path"}
 - {"ime": "Svlačionica", "ime_en": "Changing room", "v": "štand sa patikama", "v_en": "a shoe stand"}
 - {"ime": "Kako sam stigao", "ime_en": "Getting there", "v": "gradskim autobusom", "v_en": "by city bus"}
+- {"ime": "Šta je pošlo po zlu", "ime_en": "What went wrong", "v": "na start sam stigao kad je odbrojavanje već počelo", "v_en": "I reached the start when the countdown had already begun"}
 - {"ime": "Da li bih ponovo", "ime_en": "Would I run it again", "v": "možda", "v_en": "maybe"}
 opis: "Sedam kilometara po hladnom keju, svlačionica na štandu i test pred Maltu."
 naslov_en: "Winter Night Run: the race I swear off every year"

@@ -330,6 +330,13 @@ def ics(trke, adresa):
     return "\r\n".join(r + ["END:VCALENDAR", ""])
 
 MAPA_EV = (-12.5, 29.5, 37, 71.3)                          # zapad, jug, istok, sever; isto u alat/mapa_evrope.py
+def ristin_pecat(t, x, sledece, price, en):
+    """Lični red na strani trke: gde je Rista trčao (godine vode na Stravu), rečenica i priča, i da li te godine ide."""
+    ide = any(s["grad"] == t["grad"] and t["datum"] <= d(s["datum"]) <= t["kraj"] for s in sledece)
+    if not x and not ide: return None
+    x = x or {}; km = lambda k: k.replace(",", ".") if en else k
+    return dict(ide=ide, kada=[(g, km(k), s) for g, k, s in x.get("kada", [])], rec=(x.get("rec_en") if en else x.get("rec")) or "", prica=price.get(x.get("prica")))
+
 def moje_trke(trke, en, _):
     """Podaci za stranu „Gde sam trčao“: zemlje, tačke na mapi (u procentima) i trke koje su na redu."""
     from math import log, tan, pi
@@ -533,9 +540,11 @@ def napravi(danas=None, pregled=None):
         u_isk = {x["b"]["slug"] for x in sva_isk}; prave = [b for b in T["blog"] if b.get("poslata") or b.get("izazov") or b["slug"] in u_isk]
         nova_prica = next((b for b in prave if not b["serijal"]), prave[0] if prave else None)
         dodaj("", "kalendar.html", f"{'Running calendar' if en else 'Kalendar trka'} {god} | {naz}", cfg["opis_en"] if en else cfg["opis"], putovanja=P, objave=[dict(x, kad=datum_tekst(d(x["datum"]), d(x["datum"]), en)) for x in mreze], grupe=grupisi(trke, en), istaknute=istaknute, nova_prica=nova_prica, trke=trke, delovi_sveta=drzave.DELOVI, zemlje=zemlje, tekstovi=T, ocekuju=[dict(naziv=en and o.get("naziv_en") or o["naziv"], grad=en and js_grad(o["grad"]) or o["grad"], mesec=o["mesec_en"] if en else o["mesec"], deo=drzave.deo_sveta((drzave.IMENA | DRZAVE_PRIJAVA).get(o.get("drzava") or gradovi.get(o["grad"], {}).get("kod"), ""))) for o in ocekuju])
+        RT = {x["trka"]: x for x in yml("podaci/rista.yml")["trcao"]}; sled_r = yml("podaci/moje-trke.yml")["sledece"]
         for t in trke:
             ld = {"@context": "https://schema.org", "@type": "SportsEvent", "name": t["ime"], "startDate": str(t["datum"]), "endDate": str(t["kraj"]), "sport": "Running",
                   "location": {"@type": "Place", "name": t.get("start") or t["mesto"], "address": {"@type": "PostalAddress", "addressLocality": t["mesto"], "addressCountry": t["g"]["kod"].upper()}}, "url": t.get("link") or f"{cfg['adresa']}/{adresa_puta(t['url'], en)}"}
+            t["rista"] = ristin_pecat(t, RT.get(iskustva.kljuc(t["slug"])), sled_r, {b["slug"]: b for b in T["blog"]}, en)
             blizu = sorted((x for x in trke if x is not t and x["drz"] == t["drz"]), key=lambda x: abs((x["datum"] - t["datum"]).days))[:3]
             dodaj(t["url"], "trka.html", next(x for x in (f"{t['ime']}{d} | {naz}" for d in ((': date, entry and where to stay', ': date and entry', '') if en else (': datum, prijava i smeštaj', ': datum i prijava', ''))) if len(x) <= 65 or ':' not in x[len(t['ime']):]),
                   f"{t['ime']}, {t['mesto']}, {t['tekst']}{'. Entry, places to stay, transport, food and sights.' if en else ' Prijava, smeštaj, prevoz, gde jesti i šta obići.'}",

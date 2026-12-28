@@ -12,6 +12,7 @@ ukratko:
 - {"ime": "Svlačionica", "ime_en": "Changing room", "v": "gepek", "v_en": "car boot"}
 - {"ime": "Kako sam stigao", "ime_en": "Getting there", "v": "kolima", "v_en": "by car"}
 - {"ime": "Gde smo jeli", "ime_en": "Where we ate", "v": "Maria Partel, Inđija", "v_en": "Maria Partel, Inđija"}
+- {"ime": "Šta je pošlo po zlu", "ime_en": "What went wrong", "v": "pratio sam ljude, a ne oznake, i trčao tri kilometra više", "v_en": "I followed people instead of the markings and ran three extra kilometres"}
 - {"ime": "Da li bih ponovo", "ime_en": "Would I run it again", "v": "da", "v_en": "yes"}
 opis: "Devet kilometara koji su postali dvanaest, i dva postolja za našu ekipu."
 naslov_en: "Inđija trail: when the course carries you past the turn"

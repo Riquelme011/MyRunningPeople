@@ -11,6 +11,7 @@ ukratko:
 - {"ime": "Teren", "ime_en": "Course", "v": "uz more, blage uzbrdice", "v_en": "by the sea, gentle hills"}
 - {"ime": "Svlačionica", "ime_en": "Changing room", "v": "smeštaj, 100 m od cilja", "v_en": "our hotel, 100 m from the finish"}
 - {"ime": "Kako sam stigao", "ime_en": "Getting there", "v": "avionom, pa organizovan prevoz do starta", "v_en": "by plane, then the race bus to the start"}
+- {"ime": "Šta je pošlo po zlu", "ime_en": "What went wrong", "v": "do starta te dovezu sat vremena ranije, a jutro je hladno", "v_en": "they drop you at the start an hour early, on a cold morning"}
 - {"ime": "Da li bih ponovo", "ime_en": "Would I run it again", "v": "da", "v_en": "yes"}
 opis: "Kako smo Branka i ja od trke napravili odmor i zašto ovu preporučujem svima."
 naslov_en: "Malta in February: a half marathon, 15 degrees and Branka at the finish"

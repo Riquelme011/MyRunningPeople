@@ -11,6 +11,7 @@ ukratko:
 - {"ime": "Teren", "ime_en": "Course", "v": "ravno", "v_en": "flat"}
 - {"ime": "Svlačionica", "ime_en": "Changing room", "v": "gepek", "v_en": "car boot"}
 - {"ime": "Kako sam stigao", "ime_en": "Getting there", "v": "kolima", "v_en": "by car"}
+- {"ime": "Šta je pošlo po zlu", "ime_en": "What went wrong", "v": "svima sam rekao da ponesu kupaće, a ulaznice za bazen nije bilo u paketu", "v_en": "I told everyone to bring swimwear, and the pool ticket was no longer in the pack"}
 - {"ime": "Da li bih ponovo", "ime_en": "Would I run it again", "v": "da", "v_en": "yes"}
 opis: "Zašto se u Kruševac vraćam i kako izgleda idealan jednodnevni trkački izlet."
 naslov_en: "Kruševac: a race, a pool and a museum in one day"

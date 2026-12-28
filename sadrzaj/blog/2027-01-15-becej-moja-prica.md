@@ -12,6 +12,7 @@ ukratko:
 - {"ime": "Svlačionica", "ime_en": "Changing room", "v": "gepek", "v_en": "car boot"}
 - {"ime": "Kako sam stigao", "ime_en": "Getting there", "v": "kolima", "v_en": "by car"}
 - {"ime": "Gde smo jeli", "ime_en": "Where we ate", "v": "riblji restoran na reci", "v_en": "a fish restaurant on the river"}
+- {"ime": "Šta je pošlo po zlu", "ime_en": "What went wrong", "v": "smetale su mi patike, pertle, pa i šav na šorcu", "v_en": "my shoes, my laces and even a seam in my shorts bothered me"}
 - {"ime": "Da li bih ponovo", "ime_en": "Would I run it again", "v": "možda", "v_en": "maybe"}
 opis: "Priprema za Madrid, dva parka, reka i predlog svim gradovima domaćinima."
 naslov_en: "Bečej: a 10K run by my head"

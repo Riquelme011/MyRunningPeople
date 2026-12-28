@@ -11,6 +11,7 @@ ukratko:
 - {"ime": "Teren", "ime_en": "Course", "v": "pet krugova, mali usponi", "v_en": "five laps, small climbs"}
 - {"ime": "Svlačionica", "ime_en": "Changing room", "v": "gepek", "v_en": "car boot"}
 - {"ime": "Kako sam stigao", "ime_en": "Getting there", "v": "kolima", "v_en": "by car"}
+- {"ime": "Šta je pošlo po zlu", "ime_en": "What went wrong", "v": "brat je zakazao svadbu baš na dan trke u Kopenhagenu", "v_en": "my brother set his wedding for the day of the Copenhagen race"}
 - {"ime": "Da li bih ponovo", "ime_en": "Would I run it again", "v": "ne", "v_en": "no"}
 opis: "Ne volim krugove, ali ova trka je humanitarna i vodi me kod brata."
 naslov_en: "Kamenica Park: five laps and a wedding on race day"

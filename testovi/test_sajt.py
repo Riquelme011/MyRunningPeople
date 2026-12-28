@@ -311,3 +311,8 @@ def test_moja_prica():
     """Jedan link za svih devet epizoda, sa svojom slikom, na oba jezika."""
     _, s = sajt.napravi(date(2026, 12, 28)); a, b = s["moja-prica/"], s["en/my-story/"]
     assert a.count("/blog/moja-trkacka-prica-") >= 9 and "deljenje-prica.jpg" in a and "deljenje-prica-en.jpg" in b and "data-podeli" in a
+
+def test_ristin_pecat():
+    t = dict(grad="Varšava", datum=date(2027, 3, 14), kraj=date(2027, 3, 14)); s = [dict(grad="Varšava", datum="2027-03-14")]
+    assert sajt.ristin_pecat(t, None, s, {}, False)["ide"] and sajt.ristin_pecat(dict(t, grad="Beč"), None, s, {}, False) is None
+    p = sajt.yml("podaci/rista.yml")["trcao"]; assert len({x["trka"] for x in p}) == len(p) and all(bool(x.get("rec")) == bool(x.get("rec_en")) for x in p)

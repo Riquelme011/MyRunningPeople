@@ -12,6 +12,7 @@ ukratko:
 - {"ime": "Svlačionica", "ime_en": "Changing room", "v": "gepek", "v_en": "car boot"}
 - {"ime": "Kako sam stigao", "ime_en": "Getting there", "v": "kolima, nas petoro", "v_en": "by car, five of us"}
 - {"ime": "Gde smo jeli", "ime_en": "Where we ate", "v": "Četiri lava, Sremski Karlovci", "v_en": "Četiri lava, Sremski Karlovci"}
+- {"ime": "Šta je pošlo po zlu", "ime_en": "What went wrong", "v": "ključ od kola je ostao kod Ivane, a ona je stigla pola sata posle nas", "v_en": "Ivana had the car key, and she finished half an hour after us"}
 - {"ime": "Da li bih ponovo", "ime_en": "Would I run it again", "v": "ne", "v_en": "no"}
 opis: "Prva od 40 trka: hladno, blatnjavo, a posle svi u dvorištu organizatora."
 naslov_en: "Vezirac trail: 16 kilometres of mud and tea at the host's house"

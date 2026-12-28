@@ -12,6 +12,7 @@ ukratko:
 - {"ime": "Svlačionica", "ime_en": "Changing room", "v": "hotel", "v_en": "hotel"}
 - {"ime": "Kako sam stigao", "ime_en": "Getting there", "v": "autobusom sa agencijom, nazad kolima", "v_en": "by tour bus, back by car"}
 - {"ime": "Gde smo jeli", "ime_en": "Where we ate", "v": "više mesta, probaj burger sa pačetinom", "v_en": "several places, try the duck burger"}
+- {"ime": "Šta je pošlo po zlu", "ime_en": "What went wrong", "v": "na granici čuveno „fali ti jedan papir“", "v_en": "the famous “you are missing one paper” at the border"}
 - {"ime": "Da li bih ponovo", "ime_en": "Would I run it again", "v": "da", "v_en": "yes"}
 opis: "Gužva na poslu, laptop u rancu i odluka da usporim."
 naslov_en: "Timișoara: the race I almost skipped"

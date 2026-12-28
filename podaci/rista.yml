@@ -1,0 +1,44 @@
+# Ristin lični pečat na stranama trka.
+# trcao: trka = kraj adrese trke bez rednog broja i godine (isto kao u izazov-40.yml). kada = [godina, km, broj trčanja na Stravi]; sajt pravi samo link.
+#   rec / rec_en = jedna rečenica, SAMO iz njegovih objavljenih ili odobrenih tekstova. prica = kraj adrese priče; link se pojavi kad priča izađe.
+# ide se ne upisuje ovde: „Vidimo se na startu“ se pravi iz spiska „sledece“ u moje-trke.yml. Ako negde ipak ne ide, obriši je tamo.
+trcao:
+- {trka: zimski-nocni-polumaraton, kada: [[2020, "7", "3083218555"], [2022, "7", "6639004810"], [2023, "7", "8505081697"], [2024, "7", "10689294839"], [2026, "7", "17320104566"]], prica: zimski-nocni-moja-prica, rec: "Uvek 7 km, nikada više. A vraćam se zbog ljudi.", rec_en: "Always 7 km, never more. And I keep coming back for the people."}
+- {trka: maraton-na-malti, kada: [[2023, "21,1", "8623802226"]], prica: malta-moja-prica, rec: "Ovu trku preporučujem zbog celog paketa, a ne samo zbog trčanja.", rec_en: "I recommend this race for the whole package, not just the running."}
+- {trka: ko-je-smestio-zeki-trejleru-indjija, kada: [[2020, "10", "3144068183"], [2022, "12", "6816373586"], [2023, "11", "8662824460"], [2026, "12", "17562222698"]], prica: indjija-trail-moja-prica, rec: "Samo gledaj oznake, a ne leđa ispred sebe.", rec_en: "Just watch the markings, not the back in front of you."}
+- {trka: krusevacki-polumaraton, kada: [[2023, "10", "8740049729"], [2026, "10", "17729181994"]], prica: krusevac-moja-prica, rec: "Preporuka za jednodnevni izlet, i kad nema trke.", rec_en: "Worth a day trip, even when there is no race."}
+- {trka: polumaraton-u-temisvaru, kada: [[2023, "10", "8778259378"]], prica: temisvar-moja-prica, rec: "Ovakav put preporučujem i ako ideš sam: sigurno nađeš novog drugara za trčanje.", rec_en: "I recommend a trip like this even if you go alone: you are sure to find a new running friend."}
+- {trka: becejska-desetka, kada: [[2023, "10", "8893809945"]], prica: becej-moja-prica, rec: "Prolaziš kroz dva parka, uz reku, pored sojenica i nekoliko dobrih kafića.", rec_en: "You pass through two parks, along the river, past stilt houses and a few good cafés."}
+- {trka: maraton-u-madridu, kada: [[2023, "21,1", "8942260325"]]}
+- {trka: polumaraton-u-bukurestu, kada: [[2023, "21,1", "9068038159"]]}
+- {trka: dragutin-tomasevic, kada: [[2023, "10", "9107830685"]]}
+- {trka: gradac-vidra-trail, kada: [[2023, "15", "9288935260"]]}
+- {trka: tara-ultra-trail, kada: [[2023, "12", "9367060656"]]}
+- {trka: suboticki-polumaraton, kada: [[2023, "5", "9728462795"]]}
+- {trka: jagodinski-polumaraton, kada: [[2023, "10", "9773263479"]]}
+- {trka: kostolacki-polumaraton, kada: [[2023, "10", "9812955273"]]}
+- {trka: 10k-belgrade, kada: [[2023, "10", "9816290652"]]}
+- {trka: zemunski-polumaraton, kada: [[2022, "7", "7751259308"], [2023, "7", "9819550416"], [2026, "10", "20154329965"]]}
+- {trka: pula-marathon, kada: [[2023, "10", "9907455953"]]}
+- {trka: trka-lazaro-kardenasa, kada: [[2023, "5", "9999059801"], [2024, "6", "12644049888"], [2025, "6", "16115187283"], [2026, "6", "20539434738"]]}
+- {trka: bokeski-maraton, kada: [[2022, "21,1", "8236323416"], [2023, "21,1", "10393521179"], [2026, "21,1", "21329320718"]], prica: bokeski-polumaraton-2026, rec: "Trka na kojoj nikada ne jurim vreme, nego zabavu.", rec_en: "The race where I never chase a time, only fun."}
+- {trka: splitski-maraton, kada: [[2022, "21,1", "6744813663"]], prica: moja-trkacka-prica-5-barijera-u-glavi, rec: "Ovde je barijera u glavi još bila tu.", rec_en: "Here the barrier in my head was still there."}
+- {trka: dubrovacki-polumaraton, kada: [[2022, "21,1", "7069014910"], [2024, "21,1", "11282004911"]], prica: moja-trkacka-prica-5-barijera-u-glavi, rec: "Od 14. kilometra sam brojao unazad i tako probio barijeru u glavi.", rec_en: "From kilometre 14 I counted backwards, and that is how I broke the barrier in my head."}
+- {trka: beogradski-maraton-i-evropsko-prvenstvo-u-trcanju, kada: [[2022, "21,1", "7144791096"], [2026, "21,1", "18154702815"]], prica: moja-trkacka-prica-5-barijera-u-glavi, rec: "Od 14. kilometra sam brojao unazad i tako probio barijeru u glavi.", rec_en: "From kilometre 14 I counted backwards, and that is how I broke the barrier in my head."}
+- {trka: polumaraton-u-valensiji, kada: [[2023, "21,1", "10083005285"]], prica: moja-trkacka-prica-7-superhalf, rec: "Ovde sam počeo SuperHalf.", rec_en: "This is where I started the SuperHalf."}
+- {trka: polumaraton-u-lisabonu, kada: [[2024, "21,1", "10979047118"]], prica: moja-trkacka-prica-7-superhalf, rec: "Druga od šest trka do moje SuperHalf medalje.", rec_en: "The second of six races towards my SuperHalf medal."}
+- {trka: polumaraton-u-pragu, kada: [[2024, "21,1", "11118370068"]], prica: moja-trkacka-prica-7-superhalf, rec: "Treća od šest trka do moje SuperHalf medalje.", rec_en: "The third of six races towards my SuperHalf medal."}
+- {trka: polumaraton-u-kopenhagenu, kada: [[2024, "21,1", "12414510947"]], prica: moja-trkacka-prica-7-superhalf, rec: "Četvrta od šest trka do moje SuperHalf medalje.", rec_en: "The fourth of six races towards my SuperHalf medal."}
+- {trka: polumaraton-u-berlinu, kada: [[2025, "21,1", "14095549175"]], prica: moja-trkacka-prica-7-superhalf, rec: "Peta od šest trka do moje SuperHalf medalje.", rec_en: "The fifth of six races towards my SuperHalf medal."}
+- {trka: polumaraton-u-kardifu, kada: [[2025, "21,1", "16040463779"]], prica: moja-trkacka-prica-7-superhalf, rec: "Ovde sam kompletirao SuperHalf, za manje od 24 meseca.", rec_en: "This is where I completed the SuperHalf, in under 24 months."}
+- {trka: maraton-u-atini, kada: [[2025, "42,2", "16404055348"]], prica: moja-trkacka-prica-8-maraton-u-atini, rec: "Planirao sam samo jedan maraton u životu, pa neka bude onaj pravi, autentičan.", rec_en: "I planned only one marathon in my life, so let it be the real, authentic one."}
+- {trka: polumaraton-u-barseloni, kada: [[2024, "21,1", "10740267698"]]}
+- {trka: maraton-u-marakesu, kada: [[2025, "21,1", "13456643116"]]}
+- {trka: run-for-life-polumaraton-u-monci, kada: [[2025, "10", "13830384073"]]}
+- {trka: polumaraton-u-budimpesti, kada: [[2025, "21,1", "15725231960"]]}
+- {trka: polumaraton-u-parizu, kada: [[2026, "21,1", "17647132990"]]}
+- {trka: maraton-u-limasolu, kada: [[2026, "10", "17810961038"]]}
+- {trka: polumaraton-u-stokholmu, kada: [[2026, "21,1", "19951660965"]]}
+- {trka: polumaraton-u-luganu, kada: [[2026, "10", "20340781059"]]}
+- {trka: maraton-u-amsterdamu, kada: [[2026, "21,1", "20635647804"]]}
+- {trka: maraton-u-istanbulu, kada: [[2026, "15,5", "20812943289"]]}
