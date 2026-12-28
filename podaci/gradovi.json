@@ -18710,7 +18710,7 @@
   "lon": 32.64,
   "znamenitosti": [
    {
-    "naziv": "Mortuary Temple of Hatshepsut",
+    "naziv": "Hatšepsutin hram",
     "naziv_en": "Mortuary Temple of Hatshepsut",
     "osm": "node/2609000208",
     "foto_provera": "2026-12-28",
@@ -18723,7 +18723,7 @@
     }
    },
    {
-    "naziv": "Luxor Temple",
+    "naziv": "Hram u Luksoru",
     "naziv_en": "Luxor Temple",
     "osm": "way/1079039494",
     "foto_provera": "2026-12-28",
@@ -18736,7 +18736,7 @@
     }
    },
    {
-    "naziv": "Valley of the Kings",
+    "naziv": "Dolina kraljeva",
     "naziv_en": "Valley of the Kings",
     "osm": "way/115773400",
     "foto_provera": "2026-12-28",
@@ -18749,7 +18749,7 @@
     }
    },
    {
-    "naziv": "Medinet Habu",
+    "naziv": "Medinet Habu, hram Ramzesa III",
     "naziv_en": "Medinet Habu",
     "osm": "way/89828345",
     "foto_provera": "2026-12-28",
@@ -18762,7 +18762,7 @@
     }
    },
    {
-    "naziv": "Colossi of Memnon",
+    "naziv": "Memnonovi kolosi",
     "naziv_en": "Colossi of Memnon",
     "osm": "way/115780911",
     "foto_provera": "2026-12-28",
@@ -18772,19 +18772,6 @@
      "licenca": "CC BY-SA 4.0",
      "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "izvor": "https://commons.wikimedia.org/wiki/File:Colossi_of_Memnon_May_2015_2.JPG"
-    }
-   },
-   {
-    "naziv": "Deir el-Bahari",
-    "naziv_en": "Deir el-Bahari",
-    "osm": "way/479529031",
-    "foto_provera": "2026-12-28",
-    "foto": {
-     "fajl": "znam/luksor-deir-el-bahari.webp",
-     "autor": "Nowic talk",
-     "licenca": "CC BY-SA 3.0",
-     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "izvor": "https://commons.wikimedia.org/wiki/File:Tempel_der_Hatschepsut_(Deir_el-Bahari).jpg"
     }
    }
   ],
