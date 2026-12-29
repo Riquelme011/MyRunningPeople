@@ -4,7 +4,6 @@ autor: My Running People
 datum: 2027-01-21
 grad: Bratislava
 foto_grada: da
-skica: true
 opis: "Prijava, prevoz iz Beograda i Novog Sada, smeštaj i hrana: računica za tri noći."
 naslov_en: "What a race weekend costs: Bratislava, 11 April"
 opis_en: "Entry, travel from Belgrade and Novi Sad, a place to stay and food: the sums for three nights."

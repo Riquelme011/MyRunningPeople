@@ -4,7 +4,6 @@ autor: My Running People
 datum: 2027-01-28
 grad: Beograd
 foto_grada: da
-skica: true
 opis: "Kako do centra, gde spavati, koliko imaš vremena na stazi i šta da vidiš posle cilja."
 naslov_en: "Belgrade Marathon for visitors: 17 and 18 April"
 opis_en: "Getting to the centre, where to stay, the time limits, and what to see after the finish."
