@@ -177,6 +177,19 @@
   ]
  },
  {
+  "naziv": "Holjevka 2027",
+  "datum": "2027-02-21",
+  "izvor": "Utrka.com",
+  "id": "utrka:holjevka",
+  "link": "https://www.utrka.com/utrke/holjevka/2027/",
+  "grad": "Zagreb",
+  "vreme": "11:00",
+  "distance": [
+   "5 km",
+   "10 km"
+  ]
+ },
+ {
   "naziv": "Love Run Beograd 2027",
   "datum": "2027-02-21",
   "vreme": "12:00",

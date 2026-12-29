@@ -12010,7 +12010,72 @@
   "kod": "ru",
   "lat": 55.76,
   "lon": 37.62,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Radnik i kolhoznica",
+    "naziv_en": "Worker and Kolkhoz Woman",
+    "osm": "node/614438912",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/moskva-radnik-i-kolhoznica.webp",
+     "autor": "Willem van de Poll",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ouvrier_kolkhosienne_2.jpg"
+    }
+   },
+   {
+    "naziv": "Car-puška",
+    "naziv_en": "Tsar Cannon",
+    "osm": "node/311999396",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/moskva-car-puska.webp",
+     "autor": "Alvesgaspar",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Moscow_July_2011-10a.jpg"
+    }
+   },
+   {
+    "naziv": "Vystavka dostiženij narodnogo hozjajstva",
+    "naziv_en": "Trade Fair Moscow, All-Russia Exhibition Centre",
+    "osm": "relation/1250525",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Grand Kremlin Palace",
+    "naziv_en": "Grand Kremlin Palace",
+    "osm": "relation/225033",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/moskva-grand-kremlin-palace.webp",
+     "autor": "Ed Yourdon from New York City, USA",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Grand_Kremlin_Palace,_Moscow.jpg"
+    }
+   },
+   {
+    "naziv": "Moskovski muzej kosmonautike",
+    "naziv_en": "Monument to the Conquerors of Space",
+    "osm": "node/250525422",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/moskva-moskovski-muzej-kosmonautike.webp",
+     "autor": "Aleksandr Nevezhin / Александр Невежин",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:RIAN_archive_557655_Second_Moscow_Watch_Factory_locksmith%27s_family.jpg"
+    }
+   },
+   {
+    "naziv": "Danilov monastyr",
+    "naziv_en": "Danilov Monastery",
+    "osm": "way/355669596",
+    "foto_provera": "2026-12-29"
+   }
+  ],
   "visina": 150,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12032,7 +12097,8 @@
     "tekst": "Moskva je glavni i najveći grad Rusije. Jedan je od najvećih gradova na svetu, kao i najmnogoljudniji grad u Evropi. Nalazi se kod reke Moskva. Tokom svoje istorije grad je služio kao glavni grad nizu država, od srednjovjekovne Velike moskovske kneževine i pratećeg Ruskog carstva do Sovjetskog Saveza.",
     "izvor": "https://sr.wikipedia.org/wiki/Москва"
    }
-  }
+  },
+  "osm_provera": "2026-12-29"
  },
  "Almati": {
   "en": "Almaty",
@@ -12040,7 +12106,51 @@
   "kod": "kz",
   "lat": 43.24,
   "lon": 76.89,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Central State Museum of the Republic of Kazakhstan",
+    "naziv_en": "Central State Museum of the Republic of Kazakhstan",
+    "osm": "way/444574821",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/almati-central-state-museum-of-the-republic-of-kazakhstan.webp",
+     "autor": "Dauren Nabijan",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kazakhstan_State_Museum.jpg"
+    }
+   },
+   {
+    "naziv": "Altyn adam",
+    "naziv_en": "Golden Warrior",
+    "osm": "node/5199937659",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Mukhtar Auezov house",
+    "naziv_en": "Mukhtar Auezov house",
+    "osm": "way/248868009",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Kazakhstan Museum of Arts",
+    "naziv_en": "Kazakhstan Museum of Arts",
+    "osm": "relation/418680",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Monument to D.A. Konaev",
+    "naziv_en": "Monument to D.A. Konaev",
+    "osm": "node/688009569",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Dinmukhamed Kunayev Apartment Museum",
+    "naziv_en": "Dinmukhamed Kunayev Apartment Museum",
+    "osm": "node/4832577988",
+    "foto_provera": "2026-12-29"
+   }
+  ],
   "visina": 819,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12062,7 +12172,8 @@
     "tekst": "Almati ili Alma Ata, do 1921. zvao se Vernij je najveći grad u Kazahstanu. Bio je glavni grad Kazahstana i prethodne Kazaške SSR od 1929. godine do 1997. godine. Almati više nije glavni grad Kazahstana, ali je ostao glavni komercijalni centar Kazahstana. U vreme carske Rusije zvao se Vernij.",
     "izvor": "https://sr.wikipedia.org/wiki/Алмати"
    }
-  }
+  },
+  "osm_provera": "2026-12-29"
  },
  "Krakov": {
   "en": "Kraków",
@@ -12070,7 +12181,65 @@
   "kod": "pl",
   "lat": 50.06,
   "lon": 19.94,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Bazylika archikatedralna Świętych Stanisława i Wacława",
+    "naziv_en": "Royal Archcathedral Basilica of Saints Stanislaus and Wenceslaus",
+    "osm": "way/85151350",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Muzeum Lotnictwa Polskiego",
+    "naziv_en": "Polish Aviation Museum",
+    "osm": "way/307773166",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/krakov-muzeum-lotnictwa-polskiego.webp",
+     "autor": "Dwxn",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:20240511_133116_Muzeum_Lotnictwa_w_Krakowie_04.jpg"
+    }
+   },
+   {
+    "naziv": "Bazylika Wniebowzięcia Najświętszej Maryi Panny",
+    "naziv_en": "St. Mary's Basilica",
+    "osm": "way/26195267",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Zamek Królewski na Wawelu",
+    "naziv_en": "Wawel Castle",
+    "osm": "relation/2270819",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/krakov-zamek-krolewski-na-wawelu.webp",
+     "autor": "Monika Towiańska",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Wawel_(4).jpg"
+    }
+   },
+   {
+    "naziv": "Wieża Ratuszowa",
+    "naziv_en": "Town Hall Tower",
+    "osm": "way/25122842",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/krakov-wieza-ratuszowa.webp",
+     "autor": "Jakub Hałun",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:20200516_Wie%C5%BCa_Ratuszowa_i_Sukiennice_w_Krakowie_0943_9990.jpg"
+    }
+   },
+   {
+    "naziv": "Rynek Główny",
+    "naziv_en": "Main Square",
+    "osm": "way/201133718",
+    "foto_provera": "2026-12-29"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "krakov.webp",
@@ -12092,7 +12261,8 @@
     "tekst": "Krakov je grad u Poljskoj u Vojvodstvu malopoljskom. Oko 8 miliona ljudi živi u poluprečniku od 100 km od centra grada. Nalazi se na reci Visli u Malopoljskoj. Krakov je administrativni, kulturni, obrazovni, industrijski i turistički centar regije. Grad predstavlja saobraćajni čvor, u njemu se ukrštaju važni međunarodni i regionalni putevi kao i železničke pruge.",
     "izvor": "https://sr.wikipedia.org/wiki/Краков"
    }
-  }
+  },
+  "osm_provera": "2026-12-29"
  },
  "Nagano": {
   "en": "Nagano",
@@ -12322,7 +12492,79 @@
   "kod": "gb",
   "lat": 53.48,
   "lon": -2.24,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Science and Industry Museum",
+    "naziv_en": "Science and Industry Museum",
+    "osm": "relation/66848",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/mancester-science-and-industry-museum.webp",
+     "autor": "Science Museum Group",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Science_and_Industry_Museum.jpg"
+    }
+   },
+   {
+    "naziv": "The Manchester Museum",
+    "naziv_en": "The Manchester Museum",
+    "osm": "node/258851218",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/mancester-the-manchester-museum.webp",
+     "autor": "DrPhoenix",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:The_Manchester_Museum.jpg"
+    }
+   },
+   {
+    "naziv": "National Football Museum",
+    "naziv_en": "National Football Museum",
+    "osm": "way/96396472",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/mancester-national-football-museum.webp",
+     "autor": "David Dixon",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Urbis_Olympics.jpg"
+    }
+   },
+   {
+    "naziv": "Cenotaph",
+    "naziv_en": "Cenotaph",
+    "osm": "node/1634316329",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Ordsall Hall",
+    "naziv_en": "Ordsall Hall",
+    "osm": "way/119908560",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/mancester-ordsall-hall.webp",
+     "autor": "Photograph by Mike Peel ( www.mikepeel.net ).",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ordsall_Hall_2014_01.jpg"
+    }
+   },
+   {
+    "naziv": "People's History Museum",
+    "naziv_en": "People's History Museum",
+    "osm": "relation/14016276",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/mancester-people-s-history-museum.webp",
+     "autor": "Bernard Randall",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:PeoplesHistoryMuseum.JPG"
+    }
+   }
+  ],
   "visina": 53,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12344,7 +12586,8 @@
     "tekst": "Mančester je metropolitanska oblast u Širem Mančesteru, u Engleskoj, sa populacijom od 568.996 stanovnika u 2022. godini. Mančester pokriva Češirska ravnica na jugu, Peninske planine na severu i istoku i luk gradova sa kojima formira trajnu konurbaciju. Lokalna vlast je Savet Mančester Sitija.",
     "izvor": "https://sr.wikipedia.org/wiki/Манчестер"
    }
-  }
+  },
+  "osm_provera": "2026-12-29"
  },
  "Bergen": {
   "en": "Bergen",
@@ -12635,7 +12878,65 @@
   "kod": "lt",
   "lat": 54.9,
   "lon": 23.9,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Pažaislio vienuolynas",
+    "naziv_en": "Pažaislis Monastery",
+    "osm": "way/402614998",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/kaunas-pazaislio-vienuolynas.webp",
+     "autor": "Augustas Didžgalvis",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Pazaislis_by_Augustas_Didzgalvis.jpg"
+    }
+   },
+   {
+    "naziv": "Velnių muziejus",
+    "naziv_en": "Museum of Devils",
+    "osm": "node/3298337942",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Kauno pilis",
+    "naziv_en": "Kaunas Castle",
+    "osm": "relation/7330354",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/kaunas-kauno-pilis.webp",
+     "autor": "Skelanard",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kaunas_castle_20160603.jpg"
+    }
+   },
+   {
+    "naziv": "Kauno Kristaus prisikėlimo bažnyčia",
+    "naziv_en": "Christ's Resurrection Church",
+    "osm": "way/101607790",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Vytauto Didžiojo karo muziejus",
+    "naziv_en": "Vytautas the Great War Museum",
+    "osm": "node/8418659774",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Kauno Rotušė",
+    "naziv_en": "Town Hall of Kaunas",
+    "osm": "way/39969564",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/kaunas-kauno-rotuse.webp",
+     "autor": "Diliff",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kaunas_Town_Hall_1,_Kaunas,_Lithuania_-_Diliff.jpg"
+    }
+   }
+  ],
   "visina": 30,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12657,7 +12958,8 @@
     "tekst": "Kaunas je drugi grad po veličini u Litvaniji, smešten u njenom središnjem delu. Između dva svetska rata to je bio glavni grad Litvanije. Grad je upravno središte istoimenog Kaunas okruga.",
     "izvor": "https://sr.wikipedia.org/wiki/Каунас"
    }
-  }
+  },
+  "osm_provera": "2026-12-29"
  },
  "Big Sur": {
   "en": "Big Sur",
@@ -12692,7 +12994,20 @@
   "kod": "co",
   "lat": 3.45,
   "lon": -76.53,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Caliwood",
+    "naziv_en": "Caliwood",
+    "osm": "node/3021317407",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Mano de la Resistencia del Paro",
+    "naziv_en": "Mano de la Resistencia del Paro",
+    "osm": "node/9604357787",
+    "foto_provera": "2026-12-29"
+   }
+  ],
   "visina": 981,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12714,7 +13029,8 @@
     "tekst": "Kali je sa 2 miliona stanovnika treći po veličini grad u Kolumbiji i glavni grad departmana Dolina Kauke. Grad se prostire na 560,3 km² sa 120,9 km² urbanog područja. Grad se nalazi u zapadnom delu zemlje, u udolini na reci Kauka.",
     "izvor": "https://sr.wikipedia.org/wiki/Кали"
    }
-  }
+  },
+  "osm_provera": "2026-12-29"
  },
  "Daljen": {
   "en": "Dalian",
@@ -12893,7 +13209,65 @@
   "kod": "au",
   "lat": -34.93,
   "lon": 138.6,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tandanya National Aboriginal Cultural Institute",
+    "naziv_en": "Tandanya Aboriginal Cultural Centre",
+    "osm": "node/4457115693",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Adelaide Gaol",
+    "naziv_en": "Adelaide Gaol",
+    "osm": "way/1257720059",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/adelejd-adelaide-gaol.webp",
+     "autor": "Peripitus",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Adelaide_Gaol_main_door.JPG"
+    }
+   },
+   {
+    "naziv": "Sugarloaf Hill",
+    "naziv_en": "Sugarloaf Hill",
+    "osm": "node/273211954",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Old Government House",
+    "naziv_en": "Old Government House",
+    "osm": "node/528588880",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Carrick Hill",
+    "naziv_en": "Carrick Hill",
+    "osm": "node/849500958",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/adelejd-carrick-hill.webp",
+     "autor": "Peripitus",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Carrick_Hill_-_oblique.JPG"
+    }
+   },
+   {
+    "naziv": "The Old Gum Tree",
+    "naziv_en": "The Old Gum Tree",
+    "osm": "node/850541497",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/adelejd-the-old-gum-tree.webp",
+     "autor": "User A1 at English Wikipedia",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:OldGumTreeGlenelg2.jpg"
+    }
+   }
+  ],
   "visina": 51,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -12915,7 +13289,8 @@
     "tekst": "Adelejd je administrativni centar i najnaseljeniji grad Južne Australije, jedne od australijskih država. Nalazi se na obali Indijskog okeana i ime je dobio po nemačkoj princezi Adelaidi i supruzi britanskog kralja Vilijama IV.",
     "izvor": "https://sr.wikipedia.org/wiki/Аделејд"
    }
-  }
+  },
+  "osm_provera": "2026-12-29"
  },
  "Belfast": {
   "en": "Belfast",
@@ -12923,7 +13298,65 @@
   "kod": "gb",
   "lat": 54.6,
   "lon": -5.93,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Titanic Belfast",
+    "naziv_en": "Titanic Belfast",
+    "osm": "way/399604756",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Belfast Castle",
+    "naziv_en": "Belfast Castle",
+    "osm": "way/14926876",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/belfast-belfast-castle.webp",
+     "autor": "Trevor Caruth (Uploaded by Johnnykimble )",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Belfast_Castle,_August_2011.jpg"
+    }
+   },
+   {
+    "naziv": "Ulster Museum",
+    "naziv_en": "Ulster Museum",
+    "osm": "way/10289074",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/belfast-ulster-museum.webp",
+     "autor": "Bazonka",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ulster_Museum_3.JPG"
+    }
+   },
+   {
+    "naziv": "Belfast City Hall",
+    "naziv_en": "Belfast City Hall",
+    "osm": "way/539787113",
+    "foto_provera": "2026-12-29",
+    "foto": {
+     "fajl": "znam/belfast-belfast-city-hall.webp",
+     "autor": "Giorgio Galeotti",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Belfast_City_Hall_-_Belfast,_Northern_Ireland,_UK_-_August_13,_2017_-_01.jpg"
+    }
+   },
+   {
+    "naziv": "W5",
+    "naziv_en": "W5",
+    "osm": "node/2214182263",
+    "foto_provera": "2026-12-29"
+   },
+   {
+    "naziv": "Titanic Memorial",
+    "naziv_en": "Titanic Memorial",
+    "osm": "node/4011033716",
+    "foto_provera": "2026-12-29"
+   }
+  ],
   "visina": 9,
   "opis_provera": "2026-12-27",
   "opis": {
@@ -12950,7 +13383,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Belfast_City_Hall_-_Belfast,_Northern_Ireland,_UK_-_August_13,_2017_-_01.jpg",
    "w": 1200,
    "h": 549
-  }
+  },
+  "osm_provera": "2026-12-29"
  },
  "Mendosa": {
   "en": "Mendoza",
