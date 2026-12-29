@@ -8,7 +8,7 @@ ukratko:
 - {"ime": "Kada", "ime_en": "When", "v": "26. februar 2023.", "v_en": "26 February 2023"}
 - {"ime": "Dužina", "ime_en": "Distance", "v": "21,1 km", "v_en": "21.1 km"}
 - {"ime": "Vreme", "ime_en": "Weather", "v": "15 do 20 stepeni", "v_en": "15 to 20 °C"}
-- {"ime": "Teren", "ime_en": "Course", "v": "uz more, blage uzbrdice", "v_en": "by the sea, gentle hills"}
+- {"ime": "Teren", "ime_en": "Course", "v": "blage uzbrdice, ali uglavnom nizbrdo", "v_en": "gentle hills, but mostly downhill"}
 - {"ime": "Svlačionica", "ime_en": "Changing room", "v": "smeštaj, 100 m od cilja", "v_en": "our hotel, 100 m from the finish"}
 - {"ime": "Kako sam stigao", "ime_en": "Getting there", "v": "avionom, pa organizovan prevoz do starta", "v_en": "by plane, then the race bus to the start"}
 - {"ime": "Šta je pošlo po zlu", "ime_en": "What went wrong", "v": "do starta te dovezu sat vremena ranije, a jutro je hladno", "v_en": "they drop you at the start an hour early, on a cold morning"}
