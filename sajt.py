@@ -330,6 +330,22 @@ def ics(trke, adresa):
     return "\r\n".join(r + ["END:VCALENDAR", ""])
 
 MAPA_EV = (-12.5, 29.5, 37, 71.3)                          # zapad, jug, istok, sever; isto u alat/mapa_evrope.py
+def crtez_staze(slug_price, en):
+    """Crtež staze iz podaci/staze/<slug>.json (pravi ga alat/staza.py): linija, 5-ti kilometri, mesta i profil visine, sve u jednom SVG-u."""
+    f = K / "podaci/staze" / f"{slug_price}.json"
+    if not f.exists(): return None
+    s = json.loads(f.read_text("utf-8")); W, L = 640, s["linija"]; kos = math.cos(math.radians(L[0][0]))
+    xs, ys = [p[1] * kos for p in L], [-p[0] for p in L]; sir, vis = max(xs) - min(xs), max(ys) - min(ys)
+    r = min((W - 130) / (sir or 1e-9), 420 / (vis or 1e-9)); H = max(200, vis * r + 110); dx, dy = (W - sir * r) / 2 - min(xs) * r, (H - vis * r) / 2 - min(ys) * r
+    t = lambda lat, lon: (round(lon * kos * r + dx, 1), round(-lat * r + dy, 1))
+    put = lambda q: "M" + "L".join(f"{x:g} {y:g}" for x, y in q)
+    P, uk = s["profil"], s["profil"][-1][0] or 1; lo, hi = min(p[1] for p in P), max(p[1] for p in P); raz = max(hi - lo, 40)
+    pr = [(round(20 + (W - 40) * a / uk, 1), round(100 - 78 * (b - lo) / raz, 1)) for a, b in P]
+    broj = lambda x: f"{x:g}" if en else f"{x:g}".replace(".", ",")
+    return dict(W=W, H=round(H), linija=put([t(*p) for p in L]), start=t(*L[0]), cilj=t(*L[-1]), oznake=[(k, *t(a, b)) for k, a, b in s["oznake"]],
+                mesta=[(e if en else n, *t(a, b), st) for n, e, a, b, st in s.get("mesta", [])], profil=put(pr), povrs=put(pr) + f"L{pr[-1][0]:g} 110L20 110Z",
+                km=broj(s["km"]), vreme=f"{s['minuta'] // 60} h {s['minuta'] % 60:02d} min" if s["minuta"] >= 60 else f"{s['minuta']} min", uspon=s["uspon"], niz=max(0, P[0][1] - P[-1][1]), skala=round(uk))
+
 def ristin_pecat(t, x, sledece, price, en):
     """Lični red na strani trke: gde je Rista trčao (godine vode na Stravu), rečenica i priča, i da li te godine ide."""
     ide = any(s["grad"] == t["grad"] and t["datum"] <= d(s["datum"]) <= t["kraj"] for s in sledece)
@@ -517,7 +533,7 @@ def napravi(danas=None, pregled=None):
         kljucevi["sr"] |= {s["put"] for s in ISK}; kljucevi["en"] |= {s["put"] for s in ISK}
         env.globals["gde_trcati"] = bool(T["gde-trcati"])
         ub = lambda b: adr(b["url"], b["jezik"] == "en")   # tekst bez prevoda vodi na srpsku stranu
-        env.globals.update(imena_agencija=(" and " if en else " i ").join(a["agencija"] for a in put["agencije"]), _=_, en=en, jez=jez, u=lambda p="": adr(p, en), ub=ub, osvezeno=datum_tekst(d(stanje["osvezeno"]), d(stanje["osvezeno"]), en) + ("" if not en else "."),
+        env.globals.update(crtez_staze=crtez_staze, imena_agencija=(" and " if en else " i ").join(a["agencija"] for a in put["agencije"]), _=_, en=en, jez=jez, u=lambda p="": adr(p, en), ub=ub, osvezeno=datum_tekst(d(stanje["osvezeno"]), d(stanje["osvezeno"]), en) + ("" if not en else "."),
                            kratko=lambda x: x if len(x) < 10 else datum_tekst(d(x), d(x), en))
         def dodaj(p, sablon, naslov, opis, **k):
             ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku", "napisi-pricu", "ideje", "ekipe", "prijavi-ekipu", "shop", "prosle-trke", "40-za-40", "gde-sam-trcao", "podeli", "moja-prica") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]

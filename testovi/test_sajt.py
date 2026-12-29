@@ -316,3 +316,8 @@ def test_ristin_pecat():
     t = dict(grad="Varšava", datum=date(2027, 3, 14), kraj=date(2027, 3, 14)); s = [dict(grad="Varšava", datum="2027-03-14")]
     assert sajt.ristin_pecat(t, None, s, {}, False)["ide"] and sajt.ristin_pecat(dict(t, grad="Beč"), None, s, {}, False) is None
     p = sajt.yml("podaci/rista.yml")["trcao"]; assert len({x["trka"] for x in p}) == len(p) and all(bool(x.get("rec")) == bool(x.get("rec_en")) for x in p)
+
+def test_crtez_staze():
+    c = sajt.crtez_staze("malta-moja-prica", False)
+    assert c["km"] == "21,1" and c["linija"].startswith("M") and [o[0] for o in c["oznake"]] == [5, 10, 15, 20] and sajt.crtez_staze("nema-je", False) is None
+    assert not {"hr", "puls", "time"} & set(json.loads((sajt.K / "podaci/staze/malta-moja-prica.json").read_text("utf-8")))

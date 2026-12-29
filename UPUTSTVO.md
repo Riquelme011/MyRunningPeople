@@ -200,3 +200,4 @@ Spisak je u `sajt.py` (`POLASCI`, `POLASCI_EVROPA`, `POLASCI_SVET`). Početni gr
 - „Idem i ja. Vidimo se na startu!“ pravi se sam iz spiska `sledece` u `podaci/moje-trke.yml`.
 - `glas:` u zaglavlju priče = kratak snimak njegovog glasa (AAC u .mp4, u `sadrzaj/slike/`, do pola minuta). Objavljuje se tek kad ga on presluša i odobri.
 - Pravo ime ne sme da se pojavi na sajtu, zato Stravu nikad ne ugrađuj, samo link.
+- Crtež staze uz priču: `python3 alat/staza.py fajl.gpx slug-priče km`. GPX se ne čuva u repou (javan je, a u njemu su puls i tačno vreme), ostaje samo `podaci/staze/<slug>.json`.

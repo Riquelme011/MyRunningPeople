@@ -33,7 +33,7 @@ tekst_en: |
 
   ## The race
 
-  The start is in another town and the finish is in Sliema. Transport is organised, but it drops you off an hour early, and February mornings are cold. Bring long sleeves and you will be hot in the race. Leave them and you freeze before it. We found a café and walked out when the countdown began.
+  The start is in Rabat and the finish is in Sliema. Transport is organised, but it drops you off an hour early, and February mornings are cold. Bring long sleeves and you will be hot in the race. Leave them and you freeze before it. We found a café and walked out when the countdown began.
 
   I had not run 21 km for almost two months, but my head was calm. If I got tired, I would walk until I had rested. The finish is not going anywhere.
 
@@ -62,7 +62,7 @@ Bilo je između 15 i 20 stepeni. Danju duks koji skineš čim izađe sunce, uve�
 
 ## Trka
 
-Start je u drugom mestu, a cilj u Sliemi. Prevoz je organizovan, ali te doveze sat vremena ranije, a februarska jutra su hladna. Ako poneseš dugi rukav, biće ti vruće na trci. Ako ne poneseš, smrzavaš se pre nje. Mi smo našli kafić i izašli kad je krenulo odbrojavanje.
+Start je u Rabatu, a cilj u Sliemi. Prevoz je organizovan, ali te doveze sat vremena ranije, a februarska jutra su hladna. Ako poneseš dugi rukav, biće ti vruće na trci. Ako ne poneseš, smrzavaš se pre nje. Mi smo našli kafić i izašli kad je krenulo odbrojavanje.
 
 Nisam trčao 21 km skoro dva meseca, ali u glavi sam bio miran. Ako se umorim, hodaću dok se ne odmorim. Cilj neće nigde pobeći.
 
