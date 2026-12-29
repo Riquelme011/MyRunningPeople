@@ -321,3 +321,7 @@ def test_crtez_staze():
     c = sajt.crtez_staze("malta-moja-prica", False)
     assert c["km"] == "21,1" and c["linija"].startswith("M") and [o[0] for o in c["oznake"]] == [5, 10, 15, 20] and sajt.crtez_staze("nema-je", False) is None
     assert not {"hr", "puls", "time"} & set(json.loads((sajt.K / "podaci/staze/malta-moja-prica.json").read_text("utf-8")))
+
+def test_krak_na_stazi():
+    k = sajt.crtez_staze("indjija-trail-moja-prica", True)["krak"]
+    assert k["linija"].count("L") > 20 and k["tekst"] == ["this is where I", "missed the turn"] and sajt.crtez_staze("vezirac-trail", True)["krak"] is None

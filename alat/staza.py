@@ -1,6 +1,7 @@
 """GPX sa Strave → crtež staze uz priču.  python3 alat/staza.py fajl.gpx slug-priče [km]
 Pravi podaci/staze/<slug-priče>.json: samo linija, visina i zbir. Puls, kadenca, tačni sati i ime se NE upisuju, a GPX se ne čuva u repou (javan je).
-Posle toga po želji dopiši "mesta": [[naziv, naziv_en, širina, dužina, "levo|desno|gore|dole"], ...] da se vidi kuda staza ide.
+Posle toga po želji dopiši "mesta": [[naziv, naziv_en, širina, dužina, "levo|desno|gore|dole"], ...] da se vidi kuda staza ide,
+i "krak": [od km, do km, tekst, tekst_en, strana] za deo staze o kom priča govori (npr. promašeno skretanje).
 Ako trčanje kreće od nečije kuće, prvo skrati početak u Stravi."""
 import json, math, re, sys
 from datetime import datetime
@@ -20,8 +21,11 @@ def procitaj(gpx, zvanicno=None):
         P.append((float(lat), float(lon), float(e[1]) if e else 0, datetime.fromisoformat(t[1].replace("Z", "+00:00")) if t else None))
     d = [0]
     for a, b in zip(P, P[1:]): d.append(d[-1] + km(a, b))
-    vis = prosek([p[2] for p in P], 6)
-    sirovo = [p[2] for p in P]; uspon, dno = 0, sirovo[0]                                # uspon se broji tek kad pređe 2 m, da šum merača ne pravi brda
+    visine = [p[2] for p in P]
+    if km(P[0], P[-1]) < .2:                              # start i cilj su na istom mestu: sat (barometar) usput „otpliva“, pa se razlika ravnomerno ispravlja
+        r = visine[-1] - visine[0]; visine = [v - r * x / d[-1] for v, x in zip(visine, d)]
+    vis = prosek(visine, 6)
+    sirovo = visine; uspon, dno = 0, sirovo[0]                                # uspon se broji tek kad pređe 2 m, da šum merača ne pravi brda
     for v in sirovo:
         if v > dno + 2: uspon += v - dno; dno = v
         elif v < dno: dno = v
@@ -36,5 +40,5 @@ def procitaj(gpx, zvanicno=None):
 if __name__ == "__main__":
     out = Path(__file__).resolve().parent.parent / "podaci/staze"; out.mkdir(exist_ok=True)
     r = procitaj(Path(sys.argv[1]).read_text("utf-8"), float(sys.argv[3]) if len(sys.argv) > 3 else None); f = out / f"{sys.argv[2]}.json"
-    if f.exists(): r["mesta"] = json.loads(f.read_text("utf-8")).get("mesta", [])
+    if f.exists(): r |= {k: v for k, v in json.loads(f.read_text("utf-8")).items() if k in ("mesta", "krak")}
     f.write_text(json.dumps(r, ensure_ascii=False), "utf-8"); print(f, {k: r[k] for k in ("km", "minuta", "uspon")}, "visina", min(p[1] for p in r["profil"]), max(p[1] for p in r["profil"]))

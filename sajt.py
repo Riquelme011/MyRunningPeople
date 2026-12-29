@@ -341,9 +341,15 @@ def crtez_staze(slug_price, en):
     put = lambda q: "M" + "L".join(f"{x:g} {y:g}" for x, y in q)
     P, uk = s["profil"], s["profil"][-1][0] or 1; lo, hi = min(p[1] for p in P), max(p[1] for p in P); raz = max(hi - lo, 40)
     pr = [(round(20 + (W - 40) * a / uk, 1), round(100 - 78 * (b - lo) / raz, 1)) for a, b in P]
+    krak = None
+    if s.get("krak"):
+        od, do, n, e, st = s["krak"]; put_km = [0]
+        for a, b in zip(L, L[1:]): put_km.append(put_km[-1] + math.hypot((b[1] - a[1]) * kos, b[0] - a[0]))
+        deo = [t(*p) for p, x in zip(L, put_km) if od <= x / (put_km[-1] or 1) * uk <= do]; sr = min(deo) if st == "levo" else deo[len(deo) // 2]
+        krak = dict(linija=put(deo), x=sr[0], y=sr[1], tekst=(e if en else n).split("|"))
     broj = lambda x: f"{x:g}" if en else f"{x:g}".replace(".", ",")
     return dict(W=W, H=round(H), linija=put([t(*p) for p in L]), start=t(*L[0]), cilj=t(*L[-1]), oznake=[(k, *t(a, b)) for k, a, b in s["oznake"]],
-                mesta=[(e if en else n, *t(a, b), st) for n, e, a, b, st in s.get("mesta", [])], profil=put(pr), povrs=put(pr) + f"L{pr[-1][0]:g} 110L20 110Z",
+                mesta=[(e if en else n, *t(a, b), st) for n, e, a, b, st in s.get("mesta", [])], krak=krak, profil=put(pr), povrs=put(pr) + f"L{pr[-1][0]:g} 110L20 110Z",
                 km=broj(s["km"]), vreme=f"{s['minuta'] // 60} h {s['minuta'] % 60:02d} min" if s["minuta"] >= 60 else f"{s['minuta']} min", uspon=s["uspon"], niz=max(0, P[0][1] - P[-1][1]), skala=round(uk))
 
 def ristin_pecat(t, x, sledece, price, en):
