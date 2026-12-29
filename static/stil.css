@@ -184,6 +184,9 @@ h1{font-size:clamp(32px,3.6vw,44px)}
 .staza.sa-fotkom{padding-block:0;min-height:340px}.sa-fotkom .bib{bottom:32px}
 @media(max-width:760px){.staza.sa-fotkom{min-height:0}.sa-fotkom .bib{bottom:auto}}
 
+/* prečice ka filterima, samo na telefonu */
+.precice{display:none}@media(max-width:760px){.precice:not([hidden]){display:flex;gap:8px;padding:14px 16px 0}.precice button{flex:1 1 auto;font:600 15px/1.2 Barlow,sans-serif;min-height:44px;padding:0 10px;border:1px solid var(--tih);border-radius:22px;background:var(--bg);color:var(--ink);cursor:pointer}.filteri .brzo{scroll-margin-top:36px}}
+
 /* sklopljeni meseci, filteri na telefonu, dopune */
 .mesec h2 button{all:unset;cursor:pointer;display:block;box-sizing:border-box}.mesec h2 button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.mesec h2 small{display:block;font:500 15px/1.4 Barlow,sans-serif;color:var(--tih)}.mesec h2 button::after{content:"";display:inline-block;width:9px;height:9px;border:solid currentColor;border-width:0 3px 3px 0;transform:rotate(-135deg);margin-top:8px}
 .mesec.zatvoren h2 button::after{transform:rotate(45deg);margin-top:0}.lista:not(.trazi) .mesec.zatvoren{display:block;padding-block:14px;border-bottom-width:2px}.lista:not(.trazi) .mesec.zatvoren>div{display:none}.lista:not(.trazi) .mesec.zatvoren h2{position:static}.lista:not(.trazi) .mesec.zatvoren h2 button{display:flex;align-items:center;gap:14px;width:100%}.mesec.zatvoren h2 small{margin-right:auto}.lista.trazi .mesec h2 button{cursor:default}.lista.trazi .mesec h2 small,.lista.trazi .mesec h2 button::after{display:none}

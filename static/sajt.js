@@ -37,6 +37,10 @@ for(const f of sve('.filteri')){
   const z=otvoreno>=10;otvoreno+=r.length;m.classList.toggle('zatvoren',z);b.setAttribute('aria-expanded',!z);b.addEventListener('click',()=>{if(lista.classList.contains('trazi'))return;b.setAttribute('aria-expanded',!m.classList.toggle('zatvoren'))})}
  for(const c of cip)c.addEventListener('click',()=>{c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');primeni()});addEventListener('mojetrke',primeni);
  for(const b of delovi)b.addEventListener('click',()=>{izaberi(b.dataset.izbor);q.zemlja.value='';primeni()});q.zemlja.addEventListener('input',()=>{if(q.zemlja.value)izaberi('')});
+ // telefon: prečice odmah ispod istaknutih trka uključe pravi filter i spuste do njega
+ const pre=kut.querySelector('.precice');if(pre){pre.hidden=false;for(const b of sve('button',pre))b.addEventListener('click',()=>{const k=b.dataset.precica,v=k==='vikend',c=cip.find(x=>x.dataset.brzo==='vikend');
+  f.reset();for(const x of cip)x.setAttribute('aria-pressed',v&&x===c);izaberi(v?'':k);primeni();
+  const cilj=v?c:delovi.find(x=>x.dataset.izbor===k);cilj.focus({preventScroll:true});cilj.parentElement.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})}
  f.addEventListener('input',primeni);f.addEventListener('submit',e=>e.preventDefault());
  prazno.querySelector('button').addEventListener('click',()=>{f.reset();izaberi('');for(const c of cip)c.setAttribute('aria-pressed',false);primeni()});primeni();
 }
