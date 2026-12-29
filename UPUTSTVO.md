@@ -201,3 +201,6 @@ Spisak je u `sajt.py` (`POLASCI`, `POLASCI_EVROPA`, `POLASCI_SVET`). Početni gr
 - `glas:` u zaglavlju priče = kratak snimak njegovog glasa (AAC u .mp4, u `sadrzaj/slike/`, do pola minuta). Objavljuje se tek kad ga on presluša i odobri.
 - Pravo ime ne sme da se pojavi na sajtu, zato Stravu nikad ne ugrađuj, samo link.
 - Crtež staze uz priču: `python3 alat/staza.py fajl.gpx slug-priče km`. GPX se ne čuva u repou (javan je, a u njemu su puls i tačno vreme), ostaje samo `podaci/staze/<slug>.json`.
+
+## Dodaj na telefon
+Sajt može da se doda na početni ekran i otvara se kao aplikacija. Naziv, boja i ikonice su u `static/app.webmanifest` (srpski) i `static/app-en.webmanifest` (engleski), a uputstvo za posetioce u `sabloni/dodaj-na-telefon.html`.

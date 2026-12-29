@@ -1,0 +1,30 @@
+{
+ "id": "/",
+ "name": "My Running People",
+ "short_name": "Running People",
+ "description": "Kalendar trka za trkače koji putuju.",
+ "lang": "sr-Latn",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#15100e",
+ "theme_color": "#15100e",
+ "icons": [
+  {
+   "src": "/ikona-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/ikona-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/ikona-512-puna.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

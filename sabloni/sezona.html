@@ -2,7 +2,7 @@
 <section class="uzak sezona" data-izvor="{{ '/en/races.json' if en else '/trke.json' }}"><noscript><p>{{ _('Za ovu stranu treba uključen JavaScript.') }}</p></noscript><div class="plan-trka" aria-live="polite"></div>
 <p class="akcije" hidden><button type="button" class="dugme" data-a="podeli">{{ _('Pošalji plan ekipi') }}</button><button type="button" class="dugme obris" data-a="ics">{{ _('Prebaci u kalendar telefona') }}</button></p><p class="poruka" role="status"></p>
 <p class="bez" hidden>{{ _('Još nisi sačuvao nijednu trku. Klikni na srce pored trke u kalendaru.') }}<br><a class="dugme" href="{{ u() }}">{{ _('Otvori kalendar') }}</a></p>
-<p class="tiho">{{ _('Plan se čuva samo u ovom pregledaču. Na drugi uređaj ga prenosiš linkom.') }}</p></section>
+<p class="tiho">{{ _('Plan se čuva samo u ovom pregledaču. Na drugi uređaj ga prenosiš linkom.') }} <a class="samo-sajt" href="{{ u('dodaj-na-telefon/') }}">{{ _('Dodaj sajt na telefon kao aplikaciju') }}</a></p></section>
 <section class="uzak slika-sezone" hidden><h2>{{ _('Podeli svoje trke') }}</h2><p class="tiho">{{ _('Izaberi trke i izgled, pa podeli jednu sliku sa svima. Slika se pravi u tvom telefonu.') }}</p>
 <div class="svoja"><form class="obrazac" novalidate autocomplete="off">
 <div class="ceo nacrti" role="group" aria-label="{{ _('Izgled') }}">{% for k, n in [('spisak', 'Spisak'), ('slike', 'Gradovi'), ('broj', 'Startni broj')] %}<button type="button" data-nacrt="{{ k }}" aria-pressed="{{ 'true' if k == 'spisak' else 'false' }}"><canvas width="270" height="480" aria-hidden="true"></canvas>{{ _(n) }}</button>{% endfor %}</div>

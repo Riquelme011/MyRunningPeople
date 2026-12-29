@@ -5,7 +5,7 @@
 <meta property="og:title" content="{{ naslov }}"><meta property="og:description" content="{{ opis }}"><meta property="og:type" content="website"><meta property="og:url" content="{{ cfg.adresa }}/{{ put }}">
 {% if par %}<link rel="alternate" hreflang="sr" href="{{ cfg.adresa }}/{{ par[0] }}"><link rel="alternate" hreflang="en" href="{{ cfg.adresa }}/{{ par[1] }}">{% endif %}
 <meta property="og:image" content="{{ cfg.adresa }}{{ (b.slika if b and b.slika and 'deljenje' in (slika_deljenja or '') else slika_deljenja) or '/deljenje.png' }}"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/ikona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/ikona-180.png">
+<link rel="icon" href="/ikona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/ikona-180.png">{% if not pregled %}<link rel="manifest" href="/{{ 'app-en' if en else 'app' }}.webmanifest"><meta name="theme-color" content="#15100e"><meta name="apple-mobile-web-app-title" content="Running People">{% endif %}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/stil.css"><link rel="alternate" type="application/rss+xml" title="My Running People" href="{{ '/en/races.xml' if en else '/trke.xml' }}">

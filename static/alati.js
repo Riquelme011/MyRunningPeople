@@ -116,3 +116,11 @@ const dp=$('#dopuna');if(dp){const por=$('.poruka',dp),d=$('.dugme',dp);
   if(!x.duzine&&!x.vreme&&!x.start&&!x.link&&!x.poruka)return lose('prazno');
   d.disabled=true;por.className='poruka';por.textContent='';try{const r=await fetch('/api/dopuna',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(x)}),o=await r.json().catch(()=>({}));if(!r.ok)return lose(o.greska);dp.reset();por.textContent=G.ok}catch{lose('x')}finally{d.disabled=false}})}
 }
+
+// strana „Dodaj na telefon“: Chrome sam nudi dugme, a na iPhone-u ostaje uputstvo. Prvo ide telefon koji posetilac ima.
+{const k=document.querySelector('.na-telefon');if(k){const d=k.querySelector('.instaliraj');let p=null;
+ if(matchMedia('(display-mode:standalone)').matches||navigator.standalone)k.querySelector('.vec').hidden=false;
+ if(/Android/i.test(navigator.userAgent)){const a=k.querySelector('[data-tel=android]');a.parentElement.prepend(a)}
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();p=e;d.hidden=false});
+ addEventListener('appinstalled',()=>{d.hidden=true});
+ d.firstElementChild.addEventListener('click',async()=>{if(!p)return;const x=p;p=null;d.hidden=true;await x.prompt()})}}
