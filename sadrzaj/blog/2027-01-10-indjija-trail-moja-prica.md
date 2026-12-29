@@ -8,7 +8,7 @@ ukratko:
 - {"ime": "Kada", "ime_en": "When", "v": "5. mart 2023.", "v_en": "5 March 2023"}
 - {"ime": "Dužina", "ime_en": "Distance", "v": "9 km", "v_en": "9 km"}
 - {"ime": "Vreme", "ime_en": "Weather", "v": "lepo, bez blata", "v_en": "nice, no mud"}
-- {"ime": "Teren", "ime_en": "Course", "v": "uglavnom ravan trail", "v_en": "mostly flat trail"}
+- {"ime": "Teren", "ime_en": "Course", "v": "trail sa kratkim usponima", "v_en": "trail with short climbs"}
 - {"ime": "Svlačionica", "ime_en": "Changing room", "v": "gepek", "v_en": "car boot"}
 - {"ime": "Kako sam stigao", "ime_en": "Getting there", "v": "kolima", "v_en": "by car"}
 - {"ime": "Gde smo jeli", "ime_en": "Where we ate", "v": "Maria Partel, Inđija", "v_en": "Maria Partel, Inđija"}
@@ -42,7 +42,7 @@ tekst_en: |
 
   ## Who it is for
 
-  A mostly flat, pleasant course for opening the trail season. Just watch the markings, not the back in front of you.
+  A pleasant course with short climbs, good for opening the trail season. Just watch the markings, not the back in front of you.
 ---
 
 Kad naša ekipa priča o Inđiji, pomislio bi da je u pitanju Major. Svake godine nas je sve više. Trasa se stalno menja, a imena trka su im najoriginalnija koja znam. Ova se zvala „Mečki na rupu“, otud i medved na medalji.
@@ -69,4 +69,4 @@ Stižem na cilj sa tri kilometra viška i saznajem da je Bilja druga, a Mina tre
 
 ## Za koga je
 
-Uglavnom ravna i lepa staza za otvaranje trail sezone. Samo gledaj oznake, a ne leđa ispred sebe.
+Lepa staza sa kratkim usponima za otvaranje trail sezone. Samo gledaj oznake, a ne leđa ispred sebe.
