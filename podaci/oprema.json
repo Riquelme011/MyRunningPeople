@@ -1,6 +1,14 @@
 {
  "vesti": [
   {
+   "naslov": "2026 review: the best of off-road running",
+   "link": "https://athleticsweekly.com/news/2026-review-the-best-of-off-road-running-1040014553/",
+   "datum": "2026-12-29",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "A world cross-country hat-trick in Florida, European gold in the mud of Belgrade and a record-breaking but storm-hit UTMB –"
+  },
+  {
    "naslov": "Here's what makes the Saucony Guide 20 a top pick for walkers",
    "link": "https://believeintherun.com/shoe-reviews/saucony-guide-20-review/",
    "datum": "2026-12-28",
@@ -23,6 +31,30 @@
    "izvor": "Canadian Running",
    "tema": "price",
    "opis": "China's Chen Lin is challenging her disqualification, arguing that she passed three previous mandatory gear checks during the event"
+  },
+  {
+   "naslov": "A New Hampshire Ultrarunner Is Closing In on the World Record for Most Vertical Climbed in a Year",
+   "link": "https://marathonhandbook.com/amber-constant-vertical-gain-world-record/",
+   "datum": "2026-12-28",
+   "izvor": "Marathon Handbook",
+   "tema": "price",
+   "opis": "Amber Constant, a 35-year-old former NICU nurse, was about 100,000 feet short of 3.6 million on Dec. 18, and the highest figure credited to Greg…"
+  },
+  {
+   "naslov": "Gerda Steyn and the 2025 Soweto Marathon Winners Get Paid 13 Months Late",
+   "link": "https://marathonhandbook.com/soweto-marathon-prize-money-paid-steyn/",
+   "datum": "2026-12-28",
+   "izvor": "Marathon Handbook",
+   "tema": "price",
+   "opis": "The money landed on Christmas Eve after South Africa's sports ministry covered the R1.3 million ($74,000) debt. Irvette van Zyl is still waiting, and…"
+  },
+  {
+   "naslov": "Chinese Ultrarunner Loses 100K Win Because Her Power Bank Had No Cable",
+   "link": "https://marathonhandbook.com/chen-lin-disqualified-shenzhen-100k-power-bank-cable/",
+   "datum": "2026-12-28",
+   "izvor": "Marathon Handbook",
+   "tema": "price",
+   "opis": "Chen Lin ran 11:19:05 to finish first at the Torx CHN100, and her coach is preparing an appeal before Tuesday's deadline."
   },
   {
    "naslov": "Patrick Dever and Louise Small win Ribble Valley 10km",
@@ -207,30 +239,6 @@
    "izvor": "Marathon Handbook",
    "tema": "price",
    "opis": "His chip registered only at the start and the finish of a run that showed 2:39 on the race clock and 1:59:20 on the timing system. Organizers have…"
-  },
-  {
-   "naslov": "How Deirdre Keane Ran 8 Marathons While Pregnant",
-   "link": "https://marathonhandbook.com/how-deirdre-keane-ran-8-marathons-while-pregnant/",
-   "datum": "2026-12-24",
-   "izvor": "Marathon Handbook",
-   "tema": "price",
-   "opis": "Deirdre Keane ran eight marathons in 2026 while pregnant. That was never the plan. Keane was 37 when she married fellow marathoner Brian Innes in…"
-  },
-  {
-   "naslov": "How Long Should a Marathon Training Plan Be?",
-   "link": "https://marathonhandbook.com/how-long-should-a-marathon-training-plan-be/",
-   "datum": "2026-12-24",
-   "izvor": "Marathon Handbook",
-   "tema": "trening",
-   "opis": "Watch or listen to the latest episode of the Marathon Handbook Podcast below. More From The Marathon Handbook Podcast"
-  },
-  {
-   "naslov": "Ciara Mageean Will Be Honored With a Memorial 1,500m in Boston",
-   "link": "https://marathonhandbook.com/ciara-mageean-memorial-1500m-boston/",
-   "datum": "2026-12-24",
-   "izvor": "Marathon Handbook",
-   "tema": "price",
-   "opis": "The women's 1,500m at the New Balance Indoor Grand Prix on Feb. 6 will carry the name of the Irish runner, who signed with New Balance at 18 and set…"
   },
   {
    "naslov": "Injinji Ultra Run Wool Mini-Crew Toesocks Review",
@@ -537,16 +545,16 @@
    "izvor": "Journal of the International Society of Sports Nutrition"
   },
   {
+   "naslov": "\"Flying the plane whilst building it\": exploring experiences of establishing and running an Australian Recovery College",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43247293/",
+   "datum": "2026",
+   "izvor": "Frontiers in psychiatry"
+  },
+  {
    "naslov": "Injury-specific associations between body mass index and running-related injuries: A systematic review and meta-analysis",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43171368/",
    "datum": "2026",
    "izvor": "PloS one"
-  },
-  {
-   "naslov": "A flexible hydrogel triboelectric nanogenerator for self-powered running gait monitoring and injury risk assessment",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43170933/",
-   "datum": "2026",
-   "izvor": "Discover nano"
   }
  ]
 }
