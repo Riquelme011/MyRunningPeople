@@ -32,8 +32,10 @@ maraton-u-becu-2027:
   napomena: "Prijave za maraton i polumaraton zatvorene su u septembru 2026, jer su mesta popunjena. Trke na 5 i 10 km su u oktobru još bile otvorene."
   napomena_en: "Entry for the marathon and half marathon closed in September 2026 because they were full. The 5 km and 10 km were still open in October."
 maraton-u-bratislavi-2027:
-  napomena: "Trka na 10 km je u subotu 10. aprila u 16:00, a maraton i polumaraton u nedelju 11. aprila u 9:00."
-  napomena_en: "The 10 km is on Saturday 10 April at 16:00. The marathon and half marathon are on Sunday 11 April at 9:00."
+  cene: {valuta: "€", izvor: "https://bratislavamarathon.sk/en/event/bratislava-marathon/regulations", provereno: 2026-12-29, periodi: [
+    {do: 2026-12-31, "10 km": 20, "21,1 km": 50, "42,2 km": 55}, {do: 2027-02-28, "10 km": 24, "21,1 km": 55, "42,2 km": 60}, {do: 2027-04-02, "10 km": 28, "21,1 km": 60, "42,2 km": 65}]}
+  napomena: "Trka na 10 km je u subotu 10. aprila u 16:00, a maraton i polumaraton u nedelju 11. aprila u 9:00. Cena zavisi od dana uplate, a ne od dana prijave."
+  napomena_en: "The 10 km is on Saturday 10 April at 16:00. The marathon and half marathon are on Sunday 11 April at 9:00. The fee depends on the day you pay, not the day you register."
   vreme: "09:00"
   link: "https://bratislavamarathon.sk/en/event/bratislava-marathon"
 3-novogodisnji-mrazaton-2026: {duzine: ["5 km", "10 km"]}
@@ -79,3 +81,20 @@ egipatski-maraton-u-luksoru-2027:
   cene: {valuta: "€", izvor: "https://egyptianmarathon.com/events/EgyptianLuxorMarathon2027", provereno: 2026-12-28, periodi: [{do: 2027-01-01, "5 km": 80, "12 km": 100, "21,1 km": 100, "42,2 km": 100}]}
 burj2burj-polumaraton-u-dubaiju-2027:
   cene: {valuta: "AED", izvor: "https://burj2burj.com/", provereno: 2026-12-28, periodi: [{"21,1 km": 350}]}
+maraton-u-milanu-2027:
+  cene: {valuta: "€", izvor: "https://www.milanomarathon.it/en/marathon/", provereno: 2026-12-29, periodi: [{do: 2026-12-31, "42,2 km": 109}]}
+  link: "https://www.milanomarathon.it/en/marathon/"
+  vreme: "08:15"
+  start: "Corso Sempione, Milano"
+  napomena: "Uz cenu ide i 5 € za prijavu preko interneta. Prijave se zatvaraju 31. marta 2027. Cena od 1. januara još nije objavljena."
+  napomena_en: "Online entry adds a €5 service fee. Entry closes on 31 March 2027. The price from 1 January has not been published yet."
+maraton-u-pragu-2027:
+  rasprodato: ["42,2 km"]
+  vreme: "08:00"
+  napomena: "Mesta su popunjena. Organizator najavljuje još prijava preko humanitarnih partnera, ali datum još nije objavljen."
+  napomena_en: "The race is sold out. The organiser says more entries will come through charity partners, with no date yet."
+polumaraton-u-pragu-2027:
+  rasprodato: ["21,1 km"]
+  vreme: "10:00"
+  napomena: "Mesta su popunjena. Prijava je moguća još samo preko putničkih agencija i humanitarnih partnera."
+  napomena_en: "The race is full. The only way in is through a travel agency or a charity partner."
