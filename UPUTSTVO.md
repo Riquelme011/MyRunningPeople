@@ -80,7 +80,7 @@ Kad dobiješ iCal adresu, dodaj je u `podesavanja.yml` pod `ical`. Za drugi form
 
 ## Tvoje objave na početnoj
 
-Prikazuju se tri poslednje sa Instagrama i tri sa TikToka. Da bi se osvežavale same, treba jedan ključ:
+Prikazuje se šest poslednjih. Kad ista objava istog dana ode i na Instagram i na TikTok, na sajtu je jedna kartica sa dva linka. Da bi se osvežavale same, treba jedan ključ:
 
 1. Otvori https://publish.buffer.com/settings/api, kartica **Personal Access**, pa **+ New Key**.
 2. Ostavi štiklirano samo **postsRead**, a za trajanje izaberi 1 godinu. Napravi ključ i kopiraj ga.

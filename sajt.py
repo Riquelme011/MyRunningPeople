@@ -474,9 +474,20 @@ def ucitaj_objave(cfg):
     for x in js("podaci/objave.json"):
         t = re.sub(r"\s+", " ", re.sub(r"[#@]\w+", "", x["tekst"])).strip(" .@")
         out.append(dict(x, tekst=t[:80].rsplit(" ", 1)[0] + "…" if len(t) > 80 else t, link=x["link"] or cfg.get(x["mreza"]) or "", ime="TikTok" if x["mreza"] == "tiktok" else "Instagram"))
-    # po tri sa svake mreže, da jedna ne istisne drugu
-    izbor = [y for m in ("instagram", "tiktok") for y in [x for x in out if x["mreza"] == m and x["link"]][:3]]
-    return sorted(izbor, key=lambda x: x["datum"], reverse=True)
+    return spoji_objave([x for x in out if x["link"]])[:6]
+
+def spoji_objave(lista):
+    """Isti snimak ide i na Instagram i na TikTok: na sajtu je to jedna kartica sa dva linka. Prvi je Instagram."""
+    pocetak = lambda x: re.findall(r"\w+", x["tekst"].lower())[:4]
+    out = []
+    for x in lista:
+        isti = next((k for k in out if k["datum"] == x["datum"] and x["mreza"] not in [m["mreza"] for m in k["mreze"]] and (x["slika"] == k["slika"] or len(pocetak(x)) > 1 and pocetak(x) == pocetak(k))), None)
+        veza = {k: x[k] for k in ("mreza", "ime", "link")}
+        if isti:
+            isti["mreze"] = sorted(isti["mreze"] + [veza], key=lambda m: m["mreza"])
+            if x["mreza"] == "instagram": isti.update(x)
+        else: out.append(dict(x, mreze=[veza]))
+    return sorted(out, key=lambda x: x["datum"], reverse=True)
 
 def napravi(danas=None, pregled=None):
     danas = danas or date.today(); cfg = yml("podesavanja.yml"); cfg["adresa"] = cfg["adresa"].rstrip("/")

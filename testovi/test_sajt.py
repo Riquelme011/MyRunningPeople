@@ -71,6 +71,11 @@ def test_objave():
     x = osvezi.objave([n, dict(n, sentAt=None), dict(n, channelService="instagram", externalLink="https://instagram.com/p/a/"), dict(n, channelService="instagram", externalLink="https://www.instagram.com/stories/x/1")])
     assert len(x) == 2 and x[0]["link"] == "https://www.tiktok.com/@x/video/1" and x[1]["link"].endswith("/p/a/")
 
+def test_spojene_objave():
+    o = lambda m, t, s, d="2027-01-21": dict(mreza=m, ime=m, link=f"https://{m}/{s}", datum=d, tekst=t, slika=s)
+    x = sajt.spoji_objave([o("tiktok", "Kalendar trka, jedan dodir", "a"), o("instagram", "Kalendar trka, jedan dodir od tebe", "b"), o("tiktok", "Naslov", "c"), o("instagram", "Drugačiji tekst", "c"), o("instagram", "Planovi", "d"), o("tiktok", "Recap", "e")])
+    assert [len(k["mreze"]) for k in x] == [2, 2, 1, 1] and x[0]["link"].startswith("https://instagram") and x[0]["mreze"][0]["mreza"] == "instagram"
+
 def test_vreme():
     from datetime import timedelta
     dani = [date(2016, 1, 1) + timedelta(i) for i in range(3653)]; k = lambda f: {x.strftime("%Y%m%d"): f(x) for x in dani}
