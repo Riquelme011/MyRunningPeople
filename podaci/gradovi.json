@@ -14469,7 +14469,8 @@
    {
     "naziv": "Martin-von-Wagner-Museum",
     "naziv_en": "Martin-von-Wagner-Museum",
-    "osm": "node/1270153660"
+    "osm": "node/1270153660",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 219,
@@ -15235,11 +15236,13 @@
   "znamenitosti": [
    {
     "naziv": "Stari trg",
-    "naziv_en": "Market Square"
+    "naziv_en": "Market Square",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Katedralno ostrvo",
-    "naziv_en": "Cathedral Island"
+    "naziv_en": "Cathedral Island",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Stogodišnja hala",
@@ -17974,22 +17977,60 @@
   "znamenitosti": [
    {
     "naziv": "Trg Marijenplac",
-    "naziv_en": "Marienplatz"
+    "naziv_en": "Marienplatz",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/minhen-trg-marijenplac.webp",
+     "autor": "Diliff",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Rathaus_and_Marienplatz_from_Peterskirche_-_August_2006.jpg"
+    }
    },
    {
     "naziv": "Engleski vrt",
-    "naziv_en": "English Garden"
+    "naziv_en": "English Garden",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Dvorac Nimfenburg",
-    "naziv_en": "Nymphenburg Palace"
+    "naziv_en": "Nymphenburg Palace",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/minhen-dvorac-nimfenburg.webp",
+     "autor": "Original: Richard Bartz , Munich aka Makro Freak Derivative ",
+     "licenca": "CC BY-SA 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Image-Schloss_Nymphenburg_Munich_CC_edit3.jpg"
+    }
    }
   ],
   "foto_clanci": [
    "Marienplatz",
    "Nymphenburg Palace",
    "Olympiapark, Munich"
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "minhen.webp",
+   "autor": "Martin Falbisoner",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Frauenkirche_and_Neues_Rathaus_Munich_March_2013.JPG",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Munich is the capital and most populous city of the German state of Bavaria. Munich is the largest city in Germany that is not a state of its own, and it ranks as the 11th-largest city in the European Union. It is the third largest metropolitan region by GDP in the EU. Located on the Isar River near the Alps, it is the seat of the Upper Bavarian administrative region.",
+    "izvor": "https://en.wikipedia.org/wiki/Munich"
+   },
+   "sr": {
+    "tekst": "Minhen u starim srpskim izvorima Monakovo, je glavni i najnaseljeniji grad Bavarske, druge najnaseljenije savezne države Nemačke. Gradska metropolitanska oblast je dom za nešto više od 6 miliona ljudi. Minhen je drugi najveći grad na bavarskom govornom području, odmah posle austrijske prestonice Beča.",
+    "izvor": "https://sr.wikipedia.org/wiki/Минхен"
+   }
+  }
  },
  "Jerevan": {
   "en": "Yerevan",
@@ -23331,13 +23372,44 @@
   "znamenitosti": [
    {
     "naziv": "Ukrašena palata",
-    "naziv_en": "Ornamental Palace"
+    "naziv_en": "Ornamental Palace",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Gradska kuća",
-    "naziv_en": "Kecskemét City Hall"
+    "naziv_en": "Kecskemét City Hall",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/keckemet-gradska-kuca.webp",
+     "autor": "Civertan",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kecskem%C3%A9tv%C3%A1rosh%C3%A1z_l%C3%A9gifot%C3%B3.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 115,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "keckemet.webp",
+   "autor": "bree88",
+   "licenca": "CC BY-SA 2.5 hu",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5/hu/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:V%C3%A1rosi_Tan%C3%A1csh%C3%A1z_(2253._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_4.jpg",
+   "w": 1200,
+   "h": 798
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Kecskemét is a city with county rights in central Hungary. It is the eighth-largest city in the country, and the county seat of Bács-Kiskun. Kecskemét lies halfway between the capital Budapest and the country's third-largest city, Szeged, 86 kilometres from both of them and almost equal distance from the two big rivers of the country, the Danube and the Tisza.",
+    "izvor": "https://en.wikipedia.org/wiki/Kecskemét"
+   },
+   "sr": {
+    "tekst": "Kečkemet je osmi po veličini grad u Mađarskoj, smešten u središnjem delu države. Kečkemet je upravno središte županije Bač-Kiškun.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кечкемет"
+   }
+  }
  },
  "Budakalas": {
   "en": "Budakalász",
@@ -23345,7 +23417,67 @@
   "kod": "hu",
   "lat": 47.622,
   "lon": 19.046,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Szabadtéri Néprajzi Múzeum",
+    "naziv_en": "SKANZEN Open Air Ethnographic Museum",
+    "osm": "relation/15902154",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Szépművészeti múzeum",
+    "naziv_en": "Museum of Fine Arts",
+    "osm": "way/25216718",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Széchenyi Gyógyfürdő és Uszoda",
+    "naziv_en": "Széchenyi Thermal Bath",
+    "osm": "relation/19023",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Zenélő szökőkút",
+    "naziv_en": "Music fountain",
+    "osm": "way/180740489",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Gül Baba türbéje",
+    "naziv_en": "Tomb of Gülbaba",
+    "osm": "way/37126204",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Táborhegyi-barlang",
+    "naziv_en": "Tábor-hegy Cave",
+    "osm": "node/2045243747",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 103,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "budakalas.webp",
+   "autor": "Civertan Grafikai Stúdió",
+   "licenca": "CC BY-SA 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Budakal%C3%A1sz_-_Temple.jpg",
+   "w": 1035,
+   "h": 739
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Budakalász is a town in the Budapest metropolitan area, Hungary.",
+    "izvor": "https://en.wikipedia.org/wiki/Budakalász"
+   },
+   "sr": {
+    "tekst": "Kalaz je grad u neposrednoj blizini Budimpešte, u okviru Peštanske županije, u republici Mađarskoj. Kalaz je poznat po prisutnosti srpske manjine, nekada brojnije, a danas i dalje prisutne. U naselju postoji Srpska pravoslavna crkva. Škola ne postoji, već srpska deca pohađaju osnovnu školu i gimnaziju na srpskom jeziku u obližnjoj Budimpešti. Takođe, mesni Srbi i dalje čuvaju svoj jezik i običaje.",
+    "izvor": "https://sr.wikipedia.org/wiki/Калаз"
+   }
+  }
  },
  "Kapošvar": {
   "en": "Kaposvár",
@@ -23353,7 +23485,49 @@
   "kod": "hu",
   "lat": 46.359,
   "lon": 17.797,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Rippl-Rónai Megyei Hatókörű Városi Múzeum",
+    "naziv_en": "Rippl-Rónai Megyei Hatókörű Városi Múzeum",
+    "osm": "node/3488976379",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Ropoly földvára",
+    "naziv_en": "Ropoly földvára",
+    "osm": "node/3950323821",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Szennai Skanzen",
+    "naziv_en": "Szennai Skanzen",
+    "osm": "relation/6626452",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 134,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "kaposvar.webp",
+   "autor": "Own work",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kaposvar_montage.jpg",
+   "w": 1024,
+   "h": 768
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Kaposvár is a city with county rights in southwestern Hungary, south of Lake Balaton. It is one of the leading cities of Transdanubia, the capital of Somogy County, and the seat of the Kaposvár District and the Diocese of Kaposvár.",
+    "izvor": "https://en.wikipedia.org/wiki/Kaposvár"
+   },
+   "sr": {
+    "tekst": "Kapošvar je značajan grad u Mađarskoj, smešten u jugozapadnom delu države. Kapošvar je upravno središte županije Šomođ. Ovde postoje FK Šomođ i Stadion Rakoci.",
+    "izvor": "https://sr.wikipedia.org/wiki/Капошвар"
+   }
+  }
  },
  "Fonjod": {
   "en": "Fonyód",
@@ -23361,7 +23535,67 @@
   "kod": "hu",
   "lat": 46.748,
   "lon": 17.553,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Rózsakő",
+    "naziv_en": "Rózsakő",
+    "osm": "node/2536607413",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Tördemici kilátó",
+    "naziv_en": "Tördemici kilátó",
+    "osm": "node/750019338",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Egry József kilátóhely",
+    "naziv_en": "Egry József kilátóhely",
+    "osm": "node/750019449",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Páholykő-kilátóhely",
+    "naziv_en": "Páholykő-kilátóhely",
+    "osm": "node/3327136520",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Sabar-hegyi templomrom",
+    "naziv_en": "Sabar-hegyi templomrom",
+    "osm": "node/3439583480",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Lengyel-kúria",
+    "naziv_en": "Lengyel-kúria",
+    "osm": "node/4997770722",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 131,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "fonjod.webp",
+   "autor": "Nobli",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Fony%C3%B3d.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Fonyód is a town and holiday resort on the southern shore of Lake Balaton, in north-west Somogy County, western Hungary, with over 4,700 residents. It is the seat of Fonyód District.",
+    "izvor": "https://en.wikipedia.org/wiki/Fonyód"
+   },
+   "sr": {
+    "tekst": "Fonjod grad je u središnjoj Mađarskoj. Fonjod je grad u okviru županije Šomođ.",
+    "izvor": "https://sr.wikipedia.org/wiki/Фоњод"
+   }
+  }
  },
  "Mođorod": {
   "en": "Mogyoród",
@@ -23372,9 +23606,27 @@
   "znamenitosti": [
    {
     "naziv": "Hungaroring",
-    "naziv_en": "Hungaroring"
+    "naziv_en": "Hungaroring",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "modjorod.webp",
+   "autor": "Civertan",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Mogyor%C3%B3d1.jpg",
+   "w": 480,
+   "h": 344
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Mogyoród is a village in Pest County, Hungary. The Battle of Mogyoród took place here on 14 March 1074, between Solomon, King of Hungary and his cousins Géza and Ladislaus, who were claiming rights to the throne. To commemorate the victory, László Benchmarks were installed, establishing a monastery on Klastrom mountain.",
+    "izvor": "https://en.wikipedia.org/wiki/Mogyoród"
+   }
+  }
  },
  "Balatonlele": {
   "en": "Balatonlelle",
@@ -23382,7 +23634,20 @@
   "kod": "hu",
   "lat": 46.783,
   "lon": 17.676,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 106,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Balatonlelle is a resort town located in Hungary on the southern shore of Lake Balaton, about 35 km west of Siófok. During the summer, the town becomes a holiday destination for many Hungarian and German families, and is known for its tourist attractions, including a 3 km long beach, an aqua park, a go-cart course, an annual wine festival, and numerous bars and restaurants.",
+    "izvor": "https://en.wikipedia.org/wiki/Balatonlelle"
+   },
+   "sr": {
+    "tekst": "Balatonlele je grad u Mađarskoj. Balatonlele je grad u okviru županije Šomođ.",
+    "izvor": "https://sr.wikipedia.org/wiki/Балатонлеле"
+   }
+  }
  },
  "Balatonfired": {
   "en": "Balatonfüred",
@@ -23393,9 +23658,32 @@
   "znamenitosti": [
    {
     "naziv": "Šetalište Tagore",
-    "naziv_en": "Tagore Promenade"
+    "naziv_en": "Tagore Promenade",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 124,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "balatonfired.webp",
+   "autor": "Civertan",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Balatonfured19.jpg",
+   "w": 600,
+   "h": 413
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Balatonfüred is a resort town in Veszprém County, in Hungary. It is considered to be the capital of the Northern lake shore and is a yachting destination. It is also a location for fishing although the introduction of eels and other non-indigenous species has caused ecological damage in recent years.",
+    "izvor": "https://en.wikipedia.org/wiki/Balatonfüred"
+   },
+   "sr": {
+    "tekst": "Balatonfired grad je u Mađarskoj. Balatonfired je jedan od važnijih gradova u okviru županije Vesprem. Balatonfired je posle Šiofoka najvažnije turističko odredište na jezeru Balaton.",
+    "izvor": "https://sr.wikipedia.org/wiki/Балатонфиред"
+   }
+  }
  },
  "Tapolca": {
   "en": "Tapolca",
@@ -23406,7 +23694,8 @@
   "znamenitosti": [
    {
     "naziv": "Pećinsko jezero",
-    "naziv_en": "Tapolca Lake Cave"
+    "naziv_en": "Tapolca Lake Cave",
+    "foto_provera": "2026-12-30"
    }
   ]
  },
@@ -23424,7 +23713,29 @@
   "kod": "hu",
   "lat": 46.418,
   "lon": 20.33,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 79,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "hodmezevasarhelj.webp",
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Fekete_Sas_Sz%C3%A1ll%C3%B3._-_Csongr%C3%A1d_megye,_H%C3%B3dmez%C5%91v%C3%A1s%C3%A1rhely,_Kossuth_t%C3%A9r_3.jpg",
+   "w": 1195,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Hódmezővásárhely is a city with county rights in southeast Hungary, on the Great Hungarian Plain, at the meeting point of the Békés-Csanádi Ridge and the clay grassland surrounding the river Tisza. Hódmezővásárhely is a member of Cittaslow.",
+    "izvor": "https://en.wikipedia.org/wiki/Hódmezővásárhely"
+   },
+   "sr": {
+    "tekst": "Hodmezevašarhelj ili Vašaršelj, grad je u Čongradsko-čanadskoj županiji u mađarskoj oblasti Regija velike južne ravnice. Sedište date županije je u obližnjem Segedinu, pa Hodmezevašarhelj spada među najveće gradove u Mađarskoj koji nisu sedišta županija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ходмезевашархељ"
+   }
+  }
  },
  "Tihanj": {
   "en": "Tihany",
@@ -23435,7 +23746,15 @@
   "znamenitosti": [
    {
     "naziv": "Tihanjska opatija",
-    "naziv_en": "Tihany Abbey"
+    "naziv_en": "Tihany Abbey",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/tihanj-tihanjska-opatija.webp",
+     "autor": "Civertan",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tihanycivertanlegi1.jpg"
+    }
    }
   ]
  },
@@ -23448,13 +23767,37 @@
   "znamenitosti": [
    {
     "naziv": "Velika reformatska crkva",
-    "naziv_en": "Reformed Great Church"
+    "naziv_en": "Reformed Great Church",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Veliki šumski park",
-    "naziv_en": "Nagyerdő Park"
+    "naziv_en": "Nagyerdő Park",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 123,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "debrecin.webp",
+   "autor": "Björn Láczay",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Universit%C3%A4t_Debrecen_Nr._3.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Debrecen is Hungary's second-largest city, after Budapest, the regional centre of the Northern Great Plain region and the seat of Hajdú-Bihar County. A city with county rights, it was the largest Hungarian city in the 18th century and it is one of the Hungarian people's most important cultural centres. Debrecen was also the capital city of Hungary during the revolution in 1848–1849.",
+    "izvor": "https://en.wikipedia.org/wiki/Debrecen"
+   },
+   "sr": {
+    "tekst": "Debrecin je drugi po veličini grad u Mađarskoj, posle Budimpešte. Debrecin je regionalni centar Velike severne ravnice i glavni grad županije Hajdu-Bihar. To je bio najveći mađarski grad u 18. veku i to je jedan od najznačajnijih kulturnih centara Mađara. Debrecin je bio i glavni grad Mađarske tokom revolucije i pri kraju Drugog svetskog rata.",
+    "izvor": "https://sr.wikipedia.org/wiki/Дебрецин"
+   }
+  }
  },
  "Baja": {
   "en": "Baja",
@@ -23465,9 +23808,13 @@
   "znamenitosti": [
    {
     "naziv": "Trg Svete Trojice",
-    "naziv_en": "Holy Trinity Square"
+    "naziv_en": "Holy Trinity Square",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 98,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30"
  },
  "Rackeve": {
   "en": "Ráckeve",
@@ -23475,7 +23822,17 @@
   "kod": "hu",
   "lat": 47.161,
   "lon": 18.945,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "rackeve.webp",
+   "autor": "User:Crimea",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:R%C3%A1ckeve,_Savoyai-kast%C3%A9ly.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Stoni Beograd": {
   "en": "Székesfehérvár",
@@ -23486,11 +23843,13 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Bori",
-    "naziv_en": "Bory Castle"
+    "naziv_en": "Bory Castle",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Katedrala Svetog Stefana",
-    "naziv_en": "St. Stephen's Cathedral"
+    "naziv_en": "St. Stephen's Cathedral",
+    "foto_provera": "2026-12-30"
    }
   ]
  },
@@ -23517,7 +23876,8 @@
   "kod": "hu",
   "lat": 46.35,
   "lon": 18.706,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-30"
  },
  "Tata": {
   "en": "Tata",
@@ -23528,11 +23888,20 @@
   "znamenitosti": [
    {
     "naziv": "Stari zamak",
-    "naziv_en": "Tata Castle"
+    "naziv_en": "Tata Castle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/tata-stari-zamak.webp",
+     "autor": "József Süveg",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tata_castle_05.jpg"
+    }
    },
    {
     "naziv": "Staro jezero",
-    "naziv_en": "Old Lake"
+    "naziv_en": "Old Lake",
+    "foto_provera": "2026-12-30"
    }
   ]
  },
@@ -23545,13 +23914,32 @@
   "znamenitosti": [
    {
     "naziv": "Zavetna crkva",
-    "naziv_en": "Votive Church"
+    "naziv_en": "Votive Church",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Trg Dom",
-    "naziv_en": "Dóm Square"
+    "naziv_en": "Dóm Square",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/segedin-trg-dom.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Hungary-szeged-szabadteri.jpg"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "segedin.webp",
+   "autor": "Szilas",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ferenc_M%C3%B3ra_Museum_2021-03-02,_Szeged.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Ferterakoš": {
   "en": "Fertőrákos",
@@ -23559,7 +23947,25 @@
   "kod": "hu",
   "lat": 47.72,
   "lon": 16.65,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 136,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "ferterakos.webp",
+   "autor": "civertan",
+   "licenca": "CC BY-SA 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Fert%C5%91r%C3%A1kos_-_Palace.jpg",
+   "w": 693,
+   "h": 488
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Fertőrákos is a village in the county of Győr-Moson-Sopron in Hungary. It is located at 47°43′15″N 16°39′0″E, about 10 km from Sopron, near Lake Fertő and the Austrian border. In summer, a border checkpoint for pedestrians and cyclists connects it to the Austrian municipality of Mörbisch am See. The Fertorakos mithraeum is visible near the border.",
+    "izvor": "https://en.wikipedia.org/wiki/Fertőrákos"
+   }
+  }
  },
  "Tisakečke": {
   "en": "Tiszakécske",
@@ -23575,7 +23981,20 @@
   "kod": "hu",
   "lat": 47.173,
   "lon": 19.8,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 101,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Cegléd is a city in Pest county, Hungary, approximately 70 km southeast of the Hungarian capital, Budapest.",
+    "izvor": "https://en.wikipedia.org/wiki/Cegléd"
+   },
+   "sr": {
+    "tekst": "Cegled grad je u Mađarskoj. Cegled je drugi po veličini grad u okviru županije Pešta.",
+    "izvor": "https://sr.wikipedia.org/wiki/Цеглед"
+   }
+  }
  },
  "Balatonsarso": {
   "en": "Balatonszárszó",
@@ -23583,7 +24002,29 @@
   "kod": "hu",
   "lat": 46.829,
   "lon": 17.826,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 126,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "balatonsarso.webp",
+   "autor": "Civertan",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Balatonsz%C3%A1rsz%C3%B3.jpg",
+   "w": 480,
+   "h": 339
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Balatonszárszó is a village along the southern shore of Lake Balaton in Somogy County, Hungary. The settlement is part of the Balatonboglár wine region, and belongs to the region of Southern Transdanubia. The village is famous for being the home and place of death of the renowned Hungarian poet József Attila.",
+    "izvor": "https://en.wikipedia.org/wiki/Balatonszárszó"
+   },
+   "sr": {
+    "tekst": "Balatonsarso je naseljeno mesto u Mađarskoj. Balatonsarso je veće naselje u okviru županije Šomođ.",
+    "izvor": "https://sr.wikipedia.org/wiki/Балатонсарсо"
+   }
+  }
  },
  "Tisafired": {
   "en": "Tiszafüred",
@@ -23599,7 +24040,29 @@
   "kod": "hu",
   "lat": 46.776,
   "lon": 17.658,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 116,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "balatonboglar.webp",
+   "autor": "HerrAdams",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Balatonbogl%C3%A1r,_Kugel-Aussichtsplattform_2014-08_(8).jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Balatonboglár is a resort town situated on the south shore of Lake Balaton in Somogy County, Hungary. It is the official centre of the Balatonboglár wine region, and is often called the \"town of grapes and wine.\" Between 1979 and 1991 Balatonboglár formed a single settlement together with Balatonlelle under the name Boglárlelle.",
+    "izvor": "https://en.wikipedia.org/wiki/Balatonboglár"
+   },
+   "sr": {
+    "tekst": "Balatonboglar je grad u Mađarskoj. Balatonboglar je grad u okviru županije Šomođ.",
+    "izvor": "https://sr.wikipedia.org/wiki/Балатонбоглар"
+   }
+  }
  },
  "Sombathelj": {
   "en": "Szombathely",
@@ -23623,7 +24086,19 @@
   "kod": "hu",
   "lat": 47.792,
   "lon": 18.957,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Nagymaros is a town in Pest county, Hungary.",
+    "izvor": "https://en.wikipedia.org/wiki/Nagymaros"
+   },
+   "sr": {
+    "tekst": "Nađmaroš je naselje u centralnoj Mađarskoj. Nađmaroš je veće naselje u okviru peštanske županije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Нађмарош"
+   }
+  }
  },
  "Matrahaza": {
   "en": "Mátraháza",
@@ -23631,7 +24106,16 @@
   "kod": "hu",
   "lat": 47.871,
   "lon": 19.977,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 709,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Mátraháza is resort place of the town of Gyöngyös in Heves county, Hungary, in the Mátra mountain range. The territory of Mátraháza have an own postal code: 3233. It is 14.4 km away from the town center. The highest peak of Hungary, the Kékes is 3.7 km away from the resort place.",
+    "izvor": "https://en.wikipedia.org/wiki/Mátraháza"
+   }
+  }
  },
  "Felšetarkanj": {
   "en": "Felsőtárkány",
@@ -23639,7 +24123,16 @@
   "kod": "hu",
   "lat": 47.973,
   "lon": 20.416,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 256,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Felsőtárkány is a municipality in the Eger District of Heves county, Hungary.",
+    "izvor": "https://en.wikipedia.org/wiki/Felsőtárkány"
+   }
+  }
  },
  "Gant": {
   "en": "Gánt",
@@ -23647,7 +24140,29 @@
   "kod": "hu",
   "lat": 47.391,
   "lon": 18.388,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 255,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "gant.webp",
+   "autor": "Amba",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:HU-FE-G%C3%A1nt15.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Gánt is a village in Fejér county, Hungary, with 727 inhabitants. The location is known for its history of bauxite mining. The village has history reaching back to many centuries. After the Mongol and Ottoman occupation the area became uninhabited, thus Emperor Joseph II relocated peasants from Austria to work on the agrarian lands.",
+    "izvor": "https://en.wikipedia.org/wiki/Gánt"
+   },
+   "sr": {
+    "tekst": "Gant je selo u županiji Fejer, u Mađarskoj je selo u okrugu Fejer u Mađarskoj sa oko 600 stanovnika. Lokacija je poznata po istoriji rudarstva boksita. Selo ima istoriju koja seže do mnogo vekova. Nakon mongolske i osmanske okupacije ovo područje je postalo nenaseljeno, pa je car Josif II preseljavao seljake iz Austrije da rade na agrarnim zemljama.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гант_(Фејер)"
+   }
+  }
  },
  "Sar": {
   "en": "Szár",
@@ -23655,7 +24170,8 @@
   "kod": "hu",
   "lat": 47.476,
   "lon": 18.515,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-30"
  },
  "Sokolja": {
   "en": "Szokolya",
@@ -23674,17 +24190,37 @@
   "znamenitosti": [
    {
     "naziv": "Beogradska katedrala",
-    "naziv_en": "Belgrade Cathedral"
+    "naziv_en": "Belgrade Cathedral",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Blagoveštenska crkva",
-    "naziv_en": "Blagovestenska Church"
+    "naziv_en": "Blagovestenska Church",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Skanzen, muzej pod otvorenim nebom",
-    "naziv_en": "Hungarian Open Air Museum"
+    "naziv_en": "Hungarian Open Air Museum",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/sentandreja-skanzen-muzej-pod-otvorenim-nebom.webp",
+     "autor": "Thaler Tamas",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:SzentendreiSkanzenFotoThalerTamas29.jpg"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "sentandreja.webp",
+   "autor": "Thaler Tamas",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:SzentendreiSkanzenFotoThalerTamas29.jpg",
+   "w": 1200,
+   "h": 644
+  }
  },
  "Matrafired": {
   "en": "Mátrafüred",
@@ -23692,7 +24228,16 @@
   "kod": "hu",
   "lat": 47.829,
   "lon": 19.967,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 327,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Mátrafüred is an other inner area of the town of Gyöngyös in Heves county, Hungary, in the Mátra mountain range. The territory of Mátrafüred have an own postal code: 3232. It is 6.3 km away from the town center.",
+    "izvor": "https://en.wikipedia.org/wiki/Mátrafüred"
+   }
+  }
  },
  "Badačonjtomaj": {
   "en": "Badacsonytomaj",
@@ -23700,7 +24245,29 @@
   "kod": "hu",
   "lat": 46.807,
   "lon": 17.514,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 105,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "badaconjtomaj.webp",
+   "autor": "Unknown author Unknown author",
+   "licenca": "CC BY-SA 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Badacsonytomaj.jpg",
+   "w": 698,
+   "h": 494
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Badacsonytomaj is a town in the Hungarian county of Veszprém with 2,341 inhabitants, as of 2011. It is at the eastern foot of the volcanic Badacsony hill along the Lake Balaton in Hungary. The greatest sight in the town is that of the hill itself, with its spectacular 60–70 m high basalt organs. The region around the town is well known for its high quality Hungarian wines.",
+    "izvor": "https://en.wikipedia.org/wiki/Badacsonytomaj"
+   },
+   "sr": {
+    "tekst": "Badačonjtomaj grad je u zapadnoj Mađarskoj. Badačonjtomaj je grad u okviru županije Vesprem. Na teritoriji naselja nalazi se planina Badačonj, koju čine i centar Tomaj i naselje Badačonj, kao i naselje Badačonj koje je najvećim delom sastavljeno od objekata za odmor. Badačonjtomaj je status grada dobio 1. jula 2004. godine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бадачоњтомај"
+   }
+  }
  },
  "Mađaregređ": {
   "en": "Magyaregregy",
@@ -23708,7 +24275,29 @@
   "kod": "hu",
   "lat": 46.232,
   "lon": 18.309,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 304,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "madjaregredj.webp",
+   "autor": "Györkő Zsombor",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Magyaregregy,_kereszt,_templom.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Magyaregregy is a village in Baranya county, Hungary.",
+    "izvor": "https://en.wikipedia.org/wiki/Magyaregregy"
+   },
+   "sr": {
+    "tekst": "Mađaregređ je selo u Mađarskoj, u krajnje južnom delu države. Selo se nalazi u regionu južne Transdanubije, u baranjskoj županiji, u komloškom srezu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мађарегређ"
+   }
+  }
  },
  "Lokut": {
   "en": "Lókút",
@@ -23716,7 +24305,16 @@
   "kod": "hu",
   "lat": 47.204,
   "lon": 17.861,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 451,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Lókút is a village in Veszprém county, Hungary in Zirc District.",
+    "izvor": "https://en.wikipedia.org/wiki/Lókút"
+   }
+  }
  },
  "Nirnberg": {
   "en": "Nuremberg",
@@ -23727,13 +24325,50 @@
   "znamenitosti": [
    {
     "naziv": "Carski zamak",
-    "naziv_en": "Nuremberg Castle"
+    "naziv_en": "Nuremberg Castle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/nirnberg-carski-zamak.webp",
+     "autor": "The original uploader was AlterVista at German Wikipedia .",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nuernberg_Burg_Panorama_PtGUI.jpg"
+    }
    },
    {
     "naziv": "Lepa fontana",
-    "naziv_en": "Schöner Brunnen"
+    "naziv_en": "Schöner Brunnen",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/nirnberg-lepa-fontana.webp",
+     "autor": "User:Kolossos",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nuernberg-schoener-Brunnen-gp.jpg"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "nirnberg.webp",
+   "autor": "DALIBRI",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Burg_im_Herbst_2013.jpg",
+   "w": 1200,
+   "h": 798
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Nuremberg is the second-largest city in the German state of Bavaria and the largest city in the cultural region of Franconia. First mentioned in 1050, Nuremberg developed around an imperial castle into one of the most important cities of the Holy Roman Empire. It became a Free Imperial City in the 13th century.",
+    "izvor": "https://en.wikipedia.org/wiki/Nuremberg"
+   },
+   "sr": {
+    "tekst": "Nirnberg je grad u Nemačkoj. Predstavlja privredni i kulturni centar Frankonije i ujedno je njen najveći grad, smešten u severnom delu nemačke pokrajine Bavarske. Nalazi se na reci Pegnic, koja u blizini susednog grada Firta sjedinjenjem sa Rednicom stvara reku Regnic.",
+    "izvor": "https://sr.wikipedia.org/wiki/Нирнберг"
+   }
+  }
  },
  "Hajdelberg": {
   "en": "Heidelberg",
@@ -23744,13 +24379,37 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Hajdelberg",
-    "naziv_en": "Heidelberg Castle"
+    "naziv_en": "Heidelberg Castle",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Stari most",
-    "naziv_en": "Old Bridge"
+    "naziv_en": "Old Bridge",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 111,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "hajdelberg.webp",
+   "autor": "Jörg Braukmann",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:K%C3%B6nigstuhl,_Heidelberg,_U-17.jpg",
+   "w": 1200,
+   "h": 633
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Heidelberg is the fifth-largest city in the German state of Baden-Württemberg, and with a population of about 163,000, of which roughly a quarter consists of students, it is Germany's 51st-largest city. Located about 78 km south of Frankfurt, Heidelberg is part of the densely populated Rhine-Neckar Metropolitan Region which has its centre in Mannheim.",
+    "izvor": "https://en.wikipedia.org/wiki/Heidelberg"
+   },
+   "sr": {
+    "tekst": "Hajdelberg opština je u njemačkoj saveznoj državi Baden-Virtemberg. Nalazi se na reci Nekar, na pola puta između Frankfurta i Štutgarta. Posjeduje regionalnu šifru 8221000. Hajdelberg je stari grad. Prvi put se pominje 1196. godine. Iznad starog hajdelberškog grada uzdiže se veliki stari zamak. Napravljen kao tvrđava, a u 16. veku je pretvoren u zamak.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хајделберг"
+   }
+  }
  },
  "Regensburg": {
   "en": "Regensburg",
@@ -23761,13 +24420,32 @@
   "znamenitosti": [
    {
     "naziv": "Kameni most",
-    "naziv_en": "Stone Bridge"
+    "naziv_en": "Stone Bridge",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Katedrala Svetog Petra",
-    "naziv_en": "Regensburg Cathedral"
+    "naziv_en": "Regensburg Cathedral",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/regensburg-katedrala-svetog-petra.webp",
+     "autor": "User:Omnidoom 999",
+     "licenca": "CC BY-SA 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dom_Regensburg.JPG"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "regensburg.webp",
+   "autor": "Geschichtsfanatiker",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Regensburger_Altstadt_von_oben_.jpg",
+   "w": 1200,
+   "h": 675
+  }
  },
  "Diseldorf": {
   "en": "Düsseldorf",
@@ -23778,13 +24456,44 @@
   "znamenitosti": [
    {
     "naziv": "Toranj na Rajni",
-    "naziv_en": "Rhine Tower"
+    "naziv_en": "Rhine Tower",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Kraljevska aleja",
-    "naziv_en": "Königsallee"
+    "naziv_en": "Königsallee",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/diseldorf-kraljevska-aleja.webp",
+     "autor": "-wuppertaler",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:GER_D%C3%BCsseldorf,_K%C3%B6nigsallee,_Stadtgraben_0003.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 45,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "diseldorf.webp",
+   "autor": "Dirk Eubel from Berlin",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Rheinkniebr%C3%BCcke_at_night.jpg",
+   "w": 640,
+   "h": 427
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Düsseldorf is the capital city of North Rhine-Westphalia, the most populous state of Germany. Most of Düsseldorf lies on the right bank of the Rhine, and the city has grown together with Neuss, Krefeld, Hilden, Langenfeld, Ratingen, Meerbusch, Dormagen, Erkrath, Solingen, and Monheim.",
+    "izvor": "https://en.wikipedia.org/wiki/Düsseldorf"
+   },
+   "sr": {
+    "tekst": "Diseldorf grad je na zapadu Njemačke. Nalazi se u Rurskoj oblasti i glavni grad je njemačke savezne države Sjeverna Rajna-Vestfalija. Diseldorf se prvi put pominje 1135. godine, a status grada dobija 1288. godine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Диселдорф"
+   }
+  }
  },
  "Ulm": {
   "en": "Ulm",
@@ -23795,11 +24504,20 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala u Ulmu",
-    "naziv_en": "Ulm Minster"
+    "naziv_en": "Ulm Minster",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/ulm-katedrala-u-ulmu.webp",
+     "autor": "Armin Appel",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Landappbw_526530_1820_Ulmer_M%C3%BCnster_Luftaufnahme_Ulmer_M%C3%BCnster_(cropped).jpg"
+    }
    },
    {
     "naziv": "Ribarska četvrt",
-    "naziv_en": "Fishermen's Quarter"
+    "naziv_en": "Fishermen's Quarter",
+    "foto_provera": "2026-12-30"
    }
   ]
  },
@@ -23812,13 +24530,51 @@
   "znamenitosti": [
    {
     "naziv": "Bremenski muzičari",
-    "naziv_en": "Town Musicians of Bremen"
+    "naziv_en": "Town Musicians of Bremen",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/bremen-bremenski-muzicari.webp",
+     "autor": "The original uploader was Arpingstone at English Wikipedia .",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bremen.band.500pix.jpg"
+    }
    },
    {
     "naziv": "Statua Rolanda",
-    "naziv_en": "Bremen Roland"
+    "naziv_en": "Bremen Roland",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/bremen-statua-rolanda.webp",
+     "autor": "Jürgen Howaldt",
+     "licenca": "CC BY-SA 2.0 de",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:RolandBremen02.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 9,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "bremen.webp",
+   "autor": "Matthias Süßen",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bremen_Rathaus,_Roland_und_Dom-blaue-Stunde-2024-msu-8259-.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Bremen, officially the City Municipality of Bremen, is the capital and most populous city of the German state of the Free Hanseatic City of Bremen, a two-city-state consisting of the city of Bremen itself, and Bremerhaven.",
+    "izvor": "https://en.wikipedia.org/wiki/Bremen"
+   },
+   "sr": {
+    "tekst": "Bremen grad je Hanze u severozapadnoj Nemačkoj na reci Vezer. To je glavni i najveći grad nemačke savezne države Bremen, kojoj osim Bremena pripada i 60 kilometara udaljena luka Bremerhafen. Bremen je centar evropske metropolitenske regije Bremen-Oldenburg, koja je 1 od 11 takvih regiona u Nemačkoj. Bremen je sedište lokalne vlasti i većine pokrajinskih institucija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бремен"
+   }
+  }
  },
  "Drezden": {
   "en": "Dresden",
@@ -23829,17 +24585,49 @@
   "znamenitosti": [
    {
     "naziv": "Crkva Fraunkirhe",
-    "naziv_en": "Frauenkirche"
+    "naziv_en": "Frauenkirche",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Cvinger",
-    "naziv_en": "Zwinger"
+    "naziv_en": "Zwinger",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Semperova opera",
-    "naziv_en": "Semperoper"
+    "naziv_en": "Semperoper",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/drezden-semperova-opera.webp",
+     "autor": "Avda",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dresden_-_Semperoper_-_2013.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 117,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "drezden.webp",
+   "autor": "User:Kolossos",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:DD-Schloss-gp.jpg",
+   "w": 1200,
+   "h": 713
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Dresden is the capital city of the German state of Saxony and its second most populous city after Leipzig. First documented in 1206, Dresden developed into the principal residence of the Wettin rulers of Saxony from the late 15th century and later served as the capital of the Electorate of Saxony and the Kingdom of Saxony.",
+    "izvor": "https://en.wikipedia.org/wiki/Dresden"
+   },
+   "sr": {
+    "tekst": "Drezden, u starim srpskim izvorima Dražđani, je grad u nemačkoj saveznoj državi Saksonija. Smešten je u dolini reke Labe, dvadesetak kilometara od granice sa Češkom. Zbog svog izuzetnog kulturno-istorijskog značaja poznat je pod nadimkom „Firenca na Labi“. Čuven po svojim građevinama iz doba baroka i umetničkim zbirkama. Poseduje regionalnu šifru 14612000, NUTS i LOCODE kod.",
+    "izvor": "https://sr.wikipedia.org/wiki/Дрезден"
+   }
+  }
  },
  "Štutgart": {
   "en": "Stuttgart",
@@ -23877,7 +24665,9 @@
   "kod": "de",
   "lat": 53.144,
   "lon": 8.214,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30"
  },
  "Libek": {
   "en": "Lübeck",
@@ -23888,9 +24678,39 @@
   "znamenitosti": [
    {
     "naziv": "Kapija Holstentor",
-    "naziv_en": "Holstentor"
+    "naziv_en": "Holstentor",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/libek-kapija-holstentor.webp",
+     "autor": "Christian Wolf ( www.c-w-design.de )",
+     "licenca": "CC BY-SA 3.0 de",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Holstentor_in_L%C3%BCbeck_Frontseite_-_Zuschnitt.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 11,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "libek.webp",
+   "autor": "Oleg Dejan",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:L%C3%BCbeck_-_panoramio.jpg",
+   "w": 1200,
+   "h": 798
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Lübeck, officially the Hanseatic City of Lübeck, is a city in Northern Germany. It is the 36th-largest city in Germany. The city lies in the Holsatian part of Schleswig-Holstein, at the mouth of the Trave, which flows into the Bay of Lübeck in the borough of Travemünde, and on the Trave's tributary Wakenitz.",
+    "izvor": "https://en.wikipedia.org/wiki/Lübeck"
+   },
+   "sr": {
+    "tekst": "Libek grad je u nemačkoj saveznoj državi Šlezvig-Holštajn. Nekoliko vekova bio je glavni grad Hanzeatskog saveza. Zbog gotičke katedrale nalazi se na Uneskovom spisku svetske baštine. Najveća je nemačka luka na Baltičkom moru. Stari deo grada okružen je rekom Trav. Laba-Libek kanal povezuje reku Trav sa Labom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Либек"
+   }
+  }
  },
  "Bon": {
   "en": "Bonn",
@@ -23901,13 +24721,51 @@
   "znamenitosti": [
    {
     "naziv": "Betovenova kuća",
-    "naziv_en": "Beethoven House"
+    "naziv_en": "Beethoven House",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/bon-betovenova-kuca.webp",
+     "autor": "Thomas Wolf , www.foto-tw.de",
+     "licenca": "CC BY-SA 3.0 de",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Beethoven-Haus.jpg"
+    }
    },
    {
     "naziv": "Katedrala u Bonu",
-    "naziv_en": "Bonn Minster"
+    "naziv_en": "Bonn Minster",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/bon-katedrala-u-bonu.webp",
+     "autor": "Hans Weingartz",
+     "licenca": "CC BY-SA 2.0 de",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bonner_M%C3%BCnster_2010-07-07.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 64,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "bon.webp",
+   "autor": "Matthias Zepper",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:General_view_over_bonn_(cropped).jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Bonn, officially the Federal City of Bonn, is a federal city in the German state of North Rhine-Westphalia, located on the banks of the Rhine. Bonn served as the capital of West Germany from 1949 until 1990 and was the seat of government for reunified Germany until 1999, when the government relocated to Berlin.",
+    "izvor": "https://en.wikipedia.org/wiki/Bonn"
+   },
+   "sr": {
+    "tekst": "Bon grad je u nemačkoj saveznoj državi Severna Rajna-Vestfalija. Nalazi se na Rajni. Nalazi se na 15 kilometara od Kelna. Grad ima istoriju dugu 2.000 godina i spada među najstarije nemačke gradove. Bio je glavni grad Zapadne Nemačke od 1949. do 1990. U periodu 1288—1803 bio je rezidencija nadbiskupa i kneza-izbornika Kelna. Ovde je 1770. rođen Ludvig van Betoven.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бон"
+   }
+  }
  },
  "Duizburg": {
   "en": "Duisburg",
@@ -23915,7 +24773,29 @@
   "kod": "de",
   "lat": 51.434,
   "lon": 6.762,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 36,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "duizburg.webp",
+   "autor": "Tuxyso",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Innenhafen_Duisburg_Blaue_Stunde_2014.jpg",
+   "w": 1200,
+   "h": 713
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "With around half a million inhabitants, it is one of the largest cities in the Ruhr area and part of the larger Rhine-Ruhr metropolitan region, one of the biggest population centers in Europe. Duisburg is situated at the confluence of the Ruhr and the Rhine, a geographic position that has historically made it an important center of trade, industry, and transportation.",
+    "izvor": "https://en.wikipedia.org/wiki/Duisburg"
+   },
+   "sr": {
+    "tekst": "Duizburg grad je u nemačkoj saveznoj državi Severna Rajna-Vestfalija u zapadnom delu Rurske oblasti. Ima najveću kontinentalnu luku u Evropi. Grad je poznat po čeličanama. Oko 34,4% čelika u Nemačkoj proizvodi se u Duizburgu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Дуизбург"
+   }
+  }
  },
  "Kil": {
   "en": "Kiel",
@@ -23923,7 +24803,29 @@
   "kod": "de",
   "lat": 54.323,
   "lon": 10.123,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 14,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "kil.webp",
+   "autor": "Diego Delso",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ayuntamiento,_Kiel,_Alemania,_2019-09-10,_DD_96-98_HDR.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Kiel is the capital and most populous city in the northern German state of Schleswig-Holstein. It is located on the Kieler Förde inlet of the Bay of Kiel and lies in the southeast of the Jutland Peninsula, at the mouth of the Schwentine River, approximately 90 kilometres northeast of Hamburg. The world's busiest artificial waterway, the Kiel Canal, has a terminus in Kiel's Holtenau district.",
+    "izvor": "https://en.wikipedia.org/wiki/Kiel"
+   },
+   "sr": {
+    "tekst": "Kil je glavni grad njemačke savezne države Šlezvig-Holštajn. Kil je velika luka na Baltičkom moru, povezana na zapadu sa Severnim morem Kilskim kanalom. Posjeduje regionalnu šifru 1002000, NUTS i LOCODE kod. Nalazi se na istočnoj strani osnove poluostrva Jiland, u zalivu Kil, na jugoistoku Baltičkog mora. Kil je između 1233. i 1242. osnovao grof Adolf IV od Holštajna.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кил"
+   }
+  }
  },
  "Landshut": {
   "en": "Landshut",
@@ -23931,7 +24833,29 @@
   "kod": "de",
   "lat": 48.537,
   "lon": 12.152,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 460,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "landshut.webp",
+   "autor": "H.Helmlechner",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Landshut_02.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Landshut is a town in Bavaria, Germany, on the banks of the River Isar. Landshut is the capital of Lower Bavaria, one of the seven administrative regions of the Free State of Bavaria, and the seat of the surrounding district.",
+    "izvor": "https://en.wikipedia.org/wiki/Landshut"
+   },
+   "sr": {
+    "tekst": "Landshut grad je u njemačkoj saveznoj državi Bavarskoj.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ландсхут"
+   }
+  }
  },
  "Karlsrue": {
   "en": "Karlsruhe",
@@ -23942,9 +24866,39 @@
   "znamenitosti": [
    {
     "naziv": "Dvorac Karlsrue",
-    "naziv_en": "Karlsruhe Palace"
+    "naziv_en": "Karlsruhe Palace",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/karlsrue-dvorac-karlsrue.webp",
+     "autor": "Carsten Steger",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Karlsruhe_Palace_(view_from_the_southwest).jpg"
+    }
    }
-  ]
+  ],
+  "visina": 118,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "karlsrue.webp",
+   "autor": "Carsten Steger",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Karlsruhe_Palace_(view_from_the_southwest).jpg",
+   "w": 1200,
+   "h": 702
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Karlsruhe is the third-largest city of the German state of Baden-Württemberg, after its capital Stuttgart and Mannheim, and the 22nd-largest city in the nation, with 308,436 inhabitants. It is also a former capital of Baden, a historic region named after Hohenbaden Castle in the city of Baden-Baden.",
+    "izvor": "https://en.wikipedia.org/wiki/Karlsruhe"
+   },
+   "sr": {
+    "tekst": "Karlsrue je univerzitetski grad u nemačkoj saveznoj državi Baden-Virtemberg. Nalazi se na istočnoj obali reke Rajna blizu nemačko-francuske granice. Osnovan je 1715. kao barokni planirani grad čije se ulice lepezasto prostiru od dvorca u centru. Grad se razvio uglavnom južno od dvorca. Karlsrue je istorijski centar nekadašnje države Baden.",
+    "izvor": "https://sr.wikipedia.org/wiki/Карлсруе"
+   }
+  }
  },
  "Frajburg": {
   "en": "Freiburg",
@@ -23955,9 +24909,30 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala u Frajburgu",
-    "naziv_en": "Freiburg Minster"
+    "naziv_en": "Freiburg Minster",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/frajburg-katedrala-u-frajburgu.webp",
+     "autor": "AskerovMi",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Freiburger_M%C3%BCnster_-_FaB.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 278,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Freiburg im Breisgau, usually shortened to Freiburg, is the fourth-largest city in the German state of Baden-Württemberg after Stuttgart, Mannheim and Karlsruhe. Freiburg is located at the southwestern foothills of the Black Forest, on the Dreisam River, a tributary of the Elz. It lies in the Breisgau, one of Germany's warmest regions, in the south of the Upper Rhine Plain.",
+    "izvor": "https://en.wikipedia.org/wiki/Freiburg_im_Breisgau"
+   },
+   "sr": {
+    "tekst": "Frajburg je opština u njemačkoj saveznoj državi Baden-Virtemberg. Posjeduje regionalnu šifru 8311000. Nalazi se na zapadnoj padini južnog Švarcvalda.",
+    "izvor": "https://sr.wikipedia.org/wiki/Фрајбург"
+   }
+  }
  },
  "Bad Fising": {
   "en": "Bad Füssing",
@@ -23965,7 +24940,67 @@
   "kod": "de",
   "lat": 48.355,
   "lon": 13.312,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Bauern Museum",
+    "naziv_en": "Bauern Museum",
+    "osm": "node/1903226091",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Rottauer Museum",
+    "naziv_en": "Rottauer Museum",
+    "osm": "node/3353068796",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Schloss Katzenberg",
+    "naziv_en": "Schloss Katzenberg",
+    "osm": "way/33833260",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Bernsteinmuseum",
+    "naziv_en": "Bernsteinmuseum",
+    "osm": "way/154010328",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Schloss Kleeberg",
+    "naziv_en": "Schloss Kleeberg",
+    "osm": "way/249727696",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Burg Obernberg",
+    "naziv_en": "Burg Obernberg",
+    "osm": "way/613902109",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 324,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "bad-fising.webp",
+   "autor": "Vergenter at de.wikipedia",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Johannesbad-2008-Eingang.jpg",
+   "w": 1024,
+   "h": 680
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Bad Füssing is a municipality in the district of Passau in Bavaria in Germany. Located some 3 km from the river Inn, which creates a border to Austria.",
+    "izvor": "https://en.wikipedia.org/wiki/Bad_Füssing"
+   },
+   "sr": {
+    "tekst": "Bad Fising opština je u njemačkoj saveznoj državi Bavarska. Jedno je od 38 opštinskih središta okruga Pasau. Posjeduje regionalnu šifru 9275116.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бад_Фисинг"
+   }
+  }
  },
  "Burg": {
   "en": "Burg (Spreewald)",
@@ -23973,7 +25008,20 @@
   "kod": "de",
   "lat": 51.832,
   "lon": 14.146,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 58,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Burg is a municipality in the district of Spree-Neiße, in Lower Lusatia, Brandenburg, Germany.",
+    "izvor": "https://en.wikipedia.org/wiki/Burg_(Spreewald)"
+   },
+   "sr": {
+    "tekst": "Burg ili Borkove opština je u njemačkoj saveznoj državi Brandenburg. Jedno je od 30 opštinskih središta okruga Špre-Najse. Posjeduje regionalnu šifru 12071032.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бург_(Шпревалд)"
+   }
+  }
  },
  "Zul": {
   "en": "Suhl",
@@ -23989,7 +25037,29 @@
   "kod": "de",
   "lat": 54.437,
   "lon": 11.193,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 5,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "fehmarn.webp",
+   "autor": "Christian Koehn ( fragwürdig )",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Fehmarn_luftbild-2.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Fehmarn is an island in the Baltic Sea, off the eastern coast of Germany's northernmost state of Schleswig-Holstein. It is Germany's third-largest island, after Rügen and Usedom. Fehmarn is separated from the German peninsula of Wagria in Holstein by the Fehmarn Sound, and from the southern Danish island of Lolland by the Fehmarn Belt.",
+    "izvor": "https://en.wikipedia.org/wiki/Fehmarn"
+   },
+   "sr": {
+    "tekst": "Femarn grad je u njemačkoj saveznoj državi Šlezvig-Holštajn. Jedno je od 36 opštinskih središta okruga Ostholštajn. Posjeduje regionalnu šifru 1055046.",
+    "izvor": "https://sr.wikipedia.org/wiki/Фемарн"
+   }
+  }
  },
  "Gmund": {
   "en": "Gmund am Tegernsee",
@@ -23997,7 +25067,29 @@
   "kod": "de",
   "lat": 47.75,
   "lon": 11.738,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 775,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "gmund.webp",
+   "autor": "Kassandro",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:MangfallStegGmund.jpg",
+   "w": 1200,
+   "h": 751
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Gmund am Tegernsee is a municipality in the district of Miesbach in Bavaria in Germany. The town is located on the north shore of the Tegernsee Lake, and near the source of River Mangfall. It is 46 kilometres from Munich and 15 kilometres from the district capital, the town of Miesbach.",
+    "izvor": "https://en.wikipedia.org/wiki/Gmund_am_Tegernsee"
+   },
+   "sr": {
+    "tekst": "Gmund am Tegernze opština je u njemačkoj saveznoj državi Bavarska. Jedno je od 17 opštinskih središta okruga Misbah. Posjeduje regionalnu šifru 9182116.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гмунд_ам_Тегернзе"
+   }
+  }
  },
  "Hidenze": {
   "en": "Hiddensee",
@@ -24005,7 +25097,29 @@
   "kod": "de",
   "lat": 54.583,
   "lon": 13.1,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 0,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "hidenze.webp",
+   "autor": "Manfred Betschinger",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Hiddensee_Dornbusch.jpg",
+   "w": 1000,
+   "h": 640
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Hiddensee is a mostly car-free island in the Baltic Sea, located west of Germany's largest island, Rügen, on the German coast. It was a holiday destination for East German tourists during German Democratic Republic times, and continues to attract tourists today. It is the location of the University of Greifswald's ornithological station. Gerhart Hauptmann and Walter Felsenstein are buried there.",
+    "izvor": "https://en.wikipedia.org/wiki/Hiddensee"
+   },
+   "sr": {
+    "tekst": "Hidenze opština je u njemačkoj saveznoj državi Meklenburg-Zapadna Pomeranija. Jedno je od 42 opštinska središta okruga Rigen. Posjeduje regionalnu šifru 13061017. Opština je dobila ime po istoimenom ostrvu u Baltičkom moru.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хидензе"
+   }
+  }
  },
  "Grac": {
   "en": "Graz",
@@ -24016,17 +25130,49 @@
   "znamenitosti": [
    {
     "naziv": "Sahat-kula na brdu Šlosberg",
-    "naziv_en": "Clock Tower on Schlossberg"
+    "naziv_en": "Clock Tower on Schlossberg",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Kuća umetnosti",
-    "naziv_en": "Kunsthaus Graz"
+    "naziv_en": "Kunsthaus Graz",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/grac-kuca-umetnosti.webp",
+     "autor": "Marion Schneider & Christoph Aistleitner",
+     "licenca": "CC BY-SA 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Graz_Kunsthaus_vom_Schlossberg_20061126.jpg"
+    }
    },
    {
     "naziv": "Dvorac Egenberg",
-    "naziv_en": "Eggenberg Palace"
+    "naziv_en": "Eggenberg Palace",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 367,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "grac.webp",
+   "autor": "Nick Savchenko from Kiev, Ukraine",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Graz_(35932179023).jpg",
+   "w": 1200,
+   "h": 801
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Graz is the capital of the Austrian state of Styria and the second-largest city in Austria, after Vienna. The city is an important centre of higher education, with four universities and four other higher education institutions; together, they had more than 63,000 students as of 10 June 2023. Its historic centre is considered one of the best-preserved urban centres in Central Europe.",
+    "izvor": "https://en.wikipedia.org/wiki/Graz"
+   },
+   "sr": {
+    "tekst": "Grac, ranije poznat i kao Gradac, je drugi po veličini grad u Austriji, smešten u jugoistočnom delu države. Grac je upravno, privredno i kulturno središte pokrajine Štajerske, gde čini zaseban gradski okrug. Grac je poznat po starom gradskom jezgru, jednim od najočuvanijih u srednjoj Evropi, zbog čega je 1999. stavljeno na listu kulturne baštine Uneska, a 2010. mu je pridodat i dvorac Egenberg.",
+    "izvor": "https://sr.wikipedia.org/wiki/Грац"
+   }
+  }
  },
  "Linc": {
   "en": "Linz",
@@ -24037,17 +25183,49 @@
   "znamenitosti": [
    {
     "naziv": "Brdo Pestlingberg",
-    "naziv_en": "Pöstlingberg"
+    "naziv_en": "Pöstlingberg",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/linc-brdo-pestlingberg.webp",
+     "autor": "NeoUrfahraner",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Urfahr_West_20090411.jpg"
+    }
    },
    {
     "naziv": "Glavni trg",
-    "naziv_en": "Main Square"
+    "naziv_en": "Main Square",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Muzej Ars Electronica",
-    "naziv_en": "Ars Electronica Center"
+    "naziv_en": "Ars Electronica Center",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 269,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "linc.webp",
+   "autor": "Radler59 ( talk )",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Linz_Blick_von_Freinbergstrasse_32-2_(cropped).jpg",
+   "w": 1200,
+   "h": 616
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Linz is the capital of Upper Austria and third-largest city in Austria. Located on the river Danube, the city is in the far north of Austria, 30 km south of the border with Czechia. It is the seventh-largest of all cities on the river Danube. The area of present-day Linz was the site of the Roman settlement of Lentia.",
+    "izvor": "https://en.wikipedia.org/wiki/Linz"
+   },
+   "sr": {
+    "tekst": "Linc je treći po veličini grad u Austriji, smešten u severnom delu države. Linc je upravno, privredno i kulturno središte pokrajine Gornje Austrije, gde čini zaseban gradski okrug. Linc je poznat po dobro lepom starom gradskom jezgru, ali i kao središte austrijske teške industrije. Linc je 2009. bio Kulturna prestonica Evrope.",
+    "izvor": "https://sr.wikipedia.org/wiki/Линц"
+   }
+  }
  },
  "Insbruk": {
   "en": "Innsbruck",
@@ -24058,17 +25236,56 @@
   "znamenitosti": [
    {
     "naziv": "Zlatni krov",
-    "naziv_en": "Golden Roof"
+    "naziv_en": "Golden Roof",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/insbruk-zlatni-krov.webp",
+     "autor": "Bbb",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:IA_GoldenesDachl-A.jpg"
+    }
    },
    {
     "naziv": "Skakaonica Bergisel",
-    "naziv_en": "Bergisel Ski Jump"
+    "naziv_en": "Bergisel Ski Jump",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/insbruk-skakaonica-bergisel.webp",
+     "autor": "Daniel Wagner at de.wikipedia",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bergiselschanze04.jpg"
+    }
    },
    {
     "naziv": "Carski dvor",
-    "naziv_en": "Hofburg"
+    "naziv_en": "Hofburg",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 582,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "insbruk.webp",
+   "autor": "Simon Legner ( User:simon04 )",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:B%C3%BCrgerstra%C3%9Fe_26%2B24_(BT0A2830).jpg",
+   "w": 1200,
+   "h": 801
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Innsbruck is the capital of the Austrian state of Tyrol and the fifth-largest city in Austria. It is located on the River Inn, at its junction with the Wipp Valley, which provides access to the Brenner Pass 30 km to the south. The name means \"bridge over the Inn\".",
+    "izvor": "https://en.wikipedia.org/wiki/Innsbruck"
+   },
+   "sr": {
+    "tekst": "Inzbruk je peti po veličini grad u Austriji, smešten u zapadnom delu države. Inzbruk je upravno, privredno i kulturno središte pokrajine Tirola, gde čini zaseban gradski okrug. Inzbruk je poznat kao jedan od retkih velikih gradova u središnjem delu Alpa i stoga je jedan od čuvenih alpskih zimskih centara.",
+    "izvor": "https://sr.wikipedia.org/wiki/Инзбрук"
+   }
+  }
  },
  "Velden": {
   "en": "Velden am Wörthersee",
@@ -24079,11 +25296,13 @@
   "znamenitosti": [
    {
     "naziv": "Dvorac Velden",
-    "naziv_en": "Velden Castle"
+    "naziv_en": "Velden Castle",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Vrpsko jezero",
-    "naziv_en": "Lake Wörth"
+    "naziv_en": "Lake Wörth",
+    "foto_provera": "2026-12-30"
    }
   ]
  },
@@ -24093,7 +25312,25 @@
   "kod": "at",
   "lat": 47.807,
   "lon": 13.779,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 424,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "ebenze.webp",
+   "autor": "Tourismusbüro Ebensee",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ebensee_am_Traunsee.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Ebensee am Traunsee is a market town in the Traunviertel region of the Austrian state of Upper Austria, located within the Salzkammergut Mountains at the southern end of the Traunsee. The regional capital Linz lies approximately 90 km to the north, nearest towns are Gmunden and Bad Ischl.",
+    "izvor": "https://en.wikipedia.org/wiki/Ebensee_am_Traunsee"
+   }
+  }
  },
  "Halštat": {
   "en": "Hallstatt",
@@ -24104,13 +25341,37 @@
   "znamenitosti": [
    {
     "naziv": "Rudnik soli",
-    "naziv_en": "Hallstatt Salt Mine"
+    "naziv_en": "Hallstatt Salt Mine",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Vidikovac Skajvok",
-    "naziv_en": "Hallstatt Skywalk"
+    "naziv_en": "Hallstatt Skywalk",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 503,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "halstat.webp",
+   "autor": "C.Stadler/Bwag",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG",
+   "w": 1200,
+   "h": 828
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Hallstatt is a small town in the Gmunden District of the Austrian state of Upper Austria. Situated between the southwestern shore of Hallstätter See and the steep slopes of the Dachstein massif, the town lies in the Salzkammergut region, on the national road linking Salzburg and Graz.",
+    "izvor": "https://en.wikipedia.org/wiki/Hallstatt"
+   },
+   "sr": {
+    "tekst": "Halštat je selo u Salckamergutu, u Austriji. Nalazi se na obali Halštatskog jezera, jednog od 76 jezera oblasti Salckamergut, na 508 m nadmorske visine. Jezero je duboko 125 m i jedno je od najbogatijih ribnjaka. Halštat je ime dobio po starom keltskom nazivu za so — hal. So je bila dragocena roba, što je doprinelo da ova oblast u prošlosti bude veoma bogata.",
+    "izvor": "https://sr.wikipedia.org/wiki/Халштат"
+   }
+  }
  },
  "Vels": {
   "en": "Wels",
@@ -24126,7 +25387,29 @@
   "kod": "at",
   "lat": 46.688,
   "lon": 15.987,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 211,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "bad-radkersburg.webp",
+   "autor": "C.Stadler/Bwag",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bad_Radkersburg_-_Altstadt.JPG",
+   "w": 1200,
+   "h": 723
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Bad Radkersburg is a spa town in the southeast of the Austrian state of Styria, in the district of Südoststeiermark.",
+    "izvor": "https://en.wikipedia.org/wiki/Bad_Radkersburg"
+   },
+   "sr": {
+    "tekst": "Bad Radkersburg grad je u Austriji, smešten u jugoistočnom delu države. Značajan je grad u pokrajini Štajerskoj, kao sedište istoimenog okruga Radkersburg. Bad Radkersburg je poznata banja u Štajerskoj. Istovremeno je grad najosunčanije mesto u celoj Austriji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бад_Радкерсбург"
+   }
+  }
  },
  "Mandarfen": {
   "en": "Mandarfen",
@@ -24134,7 +25417,10 @@
   "kod": "at",
   "lat": 46.966,
   "lon": 10.877,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1976,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30"
  },
  "Mondze": {
   "en": "Mondsee",
@@ -24142,7 +25428,9 @@
   "kod": "at",
   "lat": 47.856,
   "lon": 13.35,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30"
  },
  "Baden": {
   "en": "Baden bei Wien",
@@ -24150,7 +25438,29 @@
   "kod": "at",
   "lat": 48.006,
   "lon": 16.234,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 229,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "baden.webp",
+   "autor": "Uoaei1",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Baden_Panorama_01.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Baden, unofficially distinguished from other Badens as Baden bei Wien, is a spa town in Austria. It serves as the capital of Baden District in the state of Lower Austria. Located about 26 km south of Vienna, the municipality consists of cadastral areas Baden, Braiten, Gamingerhof, Leesdorf, Mitterberg, Rauhenstein, and Weikersdorf.",
+    "izvor": "https://en.wikipedia.org/wiki/Baden_bei_Wien"
+   },
+   "sr": {
+    "tekst": "Baden ili Baden kod Beča grad je u Austriji, smešten u istočnom delu države. Baden je treći po veličini grad u pokrajini Donjoj Austriji, gde je sedište istoimenog okruga Baden.",
+    "izvor": "https://sr.wikipedia.org/wiki/Баден_(Аустрија)"
+   }
+  }
  },
  "Erenhauzen": {
   "en": "Ehrenhausen",
@@ -24158,7 +25468,25 @@
   "kod": "at",
   "lat": 46.722,
   "lon": 15.586,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 271,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "erenhauzen.webp",
+   "autor": "C.Stadler/Bwag",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ehrenhausen_-_Ortsansicht_(a).JPG",
+   "w": 1200,
+   "h": 640
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Ehrenhausen is a former municipality in the district of Leibnitz in Styria, Austria. Since the 2015 Styria municipal structural reform, it is part of the municipality Ehrenhausen an der Weinstraße.",
+    "izvor": "https://en.wikipedia.org/wiki/Ehrenhausen"
+   }
+  }
  },
  "Štajnc": {
   "en": "Stainz",
@@ -24174,7 +25502,29 @@
   "kod": "at",
   "lat": 47.154,
   "lon": 9.822,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 569,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "bludenc.webp",
+   "autor": "gsigsi",
+   "licenca": "CC BY 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bludenz_overview.jpg",
+   "w": 1200,
+   "h": 672
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Bludenz is a town in the westernmost Austrian state of Vorarlberg. It is the administrative seat of the Bludenz District, which encompasses about half of Vorarlberg's territory.",
+    "izvor": "https://en.wikipedia.org/wiki/Bludenz"
+   },
+   "sr": {
+    "tekst": "Bludenc grad je u Austriji, smešten u zapadnom delu države. Značajan je grad u pokrajini Forarlberg, kao sedište istoimenog okruga Bludenc.",
+    "izvor": "https://sr.wikipedia.org/wiki/Блуденц"
+   }
+  }
  },
  "Valhze": {
   "en": "Walchsee",
@@ -24190,7 +25540,20 @@
   "kod": "ch",
   "lat": 47.137,
   "lon": 7.247,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 437,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Biel/Bienne is a bilingual city and municipality in the canton of Bern in Switzerland. Biel/Bienne is the capital of the Biel/Bienne administrative district. The city has been an industrial and watchmaking heart of Switzerland since the 19th century.",
+    "izvor": "https://en.wikipedia.org/wiki/Biel/Bienne"
+   },
+   "sr": {
+    "tekst": "Bil/Bjen je deseti po veličini grad u Švajcarskoj. Bil/Bjen je drugi po veličini grad u okviru Kantona Bern.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бил/Бјен"
+   }
+  }
  },
  "Sankt Galen": {
   "en": "St. Gallen",
@@ -24201,9 +25564,20 @@
   "znamenitosti": [
    {
     "naziv": "Opatija Sankt Galen",
-    "naziv_en": "Abbey of St. Gall"
+    "naziv_en": "Abbey of St. Gall",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "sankt-galen.webp",
+   "autor": "albinfo",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:St.Gallen_vonDreiweieren_09.jpg",
+   "w": 1200,
+   "h": 798
+  }
  },
  "Uster": {
   "en": "Uster",
@@ -24222,13 +25596,28 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala u Bazelu",
-    "naziv_en": "Basel Minster"
+    "naziv_en": "Basel Minster",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Srednji most",
-    "naziv_en": "Middle Bridge"
+    "naziv_en": "Middle Bridge",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 273,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Basel or Basle is a city in northwestern Switzerland on the river Rhine, at the transition from the High Rhine to the Upper Rhine.",
+    "izvor": "https://en.wikipedia.org/wiki/Basel"
+   },
+   "sr": {
+    "tekst": "Bazel je grad u Švajcarskoj, treći po veličini. Bazel je i glavni grad i najveće od tri naselja istoimenog Kantona Bazel-grad. Bazel je poseban zbog svog položaja na tromeđi Švajcarske sa Nemačkom i Francuskom, pa se gradska zona prostire kroz tri države. Grad je poznat i kao jedina značajna luka u okviru države.",
+    "izvor": "https://sr.wikipedia.org/wiki/Базел"
+   }
+  }
  },
  "Zils": {
   "en": "Sils im Engadin",
@@ -24252,7 +25641,39 @@
   "kod": "ch",
   "lat": 47.397,
   "lon": 8.448,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "FIFA Museum",
+    "naziv_en": "FIFA Museum",
+    "osm": "node/3856298289"
+   },
+   {
+    "naziv": "Stiftung Sapa",
+    "naziv_en": "Sapa Foundation",
+    "osm": "node/4191882104"
+   },
+   {
+    "naziv": "Museum Rietberg",
+    "naziv_en": "Rietberg Museum",
+    "osm": "node/451722224"
+   },
+   {
+    "naziv": "Haus Konstruktiv",
+    "naziv_en": "Haus Konstruktiv",
+    "osm": "node/540307935"
+   },
+   {
+    "naziv": "Tram-Museum Zürich",
+    "naziv_en": "Zürich Tram Museum",
+    "osm": "way/11943734"
+   },
+   {
+    "naziv": "Museum für Gestaltung",
+    "naziv_en": "Museum für Gestaltung",
+    "osm": "node/140392627"
+   }
+  ],
+  "osm_provera": "2026-12-30"
  },
  "Arau": {
   "en": "Aarau",
@@ -24260,7 +25681,29 @@
   "kod": "ch",
   "lat": 47.391,
   "lon": 8.045,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 405,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "arau.webp",
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Aarau_Altstadt.jpg",
+   "w": 501,
+   "h": 333
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Aarau is a town, a municipality, and the capital of the northern Swiss canton of Aargau. The town is also the capital of the district of Aarau. It is German-speaking and predominantly Protestant.",
+    "izvor": "https://en.wikipedia.org/wiki/Aarau"
+   },
+   "sr": {
+    "tekst": "Arau je grad u severnoj Švajcarskoj i glavni grad istoimenog kantona Argau.",
+    "izvor": "https://sr.wikipedia.org/wiki/Арау"
+   }
+  }
  },
  "Lauterbrunen": {
   "en": "Lauterbrunnen",
@@ -24271,13 +25714,47 @@
   "znamenitosti": [
    {
     "naziv": "Vodopad Štaubah",
-    "naziv_en": "Staubbach Falls"
+    "naziv_en": "Staubbach Falls",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/lauterbrunen-vodopad-staubah.webp",
+     "autor": "Adrian Michael",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lauterbrunnen_Staubbach.jpg"
+    }
    },
    {
     "naziv": "Vodopadi Trimelbah",
-    "naziv_en": "Trümmelbach Falls"
+    "naziv_en": "Trümmelbach Falls",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/lauterbrunen-vodopadi-trimelbah.webp",
+     "autor": "Rafael.corvalan",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Trummelbach.JPG"
+    }
    }
-  ]
+  ],
+  "visina": 801,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "lauterbrunen.webp",
+   "autor": "Chensiyuan",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:1_lauterbrunnen_valley_wengen_2022.jpg",
+   "w": 1200,
+   "h": 807
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Lauterbrunnen is a village and municipality in the Interlaken-Oberhasli administrative district in the canton of Bern in Switzerland. The municipality comprises the other villages of Wengen, Mürren, Gimmelwald, Stechelberg, and Isenfluh, as well as several other hamlets. The municipality comprises the Lauterbrunnen Valley, located at the foot of the Bernese Alps.",
+    "izvor": "https://en.wikipedia.org/wiki/Lauterbrunnen"
+   }
+  }
  },
  "Lokarno": {
   "en": "Locarno",
@@ -24288,9 +25765,32 @@
   "znamenitosti": [
    {
     "naziv": "Svetilište Madona del Saso",
-    "naziv_en": "Madonna del Sasso"
+    "naziv_en": "Madonna del Sasso",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 201,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "lokarno.webp",
+   "autor": "Ozonski",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Locarno_porto_-_panoramio.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Locarno is a southern Swiss town and municipality in the district Locarno, located on the northern shore of Lake Maggiore at its northeastern tip in the canton of Ticino at the southern foot of the Swiss Alps. The town of Locarno is located on the northeastern part of the river Maggia's delta; across the river lies the town of Ascona on the southwestern part of the delta.",
+    "izvor": "https://en.wikipedia.org/wiki/Locarno"
+   },
+   "sr": {
+    "tekst": "Lokarno je švajcarski grad na jezeru Mađore u podnožju Alpa. Nalazi se u kantonu Tičino. Sedište je istoimenog okruga i turističko središte.",
+    "izvor": "https://sr.wikipedia.org/wiki/Локарно"
+   }
+  }
  },
  "Zurze": {
   "en": "Sursee",
@@ -24306,7 +25806,25 @@
   "kod": "ch",
   "lat": 46.687,
   "lon": 7.895,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 652,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "benigen.webp",
+   "autor": "Andrew Bossi",
+   "licenca": "CC BY-SA 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:5898_-_B%C3%B6nigen_-_Brienzersee.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Bönigen is a village and municipality in the Interlaken-Oberhasli administrative district in the Swiss canton of Bern. It lies on the shore of Lake Brienz, near to the mouth of the river Lütschine, and adjacent to the resort town of Interlaken. Bönigen belongs to the church parish of Gsteig bei Interlaken, which includes eight other nearby municipalities.",
+    "izvor": "https://en.wikipedia.org/wiki/Bönigen"
+   }
+  }
  },
  "Obervald": {
   "en": "Oberwald",
@@ -24314,7 +25832,24 @@
   "kod": "ch",
   "lat": 46.533,
   "lon": 8.348,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "obervald.webp",
+   "autor": "André Schild",
+   "licenca": "CC BY 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:OberwaldVS5.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Oberwald is a village in the municipality of Obergoms in Goms District in the canton of Valais in Switzerland. It is also the startpoint of the Furka Tunnel and is served by Oberwald railway station. Oberwald was an independent municipality until January 1, 2009, when it merged with Ulrichen and Obergesteln to form the municipality of Obergoms.",
+    "izvor": "https://en.wikipedia.org/wiki/Oberwald"
+   }
+  }
  },
  "Vinterthur": {
   "en": "Winterthur",
@@ -24330,7 +25865,25 @@
   "kod": "ch",
   "lat": 46.373,
   "lon": 8.093,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1036,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "grengiols.webp",
+   "autor": "No machine-readable author provided. Berger~commonswiki assumed (based",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Grengiols.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Grengiols is a municipality in the district of Raron in the canton of Valais in Switzerland.",
+    "izvor": "https://en.wikipedia.org/wiki/Grengiols"
+   }
+  }
  },
  "Egmond an Ze": {
   "en": "Egmond aan Zee",
@@ -24338,7 +25891,70 @@
   "kod": "nl",
   "lat": 52.62,
   "lon": 4.627,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Hollands Kaasmuseum",
+    "naziv_en": "Dutch Cheesemuseum",
+    "osm": "node/2876303914",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Uitkijktoren Kruisberg",
+    "naziv_en": "Uitkijktoren Kruisberg",
+    "osm": "node/3136758579",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museum Van Egmond",
+    "naziv_en": "Museum Van Egmond",
+    "osm": "node/34050775",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Ondergrondse resten kasteel Middelburg",
+    "naziv_en": "Ondergrondse resten kasteel Middelburg",
+    "osm": "node/1706410522",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museum Kranenburgh",
+    "naziv_en": "Museum Kranenburgh",
+    "osm": "node/2793359165",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Stedelijk Museum Alkmaar",
+    "naziv_en": "Stedelijk Museum Alkmaar",
+    "osm": "node/2876403927",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/egmond-an-ze-stedelijk-museum-alkmaar.webp",
+     "autor": "Dqfn13",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Stedelijk_Museum_Alkmaar.JPG"
+    }
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 13,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "egmond-an-ze.webp",
+   "autor": "Pudding4brains",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Egmond_aan_Zee_-_lighthouse_zoomed.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Egmond aan Zee is a village on the North Sea coast in the Dutch province of North Holland. It is a part of the municipality of Bergen, about 9 km west of Alkmaar. Egmond aan Zee was a separate municipality until 1978, when it merged with Egmond-Binnen and Egmond aan den Hoef to form the new municipality Egmond. In turn, Egmond was amalgamated into Bergen on 1 January 2001.",
+    "izvor": "https://en.wikipedia.org/wiki/Egmond_aan_Zee"
+   }
+  }
  },
  "Groningen": {
   "en": "Groningen",
@@ -24349,9 +25965,30 @@
   "znamenitosti": [
    {
     "naziv": "Toranj Martini",
-    "naziv_en": "Martinitoren"
+    "naziv_en": "Martinitoren",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/groningen-toranj-martini.webp",
+     "autor": "Ra-smit at Dutch Wikipedia",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Martini_Toren.JPG"
+    }
    }
-  ]
+  ],
+  "visina": 6,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Groningen is the capital city and main municipality of Groningen province in the Netherlands. Groningen was established more than 980 years ago and gained city rights de facto in 1245, making it one of the oldest cities in the Netherlands, although no written records of a formal grant of city rights remain.",
+    "izvor": "https://en.wikipedia.org/wiki/Groningen"
+   },
+   "sr": {
+    "tekst": "Groningen je grad na severu Holandije i prestonica istoimene provincije. Grad važi za najznačajniji u severnom delu Holandije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гронинген"
+   }
+  }
  },
  "Hag": {
   "en": "The Hague",
@@ -24362,17 +25999,56 @@
   "znamenitosti": [
    {
     "naziv": "Palata mira",
-    "naziv_en": "Peace Palace"
+    "naziv_en": "Peace Palace",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/hag-palata-mira.webp",
+     "autor": "Thomas Wolf , www.foto-tw.de",
+     "licenca": "CC BY-SA 3.0 de",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg"
+    }
    },
    {
     "naziv": "Muzej Mauricijhajs",
-    "naziv_en": "Mauritshuis"
+    "naziv_en": "Mauritshuis",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Binenhof",
-    "naziv_en": "Binnenhof"
+    "naziv_en": "Binnenhof",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/hag-binenhof.webp",
+     "autor": "Zairon",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Den_Haag_Binnenhof_02.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 3,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "hag.webp",
+   "autor": "Zairon",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Den_Haag_Skyline_1.jpg",
+   "w": 1200,
+   "h": 758
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "The Hague is the capital city of the South Holland province of the Netherlands. Situated on the west coast facing the North Sea, The Hague is the country's administrative centre and its seat of government, and has been described as the country's de facto capital since the time of the Dutch Republic, while Amsterdam is the official capital of the Netherlands.",
+    "izvor": "https://en.wikipedia.org/wiki/The_Hague"
+   },
+   "sr": {
+    "tekst": "Hag je administrativni centar Holandije. Treći je grad po veličini u državi i u njemu se nalazi sedište holandske vlade. Takođe, u Hagu se nalaze zgrade gornjeg i donjeg doma parlamenta, kao i kancelarija kralja Vilema Aleksandra. Takođe, sve ambasade i razne organizacije nalaze se u ovom gradu, no ipak prema Holandskom ustavu, glavni grad je Amsterdam.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хаг"
+   }
+  }
  },
  "Amstelven": {
   "en": "Amstelveen",
@@ -24380,7 +26056,29 @@
   "kod": "nl",
   "lat": 52.303,
   "lon": 4.86,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 0,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "amstelven.webp",
+   "autor": "MartinD",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Amstelveen_Laan_van_Deshima.jpg",
+   "w": 1200,
+   "h": 798
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Amstelveen is a municipality and city in the province of North Holland, Netherlands, with a population of 95,996 as of 2024. It is a suburban part of the Amsterdam metropolitan area. The municipality of Amstelveen consists of the historical villages of Bovenkerk and Nes aan de Amstel.",
+    "izvor": "https://en.wikipedia.org/wiki/Amstelveen"
+   },
+   "sr": {
+    "tekst": "Amstelven je grad Holandije, u pokrajini Severna Holandija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Амстелвен"
+   }
+  }
  },
  "Venlo": {
   "en": "Venlo",
@@ -24399,9 +26097,23 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Breda",
-    "naziv_en": "Breda Castle"
+    "naziv_en": "Breda Castle",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 7,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Breda is a city and municipality in the southern part of the Netherlands, located in the province of North Brabant. The name derived from brede Aa and refers to the confluence of the rivers Mark and Aa. It is equidistant from Rotterdam and Antwerp. As a fortified city, it was of strategic military and political significance.",
+    "izvor": "https://en.wikipedia.org/wiki/Breda"
+   },
+   "sr": {
+    "tekst": "Breda je grad u južnom delu Holandije u provinciji Severni Brabant.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бреда"
+   }
+  }
  },
  "Levarden": {
   "en": "Leeuwarden",
@@ -24409,7 +26121,29 @@
   "kod": "nl",
   "lat": 53.201,
   "lon": 5.8,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "levarden.webp",
+   "autor": "Baykedevries",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Nieuwestad-_Leeuwarden.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Leeuwarden is a city and municipality in Friesland, Netherlands, with a population of 130,162. It is the provincial capital and seat of the Provincial Council of Friesland. The region has been continuously inhabited since the 10th century.",
+    "izvor": "https://en.wikipedia.org/wiki/Leeuwarden"
+   },
+   "sr": {
+    "tekst": "Leuvarden ili Ljauert grad je i opština u holandskoj provinciji Frizland i ujedno njen glavni grad.",
+    "izvor": "https://sr.wikipedia.org/wiki/Леуварден"
+   }
+  }
  },
  "Utreht": {
   "en": "Utrecht",
@@ -24420,11 +26154,27 @@
   "znamenitosti": [
    {
     "naziv": "Toranj Dom",
-    "naziv_en": "Dom Tower"
+    "naziv_en": "Dom Tower",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/utreht-toranj-dom.webp",
+     "autor": "Massimo Catarinella",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:DomTorenUtrechtNederland.jpg"
+    }
    },
    {
     "naziv": "Stari kanal",
-    "naziv_en": "Oudegracht"
+    "naziv_en": "Oudegracht",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/utreht-stari-kanal.webp",
+     "autor": "Diliff",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Utrecht_Canals_Aerial_View_-_July_2006.jpg"
+    }
    }
   ]
  },
@@ -24450,7 +26200,29 @@
   "kod": "nl",
   "lat": 51.813,
   "lon": 4.69,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "dordreht.webp",
+   "autor": "Ben Bender",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Augustijnenkamp,_3311_Dordrecht,_Netherlands_-_panoramio_(2).jpg",
+   "w": 1200,
+   "h": 672
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Dordrecht, historically known in English as Dordt or Dort, is a city and municipality in the Western Netherlands, located in the province of South Holland. The municipality covers the entire Dordrecht Island, also often called Het Eiland van Dordt, bordered by the rivers Oude Maas, Beneden Merwede, Nieuwe Merwede, Hollands Diep, and Dordtsche Kil.",
+    "izvor": "https://en.wikipedia.org/wiki/Dordrecht"
+   },
+   "sr": {
+    "tekst": "Dordreht je grad u Holandiji, u pokrajini Južna Holandija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Дордрехт"
+   }
+  }
  },
  "Sen Trope": {
   "en": "Saint-Tropez",
@@ -24461,13 +26233,25 @@
   "znamenitosti": [
    {
     "naziv": "Stara luka",
-    "naziv_en": "Old Port"
+    "naziv_en": "Old Port",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Citadela",
-    "naziv_en": "Citadel of Saint-Tropez"
+    "naziv_en": "Citadel of Saint-Tropez",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "sen-trope.webp",
+   "autor": "Starus",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Saint-Tropez_-_Vue_g%C3%A9n%C3%A9rale,_%C3%A9glise,_phare.jpg",
+   "w": 1200,
+   "h": 797
+  }
  },
  "Poatje": {
   "en": "Poitiers",
@@ -24478,13 +26262,43 @@
   "znamenitosti": [
    {
     "naziv": "Crkva Notr Dam la Grand",
-    "naziv_en": "Notre-Dame la Grande"
+    "naziv_en": "Notre-Dame la Grande",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Futuroskop",
-    "naziv_en": "Futuroscope"
+    "naziv_en": "Futuroscope",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/poatje-futuroskop.webp",
+     "autor": "Jordiferrer",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Futuroscope_(France_2014)_06_View_from_the_Gyrotour.JPG"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "poatje.webp",
+   "autor": "Vermario at English Wikipedia",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Poitiers_hill.jpg",
+   "w": 700,
+   "h": 525
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Poitiers is a university city on the river Clain in west-central France. It is a commune, the capital of the Vienne department, part of the Nouvelle-Aquitaine region of France, and the historical center of Poitou Province. It is a city of art and history, still known popularly as the \"Ville aux cent clochers\".",
+    "izvor": "https://en.wikipedia.org/wiki/Poitiers"
+   },
+   "sr": {
+    "tekst": "Poatje ili Poatjer je grad u Francuskoj. Glavni je grad deparmana Vijena i regiona Nova Akvitanija. Poznat je kao univerzitetski grad sa više od 27.000 studenata. Grad leži na reci Klen.",
+    "izvor": "https://sr.wikipedia.org/wiki/Поатје"
+   }
+  }
  },
  "Ansi": {
   "en": "Annecy",
@@ -24495,13 +26309,51 @@
   "znamenitosti": [
    {
     "naziv": "Palata na ostrvu",
-    "naziv_en": "Palais de l'Isle"
+    "naziv_en": "Palais de l'Isle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/ansi-palata-na-ostrvu.webp",
+     "autor": "Florian Pépellin",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9fecture_de_Haute-Savoie_(Annecy)_(cropped).JPG"
+    }
    },
    {
     "naziv": "Zamak Ansi",
-    "naziv_en": "Château d'Annecy"
+    "naziv_en": "Château d'Annecy",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/ansi-zamak-ansi.webp",
+     "autor": "Kemper Boyd",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_d%27Annecy.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 474,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "ansi.webp",
+   "autor": "Florian Pépellin",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9fecture_de_Haute-Savoie_(Annecy)_(cropped).JPG",
+   "w": 1200,
+   "h": 811
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Annecy is the prefecture and largest city of the Haute-Savoie department in the Auvergne-Rhône-Alpes region of Southeastern France. It lies on the northern tip of Lake Annecy, 35 kilometres south of Geneva, Switzerland.",
+    "izvor": "https://en.wikipedia.org/wiki/Annecy"
+   },
+   "sr": {
+    "tekst": "Ansi grad je u istočnoj Francuskoj u regionu Rona-Alpi. To je glavni grad departmana Gornja Savoja. Leži na obali istoimenog jezera.",
+    "izvor": "https://sr.wikipedia.org/wiki/Анси"
+   }
+  }
  },
  "Nant": {
   "en": "Nantes",
@@ -24512,13 +26364,43 @@
   "znamenitosti": [
    {
     "naziv": "Zamak vojvoda od Bretanje",
-    "naziv_en": "Castle of the Dukes of Brittany"
+    "naziv_en": "Castle of the Dukes of Brittany",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/nant-zamak-vojvoda-od-bretanje.webp",
+     "autor": "Jibi44 , avec l'aimable autorisation de LP de Nantes",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nantes_a%C3%A9rien_ch%C3%A2teau3.jpg"
+    }
    },
    {
     "naziv": "Mašine sa ostrva",
-    "naziv_en": "Machines of the Isle of Nantes"
+    "naziv_en": "Machines of the Isle of Nantes",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "nant.webp",
+   "autor": "Eric Brosselin",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Panorama_depuis_Butte_Sainte-Anne.jpg",
+   "w": 1200,
+   "h": 576
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Nantes is a city in the Loire-Atlantique department of France on the Loire, 50 km from the Atlantic coast. It is the administrative seat of the Loire-Atlantique department and the Pays de la Loire region, one of 18 regions of France.",
+    "izvor": "https://en.wikipedia.org/wiki/Nantes"
+   },
+   "sr": {
+    "tekst": "Nant je grad u zapadnoj Francuskoj u departmanu Atlantska Loara. Nant je jedna od glavnih luka Francuske.",
+    "izvor": "https://sr.wikipedia.org/wiki/Нант"
+   }
+  }
  },
  "Kan": {
   "en": "Caen",
@@ -24529,13 +26411,35 @@
   "znamenitosti": [
    {
     "naziv": "Zamak u Kanu",
-    "naziv_en": "Caen Castle"
+    "naziv_en": "Caen Castle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/kan-zamak-u-kanu.webp",
+     "autor": "Urban",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Chato_porte_des_champs.jpg"
+    }
    },
    {
     "naziv": "Memorijalni muzej",
-    "naziv_en": "Caen Memorial"
+    "naziv_en": "Caen Memorial",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "visina": 9,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Caen is a city and commune 15 km inland from the northwestern coast of France. It is the prefecture of the department of Calvados. It is also the third largest commune in all of Normandy after Le Havre and Rouen. Caen is located 200 km northwest of Paris, connected to the South of England by the Caen to Portsmouth ferry route through the English Channel.",
+    "izvor": "https://en.wikipedia.org/wiki/Caen"
+   },
+   "sr": {
+    "tekst": "Kan je grad na severu Francuske blizu obale Lamanša. Kan je glavni grad departmana Kalvados i regiona Donje Normandije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кан_(Калвадос)"
+   }
+  }
  },
  "Lion": {
   "en": "Lyon",
@@ -24546,17 +26450,63 @@
   "znamenitosti": [
    {
     "naziv": "Bazilika Furvijer",
-    "naziv_en": "Basilica of Notre-Dame de Fourvière"
+    "naziv_en": "Basilica of Notre-Dame de Fourvière",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/lion-bazilika-furvijer.webp",
+     "autor": "Elwood j blues",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Fourviere_Lyon.jpg"
+    }
    },
    {
     "naziv": "Trg Belkur",
-    "naziv_en": "Place Bellecour"
+    "naziv_en": "Place Bellecour",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/lion-trg-belkur.webp",
+     "autor": "Corentin Eustacchi",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Place_Bellecour_(Lyon,_2024,_version_recentr%C3%A9e_2).jpg"
+    }
    },
    {
     "naziv": "Stari Lion",
-    "naziv_en": "Vieux Lyon"
+    "naziv_en": "Vieux Lyon",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/lion-stari-lion.webp",
+     "autor": "Karldupart",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Vieuxlyon_saintjean_toits.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 177,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "lion.webp",
+   "autor": "Aldg692VX",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Lyon-part-dieu-2023.jpg",
+   "w": 1200,
+   "h": 803
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Lyon is a city in France. It is located at the confluence of the rivers Rhône and Saône, to the northwest of the French Alps, 391 km southeast of Paris, 278 km north of Marseille, and 113 km southwest of Geneva, Switzerland. The capital of the Gauls during the Roman Empire, Lyon is the seat of an archbishopric whose holder bears the title of Primate of the Gauls.",
+    "izvor": "https://en.wikipedia.org/wiki/Lyon"
+   },
+   "sr": {
+    "tekst": "Lion je glavni grad regiona Rona-Alpi i departmana Rona u istočnoj Francuskoj. Grad se nalazi na ušću reke Saone u reku Ronu. Lion je posle Pariza i Marselja treći najveći grad u Francuskoj. Sa oko 1,3 miliona žitelja u širem gradskom području, lionska oblast je druga najveća u zemlji, posle pariške. Nedaleko od grada se nalaze vinogradarske oblasti Božole i Obale Rone.",
+    "izvor": "https://sr.wikipedia.org/wiki/Лион"
+   }
+  }
  },
  "Miluz": {
   "en": "Mulhouse",
@@ -24564,7 +26514,29 @@
   "kod": "fr",
   "lat": 47.751,
   "lon": 7.336,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 242,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "miluz.webp",
+   "autor": "Jorge Franganillo from Barcelona, Spain",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Mulhouse,_Alsace,_Rue_du_Sauvage_(32701038458).jpg",
+   "w": 1200,
+   "h": 720
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Mulhouse is a city of the European Collectivity of Alsace. It is near the border with Switzerland and Germany. It is the largest city in Haut-Rhin and second largest in Alsace after Strasbourg. Mulhouse is known for its museums, especially the Cité de l'Automobile and the Cité du Train, respectively the largest automobile and railway museums in Europe.",
+    "izvor": "https://en.wikipedia.org/wiki/Mulhouse"
+   },
+   "sr": {
+    "tekst": "Miluz grad je u istočnoj Francuskoj. Nalazi se u regiji Alzas i departmanu Gornja Rajna. Grad se nalazi na strateškom mestu blizu same tromeđe Francuske, Nemačke i Švajcarske.",
+    "izvor": "https://sr.wikipedia.org/wiki/Милуз"
+   }
+  }
  },
  "Birmingem": {
   "en": "Birmingham",
@@ -24572,7 +26544,29 @@
   "kod": "gb",
   "lat": 52.486,
   "lon": -1.89,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 110,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "birmingem.webp",
+   "autor": "Stephen JG",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Birmingham_Skyline_from_the_West.jpg",
+   "w": 1200,
+   "h": 774
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Birmingham is a city and metropolitan borough in the West Midlands county of England. The Royal Town of Sutton Coldfield is incorporated within the city limits to the north and northeast. The city of Coventry lies to the east of the city, separated by the Meriden Gap. The cathedral city of Lichfield lies to the north of the city, separated by the M6 Toll.",
+    "izvor": "https://en.wikipedia.org/wiki/Birmingham"
+   },
+   "sr": {
+    "tekst": "Birmingem je grad u grofoviji Zapadni Midlends, u Engleskoj, u Ujedinjenom Kraljevstvu. Drugi je najveći grad Ujedinjenog Kraljevstva, posle Londona. Smatra se kolevkom industrijske revolucije u Britaniji, zbog čega je dobio nadimke „radionica sveta” i „grad s hiljadu zanata”. Birmingem se često naziva „drugim gradom” Ujedinjenog Kraljevstva. Veoma je raznolik etnički i kulturno.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бирмингем"
+   }
+  }
  },
  "Bristol": {
   "en": "Bristol",
@@ -24583,13 +26577,51 @@
   "znamenitosti": [
    {
     "naziv": "Viseći most Klifton",
-    "naziv_en": "Clifton Suspension Bridge"
+    "naziv_en": "Clifton Suspension Bridge",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/bristol-viseci-most-klifton.webp",
+     "autor": "Gothick",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Clifton_Suspension_Bridge-9350.jpg"
+    }
    },
    {
     "naziv": "Brod Veliki Britanija",
-    "naziv_en": "SS Great Britain"
+    "naziv_en": "SS Great Britain",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/bristol-brod-veliki-britanija.webp",
+     "autor": "mattbuck ( category )",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bristol_MMB_43_SS_Great_Britain.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 14,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "bristol.webp",
+   "autor": "Chris Lathom-Sharp",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Clifton_Suspension_Bridge_and_the_Observatory_in_Bristol,_England.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Bristol is a city and ceremonial county in South West England. It is on the River Avon, and bordered by Gloucestershire to the north and Somerset to the south, with a short coastline on the Bristol Channel to the west. The county includes most of the Bristol conurbation, but the urban area extends into South Gloucestershire, Bath and North East Somerset, and North Somerset.",
+    "izvor": "https://en.wikipedia.org/wiki/Bristol"
+   },
+   "sr": {
+    "tekst": "Bristol je grad u Ujedinjenom Kraljevstvu u jugozapadnoj Engleskoj. Nalazi se 169 km zapadno od Londona i 71 km istočno od Kardifa. Kroz grad protiče reka Ejvon, a grad delom izlazi i na estuar reke Severn. Širi deo grada deseti je najveći region u Engleskoj. Grad leži između Glosteršira na severu i Samerseta na jugu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бристол"
+   }
+  }
  },
  "Kembridž": {
   "en": "Cambridge",
@@ -24600,9 +26632,39 @@
   "znamenitosti": [
    {
     "naziv": "Kapela Kings koledža",
-    "naziv_en": "King's College Chapel"
+    "naziv_en": "King's College Chapel",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/kembridz-kapela-kings-koledza.webp",
+     "autor": "Christian Richardt",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:KingsCollegeChapel.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 17,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "kembridz.webp",
+   "autor": "Jean-Christophe BENOIST",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cambridge_-_Kings_College_vue_des_backs.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Cambridge is a city and non-metropolitan district in the county of Cambridgeshire, England. It is the county town of Cambridgeshire and is located on the River Cam, 55 miles north of London. There is archaeological evidence of settlement in the area dating back to as early as the Bronze Age, and Cambridge became an important trading centre during the Roman and Viking eras.",
+    "izvor": "https://en.wikipedia.org/wiki/Cambridge"
+   },
+   "sr": {
+    "tekst": "Kembridž je grad i administrativni centar Kembridžšira na istoku Engleske. Udaljen je približno 80 km severoistočno od Londona, okružen mnogobrojnim manjim mestima i selima. Kembridž leži u srcu Silicijumske doline, koja je poznata kao vodeći centar visokih tehnologija u Velikoj Britaniji. Firme poput Akorn računari i Sinkler utemeljene su upravo ovde.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кембриџ"
+   }
+  }
  },
  "Bat": {
   "en": "Bath",
@@ -24613,13 +26675,34 @@
   "znamenitosti": [
    {
     "naziv": "Rimska kupatila",
-    "naziv_en": "Roman Baths"
+    "naziv_en": "Roman Baths",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Rojal Kresent",
-    "naziv_en": "Royal Crescent"
+    "naziv_en": "Royal Crescent",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/bat-rojal-kresent.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Royal.crescent.aerial.bath.arp.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 24,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "bat.webp",
+   "autor": "Wikimedia Commons",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Royal.crescent.aerial.bath.arp.jpg",
+   "w": 1180,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30"
  },
  "Portsmut": {
   "en": "Portsmouth",
@@ -24630,13 +26713,39 @@
   "znamenitosti": [
    {
     "naziv": "Istorijska luka",
-    "naziv_en": "Portsmouth Historic Dockyard"
+    "naziv_en": "Portsmouth Historic Dockyard",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/portsmut-istorijska-luka.webp",
+     "autor": "Colin Smith",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Portsmouth_Historic_Dockyard_-_geograph.org.uk_-_548109.jpg"
+    }
    },
    {
     "naziv": "Toranj Spinaker",
-    "naziv_en": "Spinnaker Tower"
+    "naziv_en": "Spinnaker Tower",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/portsmut-toranj-spinaker.webp",
+     "autor": "Editor5807",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gunwharf_Quays_and_the_Spinnaker_Tower_in_March_2012_2.JPG"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "portsmut.webp",
+   "autor": "Mike Faherty",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Portsmouth_Guildhall_-_geograph.org.uk_-_5431834.jpg",
+   "w": 1024,
+   "h": 755
+  }
  },
  "Čester": {
   "en": "Chester",
@@ -24661,7 +26770,16 @@
   "kod": "ie",
   "lat": 53.49,
   "lon": -9.75,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 25,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Connemara is a region on the Atlantic coast of western County Galway, in the west of Ireland. The region has a strong association with traditional Irish culture and containing most of the Connacht Irish-speaking Gaeltacht, a key part of its identity and the largest Gaeltacht in Ireland. Historically, Connemara was part of the territory of Iar Connacht.",
+    "izvor": "https://en.wikipedia.org/wiki/Connemara"
+   }
+  }
  },
  "Varna": {
   "en": "Varna",
@@ -24672,15 +26790,32 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala u Varni",
-    "naziv_en": "Varna Cathedral"
+    "naziv_en": "Varna Cathedral",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/varna-katedrala-u-varni.webp",
+     "autor": "MrPanyGoff",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Varna_Cathedral_-_2.jpg"
+    }
    },
    {
     "naziv": "Morski park",
-    "naziv_en": "Sea Garden"
+    "naziv_en": "Sea Garden",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Arheološki muzej",
-    "naziv_en": "Varna Archaeological Museum"
+    "naziv_en": "Varna Archaeological Museum",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/varna-arheoloski-muzej.webp",
+     "autor": "No machine-readable author provided. Extrawurst assumed (bas",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:VarnaArchMuseum.JPG"
+    }
    }
   ]
  },
@@ -24693,9 +26828,31 @@
   "znamenitosti": [
    {
     "naziv": "Manastir Kostanjevica",
-    "naziv_en": "Kostanjevica Monastery"
+    "naziv_en": "Kostanjevica Monastery",
+    "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "nova-gorica.webp",
+   "autor": "Eleassar",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Nova_Gorica.jpg",
+   "w": 1200,
+   "h": 801
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Nova Gorica is a town in western Slovenia, on the border with Italy. It is the seat of the Municipality of Nova Gorica.",
+    "izvor": "https://en.wikipedia.org/wiki/Nova_Gorica"
+   },
+   "sr": {
+    "tekst": "Nova Gorica je jedan od većih gradova u Sloveniji i najvažnije naselje Goriške regije, odnosno najzapadnijeg dela države. Nova Gorica je i upravno središte istoimene opštine Nova Gorica. Nova Gorica ima grada-blizanca, grad Goricu, u Italiji, sa kojom je činila celinu do kraja Drugog svetskog rata.",
+    "izvor": "https://sr.wikipedia.org/wiki/Нова_Горица"
+   }
+  }
  },
  "Trbovlje": {
   "en": "Trbovlje",
@@ -24703,7 +26860,15 @@
   "kod": "si",
   "lat": 46.15,
   "lon": 15.053,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Gamberk",
+    "naziv_en": "Gamberk",
+    "osm": "node/588982869",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30"
  },
  "Sečovlje": {
   "en": "Sečovlje",
@@ -24711,7 +26876,55 @@
   "kod": "si",
   "lat": 45.476,
   "lon": 13.612,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Pomorski muzej Piran - Palača Gabrielli",
+    "naziv_en": "Pomorski muzej Piran - Palača Gabrielli",
+    "osm": "node/1041154432",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Rimska vila in pristanišče Haliaetum Izola",
+    "naziv_en": "Roman villa and port Haliaetum Isola",
+    "osm": "way/167452747",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Vrata Muda / Porta della Muda",
+    "naziv_en": "Vrata Muda / Porta della Muda",
+    "osm": "way/1029368402",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Muzej solinarstva / Museo dei Salinai",
+    "naziv_en": "Muzej solinarstva / Museo dei Salinai",
+    "osm": "node/707125411",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Vila Tartini / Villa Tartini",
+    "naziv_en": "Vila Tartini / Villa Tartini",
+    "osm": "way/371881649",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Vila Piranesi",
+    "naziv_en": "Vila Piranesi",
+    "osm": "way/263964411",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "secovlje.webp",
+   "autor": "Doremo",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Secovlje_Slovenia_1.jpg",
+   "w": 1200,
+   "h": 833
+  }
  },
  "Bovec": {
   "en": "Bovec",
@@ -24722,12 +26935,43 @@
   "znamenitosti": [
    {
     "naziv": "Vodopad Boka",
-    "naziv_en": "Boka Waterfall"
+    "naziv_en": "Boka Waterfall",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Tvrđava Kluže",
-    "naziv_en": "Kluže Fortress"
+    "naziv_en": "Kluže Fortress",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/bovec-tvrdjava-kluze.webp",
+     "autor": "No machine-readable author provided. Žiga assumed (based on ",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:SpodnjeKluze1.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 454,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "bovec.webp",
+   "autor": "Damjanleban at Slovenian Wikipedia",
+   "licenca": "CC BY-SA 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bovec_aerial_view.jpg",
+   "w": 640,
+   "h": 480
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Bovec is a town in the Littoral region in northwestern Slovenia, close to the border with Italy. It is the central settlement of the Municipality of Bovec.",
+    "izvor": "https://en.wikipedia.org/wiki/Bovec"
+   },
+   "sr": {
+    "tekst": "Bovec je gradić i upravno središte istoimene opštine Bovec, koja pripada Goriškoj statističkoj regiji u Sloveniji. Nalazi se u dolini rijeke Soče, okružen planinama Julijskih Alpa.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бовец"
+   }
+  }
  }
 }
