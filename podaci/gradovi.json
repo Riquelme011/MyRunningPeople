@@ -17971,7 +17971,20 @@
   "kod": "de",
   "lat": 48.14,
   "lon": 11.58,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Trg Marijenplac",
+    "naziv_en": "Marienplatz"
+   },
+   {
+    "naziv": "Engleski vrt",
+    "naziv_en": "English Garden"
+   },
+   {
+    "naziv": "Dvorac Nimfenburg",
+    "naziv_en": "Nymphenburg Palace"
+   }
+  ],
   "foto_clanci": [
    "Marienplatz",
    "Nymphenburg Palace",
@@ -23315,7 +23328,16 @@
   "kod": "hu",
   "lat": 46.906,
   "lon": 19.691,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Ukrašena palata",
+    "naziv_en": "Ornamental Palace"
+   },
+   {
+    "naziv": "Gradska kuća",
+    "naziv_en": "Kecskemét City Hall"
+   }
+  ]
  },
  "Budakalas": {
   "en": "Budakalász",
@@ -23347,7 +23369,12 @@
   "kod": "hu",
   "lat": 47.597,
   "lon": 19.241,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Hungaroring",
+    "naziv_en": "Hungaroring"
+   }
+  ]
  },
  "Balatonlele": {
   "en": "Balatonlelle",
@@ -23363,7 +23390,12 @@
   "kod": "hu",
   "lat": 46.957,
   "lon": 17.885,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Šetalište Tagore",
+    "naziv_en": "Tagore Promenade"
+   }
+  ]
  },
  "Tapolca": {
   "en": "Tapolca",
@@ -23371,7 +23403,12 @@
   "kod": "hu",
   "lat": 46.882,
   "lon": 17.441,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Pećinsko jezero",
+    "naziv_en": "Tapolca Lake Cave"
+   }
+  ]
  },
  "Sob": {
   "en": "Szob",
@@ -23395,7 +23432,12 @@
   "kod": "hu",
   "lat": 46.914,
   "lon": 17.889,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Tihanjska opatija",
+    "naziv_en": "Tihany Abbey"
+   }
+  ]
  },
  "Debrecin": {
   "en": "Debrecen",
@@ -23403,7 +23445,16 @@
   "kod": "hu",
   "lat": 47.532,
   "lon": 21.625,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Velika reformatska crkva",
+    "naziv_en": "Reformed Great Church"
+   },
+   {
+    "naziv": "Veliki šumski park",
+    "naziv_en": "Nagyerdő Park"
+   }
+  ]
  },
  "Baja": {
   "en": "Baja",
@@ -23411,7 +23462,12 @@
   "kod": "hu",
   "lat": 46.181,
   "lon": 18.954,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Trg Svete Trojice",
+    "naziv_en": "Holy Trinity Square"
+   }
+  ]
  },
  "Rackeve": {
   "en": "Ráckeve",
@@ -23427,7 +23483,16 @@
   "kod": "hu",
   "lat": 47.19,
   "lon": 18.41,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Bori",
+    "naziv_en": "Bory Castle"
+   },
+   {
+    "naziv": "Katedrala Svetog Stefana",
+    "naziv_en": "St. Stephen's Cathedral"
+   }
+  ]
  },
  "Đer": {
   "en": "Győr",
@@ -23435,7 +23500,16 @@
   "kod": "hu",
   "lat": 47.687,
   "lon": 17.634,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Gradska kuća",
+    "naziv_en": "Győr City Hall"
+   },
+   {
+    "naziv": "Trg Sečenji",
+    "naziv_en": "Széchenyi Square"
+   }
+  ]
  },
  "Seksard": {
   "en": "Szekszárd",
@@ -23451,7 +23525,16 @@
   "kod": "hu",
   "lat": 47.645,
   "lon": 18.33,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Stari zamak",
+    "naziv_en": "Tata Castle"
+   },
+   {
+    "naziv": "Staro jezero",
+    "naziv_en": "Old Lake"
+   }
+  ]
  },
  "Segedin": {
   "en": "Szeged",
@@ -23459,7 +23542,16 @@
   "kod": "hu",
   "lat": 46.253,
   "lon": 20.148,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Zavetna crkva",
+    "naziv_en": "Votive Church"
+   },
+   {
+    "naziv": "Trg Dom",
+    "naziv_en": "Dóm Square"
+   }
+  ]
  },
  "Ferterakoš": {
   "en": "Fertőrákos",
@@ -23579,7 +23671,20 @@
   "kod": "hu",
   "lat": 47.669,
   "lon": 19.076,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Beogradska katedrala",
+    "naziv_en": "Belgrade Cathedral"
+   },
+   {
+    "naziv": "Blagoveštenska crkva",
+    "naziv_en": "Blagovestenska Church"
+   },
+   {
+    "naziv": "Skanzen, muzej pod otvorenim nebom",
+    "naziv_en": "Hungarian Open Air Museum"
+   }
+  ]
  },
  "Matrafired": {
   "en": "Mátrafüred",
@@ -23612,5 +23717,1017 @@
   "lat": 47.204,
   "lon": 17.861,
   "znamenitosti": []
+ },
+ "Nirnberg": {
+  "en": "Nuremberg",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 49.452,
+  "lon": 11.077,
+  "znamenitosti": [
+   {
+    "naziv": "Carski zamak",
+    "naziv_en": "Nuremberg Castle"
+   },
+   {
+    "naziv": "Lepa fontana",
+    "naziv_en": "Schöner Brunnen"
+   }
+  ]
+ },
+ "Hajdelberg": {
+  "en": "Heidelberg",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 49.399,
+  "lon": 8.672,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Hajdelberg",
+    "naziv_en": "Heidelberg Castle"
+   },
+   {
+    "naziv": "Stari most",
+    "naziv_en": "Old Bridge"
+   }
+  ]
+ },
+ "Regensburg": {
+  "en": "Regensburg",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 49.013,
+  "lon": 12.102,
+  "znamenitosti": [
+   {
+    "naziv": "Kameni most",
+    "naziv_en": "Stone Bridge"
+   },
+   {
+    "naziv": "Katedrala Svetog Petra",
+    "naziv_en": "Regensburg Cathedral"
+   }
+  ]
+ },
+ "Diseldorf": {
+  "en": "Düsseldorf",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 51.227,
+  "lon": 6.773,
+  "znamenitosti": [
+   {
+    "naziv": "Toranj na Rajni",
+    "naziv_en": "Rhine Tower"
+   },
+   {
+    "naziv": "Kraljevska aleja",
+    "naziv_en": "Königsallee"
+   }
+  ]
+ },
+ "Ulm": {
+  "en": "Ulm",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 48.401,
+  "lon": 9.988,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Ulmu",
+    "naziv_en": "Ulm Minster"
+   },
+   {
+    "naziv": "Ribarska četvrt",
+    "naziv_en": "Fishermen's Quarter"
+   }
+  ]
+ },
+ "Bremen": {
+  "en": "Bremen",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 53.079,
+  "lon": 8.802,
+  "znamenitosti": [
+   {
+    "naziv": "Bremenski muzičari",
+    "naziv_en": "Town Musicians of Bremen"
+   },
+   {
+    "naziv": "Statua Rolanda",
+    "naziv_en": "Bremen Roland"
+   }
+  ]
+ },
+ "Drezden": {
+  "en": "Dresden",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 51.05,
+  "lon": 13.737,
+  "znamenitosti": [
+   {
+    "naziv": "Crkva Fraunkirhe",
+    "naziv_en": "Frauenkirche"
+   },
+   {
+    "naziv": "Cvinger",
+    "naziv_en": "Zwinger"
+   },
+   {
+    "naziv": "Semperova opera",
+    "naziv_en": "Semperoper"
+   }
+  ]
+ },
+ "Štutgart": {
+  "en": "Stuttgart",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 48.776,
+  "lon": 9.183,
+  "znamenitosti": [
+   {
+    "naziv": "Mercedes muzej",
+    "naziv_en": "Mercedes-Benz Museum"
+   },
+   {
+    "naziv": "Novi dvorac",
+    "naziv_en": "New Palace"
+   }
+  ]
+ },
+ "Vupertal": {
+  "en": "Wuppertal",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 51.256,
+  "lon": 7.151,
+  "znamenitosti": [
+   {
+    "naziv": "Viseća železnica",
+    "naziv_en": "Wuppertal Suspension Railway"
+   }
+  ]
+ },
+ "Oldenburg": {
+  "en": "Oldenburg",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 53.144,
+  "lon": 8.214,
+  "znamenitosti": []
+ },
+ "Libek": {
+  "en": "Lübeck",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 53.866,
+  "lon": 10.687,
+  "znamenitosti": [
+   {
+    "naziv": "Kapija Holstentor",
+    "naziv_en": "Holstentor"
+   }
+  ]
+ },
+ "Bon": {
+  "en": "Bonn",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 50.737,
+  "lon": 7.098,
+  "znamenitosti": [
+   {
+    "naziv": "Betovenova kuća",
+    "naziv_en": "Beethoven House"
+   },
+   {
+    "naziv": "Katedrala u Bonu",
+    "naziv_en": "Bonn Minster"
+   }
+  ]
+ },
+ "Duizburg": {
+  "en": "Duisburg",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 51.434,
+  "lon": 6.762,
+  "znamenitosti": []
+ },
+ "Kil": {
+  "en": "Kiel",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 54.323,
+  "lon": 10.123,
+  "znamenitosti": []
+ },
+ "Landshut": {
+  "en": "Landshut",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 48.537,
+  "lon": 12.152,
+  "znamenitosti": []
+ },
+ "Karlsrue": {
+  "en": "Karlsruhe",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 49.007,
+  "lon": 8.404,
+  "znamenitosti": [
+   {
+    "naziv": "Dvorac Karlsrue",
+    "naziv_en": "Karlsruhe Palace"
+   }
+  ]
+ },
+ "Frajburg": {
+  "en": "Freiburg",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 47.999,
+  "lon": 7.842,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Frajburgu",
+    "naziv_en": "Freiburg Minster"
+   }
+  ]
+ },
+ "Bad Fising": {
+  "en": "Bad Füssing",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 48.355,
+  "lon": 13.312,
+  "znamenitosti": []
+ },
+ "Burg": {
+  "en": "Burg (Spreewald)",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 51.832,
+  "lon": 14.146,
+  "znamenitosti": []
+ },
+ "Zul": {
+  "en": "Suhl",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 50.61,
+  "lon": 10.693,
+  "znamenitosti": []
+ },
+ "Fehmarn": {
+  "en": "Fehmarn",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 54.437,
+  "lon": 11.193,
+  "znamenitosti": []
+ },
+ "Gmund": {
+  "en": "Gmund am Tegernsee",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 47.75,
+  "lon": 11.738,
+  "znamenitosti": []
+ },
+ "Hidenze": {
+  "en": "Hiddensee",
+  "drzava": "Nemačka",
+  "kod": "de",
+  "lat": 54.583,
+  "lon": 13.1,
+  "znamenitosti": []
+ },
+ "Grac": {
+  "en": "Graz",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 47.071,
+  "lon": 15.439,
+  "znamenitosti": [
+   {
+    "naziv": "Sahat-kula na brdu Šlosberg",
+    "naziv_en": "Clock Tower on Schlossberg"
+   },
+   {
+    "naziv": "Kuća umetnosti",
+    "naziv_en": "Kunsthaus Graz"
+   },
+   {
+    "naziv": "Dvorac Egenberg",
+    "naziv_en": "Eggenberg Palace"
+   }
+  ]
+ },
+ "Linc": {
+  "en": "Linz",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 48.307,
+  "lon": 14.286,
+  "znamenitosti": [
+   {
+    "naziv": "Brdo Pestlingberg",
+    "naziv_en": "Pöstlingberg"
+   },
+   {
+    "naziv": "Glavni trg",
+    "naziv_en": "Main Square"
+   },
+   {
+    "naziv": "Muzej Ars Electronica",
+    "naziv_en": "Ars Electronica Center"
+   }
+  ]
+ },
+ "Insbruk": {
+  "en": "Innsbruck",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 47.269,
+  "lon": 11.404,
+  "znamenitosti": [
+   {
+    "naziv": "Zlatni krov",
+    "naziv_en": "Golden Roof"
+   },
+   {
+    "naziv": "Skakaonica Bergisel",
+    "naziv_en": "Bergisel Ski Jump"
+   },
+   {
+    "naziv": "Carski dvor",
+    "naziv_en": "Hofburg"
+   }
+  ]
+ },
+ "Velden": {
+  "en": "Velden am Wörthersee",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 46.613,
+  "lon": 14.042,
+  "znamenitosti": [
+   {
+    "naziv": "Dvorac Velden",
+    "naziv_en": "Velden Castle"
+   },
+   {
+    "naziv": "Vrpsko jezero",
+    "naziv_en": "Lake Wörth"
+   }
+  ]
+ },
+ "Ebenze": {
+  "en": "Ebensee",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 47.807,
+  "lon": 13.779,
+  "znamenitosti": []
+ },
+ "Halštat": {
+  "en": "Hallstatt",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 47.562,
+  "lon": 13.649,
+  "znamenitosti": [
+   {
+    "naziv": "Rudnik soli",
+    "naziv_en": "Hallstatt Salt Mine"
+   },
+   {
+    "naziv": "Vidikovac Skajvok",
+    "naziv_en": "Hallstatt Skywalk"
+   }
+  ]
+ },
+ "Vels": {
+  "en": "Wels",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 48.157,
+  "lon": 14.024,
+  "znamenitosti": []
+ },
+ "Bad Radkersburg": {
+  "en": "Bad Radkersburg",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 46.688,
+  "lon": 15.987,
+  "znamenitosti": []
+ },
+ "Mandarfen": {
+  "en": "Mandarfen",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 46.966,
+  "lon": 10.877,
+  "znamenitosti": []
+ },
+ "Mondze": {
+  "en": "Mondsee",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 47.856,
+  "lon": 13.35,
+  "znamenitosti": []
+ },
+ "Baden": {
+  "en": "Baden bei Wien",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 48.006,
+  "lon": 16.234,
+  "znamenitosti": []
+ },
+ "Erenhauzen": {
+  "en": "Ehrenhausen",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 46.722,
+  "lon": 15.586,
+  "znamenitosti": []
+ },
+ "Štajnc": {
+  "en": "Stainz",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 46.894,
+  "lon": 15.268,
+  "znamenitosti": []
+ },
+ "Bludenc": {
+  "en": "Bludenz",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 47.154,
+  "lon": 9.822,
+  "znamenitosti": []
+ },
+ "Valhze": {
+  "en": "Walchsee",
+  "drzava": "Austrija",
+  "kod": "at",
+  "lat": 47.652,
+  "lon": 12.318,
+  "znamenitosti": []
+ },
+ "Bil": {
+  "en": "Biel/Bienne",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 47.137,
+  "lon": 7.247,
+  "znamenitosti": []
+ },
+ "Sankt Galen": {
+  "en": "St. Gallen",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 47.424,
+  "lon": 9.377,
+  "znamenitosti": [
+   {
+    "naziv": "Opatija Sankt Galen",
+    "naziv_en": "Abbey of St. Gall"
+   }
+  ]
+ },
+ "Uster": {
+  "en": "Uster",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 47.347,
+  "lon": 8.719,
+  "znamenitosti": []
+ },
+ "Bazel": {
+  "en": "Basel",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 47.56,
+  "lon": 7.589,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Bazelu",
+    "naziv_en": "Basel Minster"
+   },
+   {
+    "naziv": "Srednji most",
+    "naziv_en": "Middle Bridge"
+   }
+  ]
+ },
+ "Zils": {
+  "en": "Sils im Engadin",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.43,
+  "lon": 9.763,
+  "znamenitosti": []
+ },
+ "Zarnen": {
+  "en": "Sarnen",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.896,
+  "lon": 8.246,
+  "znamenitosti": []
+ },
+ "Šliren": {
+  "en": "Schlieren",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 47.397,
+  "lon": 8.448,
+  "znamenitosti": []
+ },
+ "Arau": {
+  "en": "Aarau",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 47.391,
+  "lon": 8.045,
+  "znamenitosti": []
+ },
+ "Lauterbrunen": {
+  "en": "Lauterbrunnen",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.594,
+  "lon": 7.908,
+  "znamenitosti": [
+   {
+    "naziv": "Vodopad Štaubah",
+    "naziv_en": "Staubbach Falls"
+   },
+   {
+    "naziv": "Vodopadi Trimelbah",
+    "naziv_en": "Trümmelbach Falls"
+   }
+  ]
+ },
+ "Lokarno": {
+  "en": "Locarno",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.17,
+  "lon": 8.795,
+  "znamenitosti": [
+   {
+    "naziv": "Svetilište Madona del Saso",
+    "naziv_en": "Madonna del Sasso"
+   }
+  ]
+ },
+ "Zurze": {
+  "en": "Sursee",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 47.171,
+  "lon": 8.111,
+  "znamenitosti": []
+ },
+ "Benigen": {
+  "en": "Bönigen",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.687,
+  "lon": 7.895,
+  "znamenitosti": []
+ },
+ "Obervald": {
+  "en": "Oberwald",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.533,
+  "lon": 8.348,
+  "znamenitosti": []
+ },
+ "Vinterthur": {
+  "en": "Winterthur",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 47.499,
+  "lon": 8.724,
+  "znamenitosti": []
+ },
+ "Grengiols": {
+  "en": "Grengiols",
+  "drzava": "Švajcarska",
+  "kod": "ch",
+  "lat": 46.373,
+  "lon": 8.093,
+  "znamenitosti": []
+ },
+ "Egmond an Ze": {
+  "en": "Egmond aan Zee",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 52.62,
+  "lon": 4.627,
+  "znamenitosti": []
+ },
+ "Groningen": {
+  "en": "Groningen",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 53.219,
+  "lon": 6.567,
+  "znamenitosti": [
+   {
+    "naziv": "Toranj Martini",
+    "naziv_en": "Martinitoren"
+   }
+  ]
+ },
+ "Hag": {
+  "en": "The Hague",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 52.07,
+  "lon": 4.3,
+  "znamenitosti": [
+   {
+    "naziv": "Palata mira",
+    "naziv_en": "Peace Palace"
+   },
+   {
+    "naziv": "Muzej Mauricijhajs",
+    "naziv_en": "Mauritshuis"
+   },
+   {
+    "naziv": "Binenhof",
+    "naziv_en": "Binnenhof"
+   }
+  ]
+ },
+ "Amstelven": {
+  "en": "Amstelveen",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 52.303,
+  "lon": 4.86,
+  "znamenitosti": []
+ },
+ "Venlo": {
+  "en": "Venlo",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 51.37,
+  "lon": 6.172,
+  "znamenitosti": []
+ },
+ "Breda": {
+  "en": "Breda",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 51.589,
+  "lon": 4.776,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Breda",
+    "naziv_en": "Breda Castle"
+   }
+  ]
+ },
+ "Levarden": {
+  "en": "Leeuwarden",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 53.201,
+  "lon": 5.8,
+  "znamenitosti": []
+ },
+ "Utreht": {
+  "en": "Utrecht",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 52.091,
+  "lon": 5.122,
+  "znamenitosti": [
+   {
+    "naziv": "Toranj Dom",
+    "naziv_en": "Dom Tower"
+   },
+   {
+    "naziv": "Stari kanal",
+    "naziv_en": "Oudegracht"
+   }
+  ]
+ },
+ "Teksel": {
+  "en": "Texel",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 53.055,
+  "lon": 4.797,
+  "znamenitosti": []
+ },
+ "Teršeling": {
+  "en": "Terschelling",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 53.36,
+  "lon": 5.215,
+  "znamenitosti": []
+ },
+ "Dordreht": {
+  "en": "Dordrecht",
+  "drzava": "Holandija",
+  "kod": "nl",
+  "lat": 51.813,
+  "lon": 4.69,
+  "znamenitosti": []
+ },
+ "Sen Trope": {
+  "en": "Saint-Tropez",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 43.272,
+  "lon": 6.64,
+  "znamenitosti": [
+   {
+    "naziv": "Stara luka",
+    "naziv_en": "Old Port"
+   },
+   {
+    "naziv": "Citadela",
+    "naziv_en": "Citadel of Saint-Tropez"
+   }
+  ]
+ },
+ "Poatje": {
+  "en": "Poitiers",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 46.58,
+  "lon": 0.34,
+  "znamenitosti": [
+   {
+    "naziv": "Crkva Notr Dam la Grand",
+    "naziv_en": "Notre-Dame la Grande"
+   },
+   {
+    "naziv": "Futuroskop",
+    "naziv_en": "Futuroscope"
+   }
+  ]
+ },
+ "Ansi": {
+  "en": "Annecy",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 45.899,
+  "lon": 6.129,
+  "znamenitosti": [
+   {
+    "naziv": "Palata na ostrvu",
+    "naziv_en": "Palais de l'Isle"
+   },
+   {
+    "naziv": "Zamak Ansi",
+    "naziv_en": "Château d'Annecy"
+   }
+  ]
+ },
+ "Nant": {
+  "en": "Nantes",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 47.218,
+  "lon": -1.554,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak vojvoda od Bretanje",
+    "naziv_en": "Castle of the Dukes of Brittany"
+   },
+   {
+    "naziv": "Mašine sa ostrva",
+    "naziv_en": "Machines of the Isle of Nantes"
+   }
+  ]
+ },
+ "Kan": {
+  "en": "Caen",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 49.183,
+  "lon": -0.371,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak u Kanu",
+    "naziv_en": "Caen Castle"
+   },
+   {
+    "naziv": "Memorijalni muzej",
+    "naziv_en": "Caen Memorial"
+   }
+  ]
+ },
+ "Lion": {
+  "en": "Lyon",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 45.764,
+  "lon": 4.836,
+  "znamenitosti": [
+   {
+    "naziv": "Bazilika Furvijer",
+    "naziv_en": "Basilica of Notre-Dame de Fourvière"
+   },
+   {
+    "naziv": "Trg Belkur",
+    "naziv_en": "Place Bellecour"
+   },
+   {
+    "naziv": "Stari Lion",
+    "naziv_en": "Vieux Lyon"
+   }
+  ]
+ },
+ "Miluz": {
+  "en": "Mulhouse",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 47.751,
+  "lon": 7.336,
+  "znamenitosti": []
+ },
+ "Birmingem": {
+  "en": "Birmingham",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 52.486,
+  "lon": -1.89,
+  "znamenitosti": []
+ },
+ "Bristol": {
+  "en": "Bristol",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 51.455,
+  "lon": -2.588,
+  "znamenitosti": [
+   {
+    "naziv": "Viseći most Klifton",
+    "naziv_en": "Clifton Suspension Bridge"
+   },
+   {
+    "naziv": "Brod Veliki Britanija",
+    "naziv_en": "SS Great Britain"
+   }
+  ]
+ },
+ "Kembridž": {
+  "en": "Cambridge",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 52.205,
+  "lon": 0.119,
+  "znamenitosti": [
+   {
+    "naziv": "Kapela Kings koledža",
+    "naziv_en": "King's College Chapel"
+   }
+  ]
+ },
+ "Bat": {
+  "en": "Bath",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 51.381,
+  "lon": -2.359,
+  "znamenitosti": [
+   {
+    "naziv": "Rimska kupatila",
+    "naziv_en": "Roman Baths"
+   },
+   {
+    "naziv": "Rojal Kresent",
+    "naziv_en": "Royal Crescent"
+   }
+  ]
+ },
+ "Portsmut": {
+  "en": "Portsmouth",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 50.805,
+  "lon": -1.087,
+  "znamenitosti": [
+   {
+    "naziv": "Istorijska luka",
+    "naziv_en": "Portsmouth Historic Dockyard"
+   },
+   {
+    "naziv": "Toranj Spinaker",
+    "naziv_en": "Spinnaker Tower"
+   }
+  ]
+ },
+ "Čester": {
+  "en": "Chester",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 53.193,
+  "lon": -2.893,
+  "znamenitosti": [
+   {
+    "naziv": "Gradske zidine",
+    "naziv_en": "Chester city walls"
+   },
+   {
+    "naziv": "Katedrala u Česteru",
+    "naziv_en": "Chester Cathedral"
+   }
+  ]
+ },
+ "Konemara": {
+  "en": "Connemara",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 53.49,
+  "lon": -9.75,
+  "znamenitosti": []
+ },
+ "Varna": {
+  "en": "Varna",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 43.214,
+  "lon": 27.915,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Varni",
+    "naziv_en": "Varna Cathedral"
+   },
+   {
+    "naziv": "Morski park",
+    "naziv_en": "Sea Garden"
+   },
+   {
+    "naziv": "Arheološki muzej",
+    "naziv_en": "Varna Archaeological Museum"
+   }
+  ]
+ },
+ "Nova Gorica": {
+  "en": "Nova Gorica",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 45.956,
+  "lon": 13.648,
+  "znamenitosti": [
+   {
+    "naziv": "Manastir Kostanjevica",
+    "naziv_en": "Kostanjevica Monastery"
+   }
+  ]
+ },
+ "Trbovlje": {
+  "en": "Trbovlje",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.15,
+  "lon": 15.053,
+  "znamenitosti": []
+ },
+ "Sečovlje": {
+  "en": "Sečovlje",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 45.476,
+  "lon": 13.612,
+  "znamenitosti": []
+ },
+ "Bovec": {
+  "en": "Bovec",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.338,
+  "lon": 13.552,
+  "znamenitosti": [
+   {
+    "naziv": "Vodopad Boka",
+    "naziv_en": "Boka Waterfall"
+   },
+   {
+    "naziv": "Tvrđava Kluže",
+    "naziv_en": "Kluže Fortress"
+   }
+  ]
  }
 }
