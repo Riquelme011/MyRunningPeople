@@ -20525,5 +20525,421 @@
     "izvor": "https://en.wikipedia.org/wiki/Masfout"
    }
   }
+ },
+ "Sobutka": {
+  "en": "Sobótka",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.898,
+  "lon": 16.744,
+  "znamenitosti": []
+ },
+ "Gdanjsk": {
+  "en": "Gdańsk",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 54.352,
+  "lon": 18.647,
+  "znamenitosti": []
+ },
+ "Bjalistok": {
+  "en": "Białystok",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 53.133,
+  "lon": 23.164,
+  "znamenitosti": []
+ },
+ "Grođisk Vjelkopolski": {
+  "en": "Grodzisk Wielkopolski",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 52.227,
+  "lon": 16.365,
+  "znamenitosti": []
+ },
+ "Šćećin": {
+  "en": "Szczecin",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 53.429,
+  "lon": 14.553,
+  "znamenitosti": []
+ },
+ "Gnjezno": {
+  "en": "Gniezno",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 52.535,
+  "lon": 17.596,
+  "znamenitosti": []
+ },
+ "Češke Buđejovice": {
+  "en": "České Budějovice",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 48.975,
+  "lon": 14.474,
+  "znamenitosti": []
+ },
+ "Olomouc": {
+  "en": "Olomouc",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 49.594,
+  "lon": 17.251,
+  "znamenitosti": []
+ },
+ "Pardubice": {
+  "en": "Pardubice",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 50.038,
+  "lon": 15.779,
+  "znamenitosti": []
+ },
+ "Karlštejn": {
+  "en": "Karlštejn",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 49.939,
+  "lon": 14.188,
+  "znamenitosti": []
+ },
+ "Liberec": {
+  "en": "Liberec",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 50.767,
+  "lon": 15.056,
+  "znamenitosti": []
+ },
+ "Brno": {
+  "en": "Brno",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 49.195,
+  "lon": 16.608,
+  "znamenitosti": []
+ },
+ "Nimburk": {
+  "en": "Nymburk",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 50.186,
+  "lon": 15.042,
+  "znamenitosti": []
+ },
+ "Karlove Vari": {
+  "en": "Karlovy Vary",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 50.231,
+  "lon": 12.872,
+  "znamenitosti": []
+ },
+ "Zlin": {
+  "en": "Zlín",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 49.227,
+  "lon": 17.667,
+  "znamenitosti": []
+ },
+ "Malenovice": {
+  "en": "Malenovice",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 49.567,
+  "lon": 18.413,
+  "znamenitosti": []
+ },
+ "Plzenj": {
+  "en": "Plzeň",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 49.747,
+  "lon": 13.378,
+  "znamenitosti": []
+ },
+ "Loučna pod Klinovcem": {
+  "en": "Loučná pod Klínovcem",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 50.429,
+  "lon": 12.996,
+  "znamenitosti": []
+ },
+ "Špindlerov Mlin": {
+  "en": "Špindlerův Mlýn",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 50.726,
+  "lon": 15.609,
+  "znamenitosti": []
+ },
+ "Bedrihov": {
+  "en": "Bedřichov",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 50.791,
+  "lon": 15.142,
+  "znamenitosti": []
+ },
+ "Ostrava": {
+  "en": "Ostrava",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 49.835,
+  "lon": 18.282,
+  "znamenitosti": []
+ },
+ "Jihlava": {
+  "en": "Jihlava",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 49.396,
+  "lon": 15.591,
+  "znamenitosti": []
+ },
+ "Usti na Labi": {
+  "en": "Ústí nad Labem",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 50.661,
+  "lon": 14.032,
+  "znamenitosti": []
+ },
+ "Hradec Kralove": {
+  "en": "Hradec Králové",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 50.209,
+  "lon": 15.832,
+  "znamenitosti": []
+ },
+ "Lednice": {
+  "en": "Lednice",
+  "drzava": "Češka",
+  "kod": "cz",
+  "lat": 48.8,
+  "lon": 16.803,
+  "znamenitosti": []
+ },
+ "Kolarovo": {
+  "en": "Kolárovo",
+  "drzava": "Slovačka",
+  "kod": "sk",
+  "lat": 47.916,
+  "lon": 17.996,
+  "znamenitosti": []
+ },
+ "Horne Saliby": {
+  "en": "Horné Saliby",
+  "drzava": "Slovačka",
+  "kod": "sk",
+  "lat": 48.119,
+  "lon": 17.749,
+  "znamenitosti": []
+ },
+ "Banska Bistrica": {
+  "en": "Banská Bystrica",
+  "drzava": "Slovačka",
+  "kod": "sk",
+  "lat": 48.736,
+  "lon": 19.146,
+  "znamenitosti": []
+ },
+ "Trenčin": {
+  "en": "Trenčín",
+  "drzava": "Slovačka",
+  "kod": "sk",
+  "lat": 48.894,
+  "lon": 18.044,
+  "znamenitosti": []
+ },
+ "Njitra": {
+  "en": "Nitra",
+  "drzava": "Slovačka",
+  "kod": "sk",
+  "lat": 48.308,
+  "lon": 18.086,
+  "znamenitosti": []
+ },
+ "Horna Lehota": {
+  "en": "Horná Lehota",
+  "drzava": "Slovačka",
+  "kod": "sk",
+  "lat": 48.858,
+  "lon": 19.545,
+  "znamenitosti": []
+ },
+ "Oradea": {
+  "en": "Oradea",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 47.047,
+  "lon": 21.919,
+  "znamenitosti": []
+ },
+ "Alba Julija": {
+  "en": "Alba Iulia",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 46.073,
+  "lon": 23.58,
+  "znamenitosti": []
+ },
+ "Bencecul de Žos": {
+  "en": "Bencecul de Jos",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 45.858,
+  "lon": 21.428,
+  "znamenitosti": []
+ },
+ "Brašov": {
+  "en": "Brașov",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 45.657,
+  "lon": 25.601,
+  "znamenitosti": []
+ },
+ "Slatina": {
+  "en": "Slatina",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 44.43,
+  "lon": 24.364,
+  "znamenitosti": []
+ },
+ "Petrovaselo": {
+  "en": "Petrovaselo",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 45.823,
+  "lon": 21.516,
+  "znamenitosti": []
+ },
+ "Jaši": {
+  "en": "Iași",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 47.158,
+  "lon": 27.601,
+  "znamenitosti": []
+ },
+ "Trgu Mureš": {
+  "en": "Târgu Mureș",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 46.542,
+  "lon": 24.557,
+  "znamenitosti": []
+ },
+ "Sibinj": {
+  "en": "Sibiu",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 45.798,
+  "lon": 24.125,
+  "znamenitosti": []
+ },
+ "Bran": {
+  "en": "Bran",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 45.515,
+  "lon": 25.367,
+  "znamenitosti": []
+ },
+ "Galac": {
+  "en": "Galați",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 45.435,
+  "lon": 28.008,
+  "znamenitosti": []
+ },
+ "Saska Romana": {
+  "en": "Sasca Română",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 44.891,
+  "lon": 21.733,
+  "znamenitosti": []
+ },
+ "Botošani": {
+  "en": "Botoșani",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 47.741,
+  "lon": 26.666,
+  "znamenitosti": []
+ },
+ "Kimpulung Moldovenesk": {
+  "en": "Câmpulung Moldovenesc",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 47.53,
+  "lon": 25.551,
+  "znamenitosti": []
+ },
+ "Karansebeš": {
+  "en": "Caransebeș",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 45.414,
+  "lon": 22.219,
+  "znamenitosti": []
+ },
+ "Sigišoara": {
+  "en": "Sighișoara",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 46.22,
+  "lon": 24.791,
+  "znamenitosti": []
+ },
+ "Braila": {
+  "en": "Brăila",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 45.269,
+  "lon": 27.957,
+  "znamenitosti": []
+ },
+ "Vladimiresku": {
+  "en": "Vladimirescu",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 46.166,
+  "lon": 21.408,
+  "znamenitosti": []
+ },
+ "Buzau": {
+  "en": "Buzău",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 45.15,
+  "lon": 26.82,
+  "znamenitosti": []
+ },
+ "Baile Herkulane": {
+  "en": "Băile Herculane",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 44.88,
+  "lon": 22.414,
+  "znamenitosti": []
+ },
+ "Arad": {
+  "en": "Arad",
+  "drzava": "Rumunija",
+  "kod": "ro",
+  "lat": 46.186,
+  "lon": 21.312,
+  "znamenitosti": []
  }
 }
