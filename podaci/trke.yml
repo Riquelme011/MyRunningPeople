@@ -574,7 +574,7 @@
 - {naziv: "Polumaraton u Landshutu", naziv_en: "Landshut Half Marathon", datum: 2027-04-04, grad: "Landshut", drzava: de, distance: ["5 km", "10 km", "21,1 km"], vrsta: ulica}
 - {naziv: "Maraton u Bonu", naziv_en: "Bonn Marathon", datum: 2027-04-11, grad: "Bon", drzava: de, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica}
 - {naziv: "Maraton u Frajburgu", naziv_en: "Freiburg Marathon", datum: 2027-04-11, grad: "Frajburg", drzava: de, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica}
-- {naziv: "Maraton u Diseldorfu", naziv_en: "Düsseldorf Marathon", datum: 2027-04-18, grad: "Diseldorf", drzava: de, distance: ["21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Maraton u Dizeldorfu", naziv_en: "Düsseldorf Marathon", datum: 2027-04-18, grad: "Dizeldorf", drzava: de, distance: ["21,1 km", "42,2 km"], vrsta: ulica}
 - {naziv: "S 25 Berlin", naziv_en: "S 25 Berlin", datum: 2027-04-18, grad: "Berlin", drzava: de, distance: ["5 km", "10 km", "21,1 km", "25 km"], vrsta: ulica}
 - {naziv: "Trka na ostrvu Hidenze", naziv_en: "Hiddensee Run", datum: 2027-04-24, grad: "Hidenze", drzava: de, distance: ["12,5 km", "21,1 km"], vrsta: ulica}
 - {naziv: "Šprevald maraton", naziv_en: "Spreewald Marathon", datum: 2027-04-25, grad: "Burg", drzava: de, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica}
