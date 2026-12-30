@@ -13819,7 +13819,44 @@
   "kod": "nl",
   "lat": 52.16,
   "lon": 4.49,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "De Burcht",
+    "naziv_en": "Leiden Castle",
+    "osm": "relation/23162336",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Nationaal Videogame Museum",
+    "naziv_en": "National Videogame Museum",
+    "osm": "node/2607511039",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "De Lakenhal",
+    "naziv_en": "De Lakenhal",
+    "osm": "node/11835504102",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Oude Sterrewacht (hoofdgebouw)",
+    "naziv_en": "Old Observatory (main building)",
+    "osm": "way/52966204",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Academisch Historisch Museum",
+    "naziv_en": "Academisch Historisch Museum",
+    "osm": "node/34050729",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Japanmuseum SieboldHuis",
+    "naziv_en": "Japanmuseum SieboldHuis",
+    "osm": "node/250693636",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "lajden.webp",
@@ -13841,7 +13878,8 @@
     "tekst": "Lajden je grad i opština u nizozemskoj provinciji Južna Holandija. Nalazi se na reci Staroj Rajni blizu Haga i Harlema. U Lajdenu se nalazi najstariji univerzitet u Nizozemskoj, osnovan 1575.",
     "izvor": "https://sr.wikipedia.org/wiki/Лајден"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Ženeva": {
   "en": "Geneva",
@@ -13849,7 +13887,65 @@
   "kod": "ch",
   "lat": 46.2,
   "lon": 6.14,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Cathédrale Saint-Pierre",
+    "naziv_en": "St. Pierre Cathedral",
+    "osm": "way/397737238",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/zeneva-cathedrale-saint-pierre.webp",
+     "autor": "Torbjorn Toby Jorgensen",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:St_Pierre_Cathedral_(46717064755).jpg"
+    }
+   },
+   {
+    "naziv": "Horloge fleurie",
+    "naziv_en": "Flower clock",
+    "osm": "node/6228932679",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Musée international de la Réforme",
+    "naziv_en": "International Museum of the Reformation",
+    "osm": "way/79211035",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/zeneva-musee-international-de-la-reforme.webp",
+     "autor": "AbrahamdeBaptista",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Entree_MiR_2023.jpg"
+    }
+   },
+   {
+    "naziv": "Jet d'eau",
+    "naziv_en": "Jet d'eau",
+    "osm": "node/60018172",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/zeneva-jet-d-eau.webp",
+     "autor": "Wikibusters",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau_de_Gen%C3%A8ve_(swiss).jpg"
+    }
+   },
+   {
+    "naziv": "Musée International de la Croix-Rouge et du Croissant-Rouge",
+    "naziv_en": "ICRC",
+    "osm": "way/189088527",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Musée d'Art et d'Histoire",
+    "naziv_en": "Musée d'Art et d'Histoire",
+    "osm": "relation/1289171",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "zeneva.webp",
@@ -13871,7 +13967,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Женева"
    }
   },
-  "visina": 387
+  "visina": 387,
+  "osm_provera": "2026-12-30"
  },
  "Kota Kinabalu": {
   "en": "Kota Kinabalu",
@@ -13975,7 +14072,86 @@
   "kod": "cn",
   "lat": 39.9,
   "lon": 116.41,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tian'anmen Square",
+    "naziv_en": "Tian'anmen Square",
+    "osm": "relation/941596",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/peking-tian-anmen-square.webp",
+     "autor": "xiquinhosilva",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tiananmen_Square_(54137047250).jpg"
+    }
+   },
+   {
+    "naziv": "Forbidden City",
+    "naziv_en": "Forbidden City",
+    "osm": "relation/9511883",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/peking-forbidden-city.webp",
+     "autor": "Pixelflake",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg"
+    }
+   },
+   {
+    "naziv": "Temple of Heaven",
+    "naziv_en": "Temple of Heaven",
+    "osm": "way/24824550",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/peking-temple-of-heaven.webp",
+     "autor": "Shujianyang",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg"
+    }
+   },
+   {
+    "naziv": "National Museum of China",
+    "naziv_en": "National Museum of China",
+    "osm": "relation/8607825",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/peking-national-museum-of-china.webp",
+     "autor": "xiquinhosilva",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:62684-Beijing-Tiananmen-Square_(28609003992).jpg"
+    }
+   },
+   {
+    "naziv": "Chairman Mao Memorial Hall",
+    "naziv_en": "Chairman Mao Memorial Hall",
+    "osm": "relation/8848142",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/peking-chairman-mao-memorial-hall.webp",
+     "autor": "xiquinhosilva",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:62930-Beijing-Tiananmen-Square_(28609067112).jpg"
+    }
+   },
+   {
+    "naziv": "Beihai Park",
+    "naziv_en": "Beihai Park",
+    "osm": "way/366464114",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/peking-beihai-park.webp",
+     "autor": "xiquinhosilva",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Beihai_Park_65414.jpg"
+    }
+   }
+  ],
   "visina": 50,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -13997,7 +14173,8 @@
     "tekst": "Peking je glavni grad Narodne Republike Kine. Jedna je od četiri gradske oblasti koje su pod direktnom kontrolom Centralne vlade, veliki je saobraćajni centar sa mnoštvom pruga, puteva i auto-puteva koji ulaze i izlaze iz njega u svim pravcima. Takođe je i politički, kulturni i obrazovni centar NRK, dok su Šangaj i Hongkong značajniji ekonomski centri od Pekinga.",
     "izvor": "https://sr.wikipedia.org/wiki/Пекинг"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Santjago": {
   "en": "Santiago",
@@ -14005,7 +14182,44 @@
   "kod": "cl",
   "lat": -33.45,
   "lon": -70.67,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Palacio de La Moneda",
+    "naziv_en": "Presidential Palace of Chile",
+    "osm": "relation/394238",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museo Ferroviario",
+    "naziv_en": "Railway Museum",
+    "osm": "way/477208865",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museo de Arte Precolombino",
+    "naziv_en": "Museum of Precolombian Art",
+    "osm": "node/1297763053",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Monumento a la Libertad Americana",
+    "naziv_en": "Monumento a la Libertad Americana",
+    "osm": "node/7935581567",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Huérfanos",
+    "naziv_en": "Huérfanos Bridge",
+    "osm": "way/23389954",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museo de la Memoria y los Derechos Humanos",
+    "naziv_en": "Museum of Memory & Human Rights",
+    "osm": "way/80216503",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "santjago.webp",
@@ -14027,7 +14241,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Сантијаго_де_Чиле"
    }
   },
-  "visina": 547
+  "visina": 547,
+  "osm_provera": "2026-12-30"
  },
  "Lima": {
   "en": "Lima",
@@ -14125,7 +14340,20 @@
   "kod": "cn",
   "lat": 36.06,
   "lon": 103.83,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Earthquake Museum",
+    "naziv_en": "Earthquake Museum",
+    "osm": "node/4624328220",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Gansu Provincial Museum",
+    "naziv_en": "Gansu Provincial Museum",
+    "osm": "way/405352719",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "landzou.webp",
@@ -14143,7 +14371,8 @@
     "tekst": "Lanzhou, formerly Lanchow, is the capital and largest city of Gansu province in northwestern China. Located on the banks of the Yellow River, it is a key regional transportation hub, connecting areas further west by rail to the eastern half of the country. Historically, it has been a major link on the Northern Silk Road and it stands to become a major hub on the New Eurasian Land Bridge.",
     "izvor": "https://en.wikipedia.org/wiki/Lanzhou"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Stokholm": {
   "en": "Stockholm",
@@ -15307,7 +15536,72 @@
   "kod": "lt",
   "lat": 54.69,
   "lon": 25.28,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Šv. Onos bažnyčia",
+    "naziv_en": "St. Anne's Church",
+    "osm": "way/387669997",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Vilniaus aukštutinė pilis",
+    "naziv_en": "Vilnius Upper Castle",
+    "osm": "node/325130082",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/vilnjus-vilniaus-aukstutine-pilis.webp",
+     "autor": "Gytis Grižas https://www.wikidata.org/wiki/Q16452479",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gedimino_kalnas_23.jpg"
+    }
+   },
+   {
+    "naziv": "Lietuvos nacionalinis muziejus",
+    "naziv_en": "National Museum of Lithuania",
+    "osm": "way/24598347",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/vilnjus-lietuvos-nacionalinis-muziejus.webp",
+     "autor": "Nacionalinismuziejus",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lietuvos_nacionalinis_muziejus.jpg"
+    }
+   },
+   {
+    "naziv": "Okupacijų ir laisvės kovų muziejus",
+    "naziv_en": "Museum of Occupations and Freedom Fights",
+    "osm": "node/427910141",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Valdovų rūmai",
+    "naziv_en": "Palace of the Grand Dukes of Lithuania",
+    "osm": "way/52710382",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/vilnjus-valdovu-rumai.webp",
+     "autor": "Zairon",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Vilnius_Gedimino_Pilies_Bok%C5%A1tas_Blick_auf_die_Valdovu_rumai.jpg"
+    }
+   },
+   {
+    "naziv": "Aušros Vartai",
+    "naziv_en": "Gate of Dawn",
+    "osm": "way/112746030",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/vilnjus-ausros-vartai.webp",
+     "autor": "Diliff",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gate_of_Dawn_Exterior,_Vilnius,_Lithuania_-_Diliff.jpg"
+    }
+   }
+  ],
   "visina": 96,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -15329,7 +15623,8 @@
     "tekst": "Vilnjus je prestonica i najveći grad Litvanije. To je i drugi po veličini grad u Baltičkim zemljama. Stari deo grada Vilnjusa, jedno od najvećih očuvanih gradskih jezgara u istočnoj Evropi, je danas na spisku svetske baštine UNESKOa. Odlukom Evropskog parlamenta Vilnjus i Linc su proglašeni kulturnim prestonicama Evrope za 2009. godinu, što su uspešno i ostvarili. Ovde postoji FK Žalgiris.",
     "izvor": "https://sr.wikipedia.org/wiki/Вилњус"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Šimkent": {
   "en": "Shymkent",
@@ -17212,10 +17507,18 @@
   "kod": "ba",
   "lat": 44.24,
   "lon": 19.2,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Spomenik Narodnooslobodilačkoj borbi",
+    "naziv_en": "Spomenik Narodnooslobodilačkoj borbi",
+    "osm": "node/4748558228",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "visina": 464,
   "opis_provera": "2026-12-27",
-  "foto_provera": "2026-12-28"
+  "foto_provera": "2026-12-28",
+  "osm_provera": "2026-12-30"
  },
  "Apatin": {
   "en": "Apatin",
@@ -19987,7 +20290,8 @@
     "tekst": "Mošćenička Draga je naseljeno mesto i sedište opštine u Primorsko-goranskoj županiji, Republika Hrvatska.",
     "izvor": "https://sr.wikipedia.org/wiki/Мошћеничка_Драга"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Luksor": {
   "en": "Luxor",

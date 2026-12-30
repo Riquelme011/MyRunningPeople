@@ -374,6 +374,16 @@
   "distance": []
  },
  {
+  "naziv": "Nebeski visovi 2027",
+  "datum": "2027-05-16",
+  "vreme": "09:00",
+  "grad": "Zlatibor",
+  "izvor": "RunTrace",
+  "id": "runtrace:zlatibor2027",
+  "link": "https://runtrace.net/zlatibor2027",
+  "distance": []
+ },
+ {
   "naziv": "B2Run Rijeka",
   "datum": "2027-05-20",
   "izvor": "Utrka.com",
