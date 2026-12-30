@@ -14681,7 +14681,24 @@
   "kod": "pl",
   "lat": 51.11,
   "lon": 17.04,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Stari trg",
+    "naziv_en": "Market Square"
+   },
+   {
+    "naziv": "Katedralno ostrvo",
+    "naziv_en": "Cathedral Island"
+   },
+   {
+    "naziv": "Stogodišnja hala",
+    "naziv_en": "Centennial Hall"
+   },
+   {
+    "naziv": "Patuljci po gradu",
+    "naziv_en": "Wrocław dwarfs"
+   }
+  ],
   "visina": 119,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -16112,7 +16129,20 @@
   "kod": "sk",
   "lat": 48.72,
   "lon": 21.26,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala Svete Jelisavete",
+    "naziv_en": "St. Elisabeth’s Cathedral"
+   },
+   {
+    "naziv": "Glavna ulica",
+    "naziv_en": "Hlavná Street"
+   },
+   {
+    "naziv": "Toranj Svetog Urbana",
+    "naziv_en": "St. Urban’s Tower"
+   }
+  ],
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -16147,7 +16177,24 @@
   "kod": "pl",
   "lat": 50.26,
   "lon": 19.02,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Arena Spodek",
+    "naziv_en": "Spodek arena"
+   },
+   {
+    "naziv": "Rudarsko naselje Nikišovjec",
+    "naziv_en": "Nikiszowiec miners’ district"
+   },
+   {
+    "naziv": "Šleski muzej",
+    "naziv_en": "Silesian Museum"
+   },
+   {
+    "naziv": "Dolina tri jezera",
+    "naziv_en": "Valley of Three Ponds"
+   }
+  ],
   "visina": 282,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -20534,39 +20581,21 @@
   "lon": 16.744,
   "znamenitosti": [
    {
-    "naziv": "Ruiny zamku na Ślęży",
-    "naziv_en": "Ruiny zamku na Ślęży",
+    "naziv": "Ruševine zamka na planini Šlenži",
+    "naziv_en": "Castle ruins on Mount Ślęża",
     "osm": "node/4947650466",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Zamek Górka",
-    "naziv_en": "Zamek Górka",
+    "naziv": "Zamak Gurka",
+    "naziv_en": "Górka Castle",
     "osm": "way/220213347",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Dwór obronny w Będkowicach",
-    "naziv_en": "Dwór obronny w Będkowicach",
-    "osm": "way/221007842",
-    "foto_provera": "2026-12-30"
-   },
-   {
-    "naziv": "Pałac Krasków",
-    "naziv_en": "Pałac Krasków",
+    "naziv": "Dvorac Kraskuv",
+    "naziv_en": "Krasków Palace",
     "osm": "way/222351629",
-    "foto_provera": "2026-12-30"
-   },
-   {
-    "naziv": "Zamek - dwór von Mühlheim und Domantz'ów",
-    "naziv_en": "Zamek - dwór von Mühlheim und Domantz'ów",
-    "osm": "way/222351642",
-    "foto_provera": "2026-12-30"
-   },
-   {
-    "naziv": "Ruiny pałacu w Kamionnej",
-    "naziv_en": "Ruiny pałacu w Kamionnej",
-    "osm": "way/222351713",
     "foto_provera": "2026-12-30"
    }
   ],
@@ -20600,7 +20629,24 @@
   "kod": "pl",
   "lat": 54.352,
   "lon": 18.647,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Duga pijaca i Neptunova fontana",
+    "naziv_en": "Long Market and Neptune’s Fountain"
+   },
+   {
+    "naziv": "Stara dizalica u luci",
+    "naziv_en": "The Crane"
+   },
+   {
+    "naziv": "Bazilika Svete Marije",
+    "naziv_en": "St. Mary’s Church"
+   },
+   {
+    "naziv": "Muzej Drugog svetskog rata",
+    "naziv_en": "Museum of the Second World War"
+   }
+  ],
   "visina": 5,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -20630,7 +20676,16 @@
   "kod": "pl",
   "lat": 53.133,
   "lon": 23.164,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Palata Branicki",
+    "naziv_en": "Branicki Palace"
+   },
+   {
+    "naziv": "Trg Košćuška",
+    "naziv_en": "Kościuszko Square"
+   }
+  ],
   "visina": 136,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -20681,7 +20736,16 @@
   "kod": "pl",
   "lat": 53.429,
   "lon": 14.553,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Zamak pomeranskih vojvoda",
+    "naziv_en": "Pomeranian Dukes’ Castle"
+   },
+   {
+    "naziv": "Hrobrijeve terase",
+    "naziv_en": "Chrobry Embankment"
+   }
+  ],
   "visina": 7,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -20711,7 +20775,12 @@
   "kod": "pl",
   "lat": 52.535,
   "lon": 17.596,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Gnjeznu",
+    "naziv_en": "Gniezno Cathedral"
+   }
+  ],
   "visina": 116,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -20743,38 +20812,20 @@
   "lon": 14.474,
   "znamenitosti": [
    {
-    "naziv": "Jihočeské muzeum",
-    "naziv_en": "Jihočeské muzeum",
+    "naziv": "Južnočeški muzej",
+    "naziv_en": "South Bohemian Museum",
     "osm": "way/49532572",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Zámek Hluboká",
-    "naziv_en": "Zámek Hluboká",
+    "naziv": "Zamak Hluboka",
+    "naziv_en": "Hluboká Castle",
     "osm": "relation/444348",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Bludný kámen",
-    "naziv_en": "Bludný kámen",
-    "osm": "node/3254381661",
-    "foto_provera": "2026-12-30"
-   },
-   {
-    "naziv": "Demarkační linie",
-    "naziv_en": "Demarkační linie",
-    "osm": "node/314061354",
-    "foto_provera": "2026-12-30"
-   },
-   {
-    "naziv": "Tvrz Zvíkov",
-    "naziv_en": "Tvrz Zvíkov",
-    "osm": "node/1848012271",
-    "foto_provera": "2026-12-30"
-   },
-   {
-    "naziv": "Zámek Komařice",
-    "naziv_en": "Zámek Komařice",
+    "naziv": "Dvorac Komaržice",
+    "naziv_en": "Komařice Chateau",
     "osm": "node/3863097003",
     "foto_provera": "2026-12-30"
    }
@@ -20802,8 +20853,8 @@
   "lon": 17.251,
   "znamenitosti": [
    {
-    "naziv": "Sloup Nejsvětější Trojice",
-    "naziv_en": "Holy Trinity Column in Olomouc",
+    "naziv": "Stub Svetog Trojstva",
+    "naziv_en": "Holy Trinity Column",
     "osm": "way/52929465",
     "foto_provera": "2026-12-30",
     "foto": {
@@ -20815,32 +20866,32 @@
     }
    },
    {
-    "naziv": "Pevnost poznání",
+    "naziv": "Tvrđava znanja, naučni centar",
     "naziv_en": "Fort Science",
     "osm": "way/49129550",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Mariánský sloup",
-    "naziv_en": "Mariánský sloup",
+    "naziv": "Marijin stub",
+    "naziv_en": "Marian Column",
     "osm": "way/52937363",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Horní náměstí",
+    "naziv": "Gornji trg",
     "naziv_en": "Upper Square",
     "osm": "way/52928901",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Arcibiskupský palác",
-    "naziv_en": "Arcibiskupský palác",
+    "naziv": "Nadbiskupska palata",
+    "naziv_en": "Archbishop’s Palace",
     "osm": "relation/5424777",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Orloj",
-    "naziv_en": "Orloj",
+    "naziv": "Astronomski sat",
+    "naziv_en": "Astronomical Clock",
     "osm": "node/671366946",
     "foto_provera": "2026-12-30"
    }
@@ -20875,7 +20926,16 @@
   "kod": "cz",
   "lat": 50.038,
   "lon": 15.779,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Pardubice",
+    "naziv_en": "Pardubice Castle"
+   },
+   {
+    "naziv": "Zelena kapija",
+    "naziv_en": "Green Gate"
+   }
+  ],
   "visina": 223,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -20905,7 +20965,12 @@
   "kod": "cz",
   "lat": 49.939,
   "lon": 14.188,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Karlštejn",
+    "naziv_en": "Karlštejn Castle"
+   }
+  ],
   "visina": 346,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -20935,7 +21000,16 @@
   "kod": "cz",
   "lat": 50.767,
   "lon": 15.056,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Toranj i hotel na Ještedu",
+    "naziv_en": "Ještěd Tower"
+   },
+   {
+    "naziv": "Gradska kuća",
+    "naziv_en": "Liberec Town Hall"
+   }
+  ],
   "visina": 385,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -20965,7 +21039,24 @@
   "kod": "cz",
   "lat": 49.195,
   "lon": 16.608,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tvrđava Špilberk",
+    "naziv_en": "Špilberk Castle"
+   },
+   {
+    "naziv": "Katedrala Svetog Petra i Pavla",
+    "naziv_en": "Cathedral of St. Peter and Paul"
+   },
+   {
+    "naziv": "Vila Tugendhat",
+    "naziv_en": "Villa Tugendhat"
+   },
+   {
+    "naziv": "Zelni trg",
+    "naziv_en": "Zelný trh"
+   }
+  ],
   "visina": 201,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21025,7 +21116,24 @@
   "kod": "cz",
   "lat": 50.231,
   "lon": 12.872,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Mlinska kolonada",
+    "naziv_en": "Mill Colonnade"
+   },
+   {
+    "naziv": "Vrelo, gejzir u centru banje",
+    "naziv_en": "Vřídlo hot spring"
+   },
+   {
+    "naziv": "Vidikovac Dijana",
+    "naziv_en": "Diana Lookout Tower"
+   },
+   {
+    "naziv": "Grand hotel Pup",
+    "naziv_en": "Grandhotel Pupp"
+   }
+  ],
   "visina": 413,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21055,7 +21163,12 @@
   "kod": "cz",
   "lat": 49.227,
   "lon": 17.667,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Batina upravna zgrada, broj 21",
+    "naziv_en": "Baťa’s Skyscraper, Building 21"
+   }
+  ],
   "visina": 260,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21115,7 +21228,20 @@
   "kod": "cz",
   "lat": 49.747,
   "lon": 13.378,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Pivara Pilsner Urquell",
+    "naziv_en": "Pilsner Urquell Brewery"
+   },
+   {
+    "naziv": "Katedrala Svetog Vartolomeja",
+    "naziv_en": "St. Bartholomew’s Cathedral"
+   },
+   {
+    "naziv": "Velika sinagoga",
+    "naziv_en": "Great Synagogue"
+   }
+  ],
   "visina": 317,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21175,7 +21301,12 @@
   "kod": "cz",
   "lat": 50.726,
   "lon": 15.609,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Izvor Labe",
+    "naziv_en": "Source of the Elbe"
+   }
+  ],
   "visina": 802,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21216,7 +21347,20 @@
   "kod": "cz",
   "lat": 49.835,
   "lon": 18.282,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Donje Vitkovice, stara železara",
+    "naziv_en": "Lower Vítkovice"
+   },
+   {
+    "naziv": "Halda Ema",
+    "naziv_en": "Ema slag heap"
+   },
+   {
+    "naziv": "Vidikovac na Novoj gradskoj kući",
+    "naziv_en": "New City Hall viewing tower"
+   }
+  ],
   "visina": 211,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21276,7 +21420,12 @@
   "kod": "cz",
   "lat": 50.661,
   "lon": 14.032,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Střekov",
+    "naziv_en": "Střekov Castle"
+   }
+  ],
   "visina": 198,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -21297,7 +21446,16 @@
   "kod": "cz",
   "lat": 50.209,
   "lon": 15.832,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Bela kula",
+    "naziv_en": "White Tower"
+   },
+   {
+    "naziv": "Katedrala Svetog Duha",
+    "naziv_en": "Cathedral of the Holy Spirit"
+   }
+  ],
   "visina": 233,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21327,7 +21485,16 @@
   "kod": "cz",
   "lat": 48.8,
   "lon": 16.803,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Dvorac Lednice",
+    "naziv_en": "Lednice Castle"
+   },
+   {
+    "naziv": "Minaret u parku",
+    "naziv_en": "Lednice Minaret"
+   }
+  ],
   "visina": 172,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21359,8 +21526,8 @@
   "lon": 17.996,
   "znamenitosti": [
    {
-    "naziv": "Vodný mlyn Kolárovo",
-    "naziv_en": "Vodný mlyn Kolárovo",
+    "naziv": "Vodenica na reci",
+    "naziv_en": "Kolárovo Water Mill",
     "osm": "way/307807260",
     "foto_provera": "2026-12-30"
    }
@@ -21416,7 +21583,16 @@
   "kod": "sk",
   "lat": 48.736,
   "lon": 19.146,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Trg Slovačkog narodnog ustanka",
+    "naziv_en": "SNP Square"
+   },
+   {
+    "naziv": "Muzej Slovačkog narodnog ustanka",
+    "naziv_en": "Museum of the Slovak National Uprising"
+   }
+  ],
   "visina": 356,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21446,7 +21622,12 @@
   "kod": "sk",
   "lat": 48.894,
   "lon": 18.044,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Trenčinski zamak",
+    "naziv_en": "Trenčín Castle"
+   }
+  ],
   "visina": 303,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21476,7 +21657,12 @@
   "kod": "sk",
   "lat": 48.308,
   "lon": 18.086,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Njitranski zamak",
+    "naziv_en": "Nitra Castle"
+   }
+  ],
   "visina": 141,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21519,32 +21705,32 @@
   "lon": 21.919,
   "znamenitosti": [
    {
-    "naziv": "Cetatea Oradea",
+    "naziv": "Tvrđava u Oradei",
     "naziv_en": "Oradea Fortress",
     "osm": "way/190653999",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Palatul Baroc",
+    "naziv": "Barokna palata",
     "naziv_en": "Baroque Palace",
     "osm": "way/262832527",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Palatul Vulturul Negru",
-    "naziv_en": "Palatul Vulturul Negru",
+    "naziv": "Palata Crni orao",
+    "naziv_en": "Black Eagle Palace",
     "osm": "relation/19826329",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Palatul Ullmann",
-    "naziv_en": "Palatul Ullmann",
+    "naziv": "Palata Ulman",
+    "naziv_en": "Ullmann Palace",
     "osm": "way/423122934",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Palatul Füchsl",
-    "naziv_en": "Palatul Füchsl",
+    "naziv": "Palata Fiksl",
+    "naziv_en": "Füchsl Palace",
     "osm": "way/1534824825",
     "foto_provera": "2026-12-30"
    }
@@ -21581,14 +21767,14 @@
   "lon": 23.58,
   "znamenitosti": [
    {
-    "naziv": "Muzeul Național al Unirii",
+    "naziv": "Nacionalni muzej ujedinjenja",
     "naziv_en": "National Museum of the Union",
     "osm": "node/2634652845",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Cetatea Alba Carolina",
-    "naziv_en": "Alba Carolina Fortress",
+    "naziv": "Tvrđava Alba Karolina",
+    "naziv_en": "Alba Carolina Citadel",
     "osm": "relation/3958065",
     "foto_provera": "2026-12-30",
     "foto": {
@@ -21600,26 +21786,26 @@
     }
    },
    {
-    "naziv": "Monumentul Custozza",
-    "naziv_en": "Monumentul Custozza",
+    "naziv": "Spomenik Kustoca",
+    "naziv_en": "Custozza Monument",
     "osm": "node/718418163",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Obeliscul",
-    "naziv_en": "Obeliscul",
+    "naziv": "Obelisk",
+    "naziv_en": "Obelisk",
     "osm": "node/2262022072",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Arhiepiscopia Ortodoxă de Alba Iulia",
-    "naziv_en": "Arhiepiscopia Ortodoxă de Alba Iulia",
+    "naziv": "Pravoslavna saborna crkva",
+    "naziv_en": "Orthodox Cathedral",
     "osm": "way/24040864",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Apulum",
-    "naziv_en": "Apulum",
+    "naziv": "Rimski grad Apulum",
+    "naziv_en": "Apulum Roman site",
     "osm": "way/241917530",
     "foto_provera": "2026-12-30"
    }
@@ -21656,7 +21842,7 @@
   "lon": 21.428,
   "znamenitosti": [
    {
-    "naziv": "Parcul dendrologic Bazoș",
+    "naziv": "Dendrološki park Bazoš",
     "naziv_en": "Bazoș Arboretum",
     "osm": "relation/14185426",
     "foto_provera": "2026-12-30"
@@ -21675,14 +21861,14 @@
   "lon": 25.601,
   "znamenitosti": [
    {
-    "naziv": "Turnul Negru",
+    "naziv": "Crna kula",
     "naziv_en": "Black Tower",
     "osm": "way/270789259",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Poarta Ecaterinei",
-    "naziv_en": "Catherine's Gate",
+    "naziv": "Katarinina kapija",
+    "naziv_en": "Catherine’s Gate",
     "osm": "way/39201232",
     "foto_provera": "2026-12-30",
     "foto": {
@@ -21694,26 +21880,26 @@
     }
    },
    {
-    "naziv": "Turnul Alb",
+    "naziv": "Bela kula",
     "naziv_en": "White Tower",
     "osm": "way/560348172",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Tâmpa",
-    "naziv_en": "Tâmpa",
+    "naziv": "Brdo Tampa",
+    "naziv_en": "Tâmpa Mountain",
     "osm": "node/296454793",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Canionul Șapte Scări",
-    "naziv_en": "The Seven Ladders Canyon",
+    "naziv": "Kanjon Sedam lestvica",
+    "naziv_en": "Seven Ladders Canyon",
     "osm": "node/447789962",
     "foto_provera": "2026-12-30"
    },
    {
-    "naziv": "Bastionul Țesătorilor",
-    "naziv_en": "Weavers' Bastion",
+    "naziv": "Tkački bastion",
+    "naziv_en": "Weavers’ Bastion",
     "osm": "way/37576374",
     "foto_provera": "2026-12-30"
    }
@@ -21789,7 +21975,20 @@
   "kod": "ro",
   "lat": 47.158,
   "lon": 27.601,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Palata kulture",
+    "naziv_en": "Palace of Culture"
+   },
+   {
+    "naziv": "Manastir Sveta tri jerarha",
+    "naziv_en": "Trei Ierarhi Monastery"
+   },
+   {
+    "naziv": "Park Kopou",
+    "naziv_en": "Copou Park"
+   }
+  ],
   "visina": 40,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21819,7 +22018,16 @@
   "kod": "ro",
   "lat": 46.542,
   "lon": 24.557,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Palata kulture",
+    "naziv_en": "Palace of Culture"
+   },
+   {
+    "naziv": "Tvrđava",
+    "naziv_en": "Târgu Mureș Citadel"
+   }
+  ],
   "visina": 323,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21849,7 +22057,24 @@
   "kod": "ro",
   "lat": 45.798,
   "lon": 24.125,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Veliki trg",
+    "naziv_en": "Large Square"
+   },
+   {
+    "naziv": "Most lažova",
+    "naziv_en": "Bridge of Lies"
+   },
+   {
+    "naziv": "Muzej Brukental",
+    "naziv_en": "Brukenthal Museum"
+   },
+   {
+    "naziv": "Muzej na otvorenom ASTRA",
+    "naziv_en": "ASTRA Open Air Museum"
+   }
+  ],
   "visina": 410,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21879,7 +22104,12 @@
   "kod": "ro",
   "lat": 45.515,
   "lon": 25.367,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Bran",
+    "naziv_en": "Bran Castle"
+   }
+  ],
   "visina": 814,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30"
@@ -22040,7 +22270,16 @@
   "kod": "ro",
   "lat": 46.22,
   "lon": 24.791,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Toranj sa satom",
+    "naziv_en": "Clock Tower"
+   },
+   {
+    "naziv": "Stari grad",
+    "naziv_en": "Historic Centre"
+   }
+  ],
   "visina": 430,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -22141,7 +22380,16 @@
   "kod": "ro",
   "lat": 44.88,
   "lon": 22.414,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Neptunove terme",
+    "naziv_en": "Neptune Baths"
+   },
+   {
+    "naziv": "Herkulova statua",
+    "naziv_en": "Statue of Hercules"
+   }
+  ],
   "visina": 306,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -22171,7 +22419,16 @@
   "kod": "ro",
   "lat": 46.186,
   "lon": 21.312,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Gradska kuća",
+    "naziv_en": "Arad City Hall"
+   },
+   {
+    "naziv": "Tvrđava u Aradu",
+    "naziv_en": "Arad Fortress"
+   }
+  ],
   "visina": 109,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30"
