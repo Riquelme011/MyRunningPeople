@@ -23308,5 +23308,309 @@
   "visina": 109,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30"
+ },
+ "Kečkemet": {
+  "en": "Kecskemét",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.906,
+  "lon": 19.691,
+  "znamenitosti": []
+ },
+ "Budakalas": {
+  "en": "Budakalász",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.622,
+  "lon": 19.046,
+  "znamenitosti": []
+ },
+ "Kapošvar": {
+  "en": "Kaposvár",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.359,
+  "lon": 17.797,
+  "znamenitosti": []
+ },
+ "Fonjod": {
+  "en": "Fonyód",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.748,
+  "lon": 17.553,
+  "znamenitosti": []
+ },
+ "Mođorod": {
+  "en": "Mogyoród",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.597,
+  "lon": 19.241,
+  "znamenitosti": []
+ },
+ "Balatonlele": {
+  "en": "Balatonlelle",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.783,
+  "lon": 17.676,
+  "znamenitosti": []
+ },
+ "Balatonfired": {
+  "en": "Balatonfüred",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.957,
+  "lon": 17.885,
+  "znamenitosti": []
+ },
+ "Tapolca": {
+  "en": "Tapolca",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.882,
+  "lon": 17.441,
+  "znamenitosti": []
+ },
+ "Sob": {
+  "en": "Szob",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.819,
+  "lon": 18.87,
+  "znamenitosti": []
+ },
+ "Hodmezevašarhelj": {
+  "en": "Hódmezővásárhely",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.418,
+  "lon": 20.33,
+  "znamenitosti": []
+ },
+ "Tihanj": {
+  "en": "Tihany",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.914,
+  "lon": 17.889,
+  "znamenitosti": []
+ },
+ "Debrecin": {
+  "en": "Debrecen",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.532,
+  "lon": 21.625,
+  "znamenitosti": []
+ },
+ "Baja": {
+  "en": "Baja",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.181,
+  "lon": 18.954,
+  "znamenitosti": []
+ },
+ "Rackeve": {
+  "en": "Ráckeve",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.161,
+  "lon": 18.945,
+  "znamenitosti": []
+ },
+ "Stoni Beograd": {
+  "en": "Székesfehérvár",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.19,
+  "lon": 18.41,
+  "znamenitosti": []
+ },
+ "Đer": {
+  "en": "Győr",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.687,
+  "lon": 17.634,
+  "znamenitosti": []
+ },
+ "Seksard": {
+  "en": "Szekszárd",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.35,
+  "lon": 18.706,
+  "znamenitosti": []
+ },
+ "Tata": {
+  "en": "Tata",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.645,
+  "lon": 18.33,
+  "znamenitosti": []
+ },
+ "Segedin": {
+  "en": "Szeged",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.253,
+  "lon": 20.148,
+  "znamenitosti": []
+ },
+ "Ferterakoš": {
+  "en": "Fertőrákos",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.72,
+  "lon": 16.65,
+  "znamenitosti": []
+ },
+ "Tisakečke": {
+  "en": "Tiszakécske",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.931,
+  "lon": 20.096,
+  "znamenitosti": []
+ },
+ "Cegled": {
+  "en": "Cegléd",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.173,
+  "lon": 19.8,
+  "znamenitosti": []
+ },
+ "Balatonsarso": {
+  "en": "Balatonszárszó",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.829,
+  "lon": 17.826,
+  "znamenitosti": []
+ },
+ "Tisafired": {
+  "en": "Tiszafüred",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.62,
+  "lon": 20.758,
+  "znamenitosti": []
+ },
+ "Balatonboglar": {
+  "en": "Balatonboglár",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.776,
+  "lon": 17.658,
+  "znamenitosti": []
+ },
+ "Sombathelj": {
+  "en": "Szombathely",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.231,
+  "lon": 16.622,
+  "znamenitosti": []
+ },
+ "Zamardi": {
+  "en": "Zamárdi",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.885,
+  "lon": 17.953,
+  "znamenitosti": []
+ },
+ "Nađmaroš": {
+  "en": "Nagymaros",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.792,
+  "lon": 18.957,
+  "znamenitosti": []
+ },
+ "Matrahaza": {
+  "en": "Mátraháza",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.871,
+  "lon": 19.977,
+  "znamenitosti": []
+ },
+ "Felšetarkanj": {
+  "en": "Felsőtárkány",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.973,
+  "lon": 20.416,
+  "znamenitosti": []
+ },
+ "Gant": {
+  "en": "Gánt",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.391,
+  "lon": 18.388,
+  "znamenitosti": []
+ },
+ "Sar": {
+  "en": "Szár",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.476,
+  "lon": 18.515,
+  "znamenitosti": []
+ },
+ "Sokolja": {
+  "en": "Szokolya",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.866,
+  "lon": 19.01,
+  "znamenitosti": []
+ },
+ "Sentandreja": {
+  "en": "Szentendre",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.669,
+  "lon": 19.076,
+  "znamenitosti": []
+ },
+ "Matrafired": {
+  "en": "Mátrafüred",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.829,
+  "lon": 19.967,
+  "znamenitosti": []
+ },
+ "Badačonjtomaj": {
+  "en": "Badacsonytomaj",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.807,
+  "lon": 17.514,
+  "znamenitosti": []
+ },
+ "Mađaregređ": {
+  "en": "Magyaregregy",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 46.232,
+  "lon": 18.309,
+  "znamenitosti": []
+ },
+ "Lokut": {
+  "en": "Lókút",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.204,
+  "lon": 17.861,
+  "znamenitosti": []
  }
 }
