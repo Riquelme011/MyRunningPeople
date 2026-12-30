@@ -1,10 +1,26 @@
 {
  "vesti": [
   {
+   "naslov": "Greg Kelly chases New Year Sprint hat-trick the hard way",
+   "link": "https://athleticsweekly.com/news/meetings/greg-kelly-chases-new-year-sprint-hat-trick-the-hard-way-1040014718/",
+   "datum": "2026-12-30",
+   "izvor": "Athletics Weekly",
+   "tema": "odeca",
+   "opis": "The two-time winner starts from scratch at Musselburgh on January 1 as one of the oldest races in athletics returns"
+  },
+  {
    "naslov": "Sam's 2026 Year in Review: Run Tech Trends.and Favorite Shoes of 2026",
    "link": "https://www.roadtrailrun.com/2026/12/sams-2026-year-in-review-run-tech.html",
    "datum": "2026-12-29",
    "izvor": "RoadTrailRun",
+   "tema": "patike",
+   "opis": ""
+  },
+  {
+   "naslov": "This is Mizuno's best racing shoe (but you can't buy it)",
+   "link": "https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-96-review/",
+   "datum": "2026-12-29",
+   "izvor": "Believe in the Run",
    "tema": "patike",
    "opis": ""
   },
@@ -15,6 +31,30 @@
    "izvor": "iRunFar",
    "tema": "odeca",
    "opis": ""
+  },
+  {
+   "naslov": "Syringes Turn Up Again at India’s National University Athletics Championships",
+   "link": "https://marathonhandbook.com/india-university-athletics-syringes-nada/",
+   "datum": "2026-12-29",
+   "izvor": "Marathon Handbook",
+   "tema": "price",
+   "opis": "NADA collected about four or five samples between Saturday and Monday, NNIS Sports reported. Its own records show no tests in Bhubaneswar during the…"
+  },
+  {
+   "naslov": "Quotes of the year 2026",
+   "link": "https://athleticsweekly.com/news/quotes-of-the-year-2026-1040014727/",
+   "datum": "2026-12-29",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "From kitchens full of chefs to an exploding foot, here is what the stars of track, field and road had"
+  },
+  {
+   "naslov": "2026 review: the best of the jumps",
+   "link": "https://athleticsweekly.com/news/2026-review-the-best-of-the-jumps-1040014549/",
+   "datum": "2026-12-29",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "Mondo Duplantis raised the bar again, Gianmarco Tamberi turned back the clock and Jazmin Sawyers completed a remarkable comeback in"
   },
   {
    "naslov": "2027 athletics fixtures calendar",
@@ -121,22 +161,6 @@
    "opis": "Starting Jan. 1, organized trail races will be restricted to protect wildlife and sensitive ecosystems"
   },
   {
-   "naslov": "2026 review: the best of endurance running on the track",
-   "link": "https://athleticsweekly.com/news/2026-review-the-best-of-endurance-running-on-the-track-1040014551/",
-   "datum": "2026-12-27",
-   "izvor": "Athletics Weekly",
-   "tema": "price",
-   "opis": "Josh Kerr’s mile world record, Audrey Werro’s perfect 800m season and a 17-year-old making history in Toruń – middle and"
-  },
-  {
-   "naslov": "Resolutions at the double: the rich tradition of new year footraces",
-   "link": "https://athleticsweekly.com/news/meetings/resolutions-at-the-double-the-rich-tradition-of-new-year-footraces-1040014266/",
-   "datum": "2026-12-27",
-   "izvor": "Athletics Weekly",
-   "tema": "price",
-   "opis": "A Welsh shepherd who raced the kettle, miners with synchronised watches and a Cornish tor billed as a hangover cure"
-  },
-  {
    "naslov": "How one runner uses the treadmill to train for marathons, ultras and Hyrox",
    "link": "https://runningmagazine.ca/the-scene/how-one-runner-uses-the-treadmill-to-train-for-marathons-ultras-and-hyrox/",
    "datum": "2026-12-26",
@@ -159,14 +183,6 @@
    "izvor": "Marathon Handbook",
    "tema": "price",
    "opis": "Only about one in five registered parkrunners took part this year, and close to 60 percent of them were in the U.K., where parkrun has 14 times as…"
-  },
-  {
-   "naslov": "Cross-country’s fixture shuffle leaves athletes out in the cold",
-   "link": "https://athleticsweekly.com/news/opinion/cross-countrys-fixture-shuffle-leaves-athletes-out-in-the-cold-1040014605/",
-   "datum": "2026-12-26",
-   "izvor": "Athletics Weekly",
-   "tema": "price",
-   "opis": "County championships are now split either side of Christmas after another rethink of the calendar. But has anyone asked the"
   },
   {
    "naslov": "2026 TRAIL Running Shoes of the Year: Reviewers' Survey Results and Awards",
@@ -247,14 +263,6 @@
    "izvor": "Marathon Handbook",
    "tema": "price",
    "opis": "Four months after refusing to sanction the June 13 centenary, the federation has opened talks with the race and says no runner, club or official will…"
-  },
-  {
-   "naslov": "Taipei Marathon Bans Korean Fitness Influencer Who Claimed a Sub-3 Finish",
-   "link": "https://marathonhandbook.com/taipei-marathon-influencer-sub-3-badge-ban/",
-   "datum": "2026-12-24",
-   "izvor": "Marathon Handbook",
-   "tema": "price",
-   "opis": "His chip registered only at the start and the finish of a run that showed 2:39 on the race clock and 1:59:20 on the timing system. Organizers have…"
   },
   {
    "naslov": "Injinji Ultra Run Wool Mini-Crew Toesocks Review",
@@ -342,14 +350,6 @@
    "datum": "2026-12-18",
    "izvor": "Believe in the Run",
    "tema": "patike",
-   "opis": ""
-  },
-  {
-   "naslov": "The Run Culture Dispatch: Best of 2026 Edition",
-   "link": "https://believeintherun.com/articles/run-culture-dispatch-best-2026-edition",
-   "datum": "2026-12-17",
-   "izvor": "Believe in the Run",
-   "tema": "price",
    "opis": ""
   },
   {
@@ -489,6 +489,12 @@
  ],
  "ishrana": [
   {
+   "naslov": "Acute Sodium Bicarbonate Supplementation Enhances 10-km Outdoor Track Running Performance in Recreational Female Runners",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42926128/",
+   "datum": "2026",
+   "izvor": "International journal of sport nutrition and exercise metabolism"
+  },
+  {
    "naslov": "Effects of vitamin D(3) supplementation on cardiac, muscle, and immune responses after a marathon race: a single-blind, placebo-controlled trial",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41966073/",
    "datum": "2026",
@@ -511,12 +517,6 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43220924/",
    "datum": "2026",
    "izvor": "Journal of sports sciences"
-  },
-  {
-   "naslov": "Longitudinal Changes in Iron-Related Biomarkers, 25-Hydroxyvitamin D, Vitamin B12, Calcium, and Magnesium in Supplemented Male Runners and Triathletes Across a Competitive Season: A Prospective Single-Arm Study",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43174865/",
-   "datum": "2026",
-   "izvor": "Nutrients"
   }
  ],
  "povrede": [

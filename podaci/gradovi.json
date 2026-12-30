@@ -13179,7 +13179,51 @@
   "kod": "ru",
   "lat": 55.8,
   "lon": 49.11,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kazanskij federalnyj universitet",
+    "naziv_en": "Kazan Federal University",
+    "osm": "relation/14238623",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Kazanskij kreml",
+    "naziv_en": "Kazan Kremlin",
+    "osm": "relation/14454789",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/kazanj-kazanskij-kreml.webp",
+     "autor": "Fendes",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B5%D0%BC%D0%BB%D1%8C._%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D1%81_%D0%BA%D0%BE%D0%BB%D0%B5%D1%81%D0%B0_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F.jpg"
+    }
+   },
+   {
+    "naziv": "Kul-Šarif",
+    "naziv_en": "Kul-Sharif mosque",
+    "osm": "way/230132591",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Blagoveščenskij sobor",
+    "naziv_en": "Blagoveščenskij sobor",
+    "osm": "way/259988409",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Gabdulla Tukaj",
+    "naziv_en": "Ğabdulla Tuqay",
+    "osm": "node/1185938872",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Nacionalnyj muzej Respubliki Tatarstan",
+    "naziv_en": "National Museum of the Republic of Tatarstan",
+    "osm": "node/1348003477",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "visina": 74,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -13201,7 +13245,8 @@
     "tekst": "Kazanj grad je u Rusiji i glavni grad Tatarstana. Nalazi se na istoku evropskog dela Ruske Federacije, na ušću reke Kazanjka u reku Volga. Kazanj je centar islama u Rusiji, kao i značajan centar mašinske industrije i komunikacija.",
     "izvor": "https://sr.wikipedia.org/wiki/Казањ"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Adelejd": {
   "en": "Adelaide",
@@ -13392,7 +13437,44 @@
   "kod": "ar",
   "lat": -32.89,
   "lon": -68.84,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Museo Municipal de Arte Moderno de Mendoza (MMAMM)",
+    "naziv_en": "Museo Municipal de Arte Moderno de Mendoza (MMAMM)",
+    "osm": "node/1376913820",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museo Histórico General San Martín",
+    "naziv_en": "Museo Histórico General San Martín",
+    "osm": "node/2595625973",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museo del Pasado Cuyano",
+    "naziv_en": "Museo del Pasado Cuyano",
+    "osm": "node/4242177671",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museo del Área Fundacional",
+    "naziv_en": "Museo del Área Fundacional",
+    "osm": "way/95893921",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museo de Ciencias Naturales y Antropológicas 'Juan Cornelio Moyano'",
+    "naziv_en": "Museo de Ciencias Naturales y Antropológicas 'Juan Cornelio Moyano'",
+    "osm": "way/128216068",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museo Nacional del Vino y la Vendimia",
+    "naziv_en": "Museo Nacional del Vino y la Vendimia",
+    "osm": "way/129056544",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "visina": 776,
   "opis_provera": "2026-12-27",
   "foto_clanci": [
@@ -13409,7 +13491,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Mendoza_-_Park_gate.jpg",
    "w": 1200,
    "h": 900
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Toronto": {
   "en": "Toronto",
@@ -13417,7 +13500,72 @@
   "kod": "ca",
   "lat": 43.65,
   "lon": -79.38,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "CN Tower",
+    "naziv_en": "CN Tower",
+    "osm": "way/32742038",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Hockey Hall of Fame",
+    "naziv_en": "Hockey Hall of Fame",
+    "osm": "way/62255416",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/toronto-hockey-hall-of-fame.webp",
+     "autor": "JK Liu",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Hockey_Hall_of_Fame_2025-05-24.jpg"
+    }
+   },
+   {
+    "naziv": "Royal Ontario Museum",
+    "naziv_en": "Royal Ontario Museum",
+    "osm": "way/4942687",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/toronto-royal-ontario-museum.webp",
+     "autor": "Maksim Sokolov (Maxergon)",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Royal_Ontario_Museum_in_Fall_2021.jpg"
+    }
+   },
+   {
+    "naziv": "Gardiner Museum",
+    "naziv_en": "Gardiner Museum",
+    "osm": "way/20252183",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/toronto-gardiner-museum.webp",
+     "autor": "Smart Destinations from Boston, USA",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gardiner_Museum_Toronto.jpg"
+    }
+   },
+   {
+    "naziv": "Harbourfront Centre",
+    "naziv_en": "Harbourfront Centre",
+    "osm": "way/179154092",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/toronto-harbourfront-centre.webp",
+     "autor": "Mark Bradshaw",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Harbourfront-Centre.jpg"
+    }
+   },
+   {
+    "naziv": "George Brown House",
+    "naziv_en": "George Brown House",
+    "osm": "way/267070540",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "toronto.webp",
@@ -13439,7 +13587,8 @@
     "tekst": "Toronto je najveći grad u Kanadi, i glavni grad provincije Ontario. Nalazi se na severozapadnoj obali jezera Ontario. Toronto se nalazi u srcu takozvane Zlatne potkovice, najnaseljenije oblasti u južnom i centralnom Ontariju, u kojoj živi oko 8 miliona ljudi. Stanovništvo Toronta je kosmopolitsko i višenacionalno, što je posledica statusa Toronta kao glavnog stecišta imigracije u Kanadi.",
     "izvor": "https://sr.wikipedia.org/wiki/Торонто"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Vankuver": {
   "en": "Vancouver",
@@ -13447,7 +13596,72 @@
   "kod": "ca",
   "lat": 49.28,
   "lon": -123.12,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Chinese Canadian Military Museum Society",
+    "naziv_en": "Chinese Canadian Military Museum Society",
+    "osm": "node/12646867861",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/vankuver-chinese-canadian-military-museum-society.webp",
+     "autor": "xiquinhosilva from Cacau",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:41552-Vancouver_(36799644524).jpg"
+    }
+   },
+   {
+    "naziv": "Science World",
+    "naziv_en": "Science World",
+    "osm": "way/37084312",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "VPL: Central Library",
+    "naziv_en": "Vancouver Public Library",
+    "osm": "way/37111640",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Vancouver Maritime Museum",
+    "naziv_en": "Vancouver Maritime Museum",
+    "osm": "way/174530913",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/vankuver-vancouver-maritime-museum.webp",
+     "autor": "Canmenwalker",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Vancouver_Maritime_Museum_2026.JPG"
+    }
+   },
+   {
+    "naziv": "Canada Place",
+    "naziv_en": "Canada Place",
+    "osm": "way/223635729",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/vankuver-canada-place.webp",
+     "autor": "Nicolas Untz",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Canada_Place_Landing.jpg"
+    }
+   },
+   {
+    "naziv": "False Creek",
+    "naziv_en": "False Creek",
+    "osm": "relation/13373124",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/vankuver-false-creek.webp",
+     "autor": "Wpcpey",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:False_Creek_2018.jpg"
+    }
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "vankuver.webp",
@@ -13469,7 +13683,8 @@
     "tekst": "Vankuver, grad je u Kanadi. Nalazi se u pokrajini Britanska Kolumbija i najveći je grad u zapadnom delu zemlje. Osnovan je 1867. kada su u oblasti Gastaun podignute prve pilane, koje su ubrzo postale jezgro budućeg naselja.",
     "izvor": "https://sr.wikipedia.org/wiki/Ванкувер"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Durban": {
   "en": "Durban",
@@ -13477,7 +13692,21 @@
   "kod": "za",
   "lat": -29.86,
   "lon": 31.02,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Moses Mabhida Stadium",
+    "naziv_en": "Moses Mabhida Stadium",
+    "osm": "relation/318673",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/durban-moses-mabhida-stadium.webp",
+     "autor": "Hansueli Krapf (User Simisa)",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:2011-06-22_11-37-54_South_Africa_-_Durban_-_Moses_Mabhida_Stadium_Ausschnitt.jpg"
+    }
+   }
+  ],
   "visina": 11,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -13499,7 +13728,8 @@
     "tekst": "Durban, s nadimkom Durbs, je treći grad u Južnoafričkoj Republici po broju stanovnika nakon Johanezburga i Kejptauna i najveći turistički centar u ovoj zemlji. On je najveći grad u pokrajini Kvazulu-Natal, poznat je po tome što ima najprometniju luku u Africi i jedan je od glavnih turističkih centara zbog tople suptropske klime i plaža.",
     "izvor": "https://sr.wikipedia.org/wiki/Дурбан"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Helsinki": {
   "en": "Helsinki",
@@ -13507,7 +13737,58 @@
   "kod": "fi",
   "lat": 60.17,
   "lon": 24.94,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Temppeliaukion kirkko",
+    "naziv_en": "Temppeliaukio Church",
+    "osm": "way/124143121",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/helsinki-temppeliaukion-kirkko.webp",
+     "autor": "Jens Strauß",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Temppeliaukio_Church_Helsinki.jpg"
+    }
+   },
+   {
+    "naziv": "Helsingin tuomiokirkko",
+    "naziv_en": "Helsinki Cathedral",
+    "osm": "way/1542850662",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Presidentinlinna",
+    "naziv_en": "Presidential Palace",
+    "osm": "relation/2123871",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Sibelius-monumentti",
+    "naziv_en": "Sibelius Monument",
+    "osm": "node/25290864",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Uspenskin katedraali",
+    "naziv_en": "Uspenski Cathedral",
+    "osm": "way/15242921",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/helsinki-uspenskin-katedraali.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Catedral_Uspenski,_Helsinki,_Finlandia,_2012-08-14,_DD_03.JPG"
+    }
+   },
+   {
+    "naziv": "Suomenlinna-museo",
+    "naziv_en": "Suomenlinna Museum",
+    "osm": "node/2327491291",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "visina": 40,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -13529,7 +13810,8 @@
     "tekst": "Helsinki je glavni i najveći grad Finske. Helsinki je takođe sedište okruga Nova Zemlja, gde čini jednu opštinu. Grad Helsinki je političko, privredno i upravno središte Finske. Takođe, to je jedan od gradova svetskog i evropskog značaja, a u oblasti Skandinavije to je jedan od pet najvećih gradova.",
     "izvor": "https://sr.wikipedia.org/wiki/Хелсинки"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Lajden": {
   "en": "Leiden",
@@ -13597,7 +13879,34 @@
   "kod": "my",
   "lat": 5.98,
   "lon": 116.07,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tugu Peringatan Malaysian",
+    "naziv_en": "Malaysia Monument",
+    "osm": "node/9911763410",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/kota-kinabalu-tugu-peringatan-malaysian.webp",
+     "autor": "CEphoto, Uwe Aranas",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:KotaKinabalu-Sabah_Dataran-Deasoka-01.jpg"
+    }
+   },
+   {
+    "naziv": "Menara Jam Atkinson",
+    "naziv_en": "Atkinson Clock Tower",
+    "osm": "way/909914699",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/kota-kinabalu-menara-jam-atkinson.webp",
+     "autor": "(WT-shared) Robert Biuk-Aghai",
+     "licenca": "CC BY-SA 1.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/1.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:AtkinsonClockTower-KotaKinabalu.jpg"
+    }
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "kota-kinabalu.webp",
@@ -13619,7 +13928,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Кота_Кинабалу"
    }
   },
-  "visina": 7
+  "visina": 7,
+  "osm_provera": "2026-12-30"
  },
  "Gaborone": {
   "en": "Gaborone",
@@ -13627,7 +13937,14 @@
   "kod": "bw",
   "lat": -24.65,
   "lon": 25.91,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Three Dikgosi Monument",
+    "naziv_en": "Three Dikgosi Monument",
+    "osm": "node/3746400791",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "visina": 1011,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -13649,7 +13966,8 @@
     "tekst": "Gaborone je glavni grad države Bocvane, osnovan 1964. godine. On leži u jugoistočnom rubnom delu države na železničkoj pruzi, koja ga povezuje sa lukom Kejptaun u Južnoafričkoj Republici i preko Zimbabvea sa lukom Beirom u Mozambiku. Pre Gaborona glavni grad Bocvane je bio Mafeking.",
     "izvor": "https://sr.wikipedia.org/wiki/Габороне"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Peking": {
   "en": "Beijing",
