@@ -20532,7 +20532,67 @@
   "kod": "pl",
   "lat": 50.898,
   "lon": 16.744,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Ruiny zamku na Ślęży",
+    "naziv_en": "Ruiny zamku na Ślęży",
+    "osm": "node/4947650466",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Zamek Górka",
+    "naziv_en": "Zamek Górka",
+    "osm": "way/220213347",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Dwór obronny w Będkowicach",
+    "naziv_en": "Dwór obronny w Będkowicach",
+    "osm": "way/221007842",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Pałac Krasków",
+    "naziv_en": "Pałac Krasków",
+    "osm": "way/222351629",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Zamek - dwór von Mühlheim und Domantz'ów",
+    "naziv_en": "Zamek - dwór von Mühlheim und Domantz'ów",
+    "osm": "way/222351642",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Ruiny pałacu w Kamionnej",
+    "naziv_en": "Ruiny pałacu w Kamionnej",
+    "osm": "way/222351713",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 189,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "sobutka.webp",
+   "autor": "Danuta B.",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sob%C3%B3tka,_ZamekHotel_%22Zamek%22_-_fotopolska.eu_(140492).jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Sobótka is a town in Wrocław County, Lower Silesian Voivodeship, in south-western Poland. It is the seat of the administrative district called Gmina Sobótka.",
+    "izvor": "https://en.wikipedia.org/wiki/Sobótka"
+   },
+   "sr": {
+    "tekst": "Sobotka grad je u Poljskoj u Vojvodstvu donjošleskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Соботка_(Пољска)"
+   }
+  }
  },
  "Gdanjsk": {
   "en": "Gdańsk",
@@ -20540,7 +20600,29 @@
   "kod": "pl",
   "lat": 54.352,
   "lon": 18.647,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 5,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "gdanjsk.webp",
+   "autor": "Diego Delso",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Calle_Dlugie_Pobrzeze,_Gdansk,_Polonia,_2013-05-20,_DD_06.jpg",
+   "w": 1200,
+   "h": 653
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Gdańsk, historically known as Danzig, is a city on the Baltic coast of northern Poland, and the capital of the Pomeranian Voivodeship. Gdańsk was first mentioned in 997 as part of the Duchy of Poland, and thereafter grew into a trading town under the Piast and Samboride dynasties.",
+    "izvor": "https://en.wikipedia.org/wiki/Gdańsk"
+   },
+   "sr": {
+    "tekst": "Gdanjsk je šesti po veličini grad u Poljskoj i najznačajnija poljska luka na Baltičkom moru. Sa populacijom od 464.254, Gdanjsk je sedište i najveći grad Pomorskog vojvodstva. U Gdanjsku se nalaze Univerzitet u Gdanjsku, Tehnički univerzitet u Gdanjsku, Nacionalni muzej, Gdanjsko Šekspirovo pozorište, Muzej Drugog svetskog rata, Poljska baltička filharmonija i Evropski centar solidarnosti.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гдањск"
+   }
+  }
  },
  "Bjalistok": {
   "en": "Białystok",
@@ -20548,7 +20630,29 @@
   "kod": "pl",
   "lat": 53.133,
   "lon": 23.164,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 136,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "bjalistok.webp",
+   "autor": "Emilia Ernst",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bazylika_w_Bia%C5%82ymstoku_-_Emilia_Ernst.jpg",
+   "w": 1200,
+   "h": 795
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Białystok is the largest city in northeastern Poland and the capital of the Podlaskie Voivodeship. Białystok is located in the Białystok Uplands of the Podlachian Plain on the banks of the Biała River, 200 km northeast of Warsaw. It has historically attracted migrants from elsewhere in Poland and beyond, particularly from Central and Eastern Europe.",
+    "izvor": "https://en.wikipedia.org/wiki/Białystok"
+   },
+   "sr": {
+    "tekst": "Bjalistok grad je u Poljskoj. Nalazi se u Vojvodstvu Podlasko. Ovo je grad sa statusom povjata i spada u opštinu Bjalistok. Kroz grad protiče reka Bjala. Bjalistok je najveći grad u severoistočnoj Poljskoj. Grad se prostire na površini od 102,12 km², a nadmorska visina iznosi 120-160 m. Bjalistok status grada ima od 27. jula 1692. godine. Gradonačelnik grada je Tadeuš Truskolaski.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бјалисток"
+   }
+  }
  },
  "Grođisk Vjelkopolski": {
   "en": "Grodzisk Wielkopolski",
@@ -20556,7 +20660,20 @@
   "kod": "pl",
   "lat": 52.227,
   "lon": 16.365,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 81,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Grodzisk Wielkopolski is a town in western Poland, in Greater Poland Voivodeship, with a population of 13,703. It is the seat of Grodzisk County, and also of the smaller administrative district called Gmina Grodzisk Wielkopolski. It is situated on the Letnica River. The suffix \"Wielkopolski\" distinguishes it from the town of Grodzisk Mazowiecki in east-central Poland.",
+    "izvor": "https://en.wikipedia.org/wiki/Grodzisk_Wielkopolski"
+   },
+   "sr": {
+    "tekst": "Grođisk Vjelkopolski grad je u Poljskoj u Vojvodstvu velikopoljskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Грођиск_Вјелкополски"
+   }
+  }
  },
  "Šćećin": {
   "en": "Szczecin",
@@ -20564,7 +20681,29 @@
   "kod": "pl",
   "lat": 53.429,
   "lon": 14.553,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 7,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "scecin.webp",
+   "autor": "Szczecinolog",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Town_hall_in_Szczecin,_September_2022_01.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Szczecin, historically known as Stettin, is the capital and largest city of the West Pomeranian Voivodeship in northwestern Poland. Located near the Baltic Sea and the German border, it is a major seaport, the largest city in northwestern Poland, and the seventh-largest city in Poland. Szczecin is located on the Oder River, south of the Szczecin Lagoon and the Bay of Pomerania.",
+    "izvor": "https://en.wikipedia.org/wiki/Szczecin"
+   },
+   "sr": {
+    "tekst": "Ščećin - Povjat grodski, je sedište i najveći grad Zapadnopomorskog vojvodstva. Ščećin je jedan od najvećih gradova u Poljskoj. Jedna je od metropola u Poljskoj. Od Baltičkog mora je udaljen 60 km. Ščećin predstavlja ekonomski centar regiona, kao i turistički centar. U okviru grada se nalazi jezero Dombje.",
+    "izvor": "https://sr.wikipedia.org/wiki/Шчећин"
+   }
+  }
  },
  "Gnjezno": {
   "en": "Gniezno",
@@ -20572,7 +20711,29 @@
   "kod": "pl",
   "lat": 52.535,
   "lon": 17.596,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 116,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "gnjezno.webp",
+   "autor": "Diego Delso",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Catedral_de_Gniezno,_Gniezno,_Polonia,_2014-09-20,_DD_40-42_HDR.jpg",
+   "w": 1200,
+   "h": 739
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Gniezno is a city in central-western Poland, about 50 kilometres east of Poznań. The city is the administrative seat of Gniezno County. One of the Piast dynasty's chief cities, it was the first historical capital of Poland in the 10th century and early 11th century, and afterwards remained one of the main cities of the historic region of Greater Poland.",
+    "izvor": "https://en.wikipedia.org/wiki/Gniezno"
+   },
+   "sr": {
+    "tekst": "Gnjezno grad je u zapadnom delu centralne Poljske u Velikopoljskom vojvodstvu. Značajan je kao prva istorijska prestonica Poljske. Nalazi se oko 50 km istočno od Poznanja. U gradu je 2008. živelo 69.716 ljudi..",
+    "izvor": "https://sr.wikipedia.org/wiki/Гњезно"
+   }
+  }
  },
  "Češke Buđejovice": {
   "en": "České Budějovice",
@@ -20580,7 +20741,58 @@
   "kod": "cz",
   "lat": 48.975,
   "lon": 14.474,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Jihočeské muzeum",
+    "naziv_en": "Jihočeské muzeum",
+    "osm": "way/49532572",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Zámek Hluboká",
+    "naziv_en": "Zámek Hluboká",
+    "osm": "relation/444348",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Bludný kámen",
+    "naziv_en": "Bludný kámen",
+    "osm": "node/3254381661",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Demarkační linie",
+    "naziv_en": "Demarkační linie",
+    "osm": "node/314061354",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Tvrz Zvíkov",
+    "naziv_en": "Tvrz Zvíkov",
+    "osm": "node/1848012271",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Zámek Komařice",
+    "naziv_en": "Zámek Komařice",
+    "osm": "node/3863097003",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 389,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "České Budějovice is a city in the South Bohemian Region of the Czech Republic. The city is located in the valley of the Vltava River, at its confluence with the Malše. České Budějovice is the largest city in the region and its political and commercial capital, the seat of the Diocese of České Budějovice and the University of South Bohemia in České Budějovice.",
+    "izvor": "https://en.wikipedia.org/wiki/České_Budějovice"
+   },
+   "sr": {
+    "tekst": "Češke Budjejovice je osmi po veličini grad u Češkoj Republici i najveći grad južne Bohemije. Češke Budjejovice su sedište upravne jedinice Južnočeški kraj, gde čini zaseban okrug Češke Budjejovice. Češke Budjejovice su poznate po pivu Badvajzer.",
+    "izvor": "https://sr.wikipedia.org/wiki/Чешке_Будјејовице"
+   }
+  }
  },
  "Olomouc": {
   "en": "Olomouc",
@@ -20588,7 +20800,74 @@
   "kod": "cz",
   "lat": 49.594,
   "lon": 17.251,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Sloup Nejsvětější Trojice",
+    "naziv_en": "Holy Trinity Column in Olomouc",
+    "osm": "way/52929465",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/olomouc-sloup-nejsvetejsi-trojice.webp",
+     "autor": "Ondraness",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sloup_Nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice,_Olomouc.jpg"
+    }
+   },
+   {
+    "naziv": "Pevnost poznání",
+    "naziv_en": "Fort Science",
+    "osm": "way/49129550",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Mariánský sloup",
+    "naziv_en": "Mariánský sloup",
+    "osm": "way/52937363",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Horní náměstí",
+    "naziv_en": "Upper Square",
+    "osm": "way/52928901",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Arcibiskupský palác",
+    "naziv_en": "Arcibiskupský palác",
+    "osm": "relation/5424777",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Orloj",
+    "naziv_en": "Orloj",
+    "osm": "node/671366946",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 214,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "olomouc.webp",
+   "autor": "Scotch Mist",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Olomouc,_Doln%C3%AD_n%C3%A1m%C4%9Bst%C3%AD_(5).jpg",
+   "w": 1200,
+   "h": 798
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Olomouc is a city in the Czech Republic. It is the administrative centre of the Olomouc Region. Located on the Morava River, the city is the ecclesiastical metropolis and was a historical co-capital city of Moravia, before having been occupied by the Swedish army during the Thirty Years' War. The historic city centre is well preserved and is protected as urban monument reservation.",
+    "izvor": "https://en.wikipedia.org/wiki/Olomouc"
+   },
+   "sr": {
+    "tekst": "Olomouc ili Olmic grad je u Moravskoj, na istoku Češke Republike i sedište istoimenog Olomouckog kraja i okruga Olomouc. Olomouc je centar oblasti Hana, a svojevremeno je bio i glavni grad istorijske češke zemlje Moravske. Taj status je odavno izgubio, ali ipak je još u 19. veku bio značajan vojni i administrativni centar.",
+    "izvor": "https://sr.wikipedia.org/wiki/Оломоуц"
+   }
+  }
  },
  "Pardubice": {
   "en": "Pardubice",
@@ -20596,7 +20875,29 @@
   "kod": "cz",
   "lat": 50.038,
   "lon": 15.779,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 223,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "pardubice.webp",
+   "autor": "Stanislav Dusík",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pardubice,_Pern%C5%A1t%C3%BDnsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+   "w": 1200,
+   "h": 843
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Pardubice is a city in the Czech Republic. It is the capital city of the Pardubice Region and is located at the confluence of the Elbe and Chrudimka rivers. Pardubice is known as a centre of industry, with dominant industries being the chemical industry, electrical engineering and mechanical engineering.",
+    "izvor": "https://en.wikipedia.org/wiki/Pardubice"
+   },
+   "sr": {
+    "tekst": "Pardubice je značajan grad u Češkoj Republici i veliki grad istočne Bohemije. Pardubice su sedište upravne jedinice Pardubički kraj, gde čine zaseban okrug Pardubice. Pardubice su poznate po najvećem šahovskom turniru u Evropi, a simbol grada je konj, koji se nalazi i na zastavi i na grbu grada.",
+    "izvor": "https://sr.wikipedia.org/wiki/Пардубице"
+   }
+  }
  },
  "Karlštejn": {
   "en": "Karlštejn",
@@ -20604,7 +20905,29 @@
   "kod": "cz",
   "lat": 49.939,
   "lon": 14.188,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 346,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "karlstejn.webp",
+   "autor": "Jürgen Regel, Marian…",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Burg_Karlstein_-_Karl%C5%A1tejn_-_panoramio.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Karlštejn Castle is a large Gothic castle in the Czech Republic, founded in 1348 by King Charles IV. It served as a place for safekeeping the Imperial Regalia as well as the Bohemian crown jewels, holy relics, and other royal treasures. Karlštejn is among the most famous and most frequently visited castles in the country.",
+    "izvor": "https://en.wikipedia.org/wiki/Karlštejn"
+   },
+   "sr": {
+    "tekst": "Karlštejn je gotički zamak koji je sagradio Karlo IV u 14. veku. Zamak je služio za čuvanje krune, relikvija i drugih vrednosti vladarske porodice. Nalazi se na 20 km jugozapadno od Praga, u gradiću Karlštejn i jedan je od najpoznatijih i najposećenijih zamkova u Češkoj.",
+    "izvor": "https://sr.wikipedia.org/wiki/Замак_Карлштејн"
+   }
+  }
  },
  "Liberec": {
   "en": "Liberec",
@@ -20612,7 +20935,29 @@
   "kod": "cz",
   "lat": 50.767,
   "lon": 15.056,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 385,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "liberec.webp",
+   "autor": "Daniel Baránek",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Liberec,_radnice,_v%C3%BDhled_01.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Liberec is a city in the Czech Republic. It lies on the Lusatian Neisse River, in a basin surrounded by mountains. The city centre is well preserved and is protected as an urban monument zone. Liberec was once home to a thriving textile industry and hence nicknamed the \"Manchester of Bohemia\". A symbol of the city and the main landmark of the panorama of Liberec is the Ještěd Tower.",
+    "izvor": "https://en.wikipedia.org/wiki/Liberec"
+   },
+   "sr": {
+    "tekst": "Liberec je šesti po veličini grad u Češkoj Republici, i glavni je grad Liberečkog kraja, u okviru kojeg je sedište zasebnog okruga Liberec. Liberec je nekada bio poznat po veoma razvijenoj tekstilnoj industriji, pa i danas nosi nadimak \"Češki Mančester\".",
+    "izvor": "https://sr.wikipedia.org/wiki/Либерец"
+   }
+  }
  },
  "Brno": {
   "en": "Brno",
@@ -20620,7 +20965,29 @@
   "kod": "cz",
   "lat": 49.195,
   "lon": 16.608,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 201,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "brno.webp",
+   "autor": "SchiDD",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Brno-Freiheitsplatz2.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Brno is a city in the South Moravian Region of the Czech Republic. Brno served as the capital of Moravia from the Middle Ages until 1948, and remains the political and cultural hub of the South Moravian Region. Brno is an important centre of the Czech judiciary.",
+    "izvor": "https://en.wikipedia.org/wiki/Brno"
+   },
+   "sr": {
+    "tekst": "Brno je prvi po veličini grad u Moravskoj i drugi u Češkoj Republici. Brno je prestonica istorijske krajine Moravske, i sedište upravne jedinice Južnomoravski kraj, gde čini zaseban gradski okrug Brno-grad. U Brnu se nalazi sedište Ustavnog suda Češke Republike i druge visoke državne institucije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Брно"
+   }
+  }
  },
  "Nimburk": {
   "en": "Nymburk",
@@ -20628,7 +20995,29 @@
   "kod": "cz",
   "lat": 50.186,
   "lon": 15.042,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 185,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "nimburk.webp",
+   "autor": "Zdeněk Fiedler",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Nymburk,_west_view.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Nymburk is a town in the Central Bohemian Region of the Czech Republic. The town is located on the Elbe River in the Central Elbe Table and is a railway junction. Nymburk was founded around 1275. The historic town centre is well preserved and is protected as an urban monument zone. The main landmark of Nymburk is the Church of Saint Giles.",
+    "izvor": "https://en.wikipedia.org/wiki/Nymburk"
+   },
+   "sr": {
+    "tekst": "Nimburk je grad u srednjočeškom kraju na reci Labi, 45 km istočno od Praga. Istorijsko jezgro grada je gradska spomenička zona.",
+    "izvor": "https://sr.wikipedia.org/wiki/Нимбурк"
+   }
+  }
  },
  "Karlove Vari": {
   "en": "Karlovy Vary",
@@ -20636,7 +21025,29 @@
   "kod": "cz",
   "lat": 50.231,
   "lon": 12.872,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 413,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "karlove-vari.webp",
+   "autor": "Jialiang Gao , www.peace-on-earth.org",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Karlovy_Vary_Czech.jpg",
+   "w": 900,
+   "h": 600
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Karlovy Vary is a spa city in the Karlovy Vary Region of the Czech Republic. It is located at the confluence of the Ohře and Teplá rivers. Karlovy Vary is named after Charles IV, Holy Roman Emperor and the King of Bohemia, who founded the city in the 14th century.",
+    "izvor": "https://en.wikipedia.org/wiki/Karlovy_Vary"
+   },
+   "sr": {
+    "tekst": "Karlove Vari je značajan grad i svetski poznato banjsko lečilište na severozapadu Češke Republike i Bohemije. Karlove Vari su sedište upravne jedinice Karlovarski kraj, gde čine zaseban okrug Karlove Vari. Karlove Vari su jedna od najpoznatijih banja u celom svetu. Veliki deo današnje slave grad duguje i izuzetno lepo očuvanoj arhitekturi uokvirenoj očuvanom prirodom na okolnim brdima.",
+    "izvor": "https://sr.wikipedia.org/wiki/Карлове_Вари"
+   }
+  }
  },
  "Zlin": {
   "en": "Zlín",
@@ -20644,7 +21055,29 @@
   "kod": "cz",
   "lat": 49.227,
   "lon": 17.667,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 260,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "zlin.webp",
+   "autor": "Velecky",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Skyscraper_%2221st_Building%22.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Zlín is a city in the Czech Republic. It is the seat of the Zlín Region and it lies on the Dřevnice River. It is known as an industrial centre. The development of the modern city is closely connected to the Bata Shoes company and its social scheme, developed after World War I. A large part of Zlín is urbanistically and architecturally valuable and is protected as an urban monument zone.",
+    "izvor": "https://en.wikipedia.org/wiki/Zlín"
+   },
+   "sr": {
+    "tekst": "Zlin je značajan grad u Češkoj Republici i veliki grad istorijske pokrajine Moravske. Grad Zlin je poznat po svetski poznatoj fabrici obuće \"Bata\", koja ovde začeta i razvijena u brend.",
+    "izvor": "https://sr.wikipedia.org/wiki/Злин"
+   }
+  }
  },
  "Malenovice": {
   "en": "Malenovice",
@@ -20652,7 +21085,29 @@
   "kod": "cz",
   "lat": 49.567,
   "lon": 18.413,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 663,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "malenovice.webp",
+   "autor": "Kankovaa",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Malenovice3-448365.jpg",
+   "w": 1200,
+   "h": 753
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Malenovice is a municipality and village in Frýdek-Místek District in the Moravian-Silesian Region of the Czech Republic.",
+    "izvor": "https://en.wikipedia.org/wiki/Malenovice"
+   },
+   "sr": {
+    "tekst": "Malenovice je naseljeno mjesto sa administrativnim statusom seoske opštine u okrugu Fridek-Mistek, u Moravsko-Šleskom kraju, Češka Republika.",
+    "izvor": "https://sr.wikipedia.org/wiki/Маленовице"
+   }
+  }
  },
  "Plzenj": {
   "en": "Plzeň",
@@ -20660,7 +21115,29 @@
   "kod": "cz",
   "lat": 49.747,
   "lon": 13.378,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 317,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "plzenj.webp",
+   "autor": "Mister No",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:N%C3%A1m%C4%9Bst%C3%AD_Republiky_-_panoramio_(6).jpg",
+   "w": 1200,
+   "h": 674
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Plzeň, also known in English and German as Pilsen, is a city in the Czech Republic. It is located about 78 kilometres west of Prague, at the confluence of four rivers: Mže, Úhlava, Úslava and Radbuza, together forming the Berounka River. Founded as a royal city in the late 13th century, Plzeň became an important town for trade on routes linking Bohemia with Bavaria.",
+    "izvor": "https://en.wikipedia.org/wiki/Plzeň"
+   },
+   "sr": {
+    "tekst": "Plzenj je četvrti po veličini grad u Češkoj Republici. Plzenj je sedište upravne jedinice Plzenjski kraj, gde čini zaseban gradski okrug Plzenj-grad. Plzenj je poznat po svom pivu – Pilsner Urkuelu i mašinskoj fabrici Škoda koju je osnovao Emil Škoda 1859. godine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Плзењ"
+   }
+  }
  },
  "Loučna pod Klinovcem": {
   "en": "Loučná pod Klínovcem",
@@ -20668,7 +21145,29 @@
   "kod": "cz",
   "lat": 50.429,
   "lon": 12.996,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 964,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "loucna-pod-klinovcem.webp",
+   "autor": "This file is available under Creative Commons BY-SA license . Basicall",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Lou%C4%8Dn%C3%A1_pod_Kl%C3%ADnovcem,_road_from_M%C4%9Bd%C4%9Bnec.jpg",
+   "w": 1200,
+   "h": 897
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Loučná pod Klínovcem is a town in Chomutov District in the Ústí nad Labem Region of the Czech Republic. The town is located in the Ore Mountains and is known for its ski resort.",
+    "izvor": "https://en.wikipedia.org/wiki/Loučná_pod_Klínovcem"
+   },
+   "sr": {
+    "tekst": "Loučna pod Klinovcem grad je u Češkoj Republici. Grad se nalazi u upravnoj jedinici Ustečki kraj, u okviru kojeg pripada okrugu Homutov.",
+    "izvor": "https://sr.wikipedia.org/wiki/Лоучна_под_Клиновцем"
+   }
+  }
  },
  "Špindlerov Mlin": {
   "en": "Špindlerův Mlýn",
@@ -20676,7 +21175,29 @@
   "kod": "cz",
   "lat": 50.726,
   "lon": 15.609,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 802,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "spindlerov-mlin.webp",
+   "autor": "Bunny",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Spindle_town.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Špindlerův Mlýn is a town in Trutnov District in the Hradec Králové Region of the Czech Republic. The town is located in the Giant Mountains, on the upper course of the Elbe River. Špindlerův Mlýn is one of the most frequented ski resorts in the country.",
+    "izvor": "https://en.wikipedia.org/wiki/Špindlerův_Mlýn"
+   },
+   "sr": {
+    "tekst": "Špindleruv Mlin grad je u Češkoj Republici, u okviru upravne jedinice Kralovehradečki kraj, gde pripada okrugu Trutnov. Nalazi se na planinskom vencu Krkonoše. Ime je dobio po mlinu koji je pripadao porodici Špindler. Špindleruv Mlin je poznati zimski centar sa kapacitetom od 10.000 kreveta i 20 ski-staza.",
+    "izvor": "https://sr.wikipedia.org/wiki/Шпиндлерув_Млин"
+   }
+  }
  },
  "Bedrihov": {
   "en": "Bedřichov",
@@ -20684,7 +21205,10 @@
   "kod": "cz",
   "lat": 50.791,
   "lon": 15.142,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 726,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30"
  },
  "Ostrava": {
   "en": "Ostrava",
@@ -20692,7 +21216,29 @@
   "kod": "cz",
   "lat": 49.835,
   "lon": 18.282,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 211,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "ostrava.webp",
+   "autor": "Lestat (Jan Mehlich)",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ostrava_-_Masaryk_Square_01.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Ostrava is a city in the north-east of the Czech Republic and the capital of the Moravian-Silesian Region. It lies near the border with Poland, at the confluences of four rivers: Oder, Opava, Ostravice and Lučina. It straddles the border of the two historic lands of Moravia and Silesia.",
+    "izvor": "https://en.wikipedia.org/wiki/Ostrava"
+   },
+   "sr": {
+    "tekst": "Ostrava je treći po veličini grad u Češkoj Republici. Ostrava je najvažniji grad češkog dela istorijske pokrajine Moravske i sedište upravne jedinice Moravsko-Šleski kraj, gde čini zaseban gradski okrug Ostrava-grad. Ostrava je poznata kao „čelično srce češke države“ zahvaljujući svojoj okrenutosti rudarstvu, uglju i teškoj industriji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Острава"
+   }
+  }
  },
  "Jihlava": {
   "en": "Jihlava",
@@ -20700,7 +21246,29 @@
   "kod": "cz",
   "lat": 49.396,
   "lon": 15.591,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 501,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "jihlava.webp",
+   "autor": "SchiDD",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Iglau-Jesuitenkirche-Rathaus2.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Jihlava is a city in the Czech Republic. Situated on the Jihlava River on the historical border between Moravia and Bohemia, Jihlava is the capital of the Vysočina Region. A royal mining town was established in Jihlava in the early 13th century, making it the oldest mining settlement in the Czech Republic. It was the first city in Central Europe where mining law was codified.",
+    "izvor": "https://en.wikipedia.org/wiki/Jihlava"
+   },
+   "sr": {
+    "tekst": "Jihlava grad je u središnjem dijelu Češke, administrativno sjedište Kraja Visočina i okruga Jihlava. Nalazi se na istoimenoj rijeci, na granici istorijskih pokrajina Bohemije i Moravske. Jihlava je jedan od najstarijih i najznačajnijih rudarskih gradova u Češkoj. Razvila se tokom 13. vijeka zahvaljujući nalazištima srebra, a vremenom je postala važno trgovačko, zanatsko i upravno središte.",
+    "izvor": "https://sr.wikipedia.org/wiki/Јихлава"
+   }
+  }
  },
  "Usti na Labi": {
   "en": "Ústí nad Labem",
@@ -20708,7 +21276,20 @@
   "kod": "cz",
   "lat": 50.661,
   "lon": 14.032,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 198,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Ústí nad Labem is a city in the northwest of the Czech Republic. The city is located at the confluence of the Elbe and Bílina rivers. Ústí nad Labem was founded in the 12th century and became a royal town in 1249. However, its size and importance only grew significantly thanks to industrialisation in the 19th century. The city is a major industrial centre with a tradition in the chemical industry.",
+    "izvor": "https://en.wikipedia.org/wiki/Ústí_nad_Labem"
+   },
+   "sr": {
+    "tekst": "Usti na Labi ili Usti nad Labom, Ušće na Labi je sedmi po veličini grad u Češkoj Republici, i glavni je grad Ustečkog kraja, u okviru kojeg je sedište zasebnog okruga Usti na Labi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Усти_на_Лаби"
+   }
+  }
  },
  "Hradec Kralove": {
   "en": "Hradec Králové",
@@ -20716,7 +21297,29 @@
   "kod": "cz",
   "lat": 50.209,
   "lon": 15.832,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 233,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "hradec-kralove.webp",
+   "autor": "Pudelek",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Hradec_Kr%C3%A1lov%C3%A9_(K%C3%B6niggr%C3%A4tz)_-_Velk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+   "w": 1183,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Hradec Králové is a city in the Czech Republic. The city is situated in a flat landscape, at the confluence of the Elbe and Orlice rivers. From 1306, Hradec Králové was a dowry town ruled by Bohemian queens, which helped further development of the city. In the second half of the 18th century, a large military fortress was built in the city, which changed its character.",
+    "izvor": "https://en.wikipedia.org/wiki/Hradec_Králové"
+   },
+   "sr": {
+    "tekst": "Hradec Kralove je značajan grad u Češkoj Republici i najveći grad istočne Bohemije. Hradec Kralove je sedište upravne jedinice Kralovehradečki kraj, gde čini zaseban okrug Hradec Kralove. Hradec Kralove je poznat po izradi klavira. Ime grada u bukvalnom prevodu na srpski jezik znači Kraljičin zamak.",
+    "izvor": "https://sr.wikipedia.org/wiki/Храдец_Кралове"
+   }
+  }
  },
  "Lednice": {
   "en": "Lednice",
@@ -20724,7 +21327,29 @@
   "kod": "cz",
   "lat": 48.8,
   "lon": 16.803,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 172,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "lednice.webp",
+   "autor": "Ben Skála, Benfoto",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Lednice-n%C3%A1m%C4%9Bst%C3%AD2009.jpg",
+   "w": 1200,
+   "h": 797
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Lednice is a municipality and village in Břeclav District in the South Moravian Region of the Czech Republic. It is known as part of Lednice–Valtice Cultural Landscape, a UNESCO World Heritage Site.",
+    "izvor": "https://en.wikipedia.org/wiki/Lednice"
+   },
+   "sr": {
+    "tekst": "Lednjice je naseljeno mjesto sa administrativnim statusom seoske opštine u okrugu Breclav, u Južnomoravskom kraju, Češka Republika.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ледњице"
+   }
+  }
  },
  "Kolarovo": {
   "en": "Kolárovo",
@@ -20732,7 +21357,37 @@
   "kod": "sk",
   "lat": 47.916,
   "lon": 17.996,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Vodný mlyn Kolárovo",
+    "naziv_en": "Vodný mlyn Kolárovo",
+    "osm": "way/307807260",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 109,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "kolarovo.webp",
+   "autor": "Szeder László",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kol%C3%A1rovo09.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Kolárovo is a town in the south of Slovakia near the town of Komárno.",
+    "izvor": "https://en.wikipedia.org/wiki/Kolárovo"
+   },
+   "sr": {
+    "tekst": "Kolarovo su grad u Slovačkoj, koji se nalazi u okviru Njitranskog kraja, gde je grad u okviru okruga Komoran.",
+    "izvor": "https://sr.wikipedia.org/wiki/Коларово"
+   }
+  }
  },
  "Horne Saliby": {
   "en": "Horné Saliby",
@@ -20740,7 +21395,20 @@
   "kod": "sk",
   "lat": 48.119,
   "lon": 17.749,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 110,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Horné Saliby is a village and municipality in Galanta District of the Trnava Region of south-west Slovakia.",
+    "izvor": "https://en.wikipedia.org/wiki/Horné_Saliby"
+   },
+   "sr": {
+    "tekst": "Hornje Salibi naseljeno je mjesto sa administrativnim statusom seoske opštine u okrugu Galanta, u Trnavskom kraju, Slovačka Republika.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хорње_Салиби"
+   }
+  }
  },
  "Banska Bistrica": {
   "en": "Banská Bystrica",
@@ -20748,7 +21416,29 @@
   "kod": "sk",
   "lat": 48.736,
   "lon": 19.146,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 356,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "banska-bistrica.webp",
+   "autor": "GSouthFace",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Banska_Bystrica_SNP_Square.jpg",
+   "w": 800,
+   "h": 461
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Banská Bystrica is a city in central Slovakia, located on the Hron River in a long and wide valley encircled by the mountain chains of the Low Tatras, the Veľká Fatra, and the Kremnica Mountains. The present-day town was founded by German settlers who were invited by the Hungarian Árpád kings during the Middle Ages, but it was built upon a former Slavic/Slovak/Avar settlement.",
+    "izvor": "https://en.wikipedia.org/wiki/Banská_Bystrica"
+   },
+   "sr": {
+    "tekst": "Banska Bistrica je šesti po veličini grad u Slovačkoj i upravno središte istoimenog Banskobistričkog kraja. Banska Bistrica je oduvek bila poznata kao središte rudarstva, a danas se sve više poistovećuje sa okolnim zimskim turističkim odredištima na Tatrama.",
+    "izvor": "https://sr.wikipedia.org/wiki/Банска_Бистрица"
+   }
+  }
  },
  "Trenčin": {
   "en": "Trenčín",
@@ -20756,7 +21446,29 @@
   "kod": "sk",
   "lat": 48.894,
   "lon": 18.044,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 303,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "trencin.webp",
+   "autor": "Abphoto",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Trencin_hdr_001.jpg",
+   "w": 800,
+   "h": 535
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Trenčín is a city in western Slovakia of the central Váh River valley near the Czech border, around 95 km from Bratislava. It has a medieval castle, Trenčín Castle, on a rock above the city. Trenčín has been selected as the European Capital of Culture in 2026 together with Oulu, Finland.",
+    "izvor": "https://en.wikipedia.org/wiki/Trenčín"
+   },
+   "sr": {
+    "tekst": "Trenčin je deveti po veličini grad u Slovačkoj i upravno središte istoimenog Trenčinskog kraja. Trenčin je poznat po dve stvari. Nad gradom dominira srednjovekovna tvrđava tzv. Trenčinski grad, a sam grad vodi poreklo još od Rimljana o čemu svedoči uklesani natpis „Laugaricio“ iz 179. godine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Тренчин"
+   }
+  }
  },
  "Njitra": {
   "en": "Nitra",
@@ -20764,7 +21476,29 @@
   "kod": "sk",
   "lat": 48.308,
   "lon": 18.086,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 141,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "njitra.webp",
+   "autor": "Ingo Mehling",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Nitra_-_St._Emmeram%27s_Cathedral.jpg",
+   "w": 1200,
+   "h": 844
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Nitra is a city in southwestern Slovakia, situated at the foot of the Zobor Mountain in the Nitra River Valley about 90 km northeast of the country's capital, Bratislava. Nitra stands on varied terrain, which features both rolling hills and vast plains, particularly to the south. Nitra is one of the oldest cities in Slovakia.",
+    "izvor": "https://en.wikipedia.org/wiki/Nitra"
+   },
+   "sr": {
+    "tekst": "Njitra je peti po veličini grad u Slovačkoj i upravno središte istoimenog Njitranskog kraja. Njitra je poznata kao prvo upravno središte mesnih Slovena na tlu današnje Slovačke.",
+    "izvor": "https://sr.wikipedia.org/wiki/Њитра"
+   }
+  }
  },
  "Horna Lehota": {
   "en": "Horná Lehota",
@@ -20772,7 +21506,10 @@
   "kod": "sk",
   "lat": 48.858,
   "lon": 19.545,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 695,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30"
  },
  "Oradea": {
   "en": "Oradea",
@@ -20780,7 +21517,61 @@
   "kod": "ro",
   "lat": 47.047,
   "lon": 21.919,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Cetatea Oradea",
+    "naziv_en": "Oradea Fortress",
+    "osm": "way/190653999",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Palatul Baroc",
+    "naziv_en": "Baroque Palace",
+    "osm": "way/262832527",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Palatul Vulturul Negru",
+    "naziv_en": "Palatul Vulturul Negru",
+    "osm": "relation/19826329",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Palatul Ullmann",
+    "naziv_en": "Palatul Ullmann",
+    "osm": "way/423122934",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Palatul Füchsl",
+    "naziv_en": "Palatul Füchsl",
+    "osm": "way/1534824825",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 124,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "oradea.webp",
+   "autor": "Chainwit.",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cri%C8%99ul_Repede_%26_Palatul_Prim%C4%83riei_Oradea_(2023).jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Oradea is the capital of the Crișana region in Romania. It serves as the administrative centre of Bihor County. The city is situated on both banks of the Crișul Repede River. It is located approximately 10 km from the Hungarian border. The municipality covers 11,556 hectares and lies between the Apuseni Mountains and the Crișana-Banat plain.",
+    "izvor": "https://en.wikipedia.org/wiki/Oradea"
+   },
+   "sr": {
+    "tekst": "Veliki Varadin, ili Oradeja grad je u Rumuniji, u severozapadnom delu zemlje, u istorijskoj pokrajini Krišana. Oradeja je upravno središte okruga Bihor.",
+    "izvor": "https://sr.wikipedia.org/wiki/Велики_Варадин"
+   }
+  }
  },
  "Alba Julija": {
   "en": "Alba Iulia",
@@ -20788,7 +21579,74 @@
   "kod": "ro",
   "lat": 46.073,
   "lon": 23.58,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Muzeul Național al Unirii",
+    "naziv_en": "National Museum of the Union",
+    "osm": "node/2634652845",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Cetatea Alba Carolina",
+    "naziv_en": "Alba Carolina Fortress",
+    "osm": "relation/3958065",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/alba-julija-cetatea-alba-carolina.webp",
+     "autor": "Kiki Vasilescu",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cetatea_Alba_Iulia_din_aer_toamna.jpg"
+    }
+   },
+   {
+    "naziv": "Monumentul Custozza",
+    "naziv_en": "Monumentul Custozza",
+    "osm": "node/718418163",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Obeliscul",
+    "naziv_en": "Obeliscul",
+    "osm": "node/2262022072",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Arhiepiscopia Ortodoxă de Alba Iulia",
+    "naziv_en": "Arhiepiscopia Ortodoxă de Alba Iulia",
+    "osm": "way/24040864",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Apulum",
+    "naziv_en": "Apulum",
+    "osm": "way/241917530",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 219,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "alba-julija.webp",
+   "autor": "Mihai Raducanu",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cetatea_Alba_Carolina_Ansamblul_fortifica%C8%9Biei_%E2%80%9ECetatea_Alba_Iulia_14.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Alba Iulia is a city that serves as the seat of Alba County in the west-central part of Romania. During ancient times, the site was the location of the Roman camp Apulum. Since the High Middle Ages, the city has been the seat of Transylvania's Roman Catholic diocese.",
+    "izvor": "https://en.wikipedia.org/wiki/Alba_Iulia"
+   },
+   "sr": {
+    "tekst": "Alba Julija, odnosno Đulafehervar ili Erdeljski Beograd, grad je u Rumuniji. Nalazi se u središnjem delu zemlje, u istorijskoj pokrajini Transilvanija. Alba Julija je upravno središte okruga Alba.",
+    "izvor": "https://sr.wikipedia.org/wiki/Алба_Јулија"
+   }
+  }
  },
  "Bencecul de Žos": {
   "en": "Bencecul de Jos",
@@ -20796,7 +21654,18 @@
   "kod": "ro",
   "lat": 45.858,
   "lon": 21.428,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Parcul dendrologic Bazoș",
+    "naziv_en": "Bazoș Arboretum",
+    "osm": "relation/14185426",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 137,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30"
  },
  "Brašov": {
   "en": "Brașov",
@@ -20804,7 +21673,74 @@
   "kod": "ro",
   "lat": 45.657,
   "lon": 25.601,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Turnul Negru",
+    "naziv_en": "Black Tower",
+    "osm": "way/270789259",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Poarta Ecaterinei",
+    "naziv_en": "Catherine's Gate",
+    "osm": "way/39201232",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/brasov-poarta-ecaterinei.webp",
+     "autor": "Alex:D",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:EcaterinaBv.jpg"
+    }
+   },
+   {
+    "naziv": "Turnul Alb",
+    "naziv_en": "White Tower",
+    "osm": "way/560348172",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Tâmpa",
+    "naziv_en": "Tâmpa",
+    "osm": "node/296454793",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Canionul Șapte Scări",
+    "naziv_en": "The Seven Ladders Canyon",
+    "osm": "node/447789962",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Bastionul Țesătorilor",
+    "naziv_en": "Weavers' Bastion",
+    "osm": "way/37576374",
+    "foto_provera": "2026-12-30"
+   }
+  ],
+  "osm_provera": "2026-12-30",
+  "visina": 566,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "brasov.webp",
+   "autor": "Jorge Franganillo",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bra%C8%99ov,_Pia%C8%9Ba_Sfatului_-_Flickr_-_Jorge_Franganillo.jpg",
+   "w": 1200,
+   "h": 720
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Brașov is a city in Transylvania, Romania and the county seat of Brașov County. The metropolitan area was home to 371,802 residents. Brașov is located in the central part of the country, about 166 km north of Bucharest and 380 km from the Black Sea. It is surrounded by the Southern Carpathians and is part of the historical region of Transylvania.",
+    "izvor": "https://en.wikipedia.org/wiki/Brașov"
+   },
+   "sr": {
+    "tekst": "Brašov je veliki grad u Erdelju, u Rumuniji. On se nalazi u središnjem delu zemlje, u istorijskoj pokrajini Transilvanija, čije je najznačajnije središte posle Kluža. Brašov je upravno središte istoimenog okruga Brašov.",
+    "izvor": "https://sr.wikipedia.org/wiki/Брашов"
+   }
+  }
  },
  "Slatina": {
   "en": "Slatina",
@@ -20812,7 +21748,10 @@
   "kod": "ro",
   "lat": 44.43,
   "lon": 24.364,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 172,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30"
  },
  "Petrovaselo": {
   "en": "Petrovaselo",
@@ -20820,7 +21759,29 @@
   "kod": "ro",
   "lat": 45.823,
   "lon": 21.516,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 132,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "petrovaselo.webp",
+   "autor": "ronada.com",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Orasul_Reca%C5%9F_-_Casa_de_Cultura_si_Biblioteca_oraseneasca.jpeg",
+   "w": 1024,
+   "h": 576
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Recaș is a town in Timiș County, Romania. Six villages are administered by the town: Bazoș, Herneacova, Izvin, Nadăș, Petrovaselo, and Stanciova. It received town status in April 2004. Recaș is best known for the wine produced in the surrounding hills.",
+    "izvor": "https://en.wikipedia.org/wiki/Recaș"
+   },
+   "sr": {
+    "tekst": "Rekaš grad je i lokalna samouprava, koja pripada županiji Timiš u Republici Rumuniji. Grad Rekaš obuhvata i naseljena mesta Bazoš, Izvin, Nadaš, Petrovo Selo, Stančevo i Hrnjakovo.",
+    "izvor": "https://sr.wikipedia.org/wiki/Рекаш"
+   }
+  }
  },
  "Jaši": {
   "en": "Iași",
@@ -20828,7 +21789,29 @@
   "kod": "ro",
   "lat": 47.158,
   "lon": 27.601,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 40,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "jasi.webp",
+   "autor": "Andrei Lucian Vaida",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Palatul_Culturii_Ia%C8%99i_-_seara_din_lateral_(cropped).jpg",
+   "w": 1200,
+   "h": 578
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Iași, also sometimes referred to historically as Jassy, is the third most-populous city in Romania and the seat of Iași County. Located in the historical region of Moldavia, it has traditionally been one of the leading centres of Romanian social, cultural, academic and artistic life.",
+    "izvor": "https://en.wikipedia.org/wiki/Iași"
+   },
+   "sr": {
+    "tekst": "Jaši ili Jaš je jedan od najznačajnjiih gradova u Rumuniji. Grad se nalazi u severoistočnom delu zemlje, u istorijskoj pokrajini Moldavija. Jaši je upravno središte istoimenog okruga Jaši i kulturno i privredno središte rumunske Moldavije. To je i najveći ekonomski i kulturni centar oblasti severoistočno od Bukurešta.",
+    "izvor": "https://sr.wikipedia.org/wiki/Јаши"
+   }
+  }
  },
  "Trgu Mureš": {
   "en": "Târgu Mureș",
@@ -20836,7 +21819,29 @@
   "kod": "ro",
   "lat": 46.542,
   "lon": 24.557,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 323,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "trgu-mures.webp",
+   "autor": "yeowatzup",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:County_Council_Building,_Targu_Mures,_Romania_(5681869206).jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Târgu Mureș is the seat of Mureș County in the historical region of Transylvania, Romania. It lies on the Mureș River, the second-longest river in Romania.",
+    "izvor": "https://en.wikipedia.org/wiki/Târgu_Mureș"
+   },
+   "sr": {
+    "tekst": "Targu Mureš grad je u središnjem delu Rumunije. Grad se nalazi u istorijskoj pokrajini Transilvanija i središte je županije Mureš.",
+    "izvor": "https://sr.wikipedia.org/wiki/Таргу_Муреш"
+   }
+  }
  },
  "Sibinj": {
   "en": "Sibiu",
@@ -20844,7 +21849,29 @@
   "kod": "ro",
   "lat": 45.798,
   "lon": 24.125,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 410,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "sibinj.webp",
+   "autor": "Zubi Travel",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Hermannstadt_Romania,_the_Small_Plaza.jpg",
+   "w": 1024,
+   "h": 683
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Sibiu is a city in central Romania, situated in the historical region of Transylvania. Located some 275 km north-west of Bucharest, the city straddles the Cibin River, a tributary of the Olt River. Now the seat of Sibiu County, between 1692 and 1791 and 1849–65, Sibiu was the capital of the Principality of Transylvania.",
+    "izvor": "https://en.wikipedia.org/wiki/Sibiu"
+   },
+   "sr": {
+    "tekst": "Sibinj, grad je u Rumuniji i glavni grad istoimene županije Sibinj u Transilvaniji. Sibinj je jedno od kulturnih središta Rumunije, gde su se vekovima mešali uticaji Nemaca, Rumuna i Mađara. Zbog vredne kulturne zaostavštine grad je bio Evropska prestonica kulture 2007. godine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сибињ_(Румунија)"
+   }
+  }
  },
  "Bran": {
   "en": "Bran",
@@ -20852,7 +21879,10 @@
   "kod": "ro",
   "lat": 45.515,
   "lon": 25.367,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 814,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30"
  },
  "Galac": {
   "en": "Galați",
@@ -20860,7 +21890,29 @@
   "kod": "ro",
   "lat": 45.435,
   "lon": 28.008,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 51,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "galac.webp",
+   "autor": "Nica George este autorul imaginilor. Mi-a dat acordul lui pentru încăr",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:DunareaSiPalatulNavigatiei.jpg",
+   "w": 1200,
+   "h": 701
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Galați is the capital city of Galați County in the historical region of Western Moldavia, in eastern Romania. Galați is a port town on the river Danube. and the sixth-largest of all cities on the river Danube. Galați is an economic centre based around the port of Galați, the naval shipyard, and the largest steel factory in Romania, Galați steel works.",
+    "izvor": "https://en.wikipedia.org/wiki/Galați"
+   },
+   "sr": {
+    "tekst": "Galac grad je u središnjoj Rumuniji u istorijskoj pokrajini Moldavija. Upravno je središte istoimene županije. Galac je najveći rumunski grad i luka na Dunavu. Galac sa gradom Brailom, 15 km udaljenim rumunskim velegradom, čini dvograđe Kantemir. Ova urbana zona je posle \"Velikog Bukurešta\" druga po veličini u državi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Галац"
+   }
+  }
  },
  "Saska Romana": {
   "en": "Sasca Română",
@@ -20868,7 +21920,29 @@
   "kod": "ro",
   "lat": 44.891,
   "lon": 21.733,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 379,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "saska-romana.webp",
+   "autor": "Ff cc",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sasca.jpg",
+   "w": 1200,
+   "h": 804
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Sasca Montană is a commune in Caraș-Severin County, western Romania with a population of 1,292 people as of 2021. It is composed of five villages: Bogodinț, Potoc, Sasca Montană, Sasca Română, and Slatina-Nera.",
+    "izvor": "https://en.wikipedia.org/wiki/Sasca_Montană"
+   },
+   "sr": {
+    "tekst": "Opština Saska Montana je opština u županiji Karaš-Severin u jugozapadnoj Rumuniji. Sedište opštine je naselje Saska Montana.",
+    "izvor": "https://sr.wikipedia.org/wiki/Општина_Саска_Монтана"
+   }
+  }
  },
  "Botošani": {
   "en": "Botoșani",
@@ -20876,7 +21950,29 @@
   "kod": "ro",
   "lat": 47.741,
   "lon": 26.666,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 155,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "botosani.webp",
+   "autor": "Bogdan29roman",
+   "licenca": "CC BY-SA 3.0 ro",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/ro/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Casco_antiguo_Bt.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Botoșani is the capital city of Botoșani County, in the northern part of Moldavia, Romania. Today, it is best known as the birthplace of many celebrated Romanians, including Mihai Eminescu, Nicolae Iorga and Grigore Antipa.",
+    "izvor": "https://en.wikipedia.org/wiki/Botoșani"
+   },
+   "sr": {
+    "tekst": "Botošani ili Botošanj grad je u Rumuniji. Nalazi se na krajnjem severoistoku zemlje, u istorijskoj pokrajini Moldavija. Botošani je upravno središte istoimenog okruga Botošani.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ботошани"
+   }
+  }
  },
  "Kimpulung Moldovenesk": {
   "en": "Câmpulung Moldovenesc",
@@ -20884,7 +21980,29 @@
   "kod": "ro",
   "lat": 47.53,
   "lon": 25.551,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 650,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "kimpulung-moldovenesk.webp",
+   "autor": "Bukovikingul",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Obcina_Feredeului.JPG",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Câmpulung Moldovenesc is a city in Suceava County, northeastern Romania. It is situated in the historical regions of Bukovina and Moldavia. It was declared a municipality in 1995, along with two other towns in Suceava County, more specifically Fălticeni and Rădăuți. Câmpulung Moldovenesc covers an area of 147 km2 and it was the capital of former Câmpulung County.",
+    "izvor": "https://en.wikipedia.org/wiki/Câmpulung_Moldovenesc"
+   },
+   "sr": {
+    "tekst": "Kampulung Moldovenesk opština je u Rumuniji u okrugu Sučava. Opština se nalazi na nadmorskoj visini od 642 m.",
+    "izvor": "https://sr.wikipedia.org/wiki/Општина_Кампулунг_Молдовенеск_(Сучава)"
+   }
+  }
  },
  "Karansebeš": {
   "en": "Caransebeș",
@@ -20892,7 +22010,29 @@
   "kod": "ro",
   "lat": 45.414,
   "lon": 22.219,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 207,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "karansebes.webp",
+   "autor": "Turbojet",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Caransebes,_Revolutiei_3.jpg",
+   "w": 1200,
+   "h": 853
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Caransebeș is a city in Caraș-Severin County, part of the Banat region in southwestern Romania. One village, Jupa, is administered by the city. The city is located at the confluence of the Timiș River with the Sebeș River, the latter flowing from the Țarcu Mountains. To the west, it is in direct contact with the Banat Hills.",
+    "izvor": "https://en.wikipedia.org/wiki/Caransebeș"
+   },
+   "sr": {
+    "tekst": "Karansebeš grad je i lokalna samouprava u Rumuniji. On se nalazi u zapadnom delu zemlje, u istorijskoj pokrajini Banat. Karansebeš je drugi po važnosti grad županije Karaš-Severin, obuhvata i naselje Župa. U Karansebešu se decenijama nalazi sedište Eparhije karansebeške, eparhije Rumunske pravoslavne crkve za ovaj deo Rumunije, pa je grad važno duhovno središte zapadnog dela države.",
+    "izvor": "https://sr.wikipedia.org/wiki/Карансебеш"
+   }
+  }
  },
  "Sigišoara": {
   "en": "Sighișoara",
@@ -20900,7 +22040,29 @@
   "kod": "ro",
   "lat": 46.22,
   "lon": 24.791,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 430,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "sigisoara.webp",
+   "autor": "Fridolin68",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Casa_cu_cerbi.JPG",
+   "w": 1200,
+   "h": 672
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Sighișoara is a city on the Târnava Mare River in Mureș County, central Romania. It is a popular tourist destination for its well-preserved old town, which is listed by UNESCO as a World Heritage Site since 1999. The town administers seven villages: Angofa, Aurel Vlaicu, Hetiur, Rora, Șoromiclea, Venchi, and Viilor.",
+    "izvor": "https://en.wikipedia.org/wiki/Sighișoara"
+   },
+   "sr": {
+    "tekst": "Šegešvar ili Sigišoara je jedan od sedam poznatih saskih gradova u Rumuniji. On se nalazi u središnjem delu zemlje, u istorijskoj pokrajini Transilvanija, čije je najznačajnije središte Kluž. Staro jezgro Šegešvara je jedno od najočuvanijih srednjovekovnih gradskih jezgara ne samo u Transilvaniji i Rumuniji, nego u celoj srednjoj Evropi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Шегешвар"
+   }
+  }
  },
  "Braila": {
   "en": "Brăila",
@@ -20908,7 +22070,29 @@
   "kod": "ro",
   "lat": 45.269,
   "lon": 27.957,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 16,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "braila.webp",
+   "autor": "Diego Delso",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Teatro_Maria_Filotti,_Braila,_Ruman%C3%ADa,_2016-05-28,_DD_118-120_HDR.jpg",
+   "w": 1200,
+   "h": 566
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Brăila is a city in Muntenia, eastern Romania, a port on the Danube and the capital of Brăila County. The Sud-Est Regional Development Agency is headquartered in the city. The city's current mayor is Viorel Marian Dragomir of the PSD.",
+    "izvor": "https://en.wikipedia.org/wiki/Brăila"
+   },
+   "sr": {
+    "tekst": "Braila grad je u Rumuniji. Ona se nalazi na istoku zemlje, u istorijskoj pokrajini Vlaška. Braila je upravno središte istoimenog okruga Braila. Galac i Braila, kao dva bliska rumunska velegrada, udaljena svega 15ak km, čine dvograđe, poznato kao Kantemir. Ova urbana zona je druga po veličini u državi, posle \"Velikog Bukurešta\".",
+    "izvor": "https://sr.wikipedia.org/wiki/Браила"
+   }
+  }
  },
  "Vladimiresku": {
   "en": "Vladimirescu",
@@ -20916,7 +22100,10 @@
   "kod": "ro",
   "lat": 46.166,
   "lon": 21.408,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 110,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30"
  },
  "Buzau": {
   "en": "Buzău",
@@ -20924,7 +22111,29 @@
   "kod": "ro",
   "lat": 45.15,
   "lon": 26.82,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 96,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "buzau.webp",
+   "autor": "Andrzej Otrębski",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Buzau_ratusz_1.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Buzău is a city in Muntenia, Romania, and the capital of Buzău County. It lies near the right bank of the Buzău River, between the south-eastern curvature of the Carpathian Mountains and the lowlands of the Bărăgan Plain. The city serves as an important economic, transport, and cultural hub in south-eastern Romania.",
+    "izvor": "https://en.wikipedia.org/wiki/Buzău"
+   },
+   "sr": {
+    "tekst": "Buzau ili Buzeu grad je u rumunskoj istorijskoj pokrajini Vlaška i središte istoimenog okruga Buzau. Grad se nalazi u istočnoj polovini središnje Rumunije, na vezi Bukurešta sa rumunskim delom Moldavije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бузау"
+   }
+  }
  },
  "Baile Herkulane": {
   "en": "Băile Herculane",
@@ -20932,7 +22141,29 @@
   "kod": "ro",
   "lat": 44.88,
   "lon": 22.414,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 306,
+  "foto_provera": "2026-12-30",
+  "foto": {
+   "fajl": "baile-herkulane.webp",
+   "autor": "Original uploader was Zamolx at ro.wikipedia",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:B.Herculane_mai_2007.jpg",
+   "w": 1200,
+   "h": 898
+  },
+  "opis_provera": "2026-12-30",
+  "opis": {
+   "en": {
+    "tekst": "Băile Herculane is a spa town in Romanian Banat, in Caraș-Severin County, situated in the valley of the Cerna River, between the Mehedinți Mountains to the east and the Cerna Mountains to the west, elevation 168 m. Its current population is 3,787. The town administers one village, Pecinișca.",
+    "izvor": "https://en.wikipedia.org/wiki/Băile_Herculane"
+   },
+   "sr": {
+    "tekst": "Baile Herkulane je grad i banjsko lečilište u županiji Karaš-Severin u Rumuniji. Grad Baile Herklane obuhvata i naselje Pečiniška.",
+    "izvor": "https://sr.wikipedia.org/wiki/Баиле_Херкулане"
+   }
+  }
  },
  "Arad": {
   "en": "Arad",
@@ -20940,6 +22171,9 @@
   "kod": "ro",
   "lat": 46.186,
   "lon": 21.312,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 109,
+  "foto_provera": "2026-12-30",
+  "opis_provera": "2026-12-30"
  }
 }
