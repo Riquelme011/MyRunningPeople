@@ -14250,7 +14250,51 @@
   "kod": "pe",
   "lat": -12.05,
   "lon": -77.04,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Plaza San Martín",
+    "naziv_en": "San Martin Park",
+    "osm": "way/44364378",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museo Nacional de Arqueología, Antropología e Historia del Perú",
+    "naziv_en": "National Museum of Archaeology, Anthropology and History of Peru",
+    "osm": "node/1932068207",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/lima-museo-nacional-de-arqueologia-antropologia-e-historia-del-peru.webp",
+     "autor": "Mayimbú",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Calle_Antonio_Polo_Pueblo_Libre.jpg"
+    }
+   },
+   {
+    "naziv": "Arco del Barrio Chino",
+    "naziv_en": "Chinatown Gate",
+    "osm": "way/317232859",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museo Larco",
+    "naziv_en": "Larco Herrera Museum",
+    "osm": "way/387071625",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Torre del Reloj Alemana",
+    "naziv_en": "German Tower",
+    "osm": "way/436938479",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Museo de Sitio Huaca Pucllana",
+    "naziv_en": "Huaca Pucllana In-Site Museum",
+    "osm": "node/1932068321",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "lima.webp",
@@ -14272,7 +14316,8 @@
     "tekst": "Lima je glavni i najveći grad Perua. Nalazi se u dolini reka Čiljon, Rimak i Lurin, iznad pacifičke obale u središnjem delu države. Zajedno sa susednim gradom Kaljao, čini jedinstvenu metropolitsku celinu. Grad je osnovao španski konkistador Fransisko Pizaro 18. januara 1535. Tada se grad zvao la Sijudad de los rejas, odnosno Grad kraljeva.",
     "izvor": "https://sr.wikipedia.org/wiki/Лима"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Salcburg": {
   "en": "Salzburg",
@@ -14280,7 +14325,72 @@
   "kod": "at",
   "lat": 47.81,
   "lon": 13.04,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Festung Hohensalzburg",
+    "naziv_en": "Hohensalzburg Fortress",
+    "osm": "way/58379993",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/salcburg-festung-hohensalzburg.webp",
+     "autor": "C.Stadler/Bwag",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Festung_Hohensalzburg.JPG"
+    }
+   },
+   {
+    "naziv": "Salzburger Dom",
+    "naziv_en": "Salzburg Cathedral",
+    "osm": "way/239345806",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/salcburg-salzburger-dom.webp",
+     "autor": "Bede735c",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Salzburg_Cathedral_1.jpg"
+    }
+   },
+   {
+    "naziv": "Schloss Mirabell",
+    "naziv_en": "Mirabell Palace",
+    "osm": "relation/324384",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/salcburg-schloss-mirabell.webp",
+     "autor": "Cezar Suceveanu",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Palatul_Mirabell1.jpg"
+    }
+   },
+   {
+    "naziv": "Mozarts Geburtshaus",
+    "naziv_en": "Mozart's Birthplace",
+    "osm": "way/64132876",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/salcburg-mozarts-geburtshaus.webp",
+     "autor": "Andreas Stiasny",
+     "licenca": "CC BY-SA 3.0 at",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Salzburg,_Getreidegasse_9,_Mozarts_Geburtshaus.jpg"
+    }
+   },
+   {
+    "naziv": "Mirabellgarten",
+    "naziv_en": "Mirabell Garden",
+    "osm": "way/23045464",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Stiftskirche Sankt Peter",
+    "naziv_en": "Stiftskirche Sankt Peter",
+    "osm": "way/80652874",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "salcburg.webp",
@@ -14302,7 +14412,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Салцбург"
    }
   },
-  "visina": 432
+  "visina": 432,
+  "osm_provera": "2026-12-30"
  },
  "Vircburg": {
   "en": "Würzburg",
@@ -14310,7 +14421,57 @@
   "kod": "de",
   "lat": 49.79,
   "lon": 9.95,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Residenz Würzburg",
+    "naziv_en": "Würzburg Residence",
+    "osm": "relation/7074",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/vircburg-residenz-wurzburg.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Residencia,_Wurzburgo,_Alemania,_2025-10-03,_DD_104.jpg"
+    }
+   },
+   {
+    "naziv": "Falkenhaus",
+    "naziv_en": "Falkenhaus",
+    "osm": "way/28412547",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Alte Mainbrücke",
+    "naziv_en": "Old Main Bridge",
+    "osm": "way/165981867",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Frankoniabrunnen",
+    "naziv_en": "Frankoniabrunnen",
+    "osm": "relation/20224931",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Festung Marienberg",
+    "naziv_en": "Marienberg Fortress",
+    "osm": "node/53900352",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/vircburg-festung-marienberg.webp",
+     "autor": "Christian Horvat",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Marienberg_wuerzburg.jpg"
+    }
+   },
+   {
+    "naziv": "Martin-von-Wagner-Museum",
+    "naziv_en": "Martin-von-Wagner-Museum",
+    "osm": "node/1270153660"
+   }
+  ],
   "visina": 219,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -14332,7 +14493,8 @@
     "tekst": "Vircburg opština je u njemačkoj saveznoj državi Bavarska. Posjeduje regionalnu šifru 9663000, NUTS i LOCODE kod. Grad se nalazi na reci Majni. Iznad grada se nalazi tvrđava Marijenberg. Stari most na Majni iz 1473–1543. jedan je od simbola grada. Bivši biskupski dvorac, „Vircburška rezidencija“, je spomenik koji pripada UNESKO-vom kulturnom nasleđu čovečanstva.",
     "izvor": "https://sr.wikipedia.org/wiki/Вирцбург"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Landžou": {
   "en": "Lanzhou",
@@ -14441,7 +14603,72 @@
   "kod": "ca",
   "lat": 45.42,
   "lon": -75.7,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Parliament Hill",
+    "naziv_en": "Parliament Hill",
+    "osm": "node/292324492",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/otava-parliament-hill.webp",
+     "autor": "Wladyslaw",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ottawa_-_ON_-_Stadtansicht.jpg"
+    }
+   },
+   {
+    "naziv": "Centre Block",
+    "naziv_en": "Centre Block",
+    "osm": "way/68588665",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/otava-centre-block.webp",
+     "autor": "Saffron Blaze",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg"
+    }
+   },
+   {
+    "naziv": "Canadian War Museum",
+    "naziv_en": "Canadian War Museum",
+    "osm": "way/103438401",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/otava-canadian-war-museum.webp",
+     "autor": "Harleyd613",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:WarMuseum2022.jpg"
+    }
+   },
+   {
+    "naziv": "Canada Aviation and Space Museum",
+    "naziv_en": "Canada Aviation and Space Museum",
+    "osm": "way/68586489",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Royal Canadian Mint",
+    "naziv_en": "Royal Canadian Mint",
+    "osm": "way/68588512",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Canadian Museum of Nature",
+    "naziv_en": "Canadian Museum of Nature",
+    "osm": "way/223069822",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/otava-canadian-museum-of-nature.webp",
+     "autor": "RealGrouchy",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:CanadianMuseumofNature2010-05-19.JPG"
+    }
+   }
+  ],
   "visina": 72,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -14463,7 +14690,8 @@
     "tekst": "Otava je glavni grad Kanade. Nalazi se u Otavskoj dolini na istoku provincije Ontario, odnosno 400 km istočno od Toronta i 190 km zapadno od Montreala. Reka Otava deli Otavu od grada Gatino na drugoj obali, u provinciji Kvebek. Ova aglomeracija je četvrti grad Kanade po veličini. Gradonačelnik Otave je od novembra 2022. Mark Satklif.",
     "izvor": "https://sr.wikipedia.org/wiki/Отава"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Edinburg": {
   "en": "Edinburgh",
@@ -14501,7 +14729,72 @@
   "kod": "au",
   "lat": -27.47,
   "lon": 153.03,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "The Wheel of Brisbane",
+    "naziv_en": "The Wheel of Brisbane",
+    "osm": "node/2512789117",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Brisbane City Botanic Gardens",
+    "naziv_en": "Brisbane City Botanic Gardens",
+    "osm": "way/4282955",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/brizbejn-brisbane-city-botanic-gardens.webp",
+     "autor": "Original uploader was Lilywatanabe at en.wikipedia",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Alicestreet.jpg"
+    }
+   },
+   {
+    "naziv": "Gas Stripping Tower",
+    "naziv_en": "Gas Stripping Tower",
+    "osm": "node/320411394",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/brizbejn-gas-stripping-tower.webp",
+     "autor": "Chris Olszewski",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gas_Stripping_Tower,_Brisbane_1.jpeg"
+    }
+   },
+   {
+    "naziv": "Chinatown",
+    "naziv_en": "Chinatown",
+    "osm": "node/4524121108",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Streets Beach",
+    "naziv_en": "Streets Beach",
+    "osm": "node/6327912091",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/brizbejn-streets-beach.webp",
+     "autor": "Chris Olszewski",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Streets_Beach_at_South_Bank_Parklands,_Brisbane_03.jpg"
+    }
+   },
+   {
+    "naziv": "Museum of Lands, Mapping and Surveying",
+    "naziv_en": "Museum of Lands, Mapping and Surveying",
+    "osm": "node/8481456849",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/brizbejn-museum-of-lands-mapping-and-surveying.webp",
+     "autor": "Unknown author Unknown author",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Compass_theodolite.jpg"
+    }
+   }
+  ],
   "visina": 9,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -14523,7 +14816,8 @@
     "tekst": "Brizbejn je glavni grad i ujedno najnaseljeniji grad australijske države Kvinslend. On je treći grad u Australiji po broju žitelja. Brizbejn je jedan od najznačajnijih gradova Australije. Nalazi se između ravnice Brizbejnske reke i Velikog okeana, na jugoistoku Kvinslenda.",
     "izvor": "https://sr.wikipedia.org/wiki/Бризбејн"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Astana": {
   "en": "Astana",
@@ -14531,7 +14825,33 @@
   "kod": "kz",
   "lat": 51.17,
   "lon": 71.43,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Bayterek",
+    "naziv_en": "Bayterek",
+    "osm": "way/230401645",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "National Museum of the Republic of Kazakhstan",
+    "naziv_en": "National Museum of the Republic of Kazakhstan",
+    "osm": "node/4894937300",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Mäñgilik El Triumphal Arch",
+    "naziv_en": "Mäñgilik El Triumphal Arch",
+    "osm": "way/549307755",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/astana-mangilik-el-triumphal-arch.webp",
+     "autor": "Post of Kazakhstan",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Stamps_of_Kazakhstan,_2012-32.jpg"
+    }
+   }
+  ],
   "visina": 351,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -14553,7 +14873,8 @@
     "tekst": "Astana, glavni je grad Kazahstana od 1997. godine. Iako se nalazio u srcu Kazahstana, grad dugo nije bio od većeg značaja. Godine 1997. predsednik Nursultan Nazarbajev ga je proglasio za novu prestonicu umesto tadašnjeg grada Almatija. Po tome je Astana drugi grad po veličini u Kazahstanu, posle Almatija.",
     "izvor": "https://sr.wikipedia.org/wiki/Астана"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Kork": {
   "en": "Cork",
@@ -14561,7 +14882,58 @@
   "kod": "ie",
   "lat": 51.9,
   "lon": -8.47,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Stone of Eloquence",
+    "naziv_en": "Stone of Eloquence",
+    "osm": "node/4422000802",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/kork-stone-of-eloquence.webp",
+     "autor": "Srleffler",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:The_Blarney_Stone.jpg"
+    }
+   },
+   {
+    "naziv": "Elizabeth Fort",
+    "naziv_en": "Elizabeth Fort",
+    "osm": "way/54598301",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Ballincollig Castle",
+    "naziv_en": "Ballincollig Castle",
+    "osm": "way/1290816668",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/kork-ballincollig-castle.webp",
+     "autor": "Brendandiamond",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:06_07_Ballincollig_Castle.JPG"
+    }
+   },
+   {
+    "naziv": "Father Matthew",
+    "naziv_en": "Father Matthew",
+    "osm": "node/1813977958",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Thomas Mac Curtain Statue",
+    "naziv_en": "Thomas Mac Curtain Statue",
+    "osm": "node/6113389963",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Terence MacSwiney Statue",
+    "naziv_en": "Terence MacSwiney Statue",
+    "osm": "node/6113389964",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "opis_provera": "2026-12-27",
   "visina": 6,
   "foto_clanci": [
@@ -14578,7 +14950,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:University_College_Cork_-_Quad_during_Eclipse_2015_(16684104050).jpg",
    "w": 1200,
    "h": 900
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Oranjestad": {
   "en": "Oranjestad",
@@ -14586,7 +14959,51 @@
   "kod": "aw",
   "lat": 12.52,
   "lon": -70.03,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Alto Vista Chapel",
+    "naziv_en": "Alto Vista Chapel",
+    "osm": "node/540115823",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/oranjestad-alto-vista-chapel.webp",
+     "autor": "Reg Kennerty",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Chapel_at_Alto_Vista_front_and_right_side.jpg"
+    }
+   },
+   {
+    "naziv": "Sero Jamanota",
+    "naziv_en": "Sero Jamanota",
+    "osm": "node/540217531",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Historical Museum",
+    "naziv_en": "Historical Museum",
+    "osm": "node/1755806903",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "National Archeological Museum Aruba",
+    "naziv_en": "National Archeological Museum Aruba",
+    "osm": "way/368232024",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Sero Cabai",
+    "naziv_en": "Sero Cabai",
+    "osm": "node/1773562177",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Boy Ecury",
+    "naziv_en": "Boy Ecury",
+    "osm": "node/3809107949",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "visina": 7,
   "opis_provera": "2026-12-27",
   "opis": {
@@ -14613,7 +15030,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Mangrove_tree_(Conocarpus_erectus)_at_Eagle_Beach,_Aruba_2019.jpg",
    "w": 1200,
    "h": 822
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Toršavn": {
   "en": "Tórshavn",
@@ -14621,7 +15039,59 @@
   "kod": "fo",
   "lat": 62.01,
   "lon": -6.77,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Norðurlandahúsið",
+    "naziv_en": "Nordic House in the Faroe Islands",
+    "osm": "way/43493030",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/torsavn-norurlandahusi.webp",
+     "autor": "Nordens Hus på Færøerne",
+     "licenca": "CC BY 2.5 dk",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5/dk/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nordens_Hus_pa_Faeroerne.jpg"
+    }
+   },
+   {
+    "naziv": "Listasavn Føroya",
+    "naziv_en": "National Gallery of the Faroe Islands",
+    "osm": "node/4287461193",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Føroya Fornminnisavn",
+    "naziv_en": "Faroese National Heritage",
+    "osm": "way/44619145",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Magnus Cathedral",
+    "naziv_en": "Magnus Cathedral",
+    "osm": "way/493139327",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/torsavn-magnus-cathedral.webp",
+     "autor": "Erik Fløan",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:M%C3%BArurin_%C3%AD_Kirkjub%C3%B8.JPG"
+    }
+   },
+   {
+    "naziv": "Skansin",
+    "naziv_en": "Skansin",
+    "osm": "way/74484321",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/torsavn-skansin.webp",
+     "autor": "Erik Christensen",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:T%C3%B3rshavn.2009.4.jpg"
+    }
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "torsavn.webp",
@@ -14643,7 +15113,8 @@
     "tekst": "Torshavn je glavni grad Farskih Ostrva. Ime u prevodu znači luka Tora, koje je po Norsijskom mitologijom bog groma. Farski parlament, Løgting se nalazi u starom istorijskom Tinganes poluostrvu u Torshavenu. Severozapadno leži planina od 347 m, na jugozapadu planina od 350 m.",
     "izvor": "https://sr.wikipedia.org/wiki/Торсхавн"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "San Dijego": {
   "en": "San Diego",
@@ -14651,7 +15122,86 @@
   "kod": "us",
   "lat": 32.72,
   "lon": -117.16,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "San Diego History Center",
+    "naziv_en": "San Diego History Center",
+    "osm": "node/6579135920",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/san-dijego-san-diego-history-center.webp",
+     "autor": "Rhododendrites",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:San_Diego_History_Center_entrance.jpg"
+    }
+   },
+   {
+    "naziv": "Botanical Building",
+    "naziv_en": "Botanical Building",
+    "osm": "way/25775425",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/san-dijego-botanical-building.webp",
+     "autor": "Christian David",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lily_pond_and_Botanical_Building_among_palms,_Balboa_Park,_San_Diego,_California.jpg"
+    }
+   },
+   {
+    "naziv": "USS Midway Museum",
+    "naziv_en": "USS Midway Museum",
+    "osm": "way/25965018",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/san-dijego-uss-midway-museum.webp",
+     "autor": "preserveamerica.gov",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:USS_Midway_Museum.jpg"
+    }
+   },
+   {
+    "naziv": "San Diego Convention Center",
+    "naziv_en": "San Diego Convention Center",
+    "osm": "way/30929677",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/san-dijego-san-diego-convention-center.webp",
+     "autor": "Sebastian Wallroth",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Downtown_San_Diego_021.jpg"
+    }
+   },
+   {
+    "naziv": "San Diego Museum of Art",
+    "naziv_en": "San Diego Museum of Art",
+    "osm": "node/368174501",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/san-dijego-san-diego-museum-of-art.webp",
+     "autor": "Bernard Gagnon",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:San_Diego_Museum_of_Art_02.jpg"
+    }
+   },
+   {
+    "naziv": "San Diego Model Railroad Museum",
+    "naziv_en": "San Diego Model Railroad Museum",
+    "osm": "node/1458212924",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/san-dijego-san-diego-model-railroad-museum.webp",
+     "autor": "Captmondo",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Facade_of_San_Diego_Model_Railroad_Museum.jpg"
+    }
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "san-dijego.webp",
@@ -14673,7 +15223,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Сан_Дијего"
    }
   },
-  "visina": 17
+  "visina": 17,
+  "osm_provera": "2026-12-30"
  },
  "Vroclav": {
   "en": "Wrocław",
@@ -16132,15 +16683,18 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala Svete Jelisavete",
-    "naziv_en": "St. Elisabeth’s Cathedral"
+    "naziv_en": "St. Elisabeth’s Cathedral",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Glavna ulica",
-    "naziv_en": "Hlavná Street"
+    "naziv_en": "Hlavná Street",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Toranj Svetog Urbana",
-    "naziv_en": "St. Urban’s Tower"
+    "naziv_en": "St. Urban’s Tower",
+    "foto_provera": "2026-12-30"
    }
   ],
   "opis_provera": "2026-12-27",
@@ -16180,19 +16734,37 @@
   "znamenitosti": [
    {
     "naziv": "Arena Spodek",
-    "naziv_en": "Spodek arena"
+    "naziv_en": "Spodek arena",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Rudarsko naselje Nikišovjec",
-    "naziv_en": "Nikiszowiec miners’ district"
+    "naziv_en": "Nikiszowiec miners’ district",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Šleski muzej",
-    "naziv_en": "Silesian Museum"
+    "naziv_en": "Silesian Museum",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/katovice-sleski-muzej.webp",
+     "autor": "Marek Mróz",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Katowice_Muzeum_%C5%9Al%C4%85skie_06.15_006.JPG"
+    }
    },
    {
     "naziv": "Dolina tri jezera",
-    "naziv_en": "Valley of Three Ponds"
+    "naziv_en": "Valley of Three Ponds",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/katovice-dolina-tri-jezera.webp",
+     "autor": "Thepoweroflight",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dolina_Trzech_Staw%C3%B3w.jpg"
+    }
    }
   ],
   "visina": 282,
@@ -20632,19 +21204,30 @@
   "znamenitosti": [
    {
     "naziv": "Duga pijaca i Neptunova fontana",
-    "naziv_en": "Long Market and Neptune’s Fountain"
+    "naziv_en": "Long Market and Neptune’s Fountain",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Stara dizalica u luci",
-    "naziv_en": "The Crane"
+    "naziv_en": "The Crane",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Bazilika Svete Marije",
-    "naziv_en": "St. Mary’s Church"
+    "naziv_en": "St. Mary’s Church",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Muzej Drugog svetskog rata",
-    "naziv_en": "Museum of the Second World War"
+    "naziv_en": "Museum of the Second World War",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/gdanjsk-muzej-drugog-svetskog-rata.webp",
+     "autor": "Adrian Grycuk",
+     "licenca": "CC BY 3.0 pl",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Second_World_War_in_Gda%C5%84sk_2025b.jpg"
+    }
    }
   ],
   "visina": 5,
@@ -20679,11 +21262,13 @@
   "znamenitosti": [
    {
     "naziv": "Palata Branicki",
-    "naziv_en": "Branicki Palace"
+    "naziv_en": "Branicki Palace",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Trg Košćuška",
-    "naziv_en": "Kościuszko Square"
+    "naziv_en": "Kościuszko Square",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 136,
@@ -20778,7 +21363,15 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala u Gnjeznu",
-    "naziv_en": "Gniezno Cathedral"
+    "naziv_en": "Gniezno Cathedral",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/gnjezno-katedrala-u-gnjeznu.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Catedral_de_Gniezno,_Gniezno,_Polonia,_2014-09-20,_DD_45-47_HDR.jpg"
+    }
    }
   ],
   "visina": 116,
@@ -20929,11 +21522,20 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Pardubice",
-    "naziv_en": "Pardubice Castle"
+    "naziv_en": "Pardubice Castle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/pardubice-zamak-pardubice.webp",
+     "autor": "Stanislav Dusík",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Pardubice,_Pern%C5%A1t%C3%BDnsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg"
+    }
    },
    {
     "naziv": "Zelena kapija",
-    "naziv_en": "Green Gate"
+    "naziv_en": "Green Gate",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 223,
@@ -20968,7 +21570,15 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Karlštejn",
-    "naziv_en": "Karlštejn Castle"
+    "naziv_en": "Karlštejn Castle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/karlstejn-zamak-karlstejn.webp",
+     "autor": "Jürgen Regel, Marian…",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Burg_Karlstein_-_Karl%C5%A1tejn_-_panoramio.jpg"
+    }
    }
   ],
   "visina": 346,
@@ -21003,11 +21613,27 @@
   "znamenitosti": [
    {
     "naziv": "Toranj i hotel na Ještedu",
-    "naziv_en": "Ještěd Tower"
+    "naziv_en": "Ještěd Tower",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/liberec-toranj-i-hotel-na-jestedu.webp",
+     "autor": "O. Mejsnar",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Jested_002.JPG"
+    }
    },
    {
     "naziv": "Gradska kuća",
-    "naziv_en": "Liberec Town Hall"
+    "naziv_en": "Liberec Town Hall",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/liberec-gradska-kuca.webp",
+     "autor": "Rawac",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Radnice_Liberec_2005.jpg"
+    }
    }
   ],
   "visina": 385,
@@ -21042,19 +21668,37 @@
   "znamenitosti": [
    {
     "naziv": "Tvrđava Špilberk",
-    "naziv_en": "Špilberk Castle"
+    "naziv_en": "Špilberk Castle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/brno-tvrdjava-spilberk.webp",
+     "autor": "Kirk",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%C5%A0pilberk_(02).jpg"
+    }
    },
    {
     "naziv": "Katedrala Svetog Petra i Pavla",
-    "naziv_en": "Cathedral of St. Peter and Paul"
+    "naziv_en": "Cathedral of St. Peter and Paul",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Vila Tugendhat",
-    "naziv_en": "Villa Tugendhat"
+    "naziv_en": "Villa Tugendhat",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/brno-vila-tugendhat.webp",
+     "autor": "Petr1987",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Vila_Tugendhat_exterior_Dvorak2.JPG"
+    }
    },
    {
     "naziv": "Zelni trg",
-    "naziv_en": "Zelný trh"
+    "naziv_en": "Zelný trh",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 201,
@@ -21086,7 +21730,44 @@
   "kod": "cz",
   "lat": 50.186,
   "lon": 15.042,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "zámek Poděbrady",
+    "naziv_en": "zámek Poděbrady",
+    "osm": "relation/20618582",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Květinové hodiny",
+    "naziv_en": "Květinové hodiny",
+    "osm": "node/3594107162",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Památník obětem světových válek",
+    "naziv_en": "Památník obětem světových válek",
+    "osm": "node/4839613976",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "zámek Křinec",
+    "naziv_en": "zámek Křinec",
+    "osm": "way/35664355",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Zámek Loučeň",
+    "naziv_en": "Zámek Loučeň",
+    "osm": "way/35778561",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Zámek Kovanice",
+    "naziv_en": "Zámek Kovanice",
+    "osm": "way/180294104",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "visina": 185,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21108,7 +21789,8 @@
     "tekst": "Nimburk je grad u srednjočeškom kraju na reci Labi, 45 km istočno od Praga. Istorijsko jezgro grada je gradska spomenička zona.",
     "izvor": "https://sr.wikipedia.org/wiki/Нимбурк"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Karlove Vari": {
   "en": "Karlovy Vary",
@@ -21119,19 +21801,37 @@
   "znamenitosti": [
    {
     "naziv": "Mlinska kolonada",
-    "naziv_en": "Mill Colonnade"
+    "naziv_en": "Mill Colonnade",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/karlove-vari-mlinska-kolonada.webp",
+     "autor": "Bobak Ha'Eri",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:2007-KarlovyVary-MillC-002.jpg"
+    }
    },
    {
     "naziv": "Vrelo, gejzir u centru banje",
-    "naziv_en": "Vřídlo hot spring"
+    "naziv_en": "Vřídlo hot spring",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Vidikovac Dijana",
-    "naziv_en": "Diana Lookout Tower"
+    "naziv_en": "Diana Lookout Tower",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Grand hotel Pup",
-    "naziv_en": "Grandhotel Pupp"
+    "naziv_en": "Grandhotel Pupp",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/karlove-vari-grand-hotel-pup.webp",
+     "autor": "Becherka",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Pupp.jpg"
+    }
    }
   ],
   "visina": 413,
@@ -21198,7 +21898,44 @@
   "kod": "cz",
   "lat": 49.567,
   "lon": 18.413,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kostel svatého Antonína Paduánského",
+    "naziv_en": "Kostel svatého Antonína Paduánského",
+    "osm": "way/148863286",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Srub Petra Bezruče",
+    "naziv_en": "Srub Petra Bezruče",
+    "osm": "node/792014862",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Sloup se sochou P. Marie Karmelské",
+    "naziv_en": "Sloup se sochou P. Marie Karmelské",
+    "osm": "node/3769753442",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Koryto řeky Ostravice",
+    "naziv_en": "Koryto řeky Ostravice",
+    "osm": "node/4295979658",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Kožané město",
+    "naziv_en": "Kožané město",
+    "osm": "node/7837723753",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "kaple Cyrilka",
+    "naziv_en": "kaple Cyrilka",
+    "osm": "way/34214534",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "visina": 663,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21220,7 +21957,8 @@
     "tekst": "Malenovice je naseljeno mjesto sa administrativnim statusom seoske opštine u okrugu Fridek-Mistek, u Moravsko-Šleskom kraju, Češka Republika.",
     "izvor": "https://sr.wikipedia.org/wiki/Маленовице"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Plzenj": {
   "en": "Plzeň",
@@ -21231,15 +21969,18 @@
   "znamenitosti": [
    {
     "naziv": "Pivara Pilsner Urquell",
-    "naziv_en": "Pilsner Urquell Brewery"
+    "naziv_en": "Pilsner Urquell Brewery",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Katedrala Svetog Vartolomeja",
-    "naziv_en": "St. Bartholomew’s Cathedral"
+    "naziv_en": "St. Bartholomew’s Cathedral",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Velika sinagoga",
-    "naziv_en": "Great Synagogue"
+    "naziv_en": "Great Synagogue",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 317,
@@ -21350,15 +22091,25 @@
   "znamenitosti": [
    {
     "naziv": "Donje Vitkovice, stara železara",
-    "naziv_en": "Lower Vítkovice"
+    "naziv_en": "Lower Vítkovice",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/ostrava-donje-vitkovice-stara-zelezara.webp",
+     "autor": "Kenyh",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gong_Vitkovice_Ostrava_2013_4422.JPG"
+    }
    },
    {
     "naziv": "Halda Ema",
-    "naziv_en": "Ema slag heap"
+    "naziv_en": "Ema slag heap",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Vidikovac na Novoj gradskoj kući",
-    "naziv_en": "New City Hall viewing tower"
+    "naziv_en": "New City Hall viewing tower",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 211,
@@ -21423,7 +22174,15 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Střekov",
-    "naziv_en": "Střekov Castle"
+    "naziv_en": "Střekov Castle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/usti-na-labi-zamak-strekov.webp",
+     "autor": "ProfessorX",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Schreckenstein_St%C5%99ekov_(castle).jpg"
+    }
    }
   ],
   "visina": 198,
@@ -21449,11 +22208,13 @@
   "znamenitosti": [
    {
     "naziv": "Bela kula",
-    "naziv_en": "White Tower"
+    "naziv_en": "White Tower",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Katedrala Svetog Duha",
-    "naziv_en": "Cathedral of the Holy Spirit"
+    "naziv_en": "Cathedral of the Holy Spirit",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 233,
@@ -21488,11 +22249,20 @@
   "znamenitosti": [
    {
     "naziv": "Dvorac Lednice",
-    "naziv_en": "Lednice Castle"
+    "naziv_en": "Lednice Castle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/lednice-dvorac-lednice.webp",
+     "autor": "Lednice (Eisgrub) - zámek.JPG : Marcin Szala Před zámkem Val",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lednice%E2%80%93Valtice_Cultural_Landscape_Montage_II.jpg"
+    }
    },
    {
     "naziv": "Minaret u parku",
-    "naziv_en": "Lednice Minaret"
+    "naziv_en": "Lednice Minaret",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 172,
@@ -21562,7 +22332,20 @@
   "kod": "sk",
   "lat": 48.119,
   "lon": 17.749,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Renesančný kaštieľ",
+    "naziv_en": "Renesančný kaštieľ",
+    "osm": "way/59157067",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Neogotický kaštieľ",
+    "naziv_en": "Neogotický kaštieľ",
+    "osm": "way/59157276",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "visina": 110,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -21575,7 +22358,8 @@
     "tekst": "Hornje Salibi naseljeno je mjesto sa administrativnim statusom seoske opštine u okrugu Galanta, u Trnavskom kraju, Slovačka Republika.",
     "izvor": "https://sr.wikipedia.org/wiki/Хорње_Салиби"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Banska Bistrica": {
   "en": "Banská Bystrica",
@@ -21586,11 +22370,13 @@
   "znamenitosti": [
    {
     "naziv": "Trg Slovačkog narodnog ustanka",
-    "naziv_en": "SNP Square"
+    "naziv_en": "SNP Square",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Muzej Slovačkog narodnog ustanka",
-    "naziv_en": "Museum of the Slovak National Uprising"
+    "naziv_en": "Museum of the Slovak National Uprising",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 356,
@@ -21625,7 +22411,15 @@
   "znamenitosti": [
    {
     "naziv": "Trenčinski zamak",
-    "naziv_en": "Trenčín Castle"
+    "naziv_en": "Trenčín Castle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/trencin-trencinski-zamak.webp",
+     "autor": "Ingo Mehling",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Trencin_Castle_030.jpg"
+    }
    }
   ],
   "visina": 303,
@@ -21660,7 +22454,15 @@
   "znamenitosti": [
    {
     "naziv": "Njitranski zamak",
-    "naziv_en": "Nitra Castle"
+    "naziv_en": "Nitra Castle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/njitra-njitranski-zamak.webp",
+     "autor": "Xmetov",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nitriansky_hrad.jpg"
+    }
    }
   ],
   "visina": 141,
@@ -21937,7 +22739,8 @@
   "znamenitosti": [],
   "visina": 172,
   "foto_provera": "2026-12-30",
-  "opis_provera": "2026-12-30"
+  "opis_provera": "2026-12-30",
+  "osm_provera": "2026-12-30"
  },
  "Petrovaselo": {
   "en": "Petrovaselo",
@@ -21945,7 +22748,20 @@
   "kod": "ro",
   "lat": 45.823,
   "lon": 21.516,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Biserica de lemn din Lucareț",
+    "naziv_en": "The Wooden Church of Lucareț",
+    "osm": "way/1531568711",
+    "foto_provera": "2026-12-30"
+   },
+   {
+    "naziv": "Parcul dendrologic Bazoș",
+    "naziv_en": "Bazoș Arboretum",
+    "osm": "relation/14185426",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "visina": 132,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -21967,7 +22783,8 @@
     "tekst": "Rekaš grad je i lokalna samouprava, koja pripada županiji Timiš u Republici Rumuniji. Grad Rekaš obuhvata i naseljena mesta Bazoš, Izvin, Nadaš, Petrovo Selo, Stančevo i Hrnjakovo.",
     "izvor": "https://sr.wikipedia.org/wiki/Рекаш"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Jaši": {
   "en": "Iași",
@@ -21978,15 +22795,32 @@
   "znamenitosti": [
    {
     "naziv": "Palata kulture",
-    "naziv_en": "Palace of Culture"
+    "naziv_en": "Palace of Culture",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Manastir Sveta tri jerarha",
-    "naziv_en": "Trei Ierarhi Monastery"
+    "naziv_en": "Trei Ierarhi Monastery",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/jasi-manastir-sveta-tri-jerarha.webp",
+     "autor": "Loraine",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Three_Hierarchs_Iasi3.jpg"
+    }
    },
    {
     "naziv": "Park Kopou",
-    "naziv_en": "Copou Park"
+    "naziv_en": "Copou Park",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/jasi-park-kopou.webp",
+     "autor": "Editura Horovitz, România",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Copou_Park_(archival_image).jpg"
+    }
    }
   ],
   "visina": 40,
@@ -22021,11 +22855,13 @@
   "znamenitosti": [
    {
     "naziv": "Palata kulture",
-    "naziv_en": "Palace of Culture"
+    "naziv_en": "Palace of Culture",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Tvrđava",
-    "naziv_en": "Târgu Mureș Citadel"
+    "naziv_en": "Târgu Mureș Citadel",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 323,
@@ -22060,19 +22896,37 @@
   "znamenitosti": [
    {
     "naziv": "Veliki trg",
-    "naziv_en": "Large Square"
+    "naziv_en": "Large Square",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Most lažova",
-    "naziv_en": "Bridge of Lies"
+    "naziv_en": "Bridge of Lies",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/sibinj-most-lazova.webp",
+     "autor": "Andrei Stroe",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:RO_SB_Bridge_of_Lies_02.jpg"
+    }
    },
    {
     "naziv": "Muzej Brukental",
-    "naziv_en": "Brukenthal Museum"
+    "naziv_en": "Brukenthal Museum",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/sibinj-muzej-brukental.webp",
+     "autor": "7castle",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Brukenthal-sibiu.jpg"
+    }
    },
    {
     "naziv": "Muzej na otvorenom ASTRA",
-    "naziv_en": "ASTRA Open Air Museum"
+    "naziv_en": "ASTRA Open Air Museum",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 410,
@@ -22107,7 +22961,15 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Bran",
-    "naziv_en": "Bran Castle"
+    "naziv_en": "Bran Castle",
+    "foto_provera": "2026-12-30",
+    "foto": {
+     "fajl": "znam/bran-zamak-bran.webp",
+     "autor": "Dobre Cezar",
+     "licenca": "CC BY-SA 3.0 ro",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/ro/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Castelul_Bran2.jpg"
+    }
    }
   ],
   "visina": 814,
@@ -22180,7 +23042,14 @@
   "kod": "ro",
   "lat": 47.741,
   "lon": 26.666,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Casa Memorială Nicolae Iorga",
+    "naziv_en": "Casa Memorială Nicolae Iorga",
+    "osm": "way/683661879",
+    "foto_provera": "2026-12-30"
+   }
+  ],
   "visina": 155,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -22202,7 +23071,8 @@
     "tekst": "Botošani ili Botošanj grad je u Rumuniji. Nalazi se na krajnjem severoistoku zemlje, u istorijskoj pokrajini Moldavija. Botošani je upravno središte istoimenog okruga Botošani.",
     "izvor": "https://sr.wikipedia.org/wiki/Ботошани"
    }
-  }
+  },
+  "osm_provera": "2026-12-30"
  },
  "Kimpulung Moldovenesk": {
   "en": "Câmpulung Moldovenesc",
@@ -22273,11 +23143,13 @@
   "znamenitosti": [
    {
     "naziv": "Toranj sa satom",
-    "naziv_en": "Clock Tower"
+    "naziv_en": "Clock Tower",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Stari grad",
-    "naziv_en": "Historic Centre"
+    "naziv_en": "Historic Centre",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 430,
@@ -22383,11 +23255,13 @@
   "znamenitosti": [
    {
     "naziv": "Neptunove terme",
-    "naziv_en": "Neptune Baths"
+    "naziv_en": "Neptune Baths",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Herkulova statua",
-    "naziv_en": "Statue of Hercules"
+    "naziv_en": "Statue of Hercules",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 306,
@@ -22422,11 +23296,13 @@
   "znamenitosti": [
    {
     "naziv": "Gradska kuća",
-    "naziv_en": "Arad City Hall"
+    "naziv_en": "Arad City Hall",
+    "foto_provera": "2026-12-30"
    },
    {
     "naziv": "Tvrđava u Aradu",
-    "naziv_en": "Arad Fortress"
+    "naziv_en": "Arad Fortress",
+    "foto_provera": "2026-12-30"
    }
   ],
   "visina": 109,
