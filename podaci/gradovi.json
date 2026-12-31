@@ -24516,7 +24516,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Тисакечке"
    }
   },
-  "visina": 83
+  "visina": 83,
+  "osm_provera": "2026-12-31"
  },
  "Cegled": {
   "en": "Cegléd",
@@ -25071,7 +25072,44 @@
   "kod": "hu",
   "lat": 46.807,
   "lon": 17.514,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Rózsakő",
+    "naziv_en": "Rózsakő",
+    "osm": "node/2536607413",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Tördemici kilátó",
+    "naziv_en": "Tördemici kilátó",
+    "osm": "node/750019338",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Egry József kilátóhely",
+    "naziv_en": "Egry József kilátóhely",
+    "osm": "node/750019449",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Eötvös Károly kilátó",
+    "naziv_en": "Eötvös Károly kilátó",
+    "osm": "node/1110135357",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Szentbékkállai kőtenger",
+    "naziv_en": "Szentbékkállai kőtenger",
+    "osm": "node/1110135867",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kilátópont",
+    "naziv_en": "Kilátópont",
+    "osm": "node/1163525716",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 105,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -25093,7 +25131,8 @@
     "tekst": "Badačonjtomaj grad je u zapadnoj Mađarskoj. Badačonjtomaj je grad u okviru županije Vesprem. Na teritoriji naselja nalazi se planina Badačonj, koju čine i centar Tomaj i naselje Badačonj, kao i naselje Badačonj koje je najvećim delom sastavljeno od objekata za odmor. Badačonjtomaj je status grada dobio 1. jula 2004. godine.",
     "izvor": "https://sr.wikipedia.org/wiki/Бадачоњтомај"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Mađaregređ": {
   "en": "Magyaregregy",
@@ -27409,7 +27448,44 @@
   "kod": "ch",
   "lat": 47.499,
   "lon": 8.724,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Uhrenmuseum Winterthur",
+    "naziv_en": "Uhrenmuseum Winterthur",
+    "osm": "node/295862674",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Chöpfi",
+    "naziv_en": "Chöpfi",
+    "osm": "node/299523633",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Rathaus",
+    "naziv_en": "Rathaus",
+    "osm": "node/568433501",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Burgruine Moosburg",
+    "naziv_en": "Burgruine Moosburg",
+    "osm": "node/699050152",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gewerbemuseum",
+    "naziv_en": "Gewerbemuseum",
+    "osm": "node/1581271912",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kunst Museum Winterthur / Beim Stadthaus",
+    "naziv_en": "Kunst Museum Winterthur / Beim Stadthaus",
+    "osm": "node/1581271916",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "vinterthur.webp",
@@ -27431,7 +27507,8 @@
     "tekst": "Vintertur je šesti po veličini grad u Švajcarskoj. Grad pripada kantonu Cirih i po veličini je odmah iza sedišta kantona, grada Ciriha. Po tome je Vintertur najveći grad u državi bez položaja središta kantona. Okrug Vintertur se sastoji od 13 opština. Vintertur je važan industrijski grad ne samo za kanton Ciriha nego i za celu Švajcarsku.",
     "izvor": "https://sr.wikipedia.org/wiki/Винтертур"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Grengiols": {
   "en": "Grengiols",
@@ -33189,7 +33266,58 @@
   "kod": "ie",
   "lat": 53.117,
   "lon": -9.149,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tobercornan",
+    "naziv_en": "Tobercornan",
+    "osm": "way/851774473",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Newtown Castle",
+    "naziv_en": "Newtown Castle",
+    "osm": "way/902784488",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Poulnabrone Dolmen",
+    "naziv_en": "Poulnabrone Dolmen",
+    "osm": "way/1133813321",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/balivon-poulnabrone-dolmen.webp",
+     "autor": "User Kglavin on en.wikipedia",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Paulnabrone.jpg"
+    }
+   },
+   {
+    "naziv": "Caherdooneerish",
+    "naziv_en": "Caherdooneerish",
+    "osm": "way/295227233",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gleninagh Castle",
+    "naziv_en": "Gleninagh Castle",
+    "osm": "way/320498426",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/balivon-gleninagh-castle.webp",
+     "autor": "PDphoto.org",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:GleninaghCastle-Ireland-14.06.2002.jpg"
+    }
+   },
+   {
+    "naziv": "Caisléan Muicinis Nua",
+    "naziv_en": "Shanmuckinish Castle",
+    "osm": "way/949532317",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 15,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -33207,7 +33335,8 @@
     "tekst": "Ballyvaughan or Ballyvaghan is a small harbour village in County Clare, Ireland. It is on the N67 road on the south shores of Galway Bay, in the northwest corner of The Burren. This position on the coast road and the close proximity to many of the area's sights has turned the village into a local center of tourism.",
     "izvor": "https://en.wikipedia.org/wiki/Ballyvaughan"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Trali": {
   "en": "Tralee",
@@ -35655,7 +35784,32 @@
   "kod": "pl",
   "lat": 49.674,
   "lon": 20.08,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Muzeum Biograficzne Władysława Orkana \"Orkanówka\" w Porębie Wielkiej",
+    "naziv_en": "Muzeum Biograficzne Władysława Orkana \"Orkanówka\" w Porębie Wielkiej",
+    "osm": "node/1298879482",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "pomnik ku czci żołnierzy 24 Pułku Ułanów poległych w 1939 r.",
+    "naziv_en": "pomnik ku czci żołnierzy 24 Pułku Ułanów poległych w 1939 r.",
+    "osm": "node/3982706815",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Polana Surówki",
+    "naziv_en": "Polana Surówki",
+    "osm": "node/5747011437",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kościół zabytkowy pw. św. Marii Magdaleny",
+    "naziv_en": "Kościół zabytkowy pw. św. Marii Magdaleny",
+    "osm": "way/344093726",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 424,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -35677,7 +35831,8 @@
     "tekst": "Mšana Dolna je grad u Poljskoj u Vojvodstvu Malopoljskom u Povjatu limanovskom.",
     "izvor": "https://sr.wikipedia.org/wiki/Мшана_Долна"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Torunj": {
   "en": "Toruń",
@@ -35763,7 +35918,39 @@
   "kod": "pl",
   "lat": 49.212,
   "lon": 22.328,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Majdan",
+    "naziv_en": "Majdan",
+    "osm": "node/1406352358",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Balnica",
+    "naziv_en": "Balnica",
+    "osm": "node/4326755961",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/cisna-balnica.webp",
+     "autor": "dzidek",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bieszczady_Balnica_-_panoramio.jpg"
+    }
+   },
+   {
+    "naziv": "Wieża widokowa „Szczerbanówka”",
+    "naziv_en": "Wieża widokowa „Szczerbanówka”",
+    "osm": "node/2991603452",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Cerkiew pw. Świętego Męczennicy Paraskewii",
+    "naziv_en": "Cerkiew pw. Świętego Męczennicy Paraskewii",
+    "osm": "way/285945413",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 631,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -35781,7 +35968,8 @@
     "tekst": "Cisna is a village located in the administrative district of Gmina Cisna in Lesko County, in the Podkarpackie Voivodeship of south-eastern Poland.",
     "izvor": "https://en.wikipedia.org/wiki/Cisna"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Bidgošč": {
   "en": "Bydgoszcz",
@@ -38148,7 +38336,44 @@
   "kod": "fr",
   "lat": 46.497,
   "lon": -1.783,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Musée de l'abbaye Sainte-Croix",
+    "naziv_en": "Musée de l'abbaye Sainte-Croix",
+    "osm": "node/1793366945",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Menhir dit La Conche-Verte",
+    "naziv_en": "Menhir dit La Conche-Verte",
+    "osm": "node/2850251305",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Menhir dit La Minche du Diable",
+    "naziv_en": "Menhir dit La Minche du Diable",
+    "osm": "node/4011892714",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Les Pierres Jumelles",
+    "naziv_en": "Les Pierres Jumelles",
+    "osm": "node/4884219536",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Villa \"Sans Souci\"",
+    "naziv_en": "Villa \"Sans Souci\"",
+    "osm": "node/5489488094",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château de Pierre-Levée",
+    "naziv_en": "Château de Pierre-Levée",
+    "osm": "way/108919910",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 6,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -38166,7 +38391,8 @@
     "tekst": "Les Sables-d'Olonne is a seaside resort and port on the Atlantic coast of Western France, best known as the starting and finishing point of the round the world Vendée Globe yacht race. A subprefecture of the Vendée department, Pays de la Loire, administratively it is a commune, Vendée's second most populated after La Roche-sur-Yon.",
     "izvor": "https://en.wikipedia.org/wiki/Les_Sables-d'Olonne"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Bulonj na Moru": {
   "en": "Boulogne-sur-Mer",
@@ -39156,7 +39382,26 @@
   "kod": "fr",
   "lat": 45.623,
   "lon": -1.028,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Villa Hélianthe",
+    "naziv_en": "Villa Hélianthe",
+    "osm": "way/72967154",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée de Royan",
+    "naziv_en": "Musée de Royan",
+    "osm": "way/72969737",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château de la Rigaudière",
+    "naziv_en": "Château de la Rigaudière",
+    "osm": "way/100755939",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 0,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -39178,7 +39423,8 @@
     "tekst": "Roajan grad je u južnoj Francuskoj u regionu Poatu-Šarant, u departmanu Primorski Šarant. Nalazi se 65 kilometara jugoistočno od La Rošela.",
     "izvor": "https://sr.wikipedia.org/wiki/Роајан"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Vilar de Lans": {
   "en": "Villard-de-Lans",
