@@ -338,3 +338,9 @@ def test_novogodisnji_izgled():
     strane = sajt.napravi(date(2027, 1, 1))[1]
     assert "Srećna Nova 2027!" in strane[""] and "Happy New Year 2027!" in strane["en/"]
     assert "cestitka" in sajt.napravi(date(2027, 1, 7))[1][""] and "cestitka" not in sajt.napravi(date(2027, 1, 8))[1][""]             # posle praznika ga nema
+
+def test_destinacije():
+    s = sajt.napravi(date(2026, 12, 26))[1]
+    for p, pocetna, dugme in (("destinacije/", "", "/destinacije/"), ("en/destinations/", "en/", "/en/destinations/")):
+        assert s[p].count('class="kartica"') > 300 and f'href="{dugme}"' in s[pocetna]
+    assert "Koloseum" in s["destinacije/"] and "Colosseum" in s["en/destinations/"]

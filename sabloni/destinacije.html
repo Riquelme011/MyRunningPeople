@@ -1,0 +1,10 @@
+{% extends osnova %}{% block glavno %}<section class="staza mala"><div><h1>{{ _('Ne trčiš? Nema veze.') }}</h1><p>{{ _('Iskoristi sajt za put. Izaberi grad i vidi šta da obiđeš, kakvo je vreme kroz godinu, gde da spavaš i gde da jedeš.') }}</p></div><svg class="crtez" aria-hidden="true"><use href="#s-mapa"/></svg></section>
+<section class="uzak" id="destinacije"><div class="dest-traka"><label>{{ _('Traži') }}<input type="search" id="dest-trazi" placeholder="{{ _('Grad, država ili znamenitost') }}" autocomplete="off"></label>
+<div class="brzo" role="group" aria-label="{{ _('Deo sveta') }}">{% for k, n in delovi_sveta %}<button type="button" data-dest="{{ k }}" aria-pressed="{{ 'false' if k else 'true' }}">{{ _(n) }}</button>{% endfor %}</div></div>
+<p class="tiho" id="dest-broj" aria-live="polite">{{ _('Broj destinacija: %s', gradovi|length) }}</p>
+<div class="clanci dest">{% for g in gradovi %}<a class="kartica" href="{{ u(g.put) }}" data-deo="{{ g.deo }}" data-tekst="{{ g.trazi }}"{% if loop.index > 24 %} hidden{% endif %}>{% if g.slika %}<img src="{{ g.slika|mala }}" alt="" width="480" height="320" loading="lazy">{% else %}<svg class="plocica t-blog" aria-hidden="true"><use href="#s-mapa"/></svg>{% endif %}<strong>{{ g.mesto }}</strong><small>{{ g.drz }}</small><span>{{ g.znam|join(', ') }}</span></a>{% endfor %}</div>
+<p class="prazno" id="dest-prazno" hidden>{{ _('Nema takvog mesta. Probaj kraće ili izaberi drugi deo sveta.') }}</p>
+<p><button type="button" class="dugme obris" id="dest-jos" hidden>{{ _('Prikaži još') }}</button></p>
+<p class="sitno">{{ _('Autor svake fotografije piše na strani tog grada.') }}</p></section>
+<section class="uzak"><h2>{{ _('A možda ipak istrčiš nešto?') }}</h2><p>{{ _('Svako od ovih mesta ima bar jednu trku. Vodi društvo: jedni trče, drugi obilaze grad.') }}</p><p><a class="dugme" href="{{ u() }}">{{ _('Otvori kalendar') }}</a></p></section>
+<script src="/destinacije.js" defer></script>{% endblock %}

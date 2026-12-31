@@ -18,8 +18,11 @@ const DRZ={rs:'Srbija',hr:'Hrvatska',si:'Slovenija',ba:'Bosna i Hercegovina',me:
 const el=(ime,o={},...d)=>{const e=document.createElement(ime);Object.assign(e,o);e.append(...d);return e};
 // pregledač nekad prikazuje mesec pre dana, pa ispod polja piše ceo datum rečima
 const recima=i=>{const m=el('small',{className:'recima'}),f=()=>{const d=i.value&&new Date(i.value+'T12:00:00Z');m.textContent=d&&!isNaN(d)?['nedelja','ponedeljak','utorak','sreda','četvrtak','petak','subota'][d.getUTCDay()]+`, ${d.getUTCDate()}. ${['januar','februar','mart','april','maj','jun','jul','avgust','septembar','oktobar','novembar','decembar'][d.getUTCMonth()]} ${d.getUTCFullYear()}.`:''};m.setAttribute('aria-live','polite');i.addEventListener('input',f);f();return m};
-function crtajTrke(){const c=trke.filter(t=>!t.odobreno).length,m=$('#trke');$('#trke-broj').textContent=trke.length?`Čeka odobrenje: ${c}. Odobreno: ${trke.length-c}.`:'Još nema prijavljenih trka.';m.replaceChildren();
- for(const t of[...trke].sort((a,b)=>a.odobreno-b.odobreno)){const f=el('form',{className:'obrazac',noValidate:true}),P={};
+// ono što je odobreno stoji sklopljeno u padajućem meniju, pa na spisku ostaje samo što čeka
+function odobreno(m,ime){const bilo=m.querySelector('.odobreno')?.open,kut=el('div'),n=el('span'),d=el('details',{className:'odobreno',open:!!bilo},el('summary',{},ime+' ',n),kut);
+ return{dodaj(t,opis,f){if(!t.odobreno){m.append(el('div',{className:'prijavljena'},f));return}kut.append(el('details',{},el('summary',{},el('strong',{},t.naziv||t.naslov),opis?` ${opis}`:''),el('div',{className:'prijavljena'},f)));n.textContent=`(${kut.children.length})`},kraj(){if(kut.children.length)m.append(d)}}}
+function crtajTrke(){const c=trke.filter(t=>!t.odobreno).length,m=$('#trke');$('#trke-broj').textContent=trke.length?`Čeka odobrenje: ${c}. Odobreno: ${trke.length-c}.`:'Još nema prijavljenih trka.';const od=odobreno(m,'Odobrene trke');m.replaceChildren();
+ for(const t of[...trke].sort((a,b)=>a.odobreno-b.odobreno||(a.datum<b.datum?-1:1))){const f=el('form',{className:'obrazac',noValidate:true}),P={};
   const polje=(k,ime,o)=>{P[k]=el('input',{value:t[k]??'',...o});f.append(el('label',{},ime,P[k]));if(o?.type==='date')P[k].after(recima(P[k]))};
   polje('naziv','Naziv',{maxLength:100});polje('datum','Datum',{type:'date'});polje('vreme','Start',{type:'time'});polje('grad','Grad (kao u kalendaru, npr. Beograd)',{maxLength:60});
   P.drzava=el('select');for(const k in DRZ)P.drzava.append(el('option',{value:k,selected:k===t.drzava},DRZ[k]));f.append(el('label',{},'Država',P.drzava));
@@ -30,7 +33,7 @@ function crtajTrke(){const c=trke.filter(t=>!t.odobreno).length,m=$('#trke');$('
   const l=/^https?:\/\//i.test(t.link)?el('a',{href:t.link,target:'_blank',rel:'noopener noreferrer'},'Otvori link'):'';f.append(el('div',{className:'red-dugmadi'},da,ne,l,t.odobreno?'Odobreno':''),st);
   f.onsubmit=async e=>{e.preventDefault();da.disabled=true;try{const x={id:t.id};for(const k in P)x[k]=P[k].value;const o=await zovi('POST',x,TR);Object.assign(t,o.trka,{odobreno:true,mejl:''});por.textContent=`Odobreno: ${t.naziv}. U kalendaru je sledećeg jutra.`;crtajTrke()}catch(x){st.textContent=x.message;da.disabled=false}};
   ne.onclick=async()=>{if(!confirm(`Obrisati trku ${t.naziv}?`))return;try{await zovi('DELETE',{id:t.id},TR);trke=trke.filter(x=>x!==t);por.textContent='Obrisano.';crtajTrke();crtajNovu()}catch(x){st.textContent=x.message}};
-  m.append(el('div',{className:'prijavljena'},f))}}
+  od.dodaj(t,[t.grad,bezDatuma(t.datum)].filter(Boolean).join(', '),f)}od.kraj()}
 
 // ---------- vlasnik sam dodaje trku ili datum
 // Da li trka već postoji: isti koren neke prepoznatljive reči iz naziva („Zrenjaninski“ i „Zrenjanin“), ili isto mesto u isto vreme.
@@ -79,7 +82,7 @@ function crtajDopune(){const po=Object.fromEntries(sveTrke.map(t=>[t.slug,t])),q
 $('#dopune-trazi').oninput=()=>{dopVidi=10;crtajDopune()};$('#nepotpune-jos').onclick=()=>{dopVidi+=20;crtajDopune()};
 
 // ---------- priče trkača
-function crtajPrice(){const c=price.filter(t=>!t.odobreno).length,m=$('#price');$('#price-broj').textContent=price.length?`Čeka odobrenje: ${c}. Objavljeno: ${price.length-c}.`:'Još nema poslatih priča.';m.replaceChildren();
+function crtajPrice(){const c=price.filter(t=>!t.odobreno).length,m=$('#price');$('#price-broj').textContent=price.length?`Čeka odobrenje: ${c}. Objavljeno: ${price.length-c}.`:'Još nema poslatih priča.';const od=odobreno(m,'Objavljene priče');m.replaceChildren();
  for(const t of[...price].sort((a,b)=>a.odobreno-b.odobreno)){const f=el('form',{className:'obrazac',noValidate:true}),P={};let fotke=[...t.fotke];
   const polje=(k,ime,o,vrsta='input')=>{P[k]=el(vrsta,{value:t[k]??'',...o});f.append(el('label',{className:o.ceo?'ceo':''},ime,P[k]))};
   polje('naslov','Naslov',{maxLength:90,ceo:1});polje('ime','Potpis',{maxLength:60});polje('instagram','Instagram',{maxLength:40});polje('strava','Trčanje na Stravi (link)',{maxLength:200,ceo:1});if(/^https:\/\/(www\.strava\.com|strava\.app\.link)\//.test(t.strava||''))f.append(el('p',{className:'ceo'},el('a',{href:t.strava,target:'_blank',rel:'noopener'},'Otvori i proveri da li je to ta trka')));polje('trka','Trka',{maxLength:80});polje('grad','Grad (kao u kalendaru)',{maxLength:60});polje('tekst','Tekst',{rows:12,maxLength:8000,ceo:1},'textarea');
@@ -92,16 +95,16 @@ function crtajPrice(){const c=price.filter(t=>!t.odobreno).length,m=$('#price');
   const da=el('button',{className:'dugme'},t.odobreno?'Sačuvaj izmene':'Odobri i objavi'),ne=el('button',{type:'button',className:'dugme obris'},'Obriši'),st=el('p',{className:'poruka'});st.setAttribute('role','status');f.append(el('div',{className:'red-dugmadi'},da,ne,t.odobreno?'Objavljeno':''),st);
   f.onsubmit=async e=>{e.preventDefault();da.disabled=true;try{const x={id:t.id,fotke};for(const k in P)x[k]=P[k].value;x.saveti={};for(const k in S)x.saveti[k]=S[k].value;x.javi=!t.odobreno&&javi.checked;const o=await zovi('POST',x,PR);Object.assign(t,o.prica,{odobreno:true});por.textContent=`Odobreno: ${t.naslov}. Na sajtu je sledećeg jutra.${o.javljeno?' Autoru stiže mejl sutra u podne.':o.javljeno===false?' Mejl autoru nije poslat, javi mu ručno.':''}`;crtajPrice()}catch(x){st.textContent=x.message;da.disabled=false}};
   ne.onclick=async()=>{if(!confirm(`Obrisati priču ${t.naslov}, zajedno sa slikama?`))return;try{await zovi('DELETE',{id:t.id},PR);price=price.filter(x=>x!==t);por.textContent='Obrisano. Ako je bila objavljena, sa sajta nestaje sledećeg jutra.';crtajPrice()}catch(x){st.textContent=x.message}};
-  m.append(el('div',{className:'prijavljena'},f))}}
+  od.dodaj(t,t.ime||'',f)}od.kraj()}
 
 // ---------- ekipe za trčanje
-function crtajEkipe(){const c=ekipe.filter(t=>!t.odobreno).length,m=$('#ekipe');$('#ekipe-broj').textContent=ekipe.length?`Čeka odobrenje: ${c}. Odobreno: ${ekipe.length-c}.`:'Još nema prijavljenih ekipa.';m.replaceChildren();
+function crtajEkipe(){const c=ekipe.filter(t=>!t.odobreno).length,m=$('#ekipe');$('#ekipe-broj').textContent=ekipe.length?`Čeka odobrenje: ${c}. Odobreno: ${ekipe.length-c}.`:'Još nema prijavljenih ekipa.';const od=odobreno(m,'Odobrene ekipe');m.replaceChildren();
  for(const t of[...ekipe].sort((a,b)=>a.odobreno-b.odobreno)){const f=el('form',{className:'obrazac',noValidate:true}),P={},polje=(k,ime,o,v='input')=>{P[k]=el(v,{value:t[k]??'',...o});f.append(el('label',{className:o.ceo?'ceo':''},ime,P[k]))};
   polje('naziv','Naziv',{maxLength:70,ceo:1});polje('grad','Grad',{maxLength:60});P.drzava=el('select');for(const k of['rs','hr','si','ba','me','mk'])P.drzava.append(el('option',{value:k,selected:k===t.drzava},DRZ[k]));f.append(el('label',{},'Država',P.drzava));
   polje('opis','Opis',{rows:4,maxLength:400,ceo:1},'textarea');polje('termini','Termini',{maxLength:160,ceo:1});polje('link','Link',{maxLength:300,ceo:1});if(t.mejl)f.append(el('p',{className:'ceo'},'Poslao: '+t.mejl));
   const da=el('button',{className:'dugme'},t.odobreno?'Sačuvaj izmene':'Odobri'),ne=el('button',{type:'button',className:'dugme obris'},'Obriši'),st=el('p',{className:'poruka'}),l=/^https?:\/\//i.test(t.link)?el('a',{href:t.link,target:'_blank',rel:'noopener noreferrer'},'Otvori link'):'';st.setAttribute('role','status');f.append(el('div',{className:'red-dugmadi'},da,ne,l,t.odobreno?'Odobreno':''),st);
   f.onsubmit=async e=>{e.preventDefault();da.disabled=true;try{const x={id:t.id};for(const k in P)x[k]=P[k].value;const o=await zovi('POST',x,ER);Object.assign(t,o.ekipa,{odobreno:true,mejl:''});por.textContent=`Odobreno: ${t.naziv}. Na sajtu je sledećeg jutra.`;crtajEkipe()}catch(x){st.textContent=x.message;da.disabled=false}};
-  ne.onclick=async()=>{if(!confirm(`Obrisati ekipu ${t.naziv}?`))return;try{await zovi('DELETE',{id:t.id},ER);ekipe=ekipe.filter(x=>x!==t);por.textContent='Obrisano.';crtajEkipe()}catch(x){st.textContent=x.message}};m.append(el('div',{className:'prijavljena'},f))}}
+  ne.onclick=async()=>{if(!confirm(`Obrisati ekipu ${t.naziv}?`))return;try{await zovi('DELETE',{id:t.id},ER);ekipe=ekipe.filter(x=>x!==t);por.textContent='Obrisano.';crtajEkipe()}catch(x){st.textContent=x.message}};od.dodaj(t,t.grad||'',f)}od.kraj()}
 
 // ---------- zatvorene ekipe
 const zp=(t,g)=>{$('#tim-poruka').textContent=t;$('#tim-poruka').className='poruka'+(g?' greska':'')};
