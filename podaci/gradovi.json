@@ -36946,5 +36946,21 @@
     "izvor": "https://sr.wikipedia.org/wiki/Булоњ_на_Мору"
    }
   }
+ },
+ "Širok": {
+  "en": "Sirok",
+  "drzava": "Mađarska",
+  "kod": "hu",
+  "lat": 47.931,
+  "lon": 20.196,
+  "znamenitosti": []
+ },
+ "Tivat": {
+  "en": "Tivat",
+  "drzava": "Crna Gora",
+  "kod": "me",
+  "lat": 42.434,
+  "lon": 18.696,
+  "znamenitosti": []
  }
 }

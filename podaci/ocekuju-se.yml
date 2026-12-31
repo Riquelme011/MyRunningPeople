@@ -4,7 +4,6 @@
 - {naziv: Novosadski maraton, naziv_en: Novi Sad Marathon, grad: Novi Sad, mesec: u oktobru 2027., mesec_en: in October 2027, do: 2027-10-31}
 - {naziv: Skopski maraton, naziv_en: Skopje Marathon, grad: Skoplje, mesec: u oktobru 2027., mesec_en: in October 2027, do: 2027-10-31}
 - {naziv: Podgorica Millennium Run, grad: Podgorica, mesec: početkom novembra 2027., mesec_en: in early November 2027, do: 2027-11-30}
-- {naziv: Bokeški maraton, naziv_en: Boka Marathon, grad: Tivat, drzava: me, mesec: u decembru 2027., mesec_en: in December 2027, do: 2027-12-31}
 # Srbija: mesec je procena po prošlom izdanju
 - {naziv: "Noćni maraton u Novom Sadu", naziv_en: "Novi Sad Night Marathon", grad: Novi Sad, drzava: rs, mesec: "u junu 2027.", mesec_en: "in June 2027", do: 2027-06-30}
 - {naziv: "Novi Sad Business Run", grad: Novi Sad, drzava: rs, mesec: "u junu 2027.", mesec_en: "in June 2027", do: 2027-06-30}
