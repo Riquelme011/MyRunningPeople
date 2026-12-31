@@ -15537,7 +15537,14 @@
   "kod": "th",
   "lat": 7.98,
   "lon": 98.33,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Thalang National Museum",
+    "naziv_en": "Thalang National Museum",
+    "osm": "node/2504525674",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 25,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -15559,7 +15566,8 @@
     "tekst": "Puket, ranije poznat i kao Talang, najveće je tajlandsko ostrvo i istovremeno jedna od 14 provincija Južnog Tajlanda. Smešten je uz zapadnu obalu Tajlanda u akvatoriji Andamanskog mora. Dva mosta na severnom kraju ostrva povezuju ga sa kopnom. Sa površinom od oko 576 km² nešto manji je od države Singapur.",
     "izvor": "https://sr.wikipedia.org/wiki/Пукет"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Kigali": {
   "en": "Kigali",
@@ -25588,7 +25596,38 @@
   "kod": "hu",
   "lat": 46.232,
   "lon": 18.309,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Szalma-kincstár",
+    "naziv_en": "Szalma-kincstár",
+    "osm": "node/1483308591",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Puchner-kastély",
+    "naziv_en": "Puchner-kastély",
+    "osm": "node/3458295238",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Márévár",
+    "naziv_en": "Márévár",
+    "osm": "way/72524498",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Sarlós Boldogasszony-templom",
+    "naziv_en": "Sarlós Boldogasszony-templom",
+    "osm": "way/338096857",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Püspöki kastély",
+    "naziv_en": "Püspöki kastély",
+    "osm": "way/373905682",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 304,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -25610,7 +25649,8 @@
     "tekst": "Mađaregređ je selo u Mađarskoj, u krajnje južnom delu države. Selo se nalazi u regionu južne Transdanubije, u baranjskoj županiji, u komloškom srezu.",
     "izvor": "https://sr.wikipedia.org/wiki/Мађарегређ"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Lokut": {
   "en": "Lókút",
@@ -26959,7 +26999,44 @@
   "kod": "at",
   "lat": 47.807,
   "lon": 13.779,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Heimathaus",
+    "naziv_en": "Heimathaus",
+    "osm": "way/253302837",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zeitgeschichte Museum",
+    "naziv_en": "Zeitgeschichte Museum",
+    "osm": "node/393899102",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Baumwipfelpfad Salzkammergut",
+    "naziv_en": "Baumwipfelpfad Salzkammergut",
+    "osm": "node/5797937754",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schloss Traunsee",
+    "naziv_en": "Schloss Traunsee",
+    "osm": "way/81859562",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Heimathaus Viechtau",
+    "naziv_en": "Heimathaus Viechtau",
+    "osm": "way/128811148",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Jagdschloss Langbathsee",
+    "naziv_en": "Jagdschloss Langbathsee",
+    "osm": "way/166528135",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 424,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -26977,7 +27054,8 @@
     "tekst": "Ebensee am Traunsee is a market town in the Traunviertel region of the Austrian state of Upper Austria, located within the Salzkammergut Mountains at the southern end of the Traunsee. The regional capital Linz lies approximately 90 km to the north, nearest towns are Gmunden and Bad Ischl.",
     "izvor": "https://en.wikipedia.org/wiki/Ebensee_am_Traunsee"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Halštat": {
   "en": "Hallstatt",
@@ -30381,7 +30459,44 @@
   "kod": "si",
   "lat": 46.212,
   "lon": 13.972,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Hudičev most",
+    "naziv_en": "Devil's Bridge",
+    "osm": "way/126139668",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kojca",
+    "naziv_en": "Kojca",
+    "osm": "node/2570560517",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Oplenova Hisa",
+    "naziv_en": "Oplen's house",
+    "osm": "way/392927007",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Planšarski muzej",
+    "naziv_en": "Planšarski muzej",
+    "osm": "node/206173164",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Črna prst",
+    "naziv_en": "Črna prst",
+    "osm": "node/2967854491",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzej Tomaža Godca",
+    "naziv_en": "Muzej Tomaža Godca",
+    "osm": "way/224079140",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 900,
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
@@ -30394,7 +30509,8 @@
     "tekst": "Podbrdo je naseljeno mesto u opštini Tolmin, Goriška regija, Slovenija.",
     "izvor": "https://sr.wikipedia.org/wiki/Подбрдо_(Толмин)"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Črna na Koroškem": {
   "en": "Črna na Koroškem",
@@ -31251,7 +31367,51 @@
   "kod": "be",
   "lat": 51.066,
   "lon": 3.1,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Herdenkingsmonument \"Bloemen tegen het vergeten\"",
+    "naziv_en": "\"Flowers against forgetting\" Memorial",
+    "osm": "node/5444735327",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museum Torhouts Aardewerk",
+    "naziv_en": "Museum Torhouts Aardewerk",
+    "osm": "node/9792622252",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kasteel Baesveld",
+    "naziv_en": "Kasteel Baesveld",
+    "osm": "way/99169089",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kasteel van Wijnendale",
+    "naziv_en": "Kasteel van Wijnendale",
+    "osm": "way/146523420",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/torhaut-kasteel-van-wijnendale.webp",
+     "autor": "Paul Hermans",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kasteel_van_Wijnendale_21-07-2021_14-24-35.jpg"
+    }
+   },
+   {
+    "naziv": "Archeologisch Site museum",
+    "naziv_en": "Archeologisch Site museum",
+    "osm": "way/405891188",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kasteel Ravenhof",
+    "naziv_en": "Kasteel Ravenhof",
+    "osm": "way/410073208",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "torhaut.webp",
@@ -31269,7 +31429,8 @@
     "izvor": "https://en.wikipedia.org/wiki/Torhout"
    }
   },
-  "visina": 18
+  "visina": 18,
+  "osm_provera": "2026-12-31"
  },
  "Nivport": {
   "en": "Nieuwpoort",
@@ -32665,7 +32826,14 @@
   "kod": "fi",
   "lat": 60.814,
   "lon": 23.622,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Forssan museo",
+    "naziv_en": "Forssan museo",
+    "osm": "way/98801027",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 134,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -32687,7 +32855,8 @@
     "tekst": "Forsa je grad u Finskoj, u južnom delu države. Forsa je treći po veličini i značaju grad okruga Uža Tavastija, gde grad sa okruženjem čini istoimenu opštinu Forsa.",
     "izvor": "https://sr.wikipedia.org/wiki/Форса"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Oulu": {
   "en": "Oulu",
@@ -37223,7 +37392,44 @@
   "kod": "pl",
   "lat": 50.097,
   "lon": 18.542,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Głaz Oskara Michalika",
+    "naziv_en": "Głaz Oskara Michalika",
+    "osm": "node/403136327",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pomnik Ofiar Szybu Reden",
+    "naziv_en": "Pomnik Ofiar Szybu Reden",
+    "osm": "node/462688712",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zabytkowa Kopalnia Ignacy",
+    "naziv_en": "Zabytkowa Kopalnia Ignacy",
+    "osm": "node/1188117210",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeum w Wodzisławiu Śląskim",
+    "naziv_en": "Muzeum w Wodzisławiu Śląskim",
+    "osm": "node/1808060653",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pomnik Powstańców Śląskich",
+    "naziv_en": "Pomnik Powstańców Śląskich",
+    "osm": "node/1988598320",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Rynek",
+    "naziv_en": "Rynek",
+    "osm": "node/2368912876",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 244,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -37245,7 +37451,8 @@
     "tekst": "Ribnjik je grad u Poljskoj u Vojvodstvu Šleskom u Povjatu Ribnjik.",
     "izvor": "https://sr.wikipedia.org/wiki/Рибњик"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Zavoja": {
   "en": "Zawoja",
@@ -37969,7 +38176,26 @@
   "kod": "it",
   "lat": 46.348,
   "lon": 12.184,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Museo del Ferro",
+    "naziv_en": "Museo del Ferro",
+    "osm": "node/3857674672",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Castello della Gardona",
+    "naziv_en": "Castello della Gardona",
+    "osm": "node/4252858683",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Monumento ai caduti",
+    "naziv_en": "Monumento ai caduti",
+    "osm": "node/9931327515",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "val-di-zoldo.webp",
@@ -37987,7 +38213,8 @@
     "izvor": "https://en.wikipedia.org/wiki/Val_di_Zoldo"
    }
   },
-  "visina": 863
+  "visina": 863,
+  "osm_provera": "2026-12-31"
  },
  "Brej Červinija": {
   "en": "Breuil-Cervinia",
