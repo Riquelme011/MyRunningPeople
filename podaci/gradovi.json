@@ -38483,5 +38483,133 @@
     "izvor": "https://en.wikipedia.org/wiki/Mazan"
    }
   }
+ },
+ "Jastrebac": {
+  "en": "Jastrebac",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.39,
+  "lon": 21.42,
+  "znamenitosti": []
+ },
+ "Sokobanja": {
+  "en": "Sokobanja",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.643,
+  "lon": 21.874,
+  "znamenitosti": []
+ },
+ "Vrdnik": {
+  "en": "Vrdnik",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 45.122,
+  "lon": 19.79,
+  "znamenitosti": []
+ },
+ "Kopaonik": {
+  "en": "Kopaonik",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.285,
+  "lon": 20.81,
+  "znamenitosti": []
+ },
+ "Rajac": {
+  "en": "Rajac",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.14,
+  "lon": 20.25,
+  "znamenitosti": []
+ },
+ "Vujan": {
+  "en": "Vujan",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.97,
+  "lon": 20.46,
+  "znamenitosti": []
+ },
+ "Zrenjanin": {
+  "en": "Zrenjanin",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 45.383,
+  "lon": 20.39,
+  "znamenitosti": []
+ },
+ "Tržič": {
+  "en": "Tržič",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.363,
+  "lon": 14.31,
+  "znamenitosti": []
+ },
+ "Kočevje": {
+  "en": "Kočevje",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 45.643,
+  "lon": 14.863,
+  "znamenitosti": []
+ },
+ "Železniki": {
+  "en": "Železniki",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.224,
+  "lon": 14.172,
+  "znamenitosti": []
+ },
+ "Molsem": {
+  "en": "Molsheim",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 48.541,
+  "lon": 7.493,
+  "znamenitosti": []
+ },
+ "Roajan": {
+  "en": "Royan",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 45.623,
+  "lon": -1.028,
+  "znamenitosti": []
+ },
+ "Vilar de Lans": {
+  "en": "Villard-de-Lans",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 45.07,
+  "lon": 5.551,
+  "znamenitosti": []
+ },
+ "Blaj": {
+  "en": "Blaye",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 45.127,
+  "lon": -0.663,
+  "znamenitosti": []
+ },
+ "Albi": {
+  "en": "Albi",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 43.929,
+  "lon": 2.148,
+  "znamenitosti": []
+ },
+ "Bur Sen Moris": {
+  "en": "Bourg-Saint-Maurice",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 45.618,
+  "lon": 6.769,
+  "znamenitosti": []
  }
 }

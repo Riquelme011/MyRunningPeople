@@ -23,17 +23,15 @@
 - {naziv: "Golija trail", grad: Golija, drzava: rs, mesec: "u septembru 2027.", mesec_en: "in September 2027", do: 2027-09-30}
 - {naziv: "Čivijaški polumaraton", naziv_en: "Šabac Half Marathon", grad: Šabac, drzava: rs, mesec: "u septembru 2027.", mesec_en: "in September 2027", do: 2027-09-30}
 - {naziv: "Zemunski polumaraton", naziv_en: "Zemun Half Marathon", grad: Beograd, drzava: rs, mesec: "u septembru 2027.", mesec_en: "in September 2027", do: 2027-09-30}
-- {naziv: "Arilje Trail", grad: Arilje, drzava: rs, mesec: "u septembru 2027.", mesec_en: "in September 2027", do: 2027-09-30}
 - {naziv: "Rumski polumaraton", naziv_en: "Ruma Half Marathon", grad: Ruma, drzava: rs, mesec: "u septembru 2027.", mesec_en: "in September 2027", do: 2027-09-30}
 - {naziv: "Rudnik trail", grad: Rudnik, drzava: rs, mesec: "u septembru 2027.", mesec_en: "in September 2027", do: 2027-09-30}
-- {naziv: "Zrenjaninski polumaraton", naziv_en: "Zrenjanin Half Marathon", grad: Zrenjanin, drzava: rs, mesec: "u septembru 2027.", mesec_en: "in September 2027", do: 2027-09-30}
 - {naziv: "Župska vinska trka", naziv_en: "Župa Wine Run", grad: Aleksandrovac, drzava: rs, mesec: "u septembru 2027.", mesec_en: "in September 2027", do: 2027-09-30}
 - {naziv: "Azbuka izazov", grad: Etno selo Azbuka, drzava: rs, mesec: "u septembru 2027.", mesec_en: "in September 2027", do: 2027-09-30}
 - {naziv: "Niški polumaraton", naziv_en: "Niš Half Marathon", grad: Niš, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
 - {naziv: "Kragujevački polumaraton", naziv_en: "Kragujevac Half Marathon", grad: Kragujevac, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
 - {naziv: "Kostolački polumaraton", naziv_en: "Kostolac Half Marathon", grad: Kostolac, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
 - {naziv: "Trka Lazaro Kardenasa", grad: Beograd, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
-- {naziv: "Pazarski polumaraton", naziv_en: "Novi Pazar Half Marathon", grad: Novi Pazar, drzava: rs, mesec: "u novembru 2027.", mesec_en: "in November 2027", do: 2027-11-30}
+- {naziv: "Pazarski polumaraton", naziv_en: "Novi Pazar Half Marathon", grad: Novi Pazar, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
 - {naziv: "Jesenji polumaraton u Beogradu", naziv_en: "Belgrade Autumn Half Marathon", grad: Beograd, drzava: rs, mesec: "u novembru 2027.", mesec_en: "in November 2027", do: 2027-11-30}
 # Rumunija, Poljska, Slovačka
 - {naziv: "Polumaraton u Krajovi", naziv_en: "Craiova Half Marathon", grad: Krajova, drzava: ro, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
@@ -47,3 +45,19 @@
 - {naziv: "Gradski polumaraton u Kopenhagenu", naziv_en: "Royal Copenhagen City Half", grad: Kopenhagen, drzava: dk, mesec: "u aprilu 2027.", mesec_en: "in April 2027", do: 2027-04-30}
 - {naziv: "Polumaraton u Orhusu", naziv_en: "Aarhus City Half Marathon", grad: Orhus, drzava: dk, mesec: "sredinom juna 2027.", mesec_en: "in mid-June 2027", do: 2027-06-30}
 - {naziv: "Polumaraton u Olborgu", naziv_en: "Aalborg Half Marathon", grad: Olborg, drzava: dk, mesec: "početkom maja 2027.", mesec_en: "in early May 2027", do: 2027-05-31}
+# Srbija, dopuna 31.12.2026.
+- {naziv: "Novobeogradski Happy Run", grad: Beograd, drzava: rs, mesec: "u maju 2027.", mesec_en: "in May 2027", do: 2027-05-31}
+- {naziv: "Trka prijateljstva, Kula", naziv_en: "Friendship Run, Kula", grad: Kula, drzava: rs, mesec: "u junu 2027.", mesec_en: "in June 2027", do: 2027-06-30}
+- {naziv: "Trka oko Avale", naziv_en: "Avala Loop Run", grad: Beograd, drzava: rs, mesec: "u julu 2027.", mesec_en: "in July 2027", do: 2027-07-31}
+- {naziv: "Pančevački noćni maraton", naziv_en: "Pančevo Night Marathon", grad: Pančevo, drzava: rs, mesec: "u julu 2027.", mesec_en: "in July 2027", do: 2027-07-31}
+- {naziv: "Night Challenge Fruška gora", grad: Fruška gora, drzava: rs, mesec: "u avgustu 2027.", mesec_en: "in August 2027", do: 2027-08-31}
+- {naziv: "Košutnjak Night Trail", grad: Beograd, drzava: rs, mesec: "u avgustu 2027.", mesec_en: "in August 2027", do: 2027-08-31}
+- {naziv: "Čačanski polumaraton", naziv_en: "Čačak Half Marathon", grad: Čačak, drzava: rs, mesec: "u septembru 2027.", mesec_en: "in September 2027", do: 2027-09-30}
+- {naziv: "Borski međunarodni polumaraton", naziv_en: "Bor International Half Marathon", grad: Bor, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
+- {naziv: "Leskovački polumaraton", naziv_en: "Leskovac Half Marathon", grad: Leskovac, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
+- {naziv: "Svilajnački polumaraton", naziv_en: "Svilajnac Half Marathon", grad: Svilajnac, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
+- {naziv: "Subotica Trail", grad: Subotica, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
+- {naziv: "Trka oktobar, Kovin", naziv_en: "October Run, Kovin", grad: Kovin, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
+- {naziv: "Ulična trka Ečka", naziv_en: "Ečka Street Run", grad: Ečka, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
+- {naziv: "Beogradski ultramaraton na 6, 12 i 24 sata", naziv_en: "Belgrade 6, 12 and 24 Hour Ultramarathon", grad: Beograd, drzava: rs, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
+- {naziv: "Plavi krug oko Ade", naziv_en: "Blue Circle around Ada", grad: Beograd, drzava: rs, mesec: "u novembru 2027.", mesec_en: "in November 2027", do: 2027-11-30}
