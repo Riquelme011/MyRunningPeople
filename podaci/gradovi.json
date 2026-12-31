@@ -15851,7 +15851,51 @@
   "kod": "id",
   "lat": -7.8,
   "lon": 110.36,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Karaton Ngayogyakarta Hadiningrat",
+    "naziv_en": "Royal Palace of Yogyakarta",
+    "osm": "way/542298637",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Candi Sambisari",
+    "naziv_en": "Sambisari Temple",
+    "osm": "node/2075197723",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Affandi Museum",
+    "naziv_en": "Affandi Museum",
+    "osm": "way/191907719",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/dzokjakarta-affandi-museum.webp",
+     "autor": "Kurniawn.bagas",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Barang_koleksi_berupa_mobil_dan_sepeda_onthel_yang_terpajang_di_dalam_Galeri_I_Museum_Affandi.jpg"
+    }
+   },
+   {
+    "naziv": "Museum Monumen Pangeran Diponegoro Sasana Wiratama",
+    "naziv_en": "Museum Monumen Pangeran Diponegoro Sasana Wiratama",
+    "osm": "way/1124380002",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Jogja National Museum",
+    "naziv_en": "Jogja National Museum",
+    "osm": "node/10774607747",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Taman Sari Water Castle",
+    "naziv_en": "Taman Sari Water Castle",
+    "osm": "way/549662633",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 105,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -15873,7 +15917,8 @@
     "tekst": "Jogjakarta grad je u istoimenom posebnom regionu na indonežanskom ostrvu Java. Grad je stecište javanske kulture i značajan turistički i univerzitetski centar. Tokom rata za nezavisnost Indonezije Jogjakarta je bila njen glavni grad. Jogjakarta je poznata kao „grad gudega“, a duž ulica mogu se naći brojni restorani specijalizovani za ovo jelo, poznati kao „gudeg kuće“.",
     "izvor": "https://sr.wikipedia.org/wiki/Јогјакарта"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "San Luis Potosi": {
   "en": "San Luis Potosí",
@@ -25002,7 +25047,51 @@
   "kod": "hu",
   "lat": 46.829,
   "lon": 17.826,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Postamúzeum",
+    "naziv_en": "Postal museum",
+    "osm": "way/969329323",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Santodpusta",
+    "naziv_en": "Szántódpuszta",
+    "osm": "node/1123296376",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Strand Fesztivál",
+    "naziv_en": "Strand Festival",
+    "osm": "node/5741004534",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pántlika kastély",
+    "naziv_en": "Pántlika kastély",
+    "osm": "way/366203656",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Balaton Sound",
+    "naziv_en": "Balaton Sound",
+    "osm": "node/2948543527",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/balatonsarso-balaton-sound.webp",
+     "autor": "Heizer Zoltán",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Balatonsound2009.jpg"
+    }
+   },
+   {
+    "naziv": "MÁV 22 sorozatú gőzmozdony",
+    "naziv_en": "MÁV 22 sorozatú gőzmozdony",
+    "osm": "node/5020951812",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 126,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -25024,7 +25113,8 @@
     "tekst": "Balatonsarso je naseljeno mesto u Mađarskoj. Balatonsarso je veće naselje u okviru županije Šomođ.",
     "izvor": "https://sr.wikipedia.org/wiki/Балатонсарсо"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Tisafired": {
   "en": "Tiszafüred",
@@ -27300,7 +27390,51 @@
   "kod": "at",
   "lat": 48.006,
   "lon": 16.234,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Dreifaltigkeitssäule",
+    "naziv_en": "Column of The Holy Trinity",
+    "osm": "node/434301609",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Burg Liechtenstein",
+    "naziv_en": "Liechtenstein Castle",
+    "osm": "way/1020587803",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/baden-burg-liechtenstein.webp",
+     "autor": "C.Stadler/Bwag",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Maria_Enzersdorf_-_Burg_Liechtenstein_(5).JPG"
+    }
+   },
+   {
+    "naziv": "Schaubergwerk Seegrotte Hinterbrühl",
+    "naziv_en": "Schaubergwerk Seegrotte Hinterbrühl",
+    "osm": "node/2963021676",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Arnulf Rainer Museum",
+    "naziv_en": "Arnulf Rainer Museum",
+    "osm": "way/137896268",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Deutschordensschloss",
+    "naziv_en": "Deutschordensschloss",
+    "osm": "relation/3749962",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schloss Schönau",
+    "naziv_en": "Schloss Schönau",
+    "osm": "relation/8955952",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 229,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -27322,7 +27456,8 @@
     "tekst": "Baden ili Baden kod Beča grad je u Austriji, smešten u istočnom delu države. Baden je treći po veličini grad u pokrajini Donjoj Austriji, gde je sedište istoimenog okruga Baden.",
     "izvor": "https://sr.wikipedia.org/wiki/Баден_(Аустрија)"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Erenhauzen": {
   "en": "Ehrenhausen",
@@ -36886,7 +37021,58 @@
   "kod": "pl",
   "lat": 50.827,
   "lon": 15.522,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Mumlavský vodopád",
+    "naziv_en": "Mumlavský vodopád",
+    "osm": "node/3880273565",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Czeskie Kamienie / Mužské kameny",
+    "naziv_en": "Czeskie Kamienie / Mužské kameny",
+    "osm": "node/366654771",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Szrenica",
+    "naziv_en": "Szrenica",
+    "osm": "node/565695369",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sklarska-poremba-szrenica.webp",
+     "autor": "Maoman",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Szrenica_od_Tvaro%C5%BEn%C3%ADku.jpg"
+    }
+   },
+   {
+    "naziv": "Śnieżne Kotły",
+    "naziv_en": "Śnieżne Kotły",
+    "osm": "node/1279455029",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sklarska-poremba-sniezne-koty.webp",
+     "autor": "Wyksztalcioch",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%C5%9Anie%C5%BCne_kot%C5%82y_03.jpg"
+    }
+   },
+   {
+    "naziv": "Zamek Chojnik",
+    "naziv_en": "Chojnik Castle",
+    "osm": "way/371942849",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Sine Skałki",
+    "naziv_en": "Sine Skałki",
+    "osm": "node/707906064",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "sklarska-poremba.webp",
@@ -36908,7 +37094,8 @@
     "tekst": "Šklarska Poremba grad je u Poljskoj u Vojvodstvu donjošleskom.",
     "izvor": "https://sr.wikipedia.org/wiki/Шкларска_Поремба"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Kjelce": {
   "en": "Kielce",
@@ -37366,7 +37553,51 @@
   "kod": "pl",
   "lat": 50.476,
   "lon": 16.337,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Szczeliniec Wielki",
+    "naziv_en": "Szczeliniec Wielki",
+    "osm": "node/492775426",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/karlov-szczeliniec-wielki.webp",
+     "autor": "Jacek Halicki",
+     "licenca": "CC BY-SA 3.0 pl",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:2015_Szczeliniec_Wielki_02.JPG"
+    }
+   },
+   {
+    "naziv": "Zamek Homole",
+    "naziv_en": "Zamek Homole",
+    "osm": "node/1280966222",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Tron Liczyrzepy",
+    "naziv_en": "Liczyrzepa throne",
+    "osm": "node/9147948746",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeum Papiernictwa",
+    "naziv_en": "Muzeum Papiernictwa",
+    "osm": "way/74199242",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Bazylika Nawiedzenia Najświętszej Maryi Panny",
+    "naziv_en": "Bazylika Nawiedzenia Najświętszej Maryi Panny",
+    "osm": "way/149397698",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pałac w Sarnach",
+    "naziv_en": "Pałac w Sarnach",
+    "osm": "way/220822560",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 774,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -37384,7 +37615,8 @@
     "tekst": "Karłów is a village in the administrative district of Gmina Radków, within Kłodzko County, Lower Silesian Voivodeship, in south-western Poland.",
     "izvor": "https://en.wikipedia.org/wiki/Karłów"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Ribnjik": {
   "en": "Rybnik",
@@ -37460,7 +37692,44 @@
   "kod": "pl",
   "lat": 49.65,
   "lon": 19.55,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kocia Łapa",
+    "naziv_en": "Kocia Łapa",
+    "osm": "node/832404094",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gruba Jodła",
+    "naziv_en": "Gruba Jodła",
+    "osm": "node/2914468427",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kościół pw. Świętego Klemensa w Zawoi",
+    "naziv_en": "Kościół pw. Świętego Klemensa w Zawoi",
+    "osm": "way/215251649",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kościół pw. Świętych Apostołów Piotra i Pawła",
+    "naziv_en": "Kościół pw. Świętych Apostołów Piotra i Pawła",
+    "osm": "way/225959913",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Karczma \"Rzym\"",
+    "naziv_en": "Karczma \"Rzym\"",
+    "osm": "way/272832627",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zamek w Suchej Beskidzkiej",
+    "naziv_en": "Zamek w Suchej Beskidzkiej",
+    "osm": "way/389531152",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "visina": 671,
   "opis_provera": "2026-12-31",
@@ -37469,7 +37738,8 @@
     "tekst": "Zawoja is a village in southern Poland located close to Maków Podhalański. It is situated in Sucha County. With neighbouring village of Skawica it constitutes a rural Zawoja Commune. It is also considered the longest one as it stretches for about 19 kilometres in a picturesque mountain valley. It is situated close to a mountain massif of Babia Góra.",
     "izvor": "https://en.wikipedia.org/wiki/Zawoja"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Desencano del Garda": {
   "en": "Desenzano del Garda",
@@ -38222,7 +38492,14 @@
   "kod": "it",
   "lat": 45.934,
   "lon": 7.631,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Ecomuseo del Vertice",
+    "naziv_en": "Ecomuseo del Vertice",
+    "osm": "way/167073465",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 2218,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -38234,7 +38511,8 @@
    "w": 1200,
    "h": 801
   },
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Primjero": {
   "en": "Primiero",
@@ -39090,7 +39368,38 @@
   "kod": "fr",
   "lat": 43.28,
   "lon": 3.515,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Canal du Midi",
+    "naziv_en": "Canal du Midi",
+    "osm": "relation/302044",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée Noilly Prat",
+    "naziv_en": "Musée Noilly Prat",
+    "osm": "node/1435190913",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée agathois Jules Baudou",
+    "naziv_en": "Musée agathois Jules Baudou",
+    "osm": "node/4134270080",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Cathédrale Saint-Étienne",
+    "naziv_en": "Cathédrale Saint-Étienne",
+    "osm": "way/72092769",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée de l'Éphèbe",
+    "naziv_en": "Musée de l'Éphèbe",
+    "osm": "relation/1131132",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 0,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -39108,7 +39417,8 @@
     "tekst": "Cap d'Agde is a seaside resort on France's Mediterranean coast. It is located in the commune of Agde, in the Hérault department within the region of Occitanie. Cap d'Agde was planned by architect Jean Le Couteur as part of one of France's largest ever state-run holiday schemes. An increasing number of retirees reside there from 1980 onwards.",
     "izvor": "https://en.wikipedia.org/wiki/Cap_d'Agde"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Ren": {
   "en": "Rennes",
