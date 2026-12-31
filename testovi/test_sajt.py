@@ -316,6 +316,9 @@ def test_moja_prica():
     """Jedan link za svih devet epizoda, sa svojom slikom, na oba jezika."""
     _, s = sajt.napravi(date(2026, 12, 28)); a, b = s["moja-prica/"], s["en/my-story/"]
     assert a.count("/blog/moja-trkacka-prica-") >= 9 and "deljenje-prica.jpg" in a and "deljenje-prica-en.jpg" in b and "data-podeli" in a
+    for x, ime, mejl in ((a, "Sledeće trke u Srbiji", "/prijava/"), (b, "Next races in Serbia", "/en/newsletter/")):
+        kraj = x.split(ime, 1)[1].split("</section>")[0]
+        assert kraj.count('class="trka"') == 3 == kraj.count('data-deo="srbija"') and f'href="{mejl}"' in kraj
 
 def test_ristin_pecat():
     t = dict(grad="Varšava", datum=date(2027, 3, 14), kraj=date(2027, 3, 14)); s = [dict(grad="Varšava", datum="2027-03-14")]
