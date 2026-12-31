@@ -254,3 +254,7 @@ h1{font-size:clamp(32px,3.6vw,44px)}
 
 /* početna: trke van Srbije i regiona čekaju dugme na kraju meseca */
 .lista .dalje{display:none}.ostale{margin:16px 0 0}
+.cestitka{display:none}.praznik .cestitka{display:block;position:relative;background:#7e2416;color:#fff;text-align:center;padding:24px 16px 10px}.cestitka p{margin:0;font-size:17px;line-height:1.3}.cestitka strong{font:700 25px/1.1 "Barlow Condensed",sans-serif;color:#ffd91a;margin-right:8px}
+.cestitka i{position:absolute;inset:0 0 auto;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='22'%3E%3Cpath d='M0 0Q30 12 60 0Q90 12 120 0' fill='none' stroke='%2315100e' stroke-width='2'/%3E%3Cellipse cx='16' cy='11' rx='4' ry='6' fill='%23ffd91a'/%3E%3Cellipse cx='44' cy='11' rx='4' ry='6' fill='%23fff'/%3E%3Cellipse cx='76' cy='11' rx='4' ry='6' fill='%23ff7a4a'/%3E%3Cellipse cx='104' cy='11' rx='4' ry='6' fill='%23ffe98a'/%3E%3C/svg%3E") 50% 0 repeat-x;animation:lampice 1.6s ease-in-out infinite alternate}@keyframes lampice{from{opacity:.62}}
+.konfeti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+@media(max-width:760px){.cestitka strong{display:block;margin:0 0 2px}.cestitka p{font-size:16px}}

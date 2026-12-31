@@ -20,7 +20,8 @@
 </script>{% endif %}
 {% if ld %}<script type="application/ld+json">{{ ld }}</script>{% endif %}
 </head><body><a class="preskoci" href="#glavno">{{ _('Preskoči na sadržaj') }}</a>
-{% include "slicice.html" %}{% include "zaglavlje.html" %}
+{% include "slicice.html" %}{% include "zaglavlje.html" %}{% if praznik %}{% include "praznik.html" %}{% endif %}
+
 <main id="glavno">{% block glavno %}{% endblock %}</main>
 {% include "podnozje.html" %}
 <script src="/sajt.js" defer></script><script src="/plus.js" defer></script>{% if cfg.statistika and not pregled and statistika_ovde %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ cfg.statistika }}"}'></script>{% endif %}</body></html>

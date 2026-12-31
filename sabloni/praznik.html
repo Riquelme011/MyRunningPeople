@@ -1,0 +1,15 @@
+{# Novogodišnji izgled: pali se u ponoć po beogradskom vremenu i gasi sam. Za pregled ranije: ?praznik=1 #}
+<div class="cestitka" id="cestitka"><i aria-hidden="true"></i><p><strong>{{ _('Srećna Nova 2027!') }}</strong> <span>{{ _('Nova godina je samo još jedan start.') }}</span></p></div>
+<script>
+(function(){var h=document.documentElement,od=Date.parse('2027-01-01T00:00:00+01:00'),do_=Date.parse('2027-01-04T00:00:00+01:00'),proba=/[?&]praznik=1/.test(location.search);
+function konfeti(){if(matchMedia('(prefers-reduced-motion:reduce)').matches||!document.querySelector('.naslovna'))return;
+ var c=document.createElement('canvas'),x=c.getContext('2d'),W=c.width=innerWidth,H=c.height=innerHeight,B=['#ffd91a','#fff','#ff5a2a','#ffe98a','#c7391f'],k=[],s;
+ c.className='konfeti';c.setAttribute('aria-hidden','true');document.body.appendChild(c);
+ for(var i=0;i<(W<700?70:130);i++)k.push([Math.random()*W,-20-Math.random()*H*.6,7+Math.random()*8,4+Math.random()*5,150+Math.random()*190,Math.random()*7,2+Math.random()*6,B[i%5]]);
+ requestAnimationFrame(function f(t){s=s||t;var u=(t-s)/1e3;if(u>6){c.remove();return}x.clearRect(0,0,W,H);x.globalAlpha=Math.min(1,(6-u)/1.2);
+  k.forEach(function(q){x.save();x.translate(q[0]+Math.sin(u*2+q[5])*26,q[1]+q[4]*u);x.rotate(q[5]+u*q[6]*.4);x.scale(1,Math.cos(u*q[6]));x.fillStyle=q[7];x.fillRect(-q[2]/2,-q[3]/2,q[2],q[3]);x.restore()});requestAnimationFrame(f)})}
+function proveri(prvi){var n=Date.now(),da=proba||(n>=od&&n<do_),bilo=h.classList.contains('praznik');h.classList.toggle('praznik',da);
+ if(da&&!bilo&&(!prvi||document.referrer.indexOf(location.origin)!==0)){if(document.readyState==='loading')addEventListener('DOMContentLoaded',konfeti);else konfeti()}
+ var jos=n<od?od-n:do_-n;if(!proba&&jos>0&&jos<864e5)setTimeout(proveri,jos+50)}
+proveri(true)})();
+</script>

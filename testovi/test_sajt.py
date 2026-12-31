@@ -333,3 +333,8 @@ def test_crtez_staze():
 def test_krak_na_stazi():
     k = sajt.crtez_staze("indjija-trail-moja-prica", True)["krak"]
     assert k["linija"].count("L") > 20 and k["tekst"] == ["this is where I", "missed the turn"] and sajt.crtez_staze("vezirac-trail", True)["krak"] is None
+
+def test_novogodisnji_izgled():
+    strane = sajt.napravi(date(2027, 1, 1))[1]
+    assert "Srećna Nova 2027!" in strane[""] and "Happy New Year 2027!" in strane["en/"]
+    assert "cestitka" not in sajt.napravi(date(2027, 1, 4))[1][""]             # posle praznika ga nema

@@ -509,7 +509,7 @@ def napravi(danas=None, pregled=None):
     vreme = js("podaci/vreme.json"); PUT_CEO.clear(); teme = [] if pregled else tematske(sve_trke); PUT_CEO.update({x["put"]: x["put_en"] for x in teme}); PUT_CEO["trke/ovog-vikenda/"] = "en/races/this-weekend/"
     env = Environment(loader=FileSystemLoader(K / "sabloni"), autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True, undefined=StrictUndefined)
     env.filters["sl"] = slug; male = {}; story = {}; env.filters["mala"] = lambda u: mala_slika(u, male)
-    env.globals.update(cfg=cfg, pregled=bool(pregled), ima_podkast=bool(pregled) or bool(tekstovi["podkast"]), osnova="gola.html" if pregled else "osnova.html", partneri=any((cfg.get("partneri") or {}).values()), vesti=vesti, tema_ime=TEME, agencija=put, paketi=PAKETI, tematske=teme)
+    env.globals.update(praznik=not pregled and date(2026, 12, 30) <= danas <= date(2027, 1, 3), cfg=cfg, pregled=bool(pregled), ima_podkast=bool(pregled) or bool(tekstovi["podkast"]), osnova="gola.html" if pregled else "osnova.html", partneri=any((cfg.get("partneri") or {}).values()), vesti=vesti, tema_ime=TEME, agencija=put, paketi=PAKETI, tematske=teme)
     strane, parovi, naz = {}, {}, cfg["naziv"]
     mejlovi = {}
     for i in ideje.IDEJE + [ideje.DVE]: PUT_CEO[f"ideje/{i[0]}/"] = f"en/ideas/{i[1]}/"
