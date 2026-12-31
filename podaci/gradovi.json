@@ -16074,7 +16074,52 @@
   "kod": "zw",
   "lat": -17.93,
   "lon": 25.83,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Victoria Falls",
+    "naziv_en": "Victoria Falls",
+    "osm": "relation/17642899",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/viktorijini-vodopadi-victoria-falls.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg"
+    }
+   },
+   {
+    "naziv": "Activity Centre",
+    "naziv_en": "Activity Centre",
+    "osm": "node/4378756794",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "World War I Memorial",
+    "naziv_en": "World War I Memorial",
+    "osm": "node/4475031191",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Victoria Falls Bridge",
+    "naziv_en": "Victoria Falls Bridge",
+    "osm": "node/5372983079",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/viktorijini-vodopadi-victoria-falls-bridge.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Puente_de_las_cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_10.jpg"
+    }
+   },
+   {
+    "naziv": "Livingstone Museum",
+    "naziv_en": "Livingstone Museum",
+    "osm": "relation/21610310",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 930,
   "opis_provera": "2026-12-27",
   "opis": {
@@ -16090,7 +16135,8 @@
   "foto_clanci": [
    "Victoria Falls"
   ],
-  "foto_provera": "2026-12-28"
+  "foto_provera": "2026-12-28",
+  "osm_provera": "2026-12-31"
  },
  "Sankt Peterburg": {
   "en": "Saint Petersburg",
@@ -16252,7 +16298,51 @@
   "kod": "co",
   "lat": 4.71,
   "lon": -74.07,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Museo de Arte Moderno de Bogotá",
+    "naziv_en": "Modern Art Museum of Bogota",
+    "osm": "way/24428804",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo Nacional de Colombia",
+    "naziv_en": "National Museum of Colombia",
+    "osm": "way/24518462",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/bogota-museo-nacional-de-colombia.webp",
+     "autor": "Carlos Gustavo Suárez Cruz",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_Museo_Nacional_de_Colombia_(en_frente)_y_la_Universidad_Colegio_Mayor_de_Cundinamarca_(atr%C3%A1s).jpg"
+    }
+   },
+   {
+    "naziv": "Planetario de Bogotá",
+    "naziv_en": "Planetario de Bogotá",
+    "osm": "way/24251993",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Cerro de Monserrate",
+    "naziv_en": "Cerro de Monserrate",
+    "osm": "node/3649508137",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo de Arte de la Universidad Nacional de Colombia",
+    "naziv_en": "Museo de Arte de la Universidad Nacional de Colombia",
+    "osm": "way/24265872",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Jardín Botánico José Celestino Mutis",
+    "naziv_en": "Jardín Botánico José Celestino Mutis",
+    "osm": "way/24587421",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 2550,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -16274,7 +16364,8 @@
     "tekst": "Bogota je glavni grad Kolumbije i kolumbijskog departmana Kundinamarka. Administrativno ima status prestoničkog okruga Kolumbije. Po površini područja, Bogota je takođe najveće područje u Kolumbiji, a s nadmorskom visinom od 2.640 m zauzima treće mesto među svim svetskim glavnim gradovima, nakon La Paza i Kita. Kulturni život grada je na visokom nivou.",
     "izvor": "https://sr.wikipedia.org/wiki/Богота"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "San Francisko": {
   "en": "San Francisco",
@@ -16282,7 +16373,72 @@
   "kod": "us",
   "lat": 37.77,
   "lon": -122.42,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Golden Gate Bridge",
+    "naziv_en": "Golden Gate Bridge",
+    "osm": "relation/21407754",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/san-francisko-golden-gate-bridge.webp",
+     "autor": "Frank Schulenburg",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
+    }
+   },
+   {
+    "naziv": "Transamerica Pyramid",
+    "naziv_en": "Transamerica Pyramid",
+    "osm": "way/24222973",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/san-francisko-transamerica-pyramid.webp",
+     "autor": "Supercarwaar",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_from_Coit_Tower.jpg"
+    }
+   },
+   {
+    "naziv": "Coit Tower",
+    "naziv_en": "Coit Tower",
+    "osm": "way/28824850",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/san-francisko-coit-tower.webp",
+     "autor": "Ryan Schwark",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Coit_Tower_1.jpg"
+    }
+   },
+   {
+    "naziv": "Lombard Street",
+    "naziv_en": "Lombard Street",
+    "osm": "way/402111597",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Dragon Gate",
+    "naziv_en": "Dragon Gate",
+    "osm": "node/65328703",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée Mécanique",
+    "naziv_en": "Musée Mécanique",
+    "osm": "node/368166365",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/san-francisko-musee-mecanique.webp",
+     "autor": "User:Piotrus",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_003.JPG"
+    }
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "san-francisko.webp",
@@ -16304,7 +16460,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Сан_Франциско"
    }
   },
-  "visina": 11
+  "visina": 11,
+  "osm_provera": "2026-12-31"
  },
  "Panama": {
   "en": "Panama City",
@@ -16312,7 +16469,58 @@
   "kod": "pa",
   "lat": 8.98,
   "lon": -79.52,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Museo de Historia de Panamá",
+    "naziv_en": "Panama History Museum",
+    "osm": "node/2694743294",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Centro de Visitantes de Miraflores",
+    "naziv_en": "Miraflores Visitors Center",
+    "osm": "node/1538872772",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pedro Miguel Locks",
+    "naziv_en": "Pedro Miguel Locks",
+    "osm": "node/2845942117",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Biomuseo",
+    "naziv_en": "Biomuseo",
+    "osm": "way/74450873",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/panama-biomuseo.webp",
+     "autor": "user:ArnoldReinhold",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Biomuseo_rear_stereo_pair_R.agr_(cropped).jpg"
+    }
+   },
+   {
+    "naziv": "Museo del Canal Interoceanico de Panama",
+    "naziv_en": "Panama Canal Museum",
+    "osm": "relation/2389829",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/panama-museo-del-canal-interoceanico-de-panama.webp",
+     "autor": "Ssaucedoc",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:La_Historia_del_Canal_de_Panam%C3%A1,_en_un_solo_lugar.jpg"
+    }
+   },
+   {
+    "naziv": "Miraflores Locks",
+    "naziv_en": "Miraflores Locks",
+    "osm": "node/247213717",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 13,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -16334,7 +16542,8 @@
     "tekst": "Panama je glavni i najveći grad istoimene države Panama. Grad Panama se nalazi na ulazu u Panamski kanal. Grad je političko i administrativno središte države, kao i središte za bankarstvo i trgovinu. Grad su osnovali Španci 15. avgusta 1519. godine.",
     "izvor": "https://sr.wikipedia.org/wiki/Панама_(град)"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Sijem Reap": {
   "en": "Siem Reap",
@@ -16402,7 +16611,65 @@
   "kod": "fi",
   "lat": 60.45,
   "lon": 22.27,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Turun linna",
+    "naziv_en": "Turku Castle",
+    "osm": "way/466736288",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/turku-turun-linna.webp",
+     "autor": "Otto Jula",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Turkucastle_edit.jpg"
+    }
+   },
+   {
+    "naziv": "Kauppahalli",
+    "naziv_en": "Market hall",
+    "osm": "way/9166246",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Apteekkimuseo",
+    "naziv_en": "Pharmacy museum",
+    "osm": "node/26999484",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Turun tuomiokirkko",
+    "naziv_en": "Turku Cathedral",
+    "osm": "way/437169589",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/turku-turun-tuomiokirkko.webp",
+     "autor": "Markus Koljonen ( Dilaudid )",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Turun_tuomiokirkko.jpg"
+    }
+   },
+   {
+    "naziv": "Pyhän marttyyrikeisarinna Aleksandran kirkko",
+    "naziv_en": "Church of the Holy Martyr Empress Alexandra",
+    "osm": "relation/6878988",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/turku-pyhan-marttyyrikeisarinna-aleksandran-kirkko.webp",
+     "autor": "GualdimG",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:The_Orthodox_Church_of_Saint_Alexandra_in_Turku_03.jpg"
+    }
+   },
+   {
+    "naziv": "WAM nykytaiteen museo",
+    "naziv_en": "WAM Museum of Contemporary Art",
+    "osm": "relation/14702073",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "turku.webp",
@@ -16424,7 +16691,8 @@
     "tekst": "Turku je treći po veličini grad u Finskoj i središte jugozapadnog dela države, ka Švedskoj. Stoga se Turku naziva i „Finska vrata na Zapad“. Turku je takođe sedište okruga Uža Finska, gde čini jednu opština. Turku je nekadašnja prestonica Finske. Danas je grad poznat po luci, koja je prva po prometu u državi. Šire područje Turkua broji blizu 250 hiljada ljudi. Ovde se nalazi Aerodrom Turku.",
     "izvor": "https://sr.wikipedia.org/wiki/Турку"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Rejkjavik": {
   "en": "Reykjavik",
@@ -16432,7 +16700,65 @@
   "kod": "is",
   "lat": 64.15,
   "lon": -21.94,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Þjóðminjasafn Íslands",
+    "naziv_en": "National Museum of Iceland",
+    "osm": "relation/6180675",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/rejkjavik-jominjasafn-islands.webp",
+     "autor": "Helmut Seger",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nationalmuseum_20120919_2.jpg"
+    }
+   },
+   {
+    "naziv": "Hið Íslenzka Reðasafn",
+    "naziv_en": "The Icelandic Phallological Museum",
+    "osm": "node/1511563888",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Sky Lagoon",
+    "naziv_en": "Sky Lagoon",
+    "osm": "node/8685848380",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/rejkjavik-sky-lagoon.webp",
+     "autor": "Laurenmcl",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sky_Lagoon_Exterior.jpg"
+    }
+   },
+   {
+    "naziv": "Hallgrímskirkja",
+    "naziv_en": "Hallgrímskirkja",
+    "osm": "relation/6184378",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/rejkjavik-hallgrimskirkja.webp",
+     "autor": "Steinninn",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Hallgrimskirkja_mai_2026.jpg"
+    }
+   },
+   {
+    "naziv": "Perlan",
+    "naziv_en": "The Pearl",
+    "osm": "way/25795245",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Höfði",
+    "naziv_en": "Hofdi house",
+    "osm": "way/104079936",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "rejkjavik.webp",
@@ -16454,7 +16780,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Рејкјавик"
    }
   },
-  "visina": 1
+  "visina": 1,
+  "osm_provera": "2026-12-31"
  },
  "Hajderabad": {
   "en": "Hyderabad",
@@ -24075,7 +24402,8 @@
     "tekst": "Kampulung Moldovenesk opština je u Rumuniji u okrugu Sučava. Opština se nalazi na nadmorskoj visini od 642 m.",
     "izvor": "https://sr.wikipedia.org/wiki/Општина_Кампулунг_Молдовенеск_(Сучава)"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Karansebeš": {
   "en": "Caransebeș",
@@ -25346,7 +25674,38 @@
   "kod": "hu",
   "lat": 46.776,
   "lon": 17.658,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Postamúzeum",
+    "naziv_en": "Postal museum",
+    "osm": "way/969329323",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "MÁV 22 sorozatú gőzmozdony",
+    "naziv_en": "MÁV 22 sorozatú gőzmozdony",
+    "osm": "node/5020951812",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Latinovits Zoltán Múzeum",
+    "naziv_en": "Latinovits Zoltán Múzeum",
+    "osm": "way/165540761",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ecséri templomrom",
+    "naziv_en": "Ecséri templomrom",
+    "osm": "way/298613431",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Árpád-kori templomrom",
+    "naziv_en": "Árpád-kori templomrom",
+    "osm": "way/362431495",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 116,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -25368,7 +25727,8 @@
     "tekst": "Balatonboglar je grad u Mađarskoj. Balatonboglar je grad u okviru županije Šomođ.",
     "izvor": "https://sr.wikipedia.org/wiki/Балатонбоглар"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Sombathelj": {
   "en": "Szombathely",
@@ -27533,10 +27893,18 @@
   "kod": "at",
   "lat": 46.966,
   "lon": 10.877,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "007 Elements",
+    "naziv_en": "007 Elements",
+    "osm": "node/5741672435",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 1976,
   "foto_provera": "2026-12-30",
-  "opis_provera": "2026-12-30"
+  "opis_provera": "2026-12-30",
+  "osm_provera": "2026-12-31"
  },
  "Mondze": {
   "en": "Mondsee",
@@ -30918,7 +31286,58 @@
   "kod": "si",
   "lat": 46.461,
   "lon": 13.939,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Pocarjeva domačija",
+    "naziv_en": "Pocar Homestead",
+    "osm": "way/1290385833",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Peričnik",
+    "naziv_en": "Peričnik",
+    "osm": "node/90555440",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/mojstrana-pericnik.webp",
+     "autor": "Original uploader was Lander at sl.wikipedia",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:BurgerPericnikPoleti.jpg"
+    }
+   },
+   {
+    "naziv": "Viševnik",
+    "naziv_en": "Viševnik",
+    "osm": "node/519173655",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mali Draški vrh",
+    "naziv_en": "Mali Draški vrh",
+    "osm": "node/1936298585",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Stara Sava",
+    "naziv_en": "Stara Sava",
+    "osm": "node/2720078886",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/mojstrana-stara-sava.webp",
+     "autor": "Original uploader was Kaktus999 at en.wikipedia (File:Staras",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Starasava.JPG"
+    }
+   },
+   {
+    "naziv": "Veliki Selišnik",
+    "naziv_en": "Veliki Selišnik",
+    "osm": "node/2914618313",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 828,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -30940,7 +31359,8 @@
     "tekst": "Mojstrana je naseljeno mesto u opštini Kranjska Gora, Gorenjska regija, Slovenija.",
     "izvor": "https://sr.wikipedia.org/wiki/Мојстрана"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Velika planina": {
   "en": "Velika Planina",
@@ -30995,7 +31415,32 @@
   "kod": "si",
   "lat": 46.352,
   "lon": 15.734,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Grad Štatenberg",
+    "naziv_en": "Grad Štatenberg",
+    "osm": "node/3054861643",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Spomenik NOB",
+    "naziv_en": "Spomenik NOB",
+    "osm": "node/5833997041",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grad Turnišče",
+    "naziv_en": "Grad Turnišče",
+    "osm": "way/274719216",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grad Studenice",
+    "naziv_en": "Grad Studenice",
+    "osm": "way/483232367",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 235,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -31017,7 +31462,8 @@
     "tekst": "Majšperk je naselje i upravno središte istoimene opštine Majšperk, koja pripada Podravskoj regiji u Sloveniji.",
     "izvor": "https://sr.wikipedia.org/wiki/Мајшперк"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Plovdiv": {
   "en": "Plovdiv",
@@ -31292,7 +31738,26 @@
   "kod": "bg",
   "lat": 41.656,
   "lon": 24.69,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Muzej na rodopskija karst",
+    "naziv_en": "Rhodope Karst Museum",
+    "osm": "node/5313731259",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzej na gajdata",
+    "naziv_en": "Muzej na gajdata",
+    "osm": "node/9968695813",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Regionalen istoričeski muzej \"Stoju Šiškov\"",
+    "naziv_en": "Regionalen istoričeski muzej \"Stoju Šiškov\"",
+    "osm": "way/249515673",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 1563,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -31310,7 +31775,8 @@
     "tekst": "Pamporovo is a popular ski resort in Smolyan Province, southern Bulgaria. It is set amongst Norway spruce forests and is primarily visited during the winter for skiing and snowboarding. It is also a popular tourist place in summer. The hub of Pamporovo comprises a number of hotels and bars. It is a family-friendly resort and suited for complete beginners and intermediates.",
     "izvor": "https://en.wikipedia.org/wiki/Pamporovo"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Vraca": {
   "en": "Vratsa",
@@ -32225,7 +32691,14 @@
   "kod": "se",
   "lat": 61.157,
   "lon": 13.264,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Olnispagården",
+    "naziv_en": "Olnispagården",
+    "osm": "way/519684910",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "selen.webp",
@@ -32243,7 +32716,8 @@
     "izvor": "https://en.wikipedia.org/wiki/Sälen"
    }
   },
-  "visina": 359
+  "visina": 359,
+  "osm_provera": "2026-12-31"
  },
  "Lidinge": {
   "en": "Lidingö",
@@ -33333,7 +33807,8 @@
   "znamenitosti": [],
   "visina": 239,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Sejnejoki": {
   "en": "Seinäjoki",
@@ -37561,7 +38036,20 @@
   "kod": "pl",
   "lat": 54.07,
   "lon": 23.09,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Wigierska Kolej Wąskotorowa",
+    "naziv_en": "Wigry Narrow Gauge Railway",
+    "osm": "node/468342161",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeum Historii i Tradycji Żołnierzy Suwalszczyzny",
+    "naziv_en": "Muzeum Historii i Tradycji Żołnierzy Suwalszczyzny",
+    "osm": "way/185693266",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "vigri.webp",
@@ -37583,7 +38071,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Језеро_Вигри"
    }
   },
-  "visina": 127
+  "visina": 127,
+  "osm_provera": "2026-12-31"
  },
  "Olštin": {
   "en": "Olsztyn",
@@ -41014,7 +41503,20 @@
   "kod": "rs",
   "lat": 43.285,
   "lon": 20.81,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Lokalitet „Zajačak”",
+    "naziv_en": "Lokalitet „Zajacak”",
+    "osm": "node/11330637595",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Semeteško jezero",
+    "naziv_en": "Semetesko jezero",
+    "osm": "way/618262411",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 1797,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -41036,7 +41538,8 @@
     "tekst": "Kopaonik je planinski masiv na jugu Srbije, u blizini Kosova i Metohije. Najviša tačka ovog planinskog venca je Pančićev vrh sa nadmorskom visinom od 2.017 m. Središnji deo visoravni proglašen je nacionalnim parkom 1981. godine, koji danas pokriva površinu od 121,06 km2. Na njegovim padinama nalazi se ski-centar Kopaonik, jedno od najvećih skijališta u jugoistočnoj Evropi.",
     "izvor": "https://sr.wikipedia.org/wiki/Копаоник"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Rajac": {
   "en": "Rajac",
