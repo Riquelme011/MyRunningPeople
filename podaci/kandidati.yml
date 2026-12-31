@@ -1,7 +1,6 @@
 # Trke za koje se zna da postoje, a fali potvrda. NISU u kalendaru; vidi ih samo vlasnik na /upravljanje/, u delu „Dodaj trku ili datum“.
 # datum: našli smo ga na samo jednom mestu, pa je unapred upisan u obrazac. Bez datuma: ocekuje + do (posle tog dana red nestaje).
 # Kad vlasnik doda trku, red sam nestaje sa spiska. Ovde ne ide ništa sa sajtova koji zabranjuju automatsko čitanje (ahotu.com, Trčanje.rs, Trka.rs).
-- {naziv: Trka u Hajdukovu, grad: Hajdukovo, drzava: rs, datum: 2027-03-21}
 - {naziv: Borački krš X Trail, grad: "", drzava: "", datum: 2027-03-28, vrsta: trail}
 - {naziv: Iron Ultra Trail, grad: Valjevo, drzava: rs, datum: 2027-05-08, vrsta: trail}
 - {naziv: Maraton samoprevazilaženja, grad: "", drzava: rs, ocekuje: u februaru 2027., do: 2027-03-15}
@@ -29,8 +28,6 @@
 - {naziv: Maraton u Guangdžouu, trazi: Guangzhou Marathon, grad: Guangdžou, drzava: cn, ocekuje: u decembru 2027., do: 2027-12-31}
 - {naziv: Maraton u Ho Ši Minu, trazi: Ho Chi Minh City Marathon Techcombank, grad: Ho Ši Min, drzava: vn, ocekuje: u decembru 2027., do: 2027-12-31}
 - {naziv: Maraton u Makau, trazi: Macao International Marathon, grad: Makao, drzava: mo, ocekuje: u decembru 2027., do: 2027-12-31}
-- {naziv: Bešnjaja, grad: Kragujevac, drzava: rs, datum: 2027-04-11, vrsta: trail}
-- {naziv: 7. Rzav Challenge, grad: Arilje, drzava: rs, datum: 2027-04-25}
 - {naziv: Balaton maraton i polumaraton, grad: Šiofok, drzava: hu, datum: 2027-11-13}
 - {naziv: Generali Night Run, grad: Budimpešta, drzava: hu, datum: 2027-08-28}
 - {naziv: Maraton u Pečuju, grad: Pečuj, drzava: hu, datum: 2027-05-08}

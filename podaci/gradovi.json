@@ -37677,5 +37677,85 @@
     "izvor": "https://sr.wikipedia.org/wiki/Тиват"
    }
   }
+ },
+ "Niška Banja": {
+  "en": "Niška Banja",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.294,
+  "lon": 22.007,
+  "znamenitosti": []
+ },
+ "Cer": {
+  "en": "Cer",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 44.602,
+  "lon": 19.489,
+  "znamenitosti": []
+ },
+ "Arilje": {
+  "en": "Arilje",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 43.753,
+  "lon": 20.096,
+  "znamenitosti": []
+ },
+ "Hajdukovo": {
+  "en": "Hajdukovo",
+  "drzava": "Srbija",
+  "kod": "rs",
+  "lat": 46.103,
+  "lon": 19.853,
+  "znamenitosti": []
+ },
+ "Mon Sen Mišel": {
+  "en": "Mont-Saint-Michel",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 48.636,
+  "lon": -1.511,
+  "znamenitosti": []
+ },
+ "Avinjon": {
+  "en": "Avignon",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 43.949,
+  "lon": 4.806,
+  "znamenitosti": []
+ },
+ "Tur": {
+  "en": "Tours",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 47.394,
+  "lon": 0.685,
+  "znamenitosti": []
+ },
+ "Kolmar": {
+  "en": "Colmar",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 48.079,
+  "lon": 7.358,
+  "znamenitosti": []
+ },
+ "Sen Žil Kroa de Vi": {
+  "en": "Saint-Gilles-Croix-de-Vie",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 46.697,
+  "lon": -1.945,
+  "znamenitosti": []
+ },
+ "Mazan": {
+  "en": "Mazan",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 44.056,
+  "lon": 5.127,
+  "znamenitosti": []
  }
 }
