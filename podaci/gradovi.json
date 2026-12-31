@@ -2576,12 +2576,26 @@
   "znamenitosti": [
    {
     "naziv": "Veliki slap",
-    "naziv_en": "Great Waterfall"
+    "naziv_en": "Great Waterfall",
+    "foto_provera": "2026-12-31"
    }
   ],
   "foto_clanci": [
    "Plitvice Lakes National Park"
-  ]
+  ],
+  "visina": 762,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Plitvice Lakes National Park is one of the oldest and largest national parks in Croatia. In 1979, Plitvice Lakes National Park was inscribed on the UNESCO World Heritage list, for its outstanding and picturesque series of tufa lakes, caves, and connected waterfalls.",
+    "izvor": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+   },
+   "sr": {
+    "tekst": "Plitvička jezera su nacionalni park u Hrvatskoj, u oblasti Lika, između planinskih masiva Male Kapele i Ličke Plješivice. U administrativnom pogledu, manji deo parka je deo opština Slunja, Otočca i Ogulina, ali veći deo je pod administracijom Korenice. Region je proglašen nacionalnim parkom 1949. godine. Reka Korana je formirala 20 jezera između kojih ima mnogo predivnih vodopada i slapova.",
+    "izvor": "https://sr.wikipedia.org/wiki/Плитвичка_језера"
+   }
+  }
  },
  "Fruška gora": {
   "en": "Novi Sad",
@@ -33989,7 +34003,43 @@
   "kod": "hr",
   "lat": 45.425,
   "lon": 17.882,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Ružica grad",
+    "naziv_en": "Ružica grad",
+    "osm": "way/189657398",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Dvorac Kutjevo",
+    "naziv_en": "Dvorac Kutjevo",
+    "osm": "relation/6039297",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 238,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kutjevo.webp",
+   "autor": "Dalibor Ribičić",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kutjevo_01.jpg",
+   "w": 640,
+   "h": 480
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kutjevo is a town in eastern Croatia. It is located in the Slavonia region, northeast of town of Požega.",
+    "izvor": "https://en.wikipedia.org/wiki/Kutjevo"
+   },
+   "sr": {
+    "tekst": "Kutjevo je grad u zapadnoj Slavoniji, Republika Hrvatska.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кутјево"
+   }
+  }
  },
  "Gospić": {
   "en": "Gospić",
@@ -34000,9 +34050,32 @@
   "znamenitosti": [
    {
     "naziv": "Memorijalni centar Nikola Tesla, Smiljan",
-    "naziv_en": "Nikola Tesla Memorial Center Smiljan"
+    "naziv_en": "Nikola Tesla Memorial Center Smiljan",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 561,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "gospic.webp",
+   "autor": "INekic",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Gospic_panorama_s_novog_mosta.JPG",
+   "w": 1024,
+   "h": 768
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Gospić is a town in Lika, Croatia. It is the seat of the Lika-Senj County. It is located in the mountainous region of Lika, one of the least densely populated areas of the country, and lies along important inland transport routes connecting northern and southern Croatia. The city serves as a local economic, cultural, and administrative hub for the surrounding rural settlements.",
+    "izvor": "https://en.wikipedia.org/wiki/Gospić"
+   },
+   "sr": {
+    "tekst": "Gospić je grad u Hrvatskoj i administrativno središte Ličko-senjske županije. Gospić je sedište Gospićko-senjske biskupije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Госпић"
+   }
+  }
  },
  "Brtonigla": {
   "en": "Brtonigla",
@@ -34010,7 +34083,40 @@
   "kod": "hr",
   "lat": 45.381,
   "lon": 13.627,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Muzej solinarstva / Museo dei Salinai",
+    "naziv_en": "Muzej solinarstva / Museo dei Salinai",
+    "osm": "node/707125411",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Momjanski kaštel",
+    "naziv_en": "Momjanski kaštel",
+    "osm": "way/688901953",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Krkavški kamen",
+    "naziv_en": "Krkavški kamen",
+    "osm": "node/2030482341",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 125,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Brtonigla is a village and a municipality in the north-western part of Istria County, Croatia.",
+    "izvor": "https://en.wikipedia.org/wiki/Brtonigla"
+   },
+   "sr": {
+    "tekst": "Brtonigla je naseljeno mesto i sedište opštine u Istarskoj županiji, Hrvatska. Do teritorijalne reorganizacije u Hrvatskoj nalazila se u sastavu bivše velike opštine Buje.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бртонигла"
+   }
+  }
  },
  "Tkon": {
   "en": "Tkon",
@@ -34018,7 +34124,49 @@
   "kod": "hr",
   "lat": 43.921,
   "lon": 15.42,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad Vrana",
+    "naziv_en": "Old Town of Vrana",
+    "osm": "way/123719414",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Maškovića han",
+    "naziv_en": "Maškovića han",
+    "osm": "way/125389451",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Samostan Ćokovac",
+    "naziv_en": "Samostan Ćokovac",
+    "osm": "way/122654075",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 4,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "tkon.webp",
+   "autor": "Andres rus",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Tkon.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tkon is a municipality in the Zadar County in Croatia. It is located on the island of Pašman and is connected by ferry to the mainland town of Biograd na Moru.",
+    "izvor": "https://en.wikipedia.org/wiki/Tkon"
+   },
+   "sr": {
+    "tekst": "Tkon je naseljeno mesto i sedište opštine u Zadarskoj županiji, na ostrvu Pašman, Republika Hrvatska.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ткон"
+   }
+  }
  },
  "Dugi otok": {
   "en": "Dugi Otok",
@@ -34029,13 +34177,34 @@
   "znamenitosti": [
    {
     "naziv": "Plaža Sakarun",
-    "naziv_en": "Sakarun Beach"
+    "naziv_en": "Sakarun Beach",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Park prirode Telašćica",
-    "naziv_en": "Telašćica Nature Park"
+    "naziv_en": "Telašćica Nature Park",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/dugi-otok-park-prirode-telascica.webp",
+     "autor": "julien",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tela%C5%A1%C4%87ica_Cliff.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 72,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "dugi-otok.webp",
+   "autor": "No machine-readable author provided. Ivana51~commonswiki assumed (base",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Isola_Lunga.JPG",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31"
  },
  "Feričanci": {
   "en": "Feričanci",
@@ -34043,7 +34212,43 @@
   "kod": "hr",
   "lat": 45.531,
   "lon": 17.976,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Ružica grad",
+    "naziv_en": "Ružica grad",
+    "osm": "way/189657398",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Dvorac Pejačević",
+    "naziv_en": "Dvorac Pejačević",
+    "osm": "way/43060545",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 125,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "fericanci.webp",
+   "autor": "Frane Lovošević",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Crkva_Feri%C4%8Danci_-_panoramio.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Feričanci is a municipality in Osijek-Baranja County, Croatia.",
+    "izvor": "https://en.wikipedia.org/wiki/Feričanci"
+   },
+   "sr": {
+    "tekst": "Feričanci su naseljeno mesto i sedište opštine u središnjoj Slavoniji, Osječko-baranjska županija, Republika Hrvatska.",
+    "izvor": "https://sr.wikipedia.org/wiki/Феричанци"
+   }
+  }
  },
  "Velika Gorica": {
   "en": "Velika Gorica",
@@ -34051,7 +34256,28 @@
   "kod": "hr",
   "lat": 45.713,
   "lon": 16.075,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "velika-gorica.webp",
+   "autor": "Frane Lovošević",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Velika_Gorica_-_panoramio.jpg",
+   "w": 1200,
+   "h": 677
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Velika Gorica is the largest and most populous city in Zagreb County, Croatia. Velika Gorica is the centre of the historical Turopolje region. Franjo Tuđman Airport, the largest and busiest airport in Croatia, is located in the area of Velika Gorica.",
+    "izvor": "https://en.wikipedia.org/wiki/Velika_Gorica"
+   },
+   "sr": {
+    "tekst": "Velika Gorica je grad u Hrvatskoj, u Zagrebačkoj županiji. Velika Gorica se nalazi u Turopolju, u široj okolini Zagreba.",
+    "izvor": "https://sr.wikipedia.org/wiki/Велика_Горица"
+   }
+  }
  },
  "Cres": {
   "en": "Cres",
@@ -34062,13 +34288,44 @@
   "znamenitosti": [
    {
     "naziv": "Vransko jezero",
-    "naziv_en": "Lake Vrana, Cres"
+    "naziv_en": "Lake Vrana, Cres",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Lubenice",
-    "naziv_en": "Lubenice"
+    "naziv_en": "Lubenice",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/cres-lubenice.webp",
+     "autor": "nschuwi",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lubenice_view.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "cres.webp",
+   "autor": "Carsten Steger",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_northern_part_of_Cres_(view_from_the_south).jpg",
+   "w": 1200,
+   "h": 742
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Cres is an Adriatic island in west Croatia. It is one of the northern islands in the Kvarner Gulf and can be reached via ferry from Rijeka, Krk island or from the Istrian peninsula. With an area of 405.78 square kilometres, Cres has the same size as the neighbouring Krk island.",
+    "izvor": "https://en.wikipedia.org/wiki/Cres"
+   },
+   "sr": {
+    "tekst": "Cres je poslije Hvara najduži i, uz susjedno ostrvo Krk, najveće hrvatsko ostrvo. Dugo je 66 km, a u najširem dijelu 12 km. Nalazi se u Primorsko-goranskoj županiji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Црес"
+   }
+  }
  },
  "Mljet": {
   "en": "Mljet",
@@ -34079,13 +34336,44 @@
   "znamenitosti": [
    {
     "naziv": "Nacionalni park Mljet",
-    "naziv_en": "Mljet National Park"
+    "naziv_en": "Mljet National Park",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/mljet-nacionalni-park-mljet.webp",
+     "autor": "Jaganjac",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Zalazak.jpg"
+    }
    },
    {
     "naziv": "Odisejeva pećina",
-    "naziv_en": "Odysseus Cave"
+    "naziv_en": "Odysseus Cave",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 31,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "mljet.webp",
+   "autor": "Jaganjac",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Zalazak.jpg",
+   "w": 1200,
+   "h": 812
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Mljet is the southernmost and easternmost of the larger Adriatic islands of the Dalmatia region of Croatia, known also as Croatia's \"greenest island\". In the west of the island is the Mljet National Park.",
+    "izvor": "https://en.wikipedia.org/wiki/Mljet"
+   },
+   "sr": {
+    "tekst": "Mljet je osmo po veličini ostrvo u hrvatskom delu Jadranskog mora, jedno od najvećih južnodalmatinskih ostrva te ujedno najjužnije i najistočnije od većih hrvatskih ostrva. Mljet je najveće ostrvo u dubrovačkom arhipelagu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мљет"
+   }
+  }
  },
  "Vis": {
   "en": "Vis",
@@ -34096,17 +34384,22 @@
   "znamenitosti": [
    {
     "naziv": "Modra špilja",
-    "naziv_en": "Blue Cave"
+    "naziv_en": "Blue Cave",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Uvala Stiniva",
-    "naziv_en": "Stiniva Beach"
+    "naziv_en": "Stiniva Beach",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Tvrđava George",
-    "naziv_en": "Fort George"
+    "naziv_en": "Fort George",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Stara Kapela": {
   "en": "Stara Kapela",
@@ -34114,7 +34407,10 @@
   "kod": "hr",
   "lat": 45.27,
   "lon": 17.67,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 223,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Susak": {
   "en": "Susak",
@@ -34122,7 +34418,29 @@
   "kod": "hr",
   "lat": 44.513,
   "lon": 14.307,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 0,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "susak.webp",
+   "autor": "Roman Klementschitz , Vienna, Austria",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Susak_Village.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Susak is a small island on the northern Adriatic coast of Croatia. The name Sansego comes from the Greek word Sansegus meaning oregano which grows in abundance on the island. A small percentage of natives still reside on the island which has increasingly become a popular tourist destination—especially during the peak summer months. Many of the people from Susak currently live in the United States.",
+    "izvor": "https://en.wikipedia.org/wiki/Susak"
+   },
+   "sr": {
+    "tekst": "Susak je ostrvo u Jadranskom moru, na hrvatskom delu Jadrana, u ostrvnoj grupi Cres-Lošinj. Ostrvo je geološki različit od ostalih jadranskih ostrva, jer je formiran od peska položenog na steni. Na ostrvu postoje dva naselja, Donje Selo ili Spjaža, i starije, Gornje Selo. Udaljenost između tih sela je oko sto metara, a ulica koja ih povezuje je zapravo krivo kameno stepenište koje ide kroz trstiku.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сусак"
+   }
+  }
  },
  "Našice": {
   "en": "Našice",
@@ -34130,7 +34448,27 @@
   "kod": "hr",
   "lat": 45.489,
   "lon": 18.09,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Dvorac Pejačević",
+    "naziv_en": "Dvorac Pejačević",
+    "osm": "way/43060545",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 139,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "nasice.webp",
+   "autor": "Ivancosic2804",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Nasice2015.jpg",
+   "w": 1200,
+   "h": 797
+  },
+  "opis_provera": "2026-12-31"
  },
  "Risnjak": {
   "en": "Risnjak",
@@ -34141,9 +34479,32 @@
   "znamenitosti": [
    {
     "naziv": "Nacionalni park Risnjak",
-    "naziv_en": "Risnjak National Park"
+    "naziv_en": "Risnjak National Park",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 1383,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "risnjak.webp",
+   "autor": "Sime811",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Risnjak_panorama.jpg",
+   "w": 1200,
+   "h": 610
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Risnjak is a mountain in the Risnjak National Park, in Gorski Kotar, Croatia. It belongs to the Dinaric Alps mountain range. The name of the massif probably comes from ris, the Croatian word for lynx. Another interpretation suggests that it comes from the local word risje, which is a name for a type of grass. The vegetation is very diverse.",
+    "izvor": "https://en.wikipedia.org/wiki/Risnjak"
+   },
+   "sr": {
+    "tekst": "Risnjak je krševita planina u Hrvatskoj. Nalazi se severositočno od Rijeke, u Gorskom kotaru i predstavlja njegov najviši deo. Poznatiji vrhovi na Risnjaku su: Veliki Risnjak visine 1.528 metara, Severni Mali Risnjak visok 1.434 m i Južni Mali Risnjak 1.448 m. Smeštaj se može naći u planinarskom domu “Dr. Josip Šlozer Klekovski”.",
+    "izvor": "https://sr.wikipedia.org/wiki/Рисњак"
+   }
+  }
  },
  "Strizivojna": {
   "en": "Strizivojna",
@@ -34151,7 +34512,20 @@
   "kod": "hr",
   "lat": 45.23,
   "lon": 18.42,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 83,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Strizivojna is a village and a municipality in Osijek-Baranja County, in eastern Croatia, located between Vrpolje and Stari Mikanovci. The only other settlement in the municipality was the uninhabited Merolino Sikirevačko.",
+    "izvor": "https://en.wikipedia.org/wiki/Strizivojna"
+   },
+   "sr": {
+    "tekst": "Strizivojna je naseljeno mesto i sedište opštine u središnjoj Slavoniji, Osječko-baranjska županija, Republika Hrvatska.",
+    "izvor": "https://sr.wikipedia.org/wiki/Стризивојна"
+   }
+  }
  },
  "Nin": {
   "en": "Nin",
@@ -34162,13 +34536,18 @@
   "znamenitosti": [
    {
     "naziv": "Crkva Svetog Križa",
-    "naziv_en": "Church of the Holy Cross"
+    "naziv_en": "Church of the Holy Cross",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Solana Nin",
-    "naziv_en": "Nin Saltworks"
+    "naziv_en": "Nin Saltworks",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Karpač": {
   "en": "Karpacz",
@@ -34179,13 +34558,44 @@
   "znamenitosti": [
    {
     "naziv": "Drvena crkva Vang",
-    "naziv_en": "Wang Church"
+    "naziv_en": "Wang Church",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Vrh Snješka",
-    "naziv_en": "Śnieżka"
+    "naziv_en": "Śnieżka",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/karpac-vrh-snjeska.webp",
+     "autor": "Derbeth",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%C5%9Anie%C5%BCka_z_zachodu.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 632,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "karpac.webp",
+   "autor": "Maxim75",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:2024-04-16_Karpacz,_Poland.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Karpacz is a spa town and ski resort in Karkonosze County, Lower Silesian Voivodeship, south-western Poland, and one of the most important centres for mountain hiking and skiing, including ski jumping. Karpacz is situated in the Karkonosze Mountains – a resort with increasing importance for tourism as an alternative to the Alps. Karpacz is located at 480 to 885 metres above sea level.",
+    "izvor": "https://en.wikipedia.org/wiki/Karpacz"
+   },
+   "sr": {
+    "tekst": "Karpač grad je u Poljskoj u Vojvodstvu donjošleskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Карпач"
+   }
+  }
  },
  "Dembno": {
   "en": "Dębno",
@@ -34193,7 +34603,29 @@
   "kod": "pl",
   "lat": 52.739,
   "lon": 14.698,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 41,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "dembno.webp",
+   "autor": "Andrzej Gondek",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:D%C4%99bno,_ko%C5%9Bci%C3%B3%C5%82_Aposto%C5%82%C3%B3w_Piotra_i_Paw%C5%82a.jpg",
+   "w": 1200,
+   "h": 838
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Dębno is a town in Myślibórz County, West Pomeranian Voivodeship in western Poland. It is the seat of Gmina Dębno. Despite its location in the West Pomeranian Voivodeship, Dębno is part of the historic Lubusz Land. Dębno is known for hosting the oldest marathon in Poland, one of the five marathons included in the Crown of Polish Marathons, along with marathons in Kraków, Poznań, Warsaw and Wrocław.",
+    "izvor": "https://en.wikipedia.org/wiki/Dębno"
+   },
+   "sr": {
+    "tekst": "Dembno je gradić u Poljskoj, u Vojvodstvu Zapadno Pomorje, u Povjatu mislibožskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Дембно"
+   }
+  }
  },
  "Žešov": {
   "en": "Rzeszów",
@@ -34204,9 +34636,20 @@
   "znamenitosti": [
    {
     "naziv": "Podzemna turistička trasa",
-    "naziv_en": "Rzeszów Underground Tourist Route"
+    "naziv_en": "Rzeszów Underground Tourist Route",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "zesov.webp",
+   "autor": "Kroton",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:PL_Rzesz%C3%B3w,_ratusz_2021-05-04--11-00-20_(cropped).jpg",
+   "w": 1200,
+   "h": 799
+  }
  },
  "Jelenja Gura": {
   "en": "Jelenia Góra",
@@ -34214,7 +34657,29 @@
   "kod": "pl",
   "lat": 50.904,
   "lon": 15.734,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 350,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "jelenja-gura.webp",
+   "autor": "Enamo",
+   "licenca": "CC BY-SA 3.0 pl",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Jelenia_G%C3%B3ra_(o%C5%9Brodek_historyczny).jpg",
+   "w": 1200,
+   "h": 824
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Jelenia Góra is a historic city in southwestern Poland, within the region of Lower Silesia. Jelenia Góra is situated in the Lower Silesian Voivodeship, close to the Karkonosze mountain range, with ski resorts such as Karpacz and Szklarska Poręba situated 10 to 15 kilometres from the city. Jelenia Góra constitutes a separate urban gmina as well as being the seat of surrounding Karkonosze County.",
+    "izvor": "https://en.wikipedia.org/wiki/Jelenia_Góra"
+   },
+   "sr": {
+    "tekst": "Jelenja Gora grad je u Poljskoj u Vojvodstvu donjošleskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Јелења_Гора"
+   }
+  }
  },
  "Kazimjež Dolni": {
   "en": "Kazimierz Dolny",
@@ -34225,9 +34690,39 @@
   "znamenitosti": [
    {
     "naziv": "Ruševine zamka",
-    "naziv_en": "Kazimierz Dolny Castle"
+    "naziv_en": "Kazimierz Dolny Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kazimjez-dolni-rusevine-zamka.webp",
+     "autor": "Jakub Hałun",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:20150518_Zamek_w_Kazimierzu_Dolnym_6235.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 164,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kazimjez-dolni.webp",
+   "autor": "Jakub Hałun",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kazimierz_Dolny_20150518_6333.jpg",
+   "w": 1200,
+   "h": 814
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kazimierz Dolny is a small historic town in eastern Poland, on the right bank of the Vistula river, 50 km from Lublin, in Puławy County, Lublin Voivodeship. Historically it belongs to Lesser Poland, and in the past it was one of the most important cities of the province.",
+    "izvor": "https://en.wikipedia.org/wiki/Kazimierz_Dolny"
+   },
+   "sr": {
+    "tekst": "Kazimjež Dolni grad je u Poljskoj u Vojvodstvu lublinskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Казимјеж_Долни"
+   }
+  }
  },
  "Ščavnjica": {
   "en": "Szczawnica",
@@ -34235,7 +34730,17 @@
   "kod": "pl",
   "lat": 49.424,
   "lon": 20.484,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "scavnjica.webp",
+   "autor": "Henryk Bielamowicz",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Szczawnica,_wyci%C4%85g_krzes%C5%82kowy_na_Palenic%C4%99_(HB4).jpg",
+   "w": 1184,
+   "h": 900
+  }
  },
  "Valbžih": {
   "en": "Wałbrzych",
@@ -34246,9 +34751,38 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Kšjonž",
-    "naziv_en": "Książ Castle"
+    "naziv_en": "Książ Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/valbzih-zamak-ksjonz.webp",
+     "autor": "Szymon Staniec",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Zamek_Ksi%C4%85%C5%BC_2026_01.jpg"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "valbzih.webp",
+   "autor": "Yarl",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Wa%C5%82brzych_-_Town_Hall_02_(cropped).jpg",
+   "w": 1200,
+   "h": 698
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Wałbrzych is a city located in the Lower Silesian Voivodeship, in southwestern Poland, seat of Wałbrzych County. Wałbrzych lies approximately 70 kilometres southwest of the voivodeship capital Wrocław and about 30 kilometres from the Czech border. Wałbrzych has the status of municipality. Wałbrzych was once a major coal mining and industrial center alongside most of Silesia.",
+    "izvor": "https://en.wikipedia.org/wiki/Wałbrzych"
+   },
+   "sr": {
+    "tekst": "Valbžih grad je u Poljskoj u Vojvodstvu donjošleskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Валбжих"
+   }
+  }
  },
  "Kolobžeg": {
   "en": "Kołobrzeg",
@@ -34256,7 +34790,29 @@
   "kod": "pl",
   "lat": 54.176,
   "lon": 15.576,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kolobzeg.webp",
+   "autor": "Klugschnacker",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ko%C5%82obrzeg,_Hafen,_Leuchtturm,_f_(2011-07-26)_by_Klugschnacker_in_Wikipedia.jpg",
+   "w": 1200,
+   "h": 797
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kołobrzeg is a port and spa city in the West Pomeranian Voivodeship in north-western Poland, with about 43,000 inhabitants. Kołobrzeg is located on the Parsęta River on the south coast of the Baltic Sea. It is the capital of Kołobrzeg County. During the Early Middle Ages, the Pomeranian tribes established a settlement at the site of modern-day Budzistowo.",
+    "izvor": "https://en.wikipedia.org/wiki/Kołobrzeg"
+   },
+   "sr": {
+    "tekst": "Kolobžeg je grad u Poljskoj u Vojvodstvu Zapadno Pomorje u Povjatu kolobžeskom. Za vrijeme ranog srednjeg vijeka, slovenski Pomorani su osnovali naselje na mjestu današnjeg Budzistova. Ditmar od Merseburga je naselje prvi put spomenuo pod imenom Salsa Cholbergiensis. Oko godine 1000. je bilo pod poljskom vlašću i postalo sjedište biskupije Kolobžeg.",
+    "izvor": "https://sr.wikipedia.org/wiki/Колобжег"
+   }
+  }
  },
  "Mšana Dolna": {
   "en": "Mszana Dolna",
@@ -34264,7 +34820,29 @@
   "kod": "pl",
   "lat": 49.674,
   "lon": 20.08,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 424,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "msana-dolna.webp",
+   "autor": "Swohmeck",
+   "licenca": "CC BY-SA 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Mszana_Dolna_kosciol.jpg",
+   "w": 600,
+   "h": 450
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Mszana Dolna is a town in Limanowa County, Lesser Poland Voivodeship, Poland, with 7,431 inhabitants. Mszana Dolna lies among the hills of western Beskids, 50 kilometres south of Kraków. The town is located in a deep valley, surrounded by several ranges, including the Gorce Mountains featuring Gorce National Park.",
+    "izvor": "https://en.wikipedia.org/wiki/Mszana_Dolna"
+   },
+   "sr": {
+    "tekst": "Mšana Dolna je grad u Poljskoj u Vojvodstvu Malopoljskom u Povjatu limanovskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мшана_Долна"
+   }
+  }
  },
  "Torunj": {
   "en": "Toruń",
@@ -34275,13 +34853,43 @@
   "znamenitosti": [
    {
     "naziv": "Stari grad u Torunju",
-    "naziv_en": "Toruń Old Town"
+    "naziv_en": "Toruń Old Town",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/torunj-stari-grad-u-torunju.webp",
+     "autor": "Kapitel",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Torun_rynek_staromiejski_(2).jpg"
+    }
    },
    {
     "naziv": "Kuća Nikole Kopernika",
-    "naziv_en": "Nicolaus Copernicus House"
+    "naziv_en": "Nicolaus Copernicus House",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "torunj.webp",
+   "autor": "Domun",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Stare_Miasto,_Ratusz_Staromiejski_w_Toruniu.jpg",
+   "w": 1129,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Toruń is a city on the Vistula River in north-central Poland and a UNESCO World Heritage Site. Since 1999, Toruń has been a seat of the local government of the Kuyavian–Pomeranian Voivodeship and is one of its two capitals, together with Bydgoszcz. The cities and neighboring counties form the Bydgoszcz–Toruń twin city metropolitan area.",
+    "izvor": "https://en.wikipedia.org/wiki/Toruń"
+   },
+   "sr": {
+    "tekst": "Torunj je grad u Vojvodstvu Kujavsko-Pomorje, u Poljskoj. Nalazi se na reci Visli oko 180 km severozapadno od poljske prestonice Varšave. Torunj je poznat po svom starom gradu izgrađenom u gotičkom stilu. Ovaj arhitektonski ansambl se nalazi na UNESKO-voj listi Svetske baštine. Najpoznatiji nekadašnji žitelj Torunja je Nikola Kopernik, astronom iz 15. veka.",
+    "izvor": "https://sr.wikipedia.org/wiki/Торуњ"
+   }
+  }
  },
  "Elblong": {
   "en": "Elbląg",
@@ -34289,7 +34897,29 @@
   "kod": "pl",
   "lat": 54.156,
   "lon": 19.404,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 3,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "elblong.webp",
+   "autor": "Sławomir Milejski",
+   "licenca": "CC BY-SA 3.0 pl",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:SM_Elbl%C4%85g_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw_Miko%C5%82aja_(3)_ID_644686.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Elbląg is a city in the Warmian-Masurian Voivodeship, in northern Poland, located in the eastern edge of the Żuławy region with 127,390 inhabitants, as of December 2021. It is the capital of Elbląg County. Elbląg is one of the oldest cities in the province, founded in 1237. As a member of the Hanseatic League, the city was linked to other major ports of northern and central Europe.",
+    "izvor": "https://en.wikipedia.org/wiki/Elbląg"
+   },
+   "sr": {
+    "tekst": "Elblag grad je u severnoj Poljskoj na oko 10 kilometara od obale Baltika. Administrativno pripada Varminsko-mazurskom vojvodstvu. Udaljen je 55 kilometara istočno od Gdanjska. Kroz grad protiče istoimena reka koja se uliva u Baltičko more. Oko 890. pominje se prusko naselje na ovom mestu pod imenom Truso. Grad Elbing je osnovan 1237. Osnovali su ga Tevtonski vitezovi koji su tu izgradili utvrđenje.",
+    "izvor": "https://sr.wikipedia.org/wiki/Елблаг"
+   }
+  }
  },
  "Cisna": {
   "en": "Cisna",
@@ -34297,7 +34927,25 @@
   "kod": "pl",
   "lat": 49.212,
   "lon": 22.328,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 631,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "cisna.webp",
+   "autor": "Henryk Bielamowicz",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cisna,_widok_na_centrum_(HB1).jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Cisna is a village located in the administrative district of Gmina Cisna in Lesko County, in the Podkarpackie Voivodeship of south-eastern Poland.",
+    "izvor": "https://en.wikipedia.org/wiki/Cisna"
+   }
+  }
  },
  "Bidgošč": {
   "en": "Bydgoszcz",
@@ -34308,9 +34956,32 @@
   "znamenitosti": [
    {
     "naziv": "Mlinsko ostrvo",
-    "naziv_en": "Mill Island"
+    "naziv_en": "Mill Island",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 38,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "bidgosc.webp",
+   "autor": "Mariusz Guć",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kamienica_przy_placu_Wolno%C5%9Bci_1_2023.jpg",
+   "w": 1200,
+   "h": 810
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Bydgoszcz is a city in northern Poland and the largest city in the historical region of Kuyavia. Straddling the confluence of the Vistula River and its left-bank tributary, the Brda, the strategic location of Bydgoszcz has made it an inland port and a vital centre for trade and transportation.",
+    "izvor": "https://en.wikipedia.org/wiki/Bydgoszcz"
+   },
+   "sr": {
+    "tekst": "Bidgošč grad je u Poljskoj i glavni grad vojvodstva Kujavsko-Pomorje. Nalazi se oko 100 km severoistočno od Poznanja i 140 km južno od Gdanjska. Nekad se Bidgošč i Torunj smatraju spojenim gradovima, jer su udaljeni svega 45 km. Prvobitno je bio trgovački centar Tevtonskog reda, a priznat je kao grad 1346. godine..",
+    "izvor": "https://sr.wikipedia.org/wiki/Бидгошч"
+   }
+  }
  },
  "Šklarska Poremba": {
   "en": "Szklarska Poręba",
@@ -34318,7 +34989,17 @@
   "kod": "pl",
   "lat": 50.827,
   "lon": 15.522,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sklarska-poremba.webp",
+   "autor": "InnaIna",
+   "licenca": "CC BY-SA 3.0 pl",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:PL,_Szklarska_Por%C4%99ba_DSC_0175-001.JPG",
+   "w": 1200,
+   "h": 801
+  }
  },
  "Kjelce": {
   "en": "Kielce",
@@ -34326,7 +35007,29 @@
   "kod": "pl",
   "lat": 50.866,
   "lon": 20.628,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 278,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kjelce.webp",
+   "autor": "Krzysztof Popławski",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kielce,_Pa%C5%82ac_Biskup%C3%B3w_Krakowskich_w_Kielcach,_KsP_02_(cropped)2.jpg",
+   "w": 1200,
+   "h": 600
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kielce is a city in south-central Poland. It is the capital of the Świętokrzyskie Voivodeship. The city is in the middle of the Świętokrzyskie Mountains, on the banks of the Silnica River, in the northern part of the historical Polish province of Lesser Poland. Kielce has a history back over 900 years, and the exact date that it was founded remains unknown.",
+    "izvor": "https://en.wikipedia.org/wiki/Kielce"
+   },
+   "sr": {
+    "tekst": "Kjelce je grad u Poljskoj u Vojvodstvu Svetokriškom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кјелце"
+   }
+  }
  },
  "Londek Zdruj": {
   "en": "Lądek-Zdrój",
@@ -34334,7 +35037,29 @@
   "kod": "pl",
   "lat": 50.343,
   "lon": 16.879,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 483,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "londek-zdruj.webp",
+   "autor": "Jacek Halicki",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:2016_Ratusz_w_L%C4%85dku-Zdroju.jpg",
+   "w": 1200,
+   "h": 830
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Lądek-Zdrój, known in English as Landek, is a spa town situated in Kłodzko County, Lower Silesian Voivodeship, southwestern Poland. It is the seat of the administrative district called Gmina Lądek-Zdrój, close to the Czech border.",
+    "izvor": "https://en.wikipedia.org/wiki/Lądek-Zdrój"
+   },
+   "sr": {
+    "tekst": "Londek-Zdroj grad je u Poljskoj u Vojvodstvu donjošleskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Лондек-Здрој"
+   }
+  }
  },
  "Zakopane": {
   "en": "Zakopane",
@@ -34345,17 +35070,55 @@
   "znamenitosti": [
    {
     "naziv": "Ulica Krupovki",
-    "naziv_en": "Krupówki"
+    "naziv_en": "Krupówki",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Morsko oko",
-    "naziv_en": "Morskie Oko"
+    "naziv_en": "Morskie Oko",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/zakopane-morsko-oko.webp",
+     "autor": "Aneta Pawska",
+     "licenca": "CC BY-SA 3.0 pl",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Morskie_Oko,_widok_na_Mi%C4%99guszowieckie_Szczyty.jpg"
+    }
    },
    {
     "naziv": "Brdo Gubalovka",
-    "naziv_en": "Gubałówka"
+    "naziv_en": "Gubałówka",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/zakopane-brdo-gubalovka.webp",
+     "autor": "Jerzy Opioła",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Pasmo_Guba%C5%82owskie_T57-2.jpg"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "zakopane.webp",
+   "autor": "Jerzy Opioła",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Zakopane_T58.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Zakopane is a town in the south of Poland, in the southern part of the Podhale region at the foot of the Tatra Mountains. From 1975 to 1998, it was part of Nowy Sącz Voivodeship; since 1999, it has been part of Lesser Poland Voivodeship. Zakopane is a centre of Goral culture and is often referred to as \"the winter capital of Poland\".",
+    "izvor": "https://en.wikipedia.org/wiki/Zakopane"
+   },
+   "sr": {
+    "tekst": "Zakopane je grad u Poljskoj u Vojvodstvu Malopoljskom, u Povjatu tatranskom. Ovo zimovalište je nezvanična „zimska prestonica“ Poljske. Kraj oko Zakopana se zove Podhale. Zakopane se prvi put pominje u 17. veku kao selo. Godine 1824. prodato je porodici Homola. U 19. veku Zakopane je bilo najveći centar metalurgije u Galiciji. Železnička pruga do Zakopana je počela sa radom 1. oktobra 1899.",
+    "izvor": "https://sr.wikipedia.org/wiki/Закопане"
+   }
+  }
  },
  "Vigri": {
   "en": "Wigry",
@@ -34363,7 +35126,28 @@
   "kod": "pl",
   "lat": 54.07,
   "lon": 23.09,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vigri.webp",
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Poland_Wigry_Lake.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Wigry is a lake located in north-eastern Poland, in Podlaskie Voivodeship. Wigry lake is situated in the forests of the Augustów Wilderness – trees grow on about 80% of its shoreline. There are 19 smaller and bigger islands on the lake, in its waters thrive as many as 26 species of fish, including pike, trout and bass. The maximum depth of the lake is 73 meters.",
+    "izvor": "https://en.wikipedia.org/wiki/Wigry_Lake"
+   },
+   "sr": {
+    "tekst": "Jezero Vigri je jezero u severoistočnoj Poljskoj. Nalazi se u Suvalskom pojezerju na terenu Vigjerskog nacionalnog parka. Zbog oblika obale jezero je nosilo naziv Vingri koji potiče od reči \"wingris\". Godine 1418. pod tim imenom jezero spominje poljski hroničar Jan Dlugoš. Na jezeru se nalazi 19 manjih i većih ostrvaca.",
+    "izvor": "https://sr.wikipedia.org/wiki/Језеро_Вигри"
+   }
+  }
  },
  "Olštin": {
   "en": "Olsztyn",
@@ -34371,7 +35155,29 @@
   "kod": "pl",
   "lat": 53.778,
   "lon": 20.48,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 130,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "olstin.webp",
+   "autor": "Marek Mróz",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:2024-07_Olsztyn_(72).jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Olsztyn is a city on the Łyna River in northern Poland. It is the capital of the Warmian–Masurian Voivodeship, and is a city with county rights. The city is the seat of the Archbishop of the Roman Catholic Archdiocese of Warmia.",
+    "izvor": "https://en.wikipedia.org/wiki/Olsztyn"
+   },
+   "sr": {
+    "tekst": "Olštin grad je u severoistočnoj Poljskoj. Glavni je grad Varminsko-mazurskog vojvodstva. U gradu je 2008. živelo 175.843 ljudi. Grad se nalazi na pruzi Varšava-Kalinjingrad. U okolini grada postoji petnaestak jezera, što je značajna turistička atrakcija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Олштин"
+   }
+  }
  },
  "Sandomjež": {
   "en": "Sandomierz",
@@ -34382,9 +35188,32 @@
   "znamenitosti": [
    {
     "naziv": "Stari trg",
-    "naziv_en": "Sandomierz Market Square"
+    "naziv_en": "Sandomierz Market Square",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 142,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sandomjez.webp",
+   "autor": "SchiDD",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sandomierz-Rathaus-4.jpg",
+   "w": 1200,
+   "h": 801
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sandomierz is a historic town in south-eastern Poland with 23,863 inhabitants, situated on the Vistula River near its confluence with the San, in the Sandomierz Basin. It is the capital of Sandomierz County within the Świętokrzyskie Voivodeship.",
+    "izvor": "https://en.wikipedia.org/wiki/Sandomierz"
+   },
+   "sr": {
+    "tekst": "Sandomjež je grad u Poljskoj u Vojvodstvu Svetokriškom u Povjatu Sandomježkom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сандомјеж"
+   }
+  }
  },
  "Čenstohova": {
   "en": "Częstochowa",
@@ -34395,9 +35224,27 @@
   "znamenitosti": [
    {
     "naziv": "Manastir Jasna Gora",
-    "naziv_en": "Jasna Góra Monastery"
+    "naziv_en": "Jasna Góra Monastery",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/censtohova-manastir-jasna-gora.webp",
+     "autor": "Jerzy Szota",
+     "licenca": "CC BY-SA 3.0 pl",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cz%C4%99stochowa_klasztor_Jasna_G%C3%B3ra-2162.jpg"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "censtohova.webp",
+   "autor": "Jerzy Szota",
+   "licenca": "CC BY-SA 3.0 pl",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cz%C4%99stochowa_klasztor_Jasna_G%C3%B3ra-2162.jpg",
+   "w": 1200,
+   "h": 795
+  }
  },
  "Opole": {
   "en": "Opole",
@@ -34405,7 +35252,29 @@
   "kod": "pl",
   "lat": 50.675,
   "lon": 17.921,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 166,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "opole.webp",
+   "autor": "SuperGlob",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Opole_0001.7_-_widok_na_Stare_Miasto.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Opole is a city located in southern Poland on the Oder River and the historical capital of Upper Silesia. It is the largest city in its province. Opole's history dates to the 8th century. One of the oldest urban centres in Upper Silesia, it originated as an early medieval Slavic stronghold of the Opolans tribe and later became the seat of the Piast Duchy of Opole.",
+    "izvor": "https://en.wikipedia.org/wiki/Opole"
+   },
+   "sr": {
+    "tekst": "Opole grad je na jugu Poljske i istorijska prestonica donje Šleske. Nalazi se na reci Odri između Vroclava i Katovica. Administrativni je centar istoimenog vojvodstva.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ополе"
+   }
+  }
  },
  "Sopot": {
   "en": "Sopot",
@@ -34416,9 +35285,39 @@
   "znamenitosti": [
    {
     "naziv": "Drveni mol",
-    "naziv_en": "Sopot Pier"
+    "naziv_en": "Sopot Pier",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sopot-drveni-mol.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Muelle_de_Sopot,_Polonia,_2013-05-22,_DD_21.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 18,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sopot.webp",
+   "autor": "Emptywords",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sopot_Molo_and_main_square_2024_aerial.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sopot is a seaside resort city in the Pomeranian Voivodeship on the southern coast of the Baltic Sea in northern Poland, with a population of around 30,000. It has the status of county – the smallest city in Poland to have that status. Sopot lies between the larger cities of Gdańsk to the southeast and Gdynia to the northwest. The three cities together form the Tricity metropolitan area.",
+    "izvor": "https://en.wikipedia.org/wiki/Sopot"
+   },
+   "sr": {
+    "tekst": "Sopot je primorski grad u Pomorskom vojvodstvu u Poljskoj. Nalazi se na obali Gdanjskog zaliva na Baltiku. Zajedno sa većim gradovima Gdanjsk i Gdinja čini šire gradsko područje Trojmjasto. Sopot je poznat kao banjsko lečilište i letovalište. U njemu se nalazi najduži drveni mol u Evropi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сопот_(Пољска)"
+   }
+  }
  },
  "Tihi": {
   "en": "Tychy",
@@ -34426,7 +35325,29 @@
   "kod": "pl",
   "lat": 50.13,
   "lon": 18.986,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 257,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "tihi.webp",
+   "autor": "Michał Bulsa",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Mary_Magdalene_church_in_Tychy_(3).jpg",
+   "w": 1199,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tychy is a city in Silesia in southern Poland, approximately 20 kilometres south of Katowice. Situated on the southern edge of the Upper Silesian industrial district, the city borders Katowice to the north, Mikołów to the west, Bieruń to the east and Kobiór to the south. The Gostynia river, a tributary of the Vistula, flows through Tychy.",
+    "izvor": "https://en.wikipedia.org/wiki/Tychy"
+   },
+   "sr": {
+    "tekst": "Tihi je grad u Poljskoj u Vojvodstvu Šleskom u Povjatu Tychy.",
+    "izvor": "https://sr.wikipedia.org/wiki/Тихи"
+   }
+  }
  },
  "Novi Targ": {
   "en": "Nowy Targ",
@@ -34434,7 +35355,37 @@
   "kod": "pl",
   "lat": 49.478,
   "lon": 20.03,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Janiłówka",
+    "naziv_en": "Janiłówka",
+    "osm": "node/2952726058",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 592,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "novi-targ.webp",
+   "autor": "Blooo",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Nt-223.jpg",
+   "w": 640,
+   "h": 400
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Nowy Targ is a town in southern Poland, in the Lesser Poland Voivodeship. It is located in the Orava-Nowy Targ Basin at the foot of the Gorce Mountains, at the confluence of the Czarny Dunajec and the Biały Dunajec. It is the seat of the Nowy Targ County and the rural Gmina Nowy Targ, as well as the Tatra Euroregion.",
+    "izvor": "https://en.wikipedia.org/wiki/Nowy_Targ"
+   },
+   "sr": {
+    "tekst": "Novi Targ je grad u Poljskoj u Vojvodstvu Malopoljskom u Povjatu novotarski.",
+    "izvor": "https://sr.wikipedia.org/wiki/Нови_Тарг"
+   }
+  }
  },
  "Šveradov Zdruj": {
   "en": "Świeradów-Zdrój",
@@ -34442,7 +35393,17 @@
   "kod": "pl",
   "lat": 50.909,
   "lon": 15.343,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sveradov-zdruj.webp",
+   "autor": "Photographs by Radosław Drożdżewski (User:Zwiadowca21)",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%C5%9Awierad%C3%B3w-Zdr%C3%B3j_-_deptak_-_17.05.2024_07-18-50.jpg",
+   "w": 1200,
+   "h": 798
+  }
  },
  "Karlov": {
   "en": "Karłów",
@@ -34450,7 +35411,25 @@
   "kod": "pl",
   "lat": 50.476,
   "lon": 16.337,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 774,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "karlov.webp",
+   "autor": "Jacek Halicki",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:2015_Hotel_Kar%C5%82%C3%B3w_w_Kar%C5%82owie_01.JPG",
+   "w": 1200,
+   "h": 803
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Karłów is a village in the administrative district of Gmina Radków, within Kłodzko County, Lower Silesian Voivodeship, in south-western Poland.",
+    "izvor": "https://en.wikipedia.org/wiki/Karłów"
+   }
+  }
  },
  "Ribnjik": {
   "en": "Rybnik",
@@ -34458,7 +35437,29 @@
   "kod": "pl",
   "lat": 50.097,
   "lon": 18.542,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 244,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ribnjik.webp",
+   "autor": "Hons084",
+   "licenca": "CC BY-SA 3.0 pl",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Rynek_w_Rybniku_8.JPG",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Rybnik is a city in southern Poland, in the Silesian Voivodeship, around 38 km southwest of Katowice, the region's capital, and around 19 km from the Czech border. Rybnik is particularly recognized for its contributions to music, with the Szafrankowie School of Music musicians such as Henryk Górecki or Lidia Grychtołówna, among others. It is also a seat of the Rybnik Philharmonic Orchestra.",
+    "izvor": "https://en.wikipedia.org/wiki/Rybnik"
+   },
+   "sr": {
+    "tekst": "Ribnjik je grad u Poljskoj u Vojvodstvu Šleskom u Povjatu Ribnjik.",
+    "izvor": "https://sr.wikipedia.org/wiki/Рибњик"
+   }
+  }
  },
  "Zavoja": {
   "en": "Zawoja",
@@ -34466,7 +35467,8 @@
   "kod": "pl",
   "lat": 49.65,
   "lon": 19.55,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31"
  },
  "Desencano del Garda": {
   "en": "Desenzano del Garda",
@@ -34477,9 +35479,32 @@
   "znamenitosti": [
    {
     "naziv": "Sirmione, zamak Skaliđero",
-    "naziv_en": "Scaligero Castle Sirmione"
+    "naziv_en": "Scaligero Castle Sirmione",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 62,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "desencano-del-garda.webp",
+   "autor": "Fabio Pani",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Porto_Vecchio,_Desenzano_del_Garda,_Italy.jpg",
+   "w": 1200,
+   "h": 802
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Desenzano del Garda is a town and comune in the province of Brescia, in Lombardy, Italy, on the southwestern shore of Lake Garda. It borders the communes of Castiglione delle Stiviere, Lonato, Padenghe sul Garda, and Sirmione.",
+    "izvor": "https://en.wikipedia.org/wiki/Desenzano_del_Garda"
+   },
+   "sr": {
+    "tekst": "Dezencano del Garda grad je u severnoj Italiji. To je drugi po veličini i značaju grad okruga Breša u okviru italijanske pokrajine Lombardija. Dezencano del Garda je poznato turističko odredište na jezeru Garda, koje poslednjih godina postaje stecište svetske elite.",
+    "izvor": "https://sr.wikipedia.org/wiki/Дезенцано_дел_Гарда"
+   }
+  }
  },
  "Finale Ligure": {
   "en": "Finale Ligure",
@@ -34487,7 +35512,71 @@
   "kod": "it",
   "lat": 44.17,
   "lon": 8.343,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Grotte di Borgio Verezzi",
+    "naziv_en": "Grotte di Borgio Verezzi",
+    "osm": "node/674078924",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/finale-ligure-grotte-di-borgio-verezzi.webp",
+     "autor": "Marcello Testi from Torino, Italy",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Grotte_di_Borgio_Verezzi-interno.jpg"
+    }
+   },
+   {
+    "naziv": "Grotte di Toirano",
+    "naziv_en": "Grotte di Toirano",
+    "osm": "node/736945879",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/finale-ligure-grotte-di-toirano.webp",
+     "autor": "Rinina25 / Twice25",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Grotte_di_Toirano_(44).JPG"
+    }
+   },
+   {
+    "naziv": "Museo Archeologico del Finale",
+    "naziv_en": "Museo Archeologico del Finale",
+    "osm": "node/1686489622",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Porta Testa",
+    "naziv_en": "Porta Testa",
+    "osm": "node/1851226735",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ponte dell'Acqua",
+    "naziv_en": "Ponte dell'Acqua",
+    "osm": "node/3431542240",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Caverna delle Arene Candide",
+    "naziv_en": "Caverna delle Arene Candide",
+    "osm": "node/5125140273",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 0,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "finale-ligure.webp",
+   "autor": "Marcello Testi from Torino, Italy",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Grotte_di_Borgio_Verezzi-interno.jpg",
+   "w": 1024,
+   "h": 766
+  },
+  "opis_provera": "2026-12-31"
  },
  "Pozitano": {
   "en": "Positano",
@@ -34498,13 +35587,37 @@
   "znamenitosti": [
    {
     "naziv": "Staza bogova",
-    "naziv_en": "Path of the Gods"
+    "naziv_en": "Path of the Gods",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Crkva Santa Marija Asunta",
-    "naziv_en": "Church of Santa Maria Assunta"
+    "naziv_en": "Church of Santa Maria Assunta",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "pozitano.webp",
+   "autor": "JeCCo",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Positano_Sunset.JPG",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Positano is a town and comune on the Amalfi Coast in the Province of Salerno in the region of Campania in southern Italy, mainly in an enclave in the hills leading down to the coast.",
+    "izvor": "https://en.wikipedia.org/wiki/Positano"
+   },
+   "sr": {
+    "tekst": "Pozitano grad je u južnoj Italiji. To je omanji grad Okruga Salerno u okviru italijanske pokrajine Kampanija. Pozitano je jedan od najpoznatijih mondenskih turističkih odredišta u celoj Italiji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Позитано"
+   }
+  }
  },
  "Rada in Kjanti": {
   "en": "Radda in Chianti",
@@ -34512,7 +35625,29 @@
   "kod": "it",
   "lat": 43.486,
   "lon": 11.375,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 442,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "rada-in-kjanti.webp",
+   "autor": "charley1965",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Radda,_Tuscany_views_(2008).jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Radda in Chianti is a comune in the Province of Siena in the Italian region Tuscany, located about 35 kilometres southeast of Florence and about 15 km north of Siena. Radda in Chianti borders the following municipalities: Castellina in Chianti, Castelnuovo Berardenga, Cavriglia, Gaiole in Chianti, Greve in Chianti.",
+    "izvor": "https://en.wikipedia.org/wiki/Radda_in_Chianti"
+   },
+   "sr": {
+    "tekst": "Rada in Kjanti je naselje u Italiji u okrugu Sijena, regionu Toskana. Naselje se nalazi na nadmorskoj visini od 498 m.",
+    "izvor": "https://sr.wikipedia.org/wiki/Рада_ин_Кјанти"
+   }
+  }
  },
  "Vičenca": {
   "en": "Vicenza",
@@ -34523,13 +35658,50 @@
   "znamenitosti": [
    {
     "naziv": "Teatro Olimpiko",
-    "naziv_en": "Teatro Olimpico"
+    "naziv_en": "Teatro Olimpico",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/vicenca-teatro-olimpiko.webp",
+     "autor": "Didier Descouens",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Interior_of_Teatro_Olimpico_(Vicenza)_scena_.jpg"
+    }
    },
    {
     "naziv": "Vila La Rotonda",
-    "naziv_en": "Villa La Rotonda"
+    "naziv_en": "Villa La Rotonda",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/vicenca-vila-la-rotonda.webp",
+     "autor": "Marco Bagarella",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Larotonda2009.JPG"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vicenca.webp",
+   "autor": "collection by DanieleDF1995 ( talk )",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Collage_Vicenza.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Vicenza is a city in the region of Veneto in northern Italy. It lies at the northern base of the Monte Berico, where it straddles the River Bacchiglione. Vicenza is approximately 60 kilometres west of Venice and 200 kilometres east of Milan. Vicenza is a city with a rich history and culture, and many museums, art galleries, piazzas, villas, churches and Renaissance palazzi.",
+    "izvor": "https://en.wikipedia.org/wiki/Vicenza"
+   },
+   "sr": {
+    "tekst": "Vičenca grad je u severnoj Italiji. Vičenca je četvrti najveći grad u pokrajini Veneto i upravno središte istoimenog okruga. Vičenca ima veoma dobro očuvano staro gradsko jezgro sa nizom crkava i palata, koje je stoga pod zaštitom UNESKO-a, ali na turističkom polju ostala u senci obližnjih većih i važnijih gradskih središta.",
+    "izvor": "https://sr.wikipedia.org/wiki/Виченца"
+   }
+  }
  },
  "Gubio": {
   "en": "Gubbio",
@@ -34540,9 +35712,39 @@
   "znamenitosti": [
    {
     "naziv": "Palata Konzula",
-    "naziv_en": "Palazzo dei Consoli"
+    "naziv_en": "Palazzo dei Consoli",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/gubio-palata-konzula.webp",
+     "autor": "Zyance",
+     "licenca": "CC BY-SA 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gubbio_Palazzo_dei_Consoli_z01.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 480,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "gubio.webp",
+   "autor": "Labicanense",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Gubbio_panorama.jpg",
+   "w": 1200,
+   "h": 444
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Gubbio is a town and municipality in the northeastern part of the province of Perugia in the region of Umbria in Italy. It is located on the lowest slope of Monte Ingino, a small mountain of the Apennines.",
+    "izvor": "https://en.wikipedia.org/wiki/Gubbio"
+   },
+   "sr": {
+    "tekst": "Gubio grad je u središnjoj Italiji. Gubio je peti po veličini grad okruga Peruđa u okviru italijanske pokrajine Umbrija. Gubio je poznat kao pravi relikt srednjovekovnog urbanizma, budući da je grad postavljen strateški na veom strmoj padini, a oba osobenost stvara veoma zanimljivu mrežu gradskih trgova i ulica.",
+    "izvor": "https://sr.wikipedia.org/wiki/Губио"
+   }
+  }
  },
  "Kastiljone d’Orča": {
   "en": "Castiglione d'Orcia",
@@ -34550,7 +35752,29 @@
   "kod": "it",
   "lat": 43.005,
   "lon": 11.616,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 459,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kastiljone-dorca.webp",
+   "autor": "Spike",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Castiglione_d%27Orcia_01.jpg",
+   "w": 1200,
+   "h": 600
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Castiglione d'Orcia is a comune in the Province of Siena in the Italian region of Tuscany, located about 90 kilometres southeast of Florence and about 40 kilometres southeast of Siena, in the Val d'Orcia, not far from the Via Cassia.",
+    "izvor": "https://en.wikipedia.org/wiki/Castiglione_d'Orcia"
+   },
+   "sr": {
+    "tekst": "Kastiljone d'Orča je naselje u Italiji u okrugu Sijena, regionu Toskana. Naselje se nalazi na nadmorskoj visini od 534 m.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кастиљоне_д'Орча"
+   }
+  }
  },
  "Streza": {
   "en": "Stresa",
@@ -34561,9 +35785,39 @@
   "znamenitosti": [
    {
     "naziv": "Boromejska ostrva",
-    "naziv_en": "Borromean Islands"
+    "naziv_en": "Borromean Islands",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/streza-boromejska-ostrva.webp",
+     "autor": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:GolfoBorromeoFeb202026.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 282,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "streza.webp",
+   "autor": "Markus Bernet",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Stresa_Levo.jpg",
+   "w": 1024,
+   "h": 768
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Stresa is a comune of about 4,600 residents on the shores of Lake Maggiore in the province of Verbano-Cusio-Ossola, in the Italian region of Piedmont, about 90 kilometres northwest of Milan. It is situated on road and rail routes to the Simplon Pass.",
+    "izvor": "https://en.wikipedia.org/wiki/Stresa"
+   },
+   "sr": {
+    "tekst": "Streza je naselje u Italiji u okrugu Verbano-Kuzio-Osola, regionu Pijemont. Naselje se nalazi na nadmorskoj visini od 218 m.",
+    "izvor": "https://sr.wikipedia.org/wiki/Стреза"
+   }
+  }
  },
  "Leko": {
   "en": "Lecco",
@@ -34574,9 +35828,30 @@
   "znamenitosti": [
    {
     "naziv": "Jezero Komo",
-    "naziv_en": "Lake Como"
+    "naziv_en": "Lake Como",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/leko-jezero-komo.webp",
+     "autor": "Luca Casartelli",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sentiero_del_Viandante_DSC_6340_(14020554463).jpg"
+    }
    }
-  ]
+  ],
+  "visina": 229,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Lecco is a city of 46,831 inhabitants in Lombardy, Northern Italy, 50 kilometres north of Milan. It lies at the end of the south-eastern branch of Lake Como. The Bergamo Alps rise to the north and east, cut through by the Valsassina of which Lecco marks the southern end. The lake narrows to form the River Adda, so bridges were built there to improve road communications with Como and Milan.",
+    "izvor": "https://en.wikipedia.org/wiki/Lecco"
+   },
+   "sr": {
+    "tekst": "Leko grad je u severnoj Italiji. Grad je središte istoimenog okruga Leko u okviru italijanske pokrajine Lombardija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Леко_(град)"
+   }
+  }
  },
  "Merkatale Val di Peza": {
   "en": "Mercatale Val di Pesa",
@@ -34584,7 +35859,10 @@
   "kod": "it",
   "lat": 43.63,
   "lon": 11.21,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 242,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Arko": {
   "en": "Arco",
@@ -34595,9 +35873,20 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Arko",
-    "naziv_en": "Arco Castle"
+    "naziv_en": "Arco Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/arko-zamak-arko.webp",
+     "autor": "Josf",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:ARCO_Rocca_2007.JPG"
+    }
    }
-  ]
+  ],
+  "visina": 85,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Valdobjadene": {
   "en": "Valdobbiadene",
@@ -34605,7 +35894,19 @@
   "kod": "it",
   "lat": 45.901,
   "lon": 11.995,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Valdobbiadene is a town and comune in the province of Treviso, Veneto, Italy. The saint Venantius Fortunatus was born in the town in the 6th century. Valdobbiadene is a wine growing area: located below the Alpine-Dolomite areas of Veneto, the climate allows the cultivation of the Glera variety of grape.",
+    "izvor": "https://en.wikipedia.org/wiki/Valdobbiadene"
+   },
+   "sr": {
+    "tekst": "Valdobijadene je naselje u Italiji u okrugu Trevizo, regionu Veneto. Naselje se nalazi na nadmorskoj visini od 223 m.",
+    "izvor": "https://sr.wikipedia.org/wiki/Валдобијадене"
+   }
+  }
  },
  "Pincolo": {
   "en": "Pinzolo",
@@ -34613,7 +35914,29 @@
   "kod": "it",
   "lat": 46.161,
   "lon": 10.765,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 844,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "pincolo.webp",
+   "autor": "Laurom",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pinzolo_Chiesa_San_Vigilio.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Pinzolo is a small town and comune situated in Val Rendena in Trentino in the northern Italian Alps at an elevation of 800 metres. The Church of Saint Vigilius of Trent stands in the town. It is mainly known as a ski resort during the winter months and as a popular tourist destination in the summer. In January 2017 Valentino Rossi became Honorary Resident of the town.",
+    "izvor": "https://en.wikipedia.org/wiki/Pinzolo"
+   },
+   "sr": {
+    "tekst": "Pincolo je naselje u Italiji u okrugu Trento, regionu Trentino-Južni Tirol. Naselje se nalazi na nadmorskoj visini od 778 m.",
+    "izvor": "https://sr.wikipedia.org/wiki/Пинцоло_(Тренто)"
+   }
+  }
  },
  "Val Gardena": {
   "en": "Val Gardena",
@@ -34624,9 +35947,31 @@
   "znamenitosti": [
    {
     "naziv": "Seceda",
-    "naziv_en": "Seceda"
+    "naziv_en": "Seceda",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "val-gardena.webp",
+   "autor": "Dmitry A. Mottl",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Val_Gardena.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Val Gardena is a valley in the Dolomites of South Tyrol, Northern Italy. It is best known as a tourist skiing, rock climbing, and woodcarving area.",
+    "izvor": "https://en.wikipedia.org/wiki/Val_Gardena"
+   },
+   "sr": {
+    "tekst": "Val Gardena je dolina u severnoj Italiji, na planinskom vencu u istočnim Alpima - Dolomitima, u oblasti južni Tirol. Poznata je po skijanju, planinarenju i obradi drveta - drvodeljstvu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Вал_Гардена"
+   }
+  }
  },
  "Val di Zoldo": {
   "en": "Val di Zoldo",
@@ -34634,7 +35979,24 @@
   "kod": "it",
   "lat": 46.348,
   "lon": 12.184,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "val-di-zoldo.webp",
+   "autor": "Original uploader was Piave at it.wikipedia . Later version(s) were up",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bosconero2.jpg",
+   "w": 640,
+   "h": 480
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Val di Zoldo is a comune in the Province of Belluno in the Italian region Veneto. It was established on 23 February 2016 by the merger of the municipalities of Forno di Zoldo and Zoldo Alto.",
+    "izvor": "https://en.wikipedia.org/wiki/Val_di_Zoldo"
+   }
+  }
  },
  "Brej Červinija": {
   "en": "Breuil-Cervinia",
@@ -34642,7 +36004,19 @@
   "kod": "it",
   "lat": 45.934,
   "lon": 7.631,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 2218,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "brej-cervinija.webp",
+   "autor": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:CervinoAug252023_03.jpg",
+   "w": 1200,
+   "h": 801
+  },
+  "opis_provera": "2026-12-31"
  },
  "Primjero": {
   "en": "Primiero",
@@ -34650,7 +36024,25 @@
   "kod": "it",
   "lat": 46.177,
   "lon": 11.829,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 724,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "primjero.webp",
+   "autor": "User:Alesvp",
+   "licenca": "CC BY 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pale_San_Martino04.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "The Primiero is a valley located in the eastern part of Trentino, Italy. It consists of eight municipalities: Canal San Bovo, Fiera di Primiero, Imèr, Mezzano, Sagron Mis, Siròr, Tonadico and Transacqua. In Primiero a particular Venetian dialect is spoken.",
+    "izvor": "https://en.wikipedia.org/wiki/Primiero"
+   }
+  }
  },
  "Gresonej": {
   "en": "Gressoney-Saint-Jean",
@@ -34658,7 +36050,29 @@
   "kod": "it",
   "lat": 45.777,
   "lon": 7.825,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1383,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "gresonej.webp",
+   "autor": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:GressoneySaintJeanAugust192023_03.jpg",
+   "w": 1200,
+   "h": 801
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Gressoney-Saint-Jean is a town and comune in the Aosta Valley region of north-western Italy.",
+    "izvor": "https://en.wikipedia.org/wiki/Gressoney-Saint-Jean"
+   },
+   "sr": {
+    "tekst": "Gresone Sen Žan je naselje u Italiji u okrugu Dolina Aoste, regionu Dolina Aoste. Naselje se nalazi na nadmorskoj visini od 1383 m.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гресоне_Сен_Жан"
+   }
+  }
  },
  "La Tuil": {
   "en": "La Thuile",
@@ -34666,7 +36080,10 @@
   "kod": "it",
   "lat": 45.716,
   "lon": 6.95,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1480,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Špetar Slovena": {
   "en": "San Pietro al Natisone",
@@ -34674,7 +36091,46 @@
   "kod": "it",
   "lat": 46.128,
   "lon": 13.485,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Napoleonov Most",
+    "naziv_en": "Napoleon's Bridge",
+    "osm": "relation/21409140",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo archeologico nazionale di Cividale",
+    "naziv_en": "Museo archeologico nazionale di Cividale",
+    "osm": "node/2576337566",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo diocesano cristiano e del tesoro del duomo",
+    "naziv_en": "Museo diocesano cristiano e del tesoro del duomo",
+    "osm": "node/2576337570",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ipogeo Celtico",
+    "naziv_en": "Ipogeo Celtico",
+    "osm": "node/422484051",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Krčnik",
+    "naziv_en": "Krčnik",
+    "osm": "node/1468247094",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Tempietto Longobardo",
+    "naziv_en": "Tempietto Longobardo",
+    "osm": "node/1706467306",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "foto_provera": "2026-12-31"
  },
  "La Rošel": {
   "en": "La Rochelle",
@@ -34685,13 +36141,37 @@
   "znamenitosti": [
    {
     "naziv": "Stara luka i kule",
-    "naziv_en": "Old Harbour Towers"
+    "naziv_en": "Old Harbour Towers",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Akvarijum",
-    "naziv_en": "Aquarium La Rochelle"
+    "naziv_en": "Aquarium La Rochelle",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 5,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "la-rosel.webp",
+   "autor": "Mister Brown",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:La_rochelle,_Le_vieux_port.JPG",
+   "w": 1200,
+   "h": 676
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "La Rochelle is a city on the west coast of France and a seaport on the Bay of Biscay, a part of the Atlantic Ocean. It is the capital of the Charente-Maritime department.",
+    "izvor": "https://en.wikipedia.org/wiki/La_Rochelle"
+   },
+   "sr": {
+    "tekst": "La Rošel francuska je opština smeštena u regionu Nova Akvitanija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ла_Рошел"
+   }
+  }
  },
  "Kale": {
   "en": "Calais",
@@ -34699,7 +36179,29 @@
   "kod": "fr",
   "lat": 50.951,
   "lon": 1.859,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 6,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kale.webp",
+   "autor": "Jiel Beaumadier",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Jielbeaumadier_Calais_2008_35.jpeg",
+   "w": 1200,
+   "h": 886
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Calais is a French major port city in the Pas-de-Calais department, of which it is a subprefecture. Calais is the largest city in Pas-de-Calais. Calais overlooks the Strait of Dover, the narrowest point in the English Channel, which is only 34 km wide here, and is the closest French town to England. The White Cliffs of Dover can easily be seen from Calais on a clear day.",
+    "izvor": "https://en.wikipedia.org/wiki/Calais"
+   },
+   "sr": {
+    "tekst": "Kale je grad i morska luka u severnoj Francuskoj. Nalazi se u departmanu Pa de Kale i regionu Sever-Pa d Kale.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кале"
+   }
+  }
  },
  "Bijaric": {
   "en": "Biarritz",
@@ -34710,13 +36212,37 @@
   "znamenitosti": [
    {
     "naziv": "Velika plaža",
-    "naziv_en": "Grande Plage"
+    "naziv_en": "Grande Plage",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Svetionik",
-    "naziv_en": "Biarritz Lighthouse"
+    "naziv_en": "Biarritz Lighthouse",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 53,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "bijaric.webp",
+   "autor": "Nicolas G. Mertens . This picture is not in the public domain. If you ",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Biarritz%E2%80%94View_from_Esplanade_Elisabeth_II.jpg",
+   "w": 1200,
+   "h": 761
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Biarritz is a French commune on the Bay of Biscay, on the Atlantic coast in the Pyrénées-Atlantiques department in the French Basque Country in southwestern France. It is located 35 kilometres from the border with Spain. It is a luxurious seaside tourist destination known for the Hôtel du Palais, its seafront casinos, and its surfing culture.",
+    "izvor": "https://en.wikipedia.org/wiki/Biarritz"
+   },
+   "sr": {
+    "tekst": "Bijaric grad je u Francuskoj u regionu Nova Akvitanija, u departmanu Atlantski Pirineji. Nekada malo ribarsko selo, Bijaric je postao mondensko letovalište nakon 1854. godine kada ga je posetio Napoleon III.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бијариц"
+   }
+  }
  },
  "Fontenblo": {
   "en": "Fontainebleau",
@@ -34727,9 +36253,39 @@
   "znamenitosti": [
    {
     "naziv": "Dvorac Fontenblo",
-    "naziv_en": "Palace of Fontainebleau"
+    "naziv_en": "Palace of Fontainebleau",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/fontenblo-dvorac-fontenblo.webp",
+     "autor": "Gzen92",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Fontainebleau_(Fontainebleau)_edited_(1).jpg"
+    }
    }
-  ]
+  ],
+  "visina": 87,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "fontenblo.webp",
+   "autor": "Nyyynon",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:L%27%C3%A9tang_aux_carpes_vue_du_ciel.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Fontainebleau is a commune in the metropolitan area of Paris, France. It is located 55.5 kilometres south-southeast of the centre of Paris. Fontainebleau is a sub-prefecture of the Seine-et-Marne department, and it is the seat of the arrondissement of Fontainebleau. The commune has the largest land area in the Île-de-France region; it is the only one to cover a larger area than Paris itself.",
+    "izvor": "https://en.wikipedia.org/wiki/Fontainebleau"
+   },
+   "sr": {
+    "tekst": "Fontenblo je naseljeno mesto u Francuskoj u regionu Pariski region, u departmanu Sena i Marna. Nalazi se u zoni Pariskog metropolisa 55 kilometara jug-jugoistočno od centra Pariza. Fonteblo je poznat po Palati Fonteblo koja je u doba manirizma bila jedan od važnih centara francuske umetnosti.",
+    "izvor": "https://sr.wikipedia.org/wiki/Фонтенбло"
+   }
+  }
  },
  "Šinon": {
   "en": "Chinon",
@@ -34740,9 +36296,20 @@
   "znamenitosti": [
    {
     "naziv": "Tvrđava Šinon",
-    "naziv_en": "Royal Fortress of Chinon"
+    "naziv_en": "Royal Fortress of Chinon",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sinon.webp",
+   "autor": "Benjamin Smith",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Chinon_-_View_from_the_castle_-_07.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Ajačo": {
   "en": "Ajaccio",
@@ -34753,9 +36320,39 @@
   "znamenitosti": [
    {
     "naziv": "Rodna kuća Napoleona",
-    "naziv_en": "Maison Bonaparte"
+    "naziv_en": "Maison Bonaparte",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/ajaco-rodna-kuca-napoleona.webp",
+     "autor": "Mebden at English Wikipedia",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:NapoleonBirth.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ajaco.webp",
+   "autor": "JeanbaptisteM from France",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Port_Tino_Rossi_-_Ajaccio_(15148706455).jpg",
+   "w": 1200,
+   "h": 673
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Ajaccio is the capital and largest city of Corsica, France. It forms a French commune, prefecture of the department of Corse-du-Sud, and head office of the Collectivité territoriale de Corse. It is also the largest settlement on the island. Ajaccio is located on the west coast of the island of Corsica, 210 nautical miles southeast of Marseille.",
+    "izvor": "https://en.wikipedia.org/wiki/Ajaccio"
+   },
+   "sr": {
+    "tekst": "Ajačo ili Ažaksio grad je i luka u Francuskoj u regionu Korzika, u departmanu Južna Korzika. Nalazi se na obalama Sredozemnog mora. Tu se 15. avgusta 1769. rodio Napoleon I Bonaparta, car Francuske.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ајачо"
+   }
+  }
  },
  "Denkerk": {
   "en": "Dunkirk",
@@ -34763,7 +36360,29 @@
   "kod": "fr",
   "lat": 51.034,
   "lon": 2.377,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 5,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "denkerk.webp",
+   "autor": "Velvet",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Dunkerque_hotel_de_ville_vu_port.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Dunkirk is a major port city in the department of Nord, and the region of Hauts-de-France, northern France. It lies on the North Sea, 10 kilometres from the Belgian border. It has the third-largest French harbour.",
+    "izvor": "https://en.wikipedia.org/wiki/Dunkirk"
+   },
+   "sr": {
+    "tekst": "Denkerk grad je u severnoj Francuskoj u regionu Sever Pa de Kale i departmanu Sever. Nalazi se na obali Severnog mora, na 10 kilometara od belgijske granice. U širem području grada živi više od 250.000 ljudi. Denkerk pripada istorijskoj regiji Flandrija. Do sredine 20. veka u gradu se više govorio flamanski dijalekt, dok danas dominira francuski jezik.",
+    "izvor": "https://sr.wikipedia.org/wiki/Денкерк"
+   }
+  }
  },
  "Orlean": {
   "en": "Orléans",
@@ -34774,13 +36393,44 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala Svetog krsta",
-    "naziv_en": "Orléans Cathedral"
+    "naziv_en": "Orléans Cathedral",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/orlean-katedrala-svetog-krsta.webp",
+     "autor": "DXR",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Orl%C3%A9ans_Cathedral,_West_view_20170609_1.jpg"
+    }
    },
    {
     "naziv": "Kuća Jovanke Orleanke",
-    "naziv_en": "House of Joan of Arc"
+    "naziv_en": "House of Joan of Arc",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 95,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "orlean.webp",
+   "autor": "Bmazerolles",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Rue_Jeanne_dArc_Tramway_Orleans.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Orléans is a city in north-central France, about 120 kilometres southwest of Paris. It is the prefecture of the department of Loiret, within the region of Centre-Val de Loire.",
+    "izvor": "https://en.wikipedia.org/wiki/Orléans"
+   },
+   "sr": {
+    "tekst": "Orlean grad je u Francuskoj, oko 130 kilometara jugozapadno od Pariza. Nalazi se na reci Loari u regionu Centar i departmanu Loare. Jovanka Orleanka je spasila Orlean u srednjem veku i u Orleanu se nalaze njeni spomenici. U Orleanu se proizvodi 70% farmaceutskih proizvoda u Francuskoj.",
+    "izvor": "https://sr.wikipedia.org/wiki/Орлеан"
+   }
+  }
  },
  "Monpelje": {
   "en": "Montpellier",
@@ -34791,13 +36441,44 @@
   "znamenitosti": [
    {
     "naziv": "Trg Komedije",
-    "naziv_en": "Place de la Comédie"
+    "naziv_en": "Place de la Comédie",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/monpelje-trg-komedije.webp",
+     "autor": "Fritz Geller-Grimm",
+     "licenca": "CC BY-SA 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Montpellier_fg02.jpg"
+    }
    },
    {
     "naziv": "Šetalište Peru",
-    "naziv_en": "Promenade du Peyrou"
+    "naziv_en": "Promenade du Peyrou",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 35,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "monpelje.webp",
+   "autor": "Wolfgang Staudt",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Montpellier_Place_de_la_Com%C3%A9die.jpg",
+   "w": 1200,
+   "h": 797
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Montpellier is a city in southern France near the Mediterranean Sea. One of the largest urban centres in the region of Occitania, Montpellier is the prefecture of the department of Hérault. Montpellier is the third-largest French city near the Mediterranean coast, behind Marseille and Nice, and the seventh-largest city of France overall.",
+    "izvor": "https://en.wikipedia.org/wiki/Montpellier"
+   },
+   "sr": {
+    "tekst": "Monpelje jedan je od najvećih gradova na francuskoj obali Mediterana, glavni grad regiona Langdok-Rusijon i departmana Ero. Grad leži na oko 10 kilometara od obale Mediterana, na reci Lez. Monpelje je industrijski centar poznat po proizvodnji medicinske opreme, tekstila, agrarne tehnike, vina i preradi metala. U gradu su rođeni utemeljitelj pozitivizma Ogist Kont i Žilijet Greko.",
+    "izvor": "https://sr.wikipedia.org/wiki/Монпеље"
+   }
+  }
  },
  "Nim": {
   "en": "Nîmes",
@@ -34808,13 +36489,51 @@
   "znamenitosti": [
    {
     "naziv": "Arena u Nimu",
-    "naziv_en": "Arena of Nîmes"
+    "naziv_en": "Arena of Nîmes",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/nim-arena-u-nimu.webp",
+     "autor": "Krzysztof Golik , edited by Janke",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Arenes_de_Nimes_Alt_1.jpg"
+    }
    },
    {
     "naziv": "Mezon kare",
-    "naziv_en": "Maison Carrée"
+    "naziv_en": "Maison Carrée",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/nim-mezon-kare.webp",
+     "autor": "Krzysztof Golik",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Maison_Carree_in_Nimes_(16).jpg"
+    }
    }
-  ]
+  ],
+  "visina": 42,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "nim.webp",
+   "autor": "Shadowgate from Novara, ITALY",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Nimes_2012_(8579722371).jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Nîmes is the prefecture of the Gard department in the Occitanie region of Southern France. Since several famous monuments and ancient Roman buildings are located in Nîmes, including the Arena of Nîmes and the Maison Carrée, the city is often referred to as the \"French Rome\".",
+    "izvor": "https://en.wikipedia.org/wiki/Nîmes"
+   },
+   "sr": {
+    "tekst": "Nim grad je u južnoj Francuskoj. Nalazi se u regionu Langdok-Rusijon i departmanu Gar. Nim ima bogatu istoriju, još iz doba Rimljana, a predstavlja popularnu turističku destinaciju.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ним"
+   }
+  }
  },
  "Kaor": {
   "en": "Cahors",
@@ -34825,9 +36544,39 @@
   "znamenitosti": [
    {
     "naziv": "Most Valantre",
-    "naziv_en": "Pont Valentré"
+    "naziv_en": "Pont Valentré",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kaor-most-valantre.webp",
+     "autor": "The original uploader was Accrochoc at French Wikipedia .",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cahors_pont_Valentre_vgen.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 126,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kaor.webp",
+   "autor": "The original uploader was Accrochoc at French Wikipedia .",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cahors_pont_Valentre_vgen.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Cahors is a commune in the western part of Southern France. It is the smallest prefecture among the 13 departments that constitute the Occitanie Region. The capital and main city of the Lot department and the historical center of the Quercy, Cahors is home to 20,050 cadurciennes and cadurciens.",
+    "izvor": "https://en.wikipedia.org/wiki/Cahors"
+   },
+   "sr": {
+    "tekst": "Kaor je naseljeno mesto u Francuskoj u regionu Midi Pirene, u departmanu Lot.",
+    "izvor": "https://sr.wikipedia.org/wiki/Каор"
+   }
+  }
  },
  "Somir": {
   "en": "Saumur",
@@ -34838,9 +36587,39 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Somir",
-    "naziv_en": "Château de Saumur"
+    "naziv_en": "Château de Saumur",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/somir-zamak-somir.webp",
+     "autor": "Kamel15",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Saumur_2008_PD_10.JPG"
+    }
    }
-  ]
+  ],
+  "visina": 70,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "somir.webp",
+   "autor": "Martin Falbisoner",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Panorama_of_Saumur.JPG",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Saumur is a commune in and subprefecture of the Maine-et-Loire department in western France. The town is located between the Loire and Thouet rivers, and is surrounded by the vineyards of Saumur itself, Chinon, Bourgueil, Coteaux du Layon, etc. Saumur station has rail connections to Tours, Angers, La Roche-sur-Yon and Nantes.",
+    "izvor": "https://en.wikipedia.org/wiki/Saumur"
+   },
+   "sr": {
+    "tekst": "Somir grad je u Francuskoj, u departmanu Men i Loara.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сомир"
+   }
+  }
  },
  "Okser": {
   "en": "Auxerre",
@@ -34848,7 +36627,29 @@
   "kod": "fr",
   "lat": 47.798,
   "lon": 3.567,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 123,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "okser.webp",
+   "autor": "Benjamin Smith",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Auxerre_-_Yonne_-_1.jpg",
+   "w": 1200,
+   "h": 742
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Auxerre is the capital of the Yonne department and the fourth-largest city in the Burgundy historical region southeast of Paris. Residents of Auxerre are referred to as Auxerrois. Auxerre is a commercial and industrial centre, with industries including food production, woodworking and batteries. Nearby areas are also noted for the production of Burgundy wine, including Chablis.",
+    "izvor": "https://en.wikipedia.org/wiki/Auxerre"
+   },
+   "sr": {
+    "tekst": "Oser je naseljeno mesto u Francuskoj u regionu Burgonja, u departmanu Jon.",
+    "izvor": "https://sr.wikipedia.org/wiki/Осер"
+   }
+  }
  },
  "Makon": {
   "en": "Mâcon",
@@ -34856,7 +36657,29 @@
   "kod": "fr",
   "lat": 46.307,
   "lon": 4.828,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 183,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "makon.webp",
+   "autor": "Luciani71",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Vue_de_M%C3%A2con.jpg",
+   "w": 1200,
+   "h": 505
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Mâcon, historically anglicised as Mascon, is a city in east-central France. It is the prefecture of the department of Saône-et-Loire in Bourgogne-Franche-Comté. Mâcon is home to about 35,000 residents, who are referred to in French as Mâconnais. The city gave its name to the nearby vineyards and wine AOC.",
+    "izvor": "https://en.wikipedia.org/wiki/Mâcon"
+   },
+   "sr": {
+    "tekst": "Makon je grad u istočnoj Francuskoj. Nalazi se u departmanu Saona i Loara, u regionu Burgonji, oko 60 kilometara severno od Liona. Kroz grad protiče reka Saona.",
+    "izvor": "https://sr.wikipedia.org/wiki/Макон"
+   }
+  }
  },
  "Kap d’Agd": {
   "en": "Cap d'Agde",
@@ -34864,7 +36687,25 @@
   "kod": "fr",
   "lat": 43.28,
   "lon": 3.515,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 0,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kap-dagd.webp",
+   "autor": "Wh160",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Le_quai_de_l%27Ile_des_p%C3%AAcheurs_%C3%A0_Cap_d%27Agde,_au_fond_du_port_Cap_centre.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Cap d'Agde is a seaside resort on France's Mediterranean coast. It is located in the commune of Agde, in the Hérault department within the region of Occitanie. Cap d'Agde was planned by architect Jean Le Couteur as part of one of France's largest ever state-run holiday schemes. An increasing number of retirees reside there from 1980 onwards.",
+    "izvor": "https://en.wikipedia.org/wiki/Cap_d'Agde"
+   }
+  }
  },
  "Ren": {
   "en": "Rennes",
@@ -34875,9 +36716,39 @@
   "znamenitosti": [
    {
     "naziv": "Parlament Bretanje",
-    "naziv_en": "Parliament of Brittany"
+    "naziv_en": "Parliament of Brittany",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/ren-parlament-bretanje.webp",
+     "autor": "Eusebius",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Rennes_-_Parlement_de_Bretagne.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 38,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ren.webp",
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Place_de_la_Mairie,_Rennes,_France.jpg",
+   "w": 1024,
+   "h": 768
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Rennes is a city in the east of Brittany in Northwestern France at the confluence of the rivers Ille and Vilaine. Rennes is the prefecture of the Brittany region and Ille-et-Vilaine department.",
+    "izvor": "https://en.wikipedia.org/wiki/Rennes"
+   },
+   "sr": {
+    "tekst": "Ren je glavni grad francuskog regiona i nekadašnje grofovije Bretanja. Istovremeno je i glavni grad departmana Il i Vilen. Ren je deseti najveći grad Francuske.",
+    "izvor": "https://sr.wikipedia.org/wiki/Рен_(Француска)"
+   }
+  }
  },
  "Brest": {
   "en": "Brest",
@@ -34888,9 +36759,20 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Brest",
-    "naziv_en": "Château de Brest"
+    "naziv_en": "Château de Brest",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/brest-zamak-brest.webp",
+     "autor": "S. DÉNIEL",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:17-10-2005-318donjonbrest.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 41,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Šartr": {
   "en": "Chartres",
@@ -34901,9 +36783,27 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala u Šartru",
-    "naziv_en": "Chartres Cathedral"
+    "naziv_en": "Chartres Cathedral",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sartr-katedrala-u-sartru.webp",
+     "autor": "Olvr",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_Chartres.jpg"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sartr.webp",
+   "autor": "Ludvig14",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Chartres_DJI_0352a.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Noarmutje": {
   "en": "Noirmoutier-en-l'Île",
@@ -34911,7 +36811,25 @@
   "kod": "fr",
   "lat": 47.001,
   "lon": -2.25,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "noarmutje.webp",
+   "autor": "Yves LC",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Noirmoutier2.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Noirmoutier-en-l'Île, commonly referred to as Noirmoutier, is a commune located in the northern part of the island of Noirmoutier, just off the coast of the Vendée department in the Pays de la Loire region in western France.",
+    "izvor": "https://en.wikipedia.org/wiki/Noirmoutier-en-l'Île"
+   }
+  }
  },
  "Berg": {
   "en": "Bergues",
@@ -34919,7 +36837,29 @@
   "kod": "fr",
   "lat": 50.968,
   "lon": 2.432,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "berg.webp",
+   "autor": "Jean-Pol GRANDMONT",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:0_Beffroi_et_place_de_la_R%C3%A9publique_%C3%A0_Bergues_(Nord).JPG",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Bergues is a commune in the Nord department in northern France. It is situated 9 kilometres to the south of Dunkirk and 15 kilometres from the Belgian border. Locally it is referred to as \"the other Bruges in Flanders\". Bergues is a setting for the 2008 movie Welcome to the Sticks. The commune is listed as a Village étape.",
+    "izvor": "https://en.wikipedia.org/wiki/Bergues"
+   },
+   "sr": {
+    "tekst": "Berž naselje je i opština u severoistočnoj Francuskoj u regionu Sever-Pa d Kale, u departmanu Sever koja pripada prefekturi Denkerk. Opština se prostire na površini od 1,32 km². Nalazi se na srednjoj nadmorskoj visini od 6 metara.",
+    "izvor": "https://sr.wikipedia.org/wiki/Берж"
+   }
+  }
  },
  "Bajon": {
   "en": "Bayonne",
@@ -34927,7 +36867,29 @@
   "kod": "fr",
   "lat": 43.493,
   "lon": -1.475,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 10,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "bajon.webp",
+   "autor": "Daniel VILLAFRUELA",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bayonne-Centre_historique-20130811.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Bayonne is a city in southwestern France near the Spanish border. It is a commune and one of two subprefectures in the Pyrénées-Atlantiques department, in the Nouvelle-Aquitaine region, in the area known as the French Basque Country. Bayonne is located at the confluence of the Nive and Adour rivers, in the northern part of the cultural region of the Basque Country.",
+    "izvor": "https://en.wikipedia.org/wiki/Bayonne"
+   },
+   "sr": {
+    "tekst": "Bajon grad je na krajnjem jugozapadu Francuske u regionu Nova Akvitanija. Administrativno pripada departmanu Atlantski Pirineji. Područje oko Bajona se smatra francuskim delom Baskije. Kroz Bajona se spajaju reke Adur i Niv. Mesto Bajon je poznato po bajonetima.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бајон_(Атлантски_Пиринеји)"
+   }
+  }
  },
  "Le Sabl d’Olon": {
   "en": "Les Sables-d'Olonne",
@@ -34935,7 +36897,25 @@
   "kod": "fr",
   "lat": 46.497,
   "lon": -1.783,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 6,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "le-sabl-dolon.webp",
+   "autor": "Florian Pépellin",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Les_Sables-d%27Olonne_(2010).JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Les Sables-d'Olonne is a seaside resort and port on the Atlantic coast of Western France, best known as the starting and finishing point of the round the world Vendée Globe yacht race. A subprefecture of the Vendée department, Pays de la Loire, administratively it is a commune, Vendée's second most populated after La Roche-sur-Yon.",
+    "izvor": "https://en.wikipedia.org/wiki/Les_Sables-d'Olonne"
+   }
+  }
  },
  "Bulonj na Moru": {
   "en": "Boulogne-sur-Mer",
@@ -34943,6 +36923,28 @@
   "kod": "fr",
   "lat": 50.726,
   "lon": 1.613,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 47,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "bulonj-na-moru.webp",
+   "autor": "Matthieu Debailleul",
+   "licenca": "CC BY-SA 1.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/1.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Boulogne_vue_generale_phare_beffroi_mer.jpg",
+   "w": 640,
+   "h": 480
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Boulogne-sur-Mer, often called just Boulogne, is a port city in Northern France. It is a sub-prefecture of the department of Pas-de-Calais. Boulogne lies on the Côte d'Opale, a touristic stretch of French coast on the English Channel between Calais and Normandy, and the most visited location in the region after the Lille conurbation.",
+    "izvor": "https://en.wikipedia.org/wiki/Boulogne-sur-Mer"
+   },
+   "sr": {
+    "tekst": "Bulonj na Moru grad je u Francuskoj u regionu O de Frans, u departmanu Pa de Kale. U širem gradskom području je 2009. živelo 133.583 ljudi. Bulonj se nalazi na turistički značajnoj Opalnoj obali uz obalu kanala Lamanš. To je najveća ribarska luka Francuske. Posebno je značajan ulov haringe.",
+    "izvor": "https://sr.wikipedia.org/wiki/Булоњ_на_Мору"
+   }
+  }
  }
 }
