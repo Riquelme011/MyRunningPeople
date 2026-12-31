@@ -21,6 +21,8 @@ for(const f of sve('.filteri')){
  // deo sveta: svaka trka je u tačno jednom delu (Region je bez Srbije, Evropa bez Srbije i regiona); isti izbor važi za listu i mapu
  const delovi=sve('[data-izbor]',f);let deo='';
  const izaberi=x=>{deo=x;for(const b of delovi)b.setAttribute('aria-pressed',b.dataset.izbor===x);if(delovi.length)kut.dataset.deo=x};
+ // bez filtera svaki mesec prvo pokazuje Srbiju i region; ostale trke otvara dugme na kraju meseca, a klik na Svet otvara sve
+ let sveTrke=false;const otkriveni=new Set();
  let sviDatumi=false;kut.querySelector('.svi-datumi')?.addEventListener('click',()=>{sviDatumi=true;primeni()});
  const primeni=()=>{const t=q.tekst.value,d=q.duz.value,z=q.zemlja.value,v=q.vrsta.value;let k=0;const reci=cisto(t).split(/\s+/).filter(Boolean);
   for(const r of redovi){const da=r.dataset.kraj>=danas&&reci.every(x=>r.t.includes(x))&&(!d||r.dataset.duz.split(' ').includes(d))&&(!z||r.dataset.zemlja===z)&&(!deo||r.dataset.deo===deo)&&(!v||r.dataset.vrsta===v)&&cip.every(c=>c.getAttribute('aria-pressed')!=='true'||BRZO[c.dataset.brzo](r));r.hidden=!da;k+=da}
@@ -30,13 +32,20 @@ for(const f of sve('.filteri')){
   kut.querySelector('.rezultat').textContent=k+(en?(k===1?' race':' races'):k%10>1&&k%10<5&&(k%100<12||k%100>14)?' trke':' trka');prazno.hidden=k>0;
   const cek=sve('[data-ocekuje]',kut);if(cek.length){let c=0;for(const l of cek){const da=(!deo||l.dataset.ocekuje===deo)&&!z&&!d&&!v&&reci.every(x=>cisto(l.textContent).includes(x))&&!cip.some(c=>c.getAttribute('aria-pressed')==='true');l.hidden=!da||(c>=6&&!sviDatumi);c+=da}
    const jos=kut.querySelector('.svi-datumi');if(jos)jos.hidden=sviDatumi||c<=6;
-   kut.querySelector('.ocekuje').hidden=!c;if(c){const a=document.createElement('a');a.href='#cekamo-datum';a.textContent=en?`${c} more waiting for a date`:`još ${c} čeka datum`;kut.querySelector('.rezultat').append(', ',a)}}kut.dispatchEvent(new Event('filtrirano'))};
+   kut.querySelector('.ocekuje').hidden=!c;if(c){const a=document.createElement('a');a.href='#cekamo-datum';a.textContent=en?`${c} more waiting for a date`:`još ${c} čeka datum`;kut.querySelector('.rezultat').append(', ',a)}}
+  const pocetno=!sveTrke&&!deo&&!reci.length&&!d&&!z&&!v&&!cip.some(c=>c.getAttribute('aria-pressed')==='true');
+  for(const m of sve('.mesec',lista)){const r=sve('.trka:not([hidden])',m),dalje=r.filter(x=>x.dataset.deo!=='srbija'&&x.dataset.deo!=='region'),kriju=pocetno&&!otkriveni.has(m)&&dalje.length>0&&dalje.length<r.length;
+   for(const x of sve('.dalje',m))x.classList.remove('dalje');m.querySelector('.ostale')?.remove();if(!kriju)continue;
+   for(const x of dalje)x.classList.add('dalje');for(const s of sve('.deo',m))s.classList.toggle('dalje',!s.querySelector('.trka:not([hidden]):not(.dalje)'));
+   const b=document.createElement('button');b.type='button';b.className='dugme obris ostale';b.textContent=(en?'Show other races ':'Prikaži i ostale trke ')+`(${dalje.length})`;
+   b.addEventListener('click',()=>{otkriveni.add(m);primeni();dalje[0].querySelector('a')?.focus({preventScroll:true})});m.querySelector('h2').nextElementSibling.append(b)}
+  kut.dispatchEvent(new Event('filtrirano'))};
  const jf=f.querySelector('.jos-filtera');if(jf){jf.hidden=false;f.classList.add('skupljeni');jf.addEventListener('click',()=>{jf.setAttribute('aria-expanded',!f.classList.toggle('skupljeni'))})}
  // dalji meseci su sklopljeni; otvara ih klik na mesec, a pretraga i filteri uvek gledaju ceo kalendar
  let otvoreno=0;for(const m of sve('.mesec',lista)){const r=sve('.trka',m).filter(x=>x.dataset.kraj>=danas);if(!r.length)continue;const h=m.querySelector('h2'),b=document.createElement('button'),s=document.createElement('small');b.type='button';s.textContent=r.length+(en?(r.length===1?' race':' races'):r.length%10>1&&r.length%10<5&&(r.length%100<12||r.length%100>14)?' trke':' trka');b.append(h.textContent,s);h.replaceChildren(b);
   const z=otvoreno>=10;otvoreno+=r.length;m.classList.toggle('zatvoren',z);b.setAttribute('aria-expanded',!z);b.addEventListener('click',()=>{if(lista.classList.contains('trazi'))return;b.setAttribute('aria-expanded',!m.classList.toggle('zatvoren'))})}
  for(const c of cip)c.addEventListener('click',()=>{c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');primeni()});addEventListener('mojetrke',primeni);
- for(const b of delovi)b.addEventListener('click',()=>{izaberi(b.dataset.izbor);q.zemlja.value='';primeni()});q.zemlja.addEventListener('input',()=>{if(q.zemlja.value)izaberi('')});
+ for(const b of delovi)b.addEventListener('click',()=>{sveTrke=!b.dataset.izbor;izaberi(b.dataset.izbor);q.zemlja.value='';primeni()});q.zemlja.addEventListener('input',()=>{if(q.zemlja.value)izaberi('')});
  // telefon: prečice odmah ispod istaknutih trka uključe pravi filter i spuste do njega
  const pre=kut.querySelector('.precice');if(pre){pre.hidden=false;for(const b of sve('button',pre))b.addEventListener('click',()=>{const k=b.dataset.precica,v=k==='vikend',c=cip.find(x=>x.dataset.brzo==='vikend');
   f.reset();for(const x of cip)x.setAttribute('aria-pressed',v&&x===c);izaberi(v?'':k);primeni();
