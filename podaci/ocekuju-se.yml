@@ -42,7 +42,6 @@
 - {naziv: "Rajecki maraton", naziv_en: "Rajec Marathon", grad: Rajec, drzava: sk, mesec: "u avgustu 2027.", mesec_en: "in August 2027", do: 2027-08-31}
 # Evropa, prvi krug
 - {naziv: "Maraton u Staroj Zagori", naziv_en: "Stara Zagora Marathon", grad: Stara Zagora, drzava: bg, mesec: "krajem marta 2027.", mesec_en: "in late March 2027", do: 2027-03-31}
-- {naziv: "Polumaraton u Sofiji", naziv_en: "Sofia Half Marathon", grad: Sofija, drzava: bg, mesec: "početkom aprila 2027.", mesec_en: "in early April 2027", do: 2027-04-30}
 - {naziv: "Maraton Božole", naziv_en: "Beaujolais Marathon", grad: Vilfranš, drzava: fr, mesec: "u novembru 2027.", mesec_en: "in November 2027", do: 2027-11-30}
 - {naziv: "Maraton u La Rošelu", naziv_en: "La Rochelle Marathon", grad: La Rošel, drzava: fr, mesec: "krajem novembra 2027.", mesec_en: "in late November 2027", do: 2027-11-30}
 # Evropa, drugi krug

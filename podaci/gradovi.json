@@ -28407,15 +28407,6 @@
    }
   }
  },
- "Vipava": {
-  "en": "Vipava",
-  "drzava": "Slovenija",
-  "kod": "si",
-  "lat": 45.846,
-  "lon": 13.963,
-  "znamenitosti": [],
-  "foto_provera": "2026-12-31"
- },
  "Tolmin": {
   "en": "Tolmin",
   "drzava": "Slovenija",
@@ -30138,5 +30129,865 @@
     "izvor": "https://sr.wikipedia.org/wiki/Сер_(град)"
    }
   }
+ },
+ "Rovaniemi": {
+  "en": "Rovaniemi",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 66.503,
+  "lon": 25.727,
+  "znamenitosti": [
+   {
+    "naziv": "Selo Deda Mraza",
+    "naziv_en": "Santa Claus Village"
+   },
+   {
+    "naziv": "Muzej Arktikum",
+    "naziv_en": "Arktikum"
+   }
+  ]
+ },
+ "Espo": {
+  "en": "Espoo",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 60.205,
+  "lon": 24.656,
+  "znamenitosti": []
+ },
+ "Kusamo": {
+  "en": "Kuusamo",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 65.964,
+  "lon": 29.189,
+  "znamenitosti": []
+ },
+ "Forsa": {
+  "en": "Forssa",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 60.814,
+  "lon": 23.622,
+  "znamenitosti": []
+ },
+ "Oulu": {
+  "en": "Oulu",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 65.012,
+  "lon": 25.465,
+  "znamenitosti": [
+   {
+    "naziv": "Oulu tržnica",
+    "naziv_en": "Oulu Market Square"
+   }
+  ]
+ },
+ "Ekeslompolo": {
+  "en": "Äkäslompolo",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 67.605,
+  "lon": 24.153,
+  "znamenitosti": []
+ },
+ "Pihetunturi": {
+  "en": "Pyhätunturi",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 67.02,
+  "lon": 27.22,
+  "znamenitosti": []
+ },
+ "Sejnejoki": {
+  "en": "Seinäjoki",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 62.79,
+  "lon": 22.84,
+  "znamenitosti": []
+ },
+ "Kuopio": {
+  "en": "Kuopio",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 62.892,
+  "lon": 27.677,
+  "znamenitosti": []
+ },
+ "Tampere": {
+  "en": "Tampere",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 61.498,
+  "lon": 23.761,
+  "znamenitosti": [
+   {
+    "naziv": "Toranj Nesineula",
+    "naziv_en": "Näsinneula"
+   },
+   {
+    "naziv": "Muzej Mumijevih",
+    "naziv_en": "Moomin Museum"
+   }
+  ]
+ },
+ "Kitila": {
+  "en": "Kittilä",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 67.654,
+  "lon": 24.911,
+  "znamenitosti": []
+ },
+ "Vasa": {
+  "en": "Vaasa",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 63.096,
+  "lon": 21.616,
+  "znamenitosti": []
+ },
+ "Jiveskile": {
+  "en": "Jyväskylä",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 62.242,
+  "lon": 25.747,
+  "znamenitosti": []
+ },
+ "Sariselka": {
+  "en": "Saariselkä",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 68.42,
+  "lon": 27.41,
+  "znamenitosti": []
+ },
+ "Vanta": {
+  "en": "Vantaa",
+  "drzava": "Finska",
+  "kod": "fi",
+  "lat": 60.294,
+  "lon": 25.04,
+  "znamenitosti": []
+ },
+ "Vendra": {
+  "en": "Vändra",
+  "drzava": "Estonija",
+  "kod": "ee",
+  "lat": 58.648,
+  "lon": 25.036,
+  "znamenitosti": []
+ },
+ "Rapla": {
+  "en": "Rapla",
+  "drzava": "Estonija",
+  "kod": "ee",
+  "lat": 59.007,
+  "lon": 24.793,
+  "znamenitosti": []
+ },
+ "Rakvere": {
+  "en": "Rakvere",
+  "drzava": "Estonija",
+  "kod": "ee",
+  "lat": 59.346,
+  "lon": 26.356,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Rakvere",
+    "naziv_en": "Rakvere Castle"
+   }
+  ]
+ },
+ "Valmijera": {
+  "en": "Valmiera",
+  "drzava": "Letonija",
+  "kod": "lv",
+  "lat": 57.541,
+  "lon": 25.428,
+  "znamenitosti": []
+ },
+ "Sigulda": {
+  "en": "Sigulda",
+  "drzava": "Letonija",
+  "kod": "lv",
+  "lat": 57.154,
+  "lon": 24.859,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Turaida",
+    "naziv_en": "Turaida Castle"
+   },
+   {
+    "naziv": "Pećina Gutmanala",
+    "naziv_en": "Gutmanala Cave"
+   }
+  ]
+ },
+ "Ventspils": {
+  "en": "Ventspils",
+  "drzava": "Letonija",
+  "kod": "lv",
+  "lat": 57.389,
+  "lon": 21.564,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Livonskog reda",
+    "naziv_en": "Ventspils Livonian Order Castle"
+   }
+  ]
+ },
+ "Salaspils": {
+  "en": "Salaspils",
+  "drzava": "Letonija",
+  "kod": "lv",
+  "lat": 56.861,
+  "lon": 24.35,
+  "znamenitosti": []
+ },
+ "Roja": {
+  "en": "Roja",
+  "drzava": "Letonija",
+  "kod": "lv",
+  "lat": 57.501,
+  "lon": 22.81,
+  "znamenitosti": []
+ },
+ "Jelgava": {
+  "en": "Jelgava",
+  "drzava": "Letonija",
+  "kod": "lv",
+  "lat": 56.651,
+  "lon": 23.721,
+  "znamenitosti": [
+   {
+    "naziv": "Palata Jelgava",
+    "naziv_en": "Jelgava Palace"
+   }
+  ]
+ },
+ "Kuldiga": {
+  "en": "Kuldīga",
+  "drzava": "Letonija",
+  "kod": "lv",
+  "lat": 56.968,
+  "lon": 21.97,
+  "znamenitosti": [
+   {
+    "naziv": "Vodopad Ventas Rumba",
+    "naziv_en": "Ventas Rumba"
+   },
+   {
+    "naziv": "Stari ciglani most",
+    "naziv_en": "Kuldīga Brick Bridge"
+   }
+  ]
+ },
+ "Ogre": {
+  "en": "Ogre",
+  "drzava": "Letonija",
+  "kod": "lv",
+  "lat": 56.816,
+  "lon": 24.604,
+  "znamenitosti": []
+ },
+ "Druskininkaj": {
+  "en": "Druskininkai",
+  "drzava": "Litvanija",
+  "kod": "lt",
+  "lat": 54.016,
+  "lon": 23.973,
+  "znamenitosti": [
+   {
+    "naziv": "Park Grutas",
+    "naziv_en": "Grūtas Park"
+   }
+  ]
+ },
+ "Klajpeda": {
+  "en": "Klaipėda",
+  "drzava": "Litvanija",
+  "kod": "lt",
+  "lat": 55.703,
+  "lon": 21.144,
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad i trg pozorišta",
+    "naziv_en": "Klaipėda Theatre Square"
+   },
+   {
+    "naziv": "Kuršska prevlaka",
+    "naziv_en": "Curonian Spit"
+   }
+  ]
+ },
+ "Alitus": {
+  "en": "Alytus",
+  "drzava": "Litvanija",
+  "kod": "lt",
+  "lat": 54.396,
+  "lon": 24.046,
+  "znamenitosti": []
+ },
+ "Kernave": {
+  "en": "Kernavė",
+  "drzava": "Litvanija",
+  "kod": "lt",
+  "lat": 54.885,
+  "lon": 24.853,
+  "znamenitosti": [
+   {
+    "naziv": "Arheološko nalazište Kernave",
+    "naziv_en": "Kernavė Archaeological Site"
+   }
+  ]
+ },
+ "Limerik": {
+  "en": "Limerick",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 52.664,
+  "lon": -8.627,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak kralja Džona",
+    "naziv_en": "King John's Castle"
+   }
+  ]
+ },
+ "Vestport": {
+  "en": "Westport",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 53.8,
+  "lon": -9.518,
+  "znamenitosti": []
+ },
+ "Inišmor": {
+  "en": "Inis Mór",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 53.123,
+  "lon": -9.735,
+  "znamenitosti": [
+   {
+    "naziv": "Tvrđava Dun Aengus",
+    "naziv_en": "Dún Aonghasa"
+   }
+  ]
+ },
+ "Kilarni": {
+  "en": "Killarney",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 52.06,
+  "lon": -9.507,
+  "znamenitosti": [
+   {
+    "naziv": "Nacionalni park Kilarni",
+    "naziv_en": "Killarney National Park"
+   },
+   {
+    "naziv": "Zamak Ros",
+    "naziv_en": "Ross Castle"
+   }
+  ]
+ },
+ "Glendaloh": {
+  "en": "Glendalough",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 53.012,
+  "lon": -6.33,
+  "znamenitosti": [
+   {
+    "naziv": "Manastirsko naselje",
+    "naziv_en": "Glendalough Monastic Site"
+   }
+  ]
+ },
+ "Killibegs": {
+  "en": "Killybegs",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 54.636,
+  "lon": -8.448,
+  "znamenitosti": []
+ },
+ "Voterford": {
+  "en": "Waterford",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 52.259,
+  "lon": -7.11,
+  "znamenitosti": [
+   {
+    "naziv": "Redžinaldova kula",
+    "naziv_en": "Reginald's Tower"
+   }
+  ]
+ },
+ "Dingl": {
+  "en": "Dingle",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 52.141,
+  "lon": -10.27,
+  "znamenitosti": [
+   {
+    "naziv": "Poluostrvo Dingl",
+    "naziv_en": "Slea Head Drive"
+   }
+  ]
+ },
+ "Kilkeni": {
+  "en": "Kilkenny",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 52.654,
+  "lon": -7.245,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Kilkeni",
+    "naziv_en": "Kilkenny Castle"
+   }
+  ]
+ },
+ "Golvej": {
+  "en": "Galway",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 53.271,
+  "lon": -9.057,
+  "znamenitosti": [
+   {
+    "naziv": "Španska kapija",
+    "naziv_en": "Spanish Arch"
+   }
+  ]
+ },
+ "Longford": {
+  "en": "Longford",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 53.727,
+  "lon": -7.794,
+  "znamenitosti": []
+ },
+ "Balivon": {
+  "en": "Ballyvaughan",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 53.117,
+  "lon": -9.149,
+  "znamenitosti": []
+ },
+ "Trali": {
+  "en": "Tralee",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 52.271,
+  "lon": -9.7,
+  "znamenitosti": []
+ },
+ "Veksford": {
+  "en": "Wexford",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 52.337,
+  "lon": -6.463,
+  "znamenitosti": []
+ },
+ "Dulin": {
+  "en": "Doolin",
+  "drzava": "Irska",
+  "kod": "ie",
+  "lat": 53.017,
+  "lon": -9.377,
+  "znamenitosti": [
+   {
+    "naziv": "Litice Moher",
+    "naziv_en": "Cliffs of Moher"
+   }
+  ]
+ },
+ "Larn": {
+  "en": "Larne",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 54.853,
+  "lon": -5.82,
+  "znamenitosti": []
+ },
+ "Portbalintre": {
+  "en": "Portballintrae",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 55.218,
+  "lon": -6.545,
+  "znamenitosti": [
+   {
+    "naziv": "Obala divova",
+    "naziv_en": "Giant's Causeway"
+   }
+  ]
+ },
+ "Adana": {
+  "en": "Adana",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 37.0,
+  "lon": 35.321,
+  "znamenitosti": [
+   {
+    "naziv": "Kameni most",
+    "naziv_en": "Stone Bridge of Adana"
+   },
+   {
+    "naziv": "Sabandži džamija",
+    "naziv_en": "Sabancı Central Mosque"
+   }
+  ]
+ },
+ "Kaš": {
+  "en": "Kaş",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 36.2,
+  "lon": 29.638,
+  "znamenitosti": [
+   {
+    "naziv": "Antičko pozorište Antifelos",
+    "naziv_en": "Antiphellos Ancient Theatre"
+   }
+  ]
+ },
+ "Iznik": {
+  "en": "İznik",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 40.43,
+  "lon": 29.72,
+  "znamenitosti": [
+   {
+    "naziv": "Aja Sofija u Izniku",
+    "naziv_en": "Hagia Sophia, İznik"
+   }
+  ]
+ },
+ "Trabzon": {
+  "en": "Trabzon",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 41.003,
+  "lon": 39.717,
+  "znamenitosti": [
+   {
+    "naziv": "Manastir Sumela",
+    "naziv_en": "Sumela Monastery"
+   },
+   {
+    "naziv": "Aja Sofija u Trabzonu",
+    "naziv_en": "Hagia Sophia, Trabzon"
+   }
+  ]
+ },
+ "Alanja": {
+  "en": "Alanya",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 36.544,
+  "lon": 32.0,
+  "znamenitosti": [
+   {
+    "naziv": "Tvrđava u Alanji",
+    "naziv_en": "Alanya Castle"
+   },
+   {
+    "naziv": "Crvena kula",
+    "naziv_en": "Red Tower"
+   }
+  ]
+ },
+ "Selčuk (Efes)": {
+  "en": "Selçuk (Ephesus)",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 37.951,
+  "lon": 27.369,
+  "znamenitosti": [
+   {
+    "naziv": "Antički Efes",
+    "naziv_en": "Ephesus Ancient City"
+   },
+   {
+    "naziv": "Bazilika Svetog Jovana",
+    "naziv_en": "Basilica of St. John"
+   }
+  ]
+ },
+ "Izmir": {
+  "en": "İzmir",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 38.423,
+  "lon": 27.143,
+  "znamenitosti": [
+   {
+    "naziv": "Sahat-kula",
+    "naziv_en": "İzmir Clock Tower"
+   },
+   {
+    "naziv": "Pazar Kemeralti",
+    "naziv_en": "Kemeraltı Bazaar"
+   }
+  ]
+ },
+ "Pamukale": {
+  "en": "Pamukkale",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 37.924,
+  "lon": 29.118,
+  "znamenitosti": [
+   {
+    "naziv": "Krečnjačke terase",
+    "naziv_en": "Pamukkale Travertines"
+   },
+   {
+    "naziv": "Antički Hijerapolis",
+    "naziv_en": "Hierapolis"
+   }
+  ]
+ },
+ "Fetije": {
+  "en": "Fethiye",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 36.622,
+  "lon": 29.116,
+  "znamenitosti": [
+   {
+    "naziv": "Laguna Oludeniz",
+    "naziv_en": "Ölüdeniz Blue Lagoon"
+   },
+   {
+    "naziv": "Likijske grobnice",
+    "naziv_en": "Tomb of Amyntas"
+   }
+  ]
+ },
+ "Marmaris": {
+  "en": "Marmaris",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 36.855,
+  "lon": 28.274,
+  "znamenitosti": [
+   {
+    "naziv": "Tvrđava u Marmarisu",
+    "naziv_en": "Marmaris Castle"
+   }
+  ]
+ },
+ "Bodrum": {
+  "en": "Bodrum",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 37.034,
+  "lon": 27.43,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Svetog Petra",
+    "naziv_en": "Bodrum Castle"
+   },
+   {
+    "naziv": "Mauzolej u Halikarnasu",
+    "naziv_en": "Mausoleum at Halicarnassus"
+   }
+  ]
+ },
+ "Čanakale": {
+  "en": "Çanakkale",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 40.155,
+  "lon": 26.414,
+  "znamenitosti": [
+   {
+    "naziv": "Antička Troja",
+    "naziv_en": "Troy Archaeological Site"
+   },
+   {
+    "naziv": "Muzej Troje",
+    "naziv_en": "Troy Museum"
+   }
+  ]
+ },
+ "Konja": {
+  "en": "Konya",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 37.871,
+  "lon": 32.485,
+  "znamenitosti": [
+   {
+    "naziv": "Mevlanin muzej",
+    "naziv_en": "Mevlana Museum"
+   }
+  ]
+ },
+ "Češme": {
+  "en": "Çeşme",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 38.323,
+  "lon": 26.303,
+  "znamenitosti": []
+ },
+ "Kemer": {
+  "en": "Kemer",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 36.598,
+  "lon": 30.56,
+  "znamenitosti": []
+ },
+ "Ankara": {
+  "en": "Ankara",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 39.933,
+  "lon": 32.86,
+  "znamenitosti": [
+   {
+    "naziv": "Anitkabir",
+    "naziv_en": "Anıtkabir"
+   },
+   {
+    "naziv": "Muzej anadolskih civilizacija",
+    "naziv_en": "Museum of Anatolian Civilizations"
+   }
+  ]
+ },
+ "Girešun": {
+  "en": "Giresun",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 40.913,
+  "lon": 38.39,
+  "znamenitosti": []
+ },
+ "Dijarbakir": {
+  "en": "Diyarbakır",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 37.914,
+  "lon": 40.231,
+  "znamenitosti": []
+ },
+ "Foča (Turska)": {
+  "en": "Foça",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 38.67,
+  "lon": 26.758,
+  "znamenitosti": []
+ },
+ "Bursa": {
+  "en": "Bursa",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 40.183,
+  "lon": 29.067,
+  "znamenitosti": [
+   {
+    "naziv": "Velika džamija",
+    "naziv_en": "Grand Mosque of Bursa"
+   },
+   {
+    "naziv": "Planina Uludag",
+    "naziv_en": "Uludağ"
+   }
+  ]
+ },
+ "Edirne": {
+  "en": "Edirne",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 41.677,
+  "lon": 26.556,
+  "znamenitosti": [
+   {
+    "naziv": "Selimija džamija",
+    "naziv_en": "Selimiye Mosque"
+   }
+  ]
+ },
+ "Rize": {
+  "en": "Rize",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 41.02,
+  "lon": 40.523,
+  "znamenitosti": []
+ },
+ "Ajvalik": {
+  "en": "Ayvalık",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 39.319,
+  "lon": 26.695,
+  "znamenitosti": []
+ },
+ "Irgip": {
+  "en": "Ürgüp (Cappadocia)",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 38.631,
+  "lon": 34.912,
+  "znamenitosti": [
+   {
+    "naziv": "Dolina vilinskih dimnjaka",
+    "naziv_en": "Three Beauties Fairy Chimneys"
+   },
+   {
+    "naziv": "Muzej na otvorenom Goreme",
+    "naziv_en": "Göreme Open Air Museum"
+   }
+  ]
+ },
+ "Gazijantep": {
+  "en": "Gaziantep",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 37.066,
+  "lon": 37.383,
+  "znamenitosti": [
+   {
+    "naziv": "Muzej mozaika Zeugma",
+    "naziv_en": "Zeugma Mosaic Museum"
+   }
+  ]
+ },
+ "Didim": {
+  "en": "Didim",
+  "drzava": "Turska",
+  "kod": "tr",
+  "lat": 37.376,
+  "lon": 27.268,
+  "znamenitosti": []
+ },
+ "Ajdovščina": {
+  "en": "Ajdovščina",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 45.888,
+  "lon": 13.905,
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31"
  }
 }
