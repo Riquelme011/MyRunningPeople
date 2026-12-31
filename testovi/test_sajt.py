@@ -337,4 +337,4 @@ def test_krak_na_stazi():
 def test_novogodisnji_izgled():
     strane = sajt.napravi(date(2027, 1, 1))[1]
     assert "Srećna Nova 2027!" in strane[""] and "Happy New Year 2027!" in strane["en/"]
-    assert "cestitka" not in sajt.napravi(date(2027, 1, 4))[1][""]             # posle praznika ga nema
+    assert "cestitka" in sajt.napravi(date(2027, 1, 7))[1][""] and "cestitka" not in sajt.napravi(date(2027, 1, 8))[1][""]             # posle praznika ga nema
