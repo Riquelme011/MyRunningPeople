@@ -319,25 +319,64 @@
   "znamenitosti": [
    {
     "naziv": "Stara čaršija",
-    "naziv_en": "Old Bazaar"
+    "naziv_en": "Old Bazaar",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/skoplje-stara-carsija.webp",
+     "autor": "Stotosenik",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BA%D0%BE%D0%BD_%D0%A1%D1%83%D0%BB%D0%B8_%D0%90%D0%BD_%D0%B8_%D0%A1%D1%82%D0%B0%D1%80%D0%B0%D1%82%D0%B0_%D1%81%D0%BA%D0%BE%D0%BF%D1%81%D0%BA%D0%B0_%D1%87%D0%B0%D1%80%D1%88%D0%B8%D1%98%D0%B0.JPG"
+    }
    },
    {
     "naziv": "Tvrđava Kale",
-    "naziv_en": "Kale Fortress"
+    "naziv_en": "Kale Fortress",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Kameni most",
-    "naziv_en": "Stone Bridge"
+    "naziv_en": "Stone Bridge",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Kanjon Matka",
-    "naziv_en": "Matka Canyon"
+    "naziv_en": "Matka Canyon",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/skoplje-kanjon-matka.webp",
+     "autor": "kallerna",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Matka_Canyon_Skopje_3.jpg"
+    }
    }
   ],
   "foto_clanci": [
    "Stone Bridge (Skopje)",
    "Matka Canyon"
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "skoplje.webp",
+   "autor": "kallerna",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Skopje_view_from_Kale_3.jpg",
+   "w": 1200,
+   "h": 446
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Skopje is the capital and largest city of North Macedonia. It lies in the northern part of the country, in the Skopje Valley along the Vardar River, and is the political, economic, and cultural centre of the country. Skopje covers 571.46 km2 and includes both urban and rural areas, bordered by several municipalities and close to the borders of Kosovo and Serbia.",
+    "izvor": "https://en.wikipedia.org/wiki/Skopje"
+   },
+   "sr": {
+    "tekst": "Skoplje jeste glavni i najveći grad Republike Severne Makedonije. Grad je političko, kulturno, privredno i akademsko središte zemlje. Grad je bio prestonica Srpskog carstva kao i Vardarske Banovine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Скопље"
+   }
+  }
  },
  "Lisabon": {
   "en": "Lisbon",
@@ -2887,7 +2926,65 @@
   "kod": "bg",
   "lat": 42.6977,
   "lon": 23.3219,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Bojanska crkva",
+    "naziv_en": "Boyana Church",
+    "osm": "way/44890267",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sofija-bojanska-crkva.webp",
+     "autor": "Todor Bozhinov / Тодор Божинов",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Boyana_Church_2_TB.JPG"
+    }
+   },
+   {
+    "naziv": "Banja baši džamija",
+    "naziv_en": "Banya Bashi Mosque",
+    "osm": "way/96640830",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sofija-banja-basi-dzamija.webp",
+     "autor": "MrPanyGoff",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Banya_Bashi_Mosque_Sofia.jpg"
+    }
+   },
+   {
+    "naziv": "Hram Svetog Aleksandra Nevskog",
+    "naziv_en": "Alexander Nevsky Cathedral",
+    "osm": "way/155447771",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Nacionalen arheologičeski institut s muzej",
+    "naziv_en": "National Archaeological Institute with Museum",
+    "osm": "way/157740199",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Sofijski rimski amfiteatr",
+    "naziv_en": "Amphitheatre of Serdica",
+    "osm": "node/3514109025",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sofija-sofijski-rimski-amfiteatr.webp",
+     "autor": "Epaunov72",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Amphitheatre_of_Serdica_-_General_view.jpg"
+    }
+   },
+   {
+    "naziv": "Sv. Nikolaj Čudotvorec",
+    "naziv_en": "St Nicholas the Miracle-Maker",
+    "osm": "way/162791009",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "sofija.webp",
@@ -2909,7 +3006,8 @@
     "tekst": "Sofija je glavni i najveći grad Republike Bugarske i sedište dva okruga, grada Sofije i Sofijske oblasti. Nalazi se u zapadnom delu zemlje, u Sofijskom polju koje je okruženo planinama Vitoša na jugu, Ljulin na zapadu i Starom planinom na severu. Kroz Sofiju protiče nekoliko malih reka poput Vladajske i Perlovske, dok najveća bugarska reka Iskar protiče istočno od grada.",
     "izvor": "https://sr.wikipedia.org/wiki/Софија"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Bratislava": {
   "en": "Bratislava",
@@ -17130,7 +17228,65 @@
   "kod": "de",
   "lat": 50.11,
   "lon": 8.68,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Paulskirche",
+    "naziv_en": "St. Paul's Church",
+    "osm": "way/11526375",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Alte Nikolaikirche",
+    "naziv_en": "Old St. Nicholas Church",
+    "osm": "way/27769415",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/frankfurt-alte-nikolaikirche.webp",
+     "autor": "Mylius",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Alte_Nikolaikirche-Ansicht_vom_Roemerberg-20081230.jpg"
+    }
+   },
+   {
+    "naziv": "Kaiserdom St. Bartholomäus",
+    "naziv_en": "Imperial Cathedral of Saint Bartholomew",
+    "osm": "way/11018815",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Katharinenkirche",
+    "naziv_en": "St. Catherine's Church",
+    "osm": "way/28426081",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Goethe-Haus",
+    "naziv_en": "Goethe House",
+    "osm": "way/174501393",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/frankfurt-goethe-haus.webp",
+     "autor": "Mylius",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg"
+    }
+   },
+   {
+    "naziv": "Alte Oper",
+    "naziv_en": "Alte Oper",
+    "osm": "way/384153099",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/frankfurt-alte-oper.webp",
+     "autor": "Thomas Wolf , www.foto-tw.de",
+     "licenca": "CC BY-SA 3.0 de",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Alte_Oper_Frankfurt_2019.jpg"
+    }
+   }
+  ],
   "visina": 104,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -17152,7 +17308,8 @@
     "tekst": "Frankfurt na Majni opština je u nemačkoj saveznoj državi Hesen. Poseduje regionalnu šifru 6412000, NUTS i LOCODE kod. Izgradnja grada se proširila daleko izvan usko povučenih prvobitnih granica. Frankfurt je i sedište Evropske centralne banke i najvažniji finansijski centar Nemačke. Kao sajamski grad, Frankfurt ima svetski značaj. Uz to je i jedan od najvažnijih saobraćajnih čvorova Evrope.",
     "izvor": "https://sr.wikipedia.org/wiki/Франкфурт_на_Мајни"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Lucern": {
   "en": "Lucerne",
@@ -18030,7 +18187,8 @@
     "tekst": "Minhen u starim srpskim izvorima Monakovo, je glavni i najnaseljeniji grad Bavarske, druge najnaseljenije savezne države Nemačke. Gradska metropolitanska oblast je dom za nešto više od 6 miliona ljudi. Minhen je drugi najveći grad na bavarskom govornom području, odmah posle austrijske prestonice Beča.",
     "izvor": "https://sr.wikipedia.org/wiki/Минхен"
    }
-  }
+  },
+  "visina": 518
  },
  "Jerevan": {
   "en": "Yerevan",
@@ -23626,7 +23784,8 @@
     "tekst": "Mogyoród is a village in Pest County, Hungary. The Battle of Mogyoród took place here on 14 March 1074, between Solomon, King of Hungary and his cousins Géza and Ladislaus, who were claiming rights to the throne. To commemorate the victory, László Benchmarks were installed, establishing a monastery on Klastrom mountain.",
     "izvor": "https://en.wikipedia.org/wiki/Mogyoród"
    }
-  }
+  },
+  "visina": 207
  },
  "Balatonlele": {
   "en": "Balatonlelle",
@@ -23634,7 +23793,44 @@
   "kod": "hu",
   "lat": 46.783,
   "lon": 17.676,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Postamúzeum",
+    "naziv_en": "Postal museum",
+    "osm": "way/969329323",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "MÁV 22 sorozatú gőzmozdony",
+    "naziv_en": "MÁV 22 sorozatú gőzmozdony",
+    "osm": "node/5020951812",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "D-44 85mm divisional gun",
+    "naziv_en": "D-44 85mm divisional gun",
+    "osm": "node/10208052464",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "ZIL-130 medium truck",
+    "naziv_en": "ZIL-130 medium truck",
+    "osm": "node/10208052465",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "PTSZ-M tracked amphibious medium transport vehicle",
+    "naziv_en": "PTSZ-M tracked amphibious medium transport vehicle",
+    "osm": "node/10208052469",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "T-72 main battle tank",
+    "naziv_en": "T-72 main battle tank",
+    "osm": "node/10208052471",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 106,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -23647,7 +23843,8 @@
     "tekst": "Balatonlele je grad u Mađarskoj. Balatonlele je grad u okviru županije Šomođ.",
     "izvor": "https://sr.wikipedia.org/wiki/Балатонлеле"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Balatonfired": {
   "en": "Balatonfüred",
@@ -23697,7 +23894,28 @@
     "naziv_en": "Tapolca Lake Cave",
     "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "tapolca.webp",
+   "autor": "Chmee2 or Valtameri",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Tapolca_(2).jpg",
+   "w": 1200,
+   "h": 803
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tapolca is a town in Veszprém County, Hungary, close to Lake Balaton. It is located at around 46°52′58″N 17°26′29″E. The town has an outer suburb, Tapolca-Diszel, approximately 5 km to the East.",
+    "izvor": "https://en.wikipedia.org/wiki/Tapolca"
+   },
+   "sr": {
+    "tekst": "Tapolca grad je u Mađarskoj. Tapolca je jedan od važnijih gradova u okviru županije Vesprem.",
+    "izvor": "https://sr.wikipedia.org/wiki/Таполца"
+   }
+  }
  },
  "Sob": {
   "en": "Szob",
@@ -23705,7 +23923,64 @@
   "kod": "hu",
   "lat": 47.819,
   "lon": 18.87,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Visegrádi fellegvár",
+    "naziv_en": "Visegrád Citadel",
+    "osm": "way/121239989",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Esztergomi vár",
+    "naziv_en": "Esztergom Castle",
+    "osm": "relation/5931125",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sob-esztergomi-var.webp",
+     "autor": "see above",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:EsztergomMontage2.JPG"
+    }
+   },
+   {
+    "naziv": "Keresztény Múzeum",
+    "naziv_en": "Christian Museum",
+    "osm": "node/1836622115",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Hévízi erőd",
+    "naziv_en": "Mattyasovszky Bastion",
+    "osm": "node/4321668295",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Malom-bástya",
+    "naziv_en": "Water Mill Bastion",
+    "osm": "node/4323307170",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Szent Kereszt felmagasztalása templom",
+    "naziv_en": "Szent Kereszt felmagasztalása templom",
+    "osm": "way/368678275",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Szob is a town in Pest county, Central Hungary, Hungary. It is just south and east of the Slovak border on the north bank of the Danube. Szob is on a major electrified rail connection from Bratislava and a major railway border crossing into Hungary. The border is located between Szob and Štúrovo.",
+    "izvor": "https://en.wikipedia.org/wiki/Szob"
+   },
+   "sr": {
+    "tekst": "Sob grad je u krajnje severnoj Mađarskoj. Sob je grad u okviru županije Pešta.",
+    "izvor": "https://sr.wikipedia.org/wiki/Соб"
+   }
+  }
  },
  "Hodmezevašarhelj": {
   "en": "Hódmezővásárhely",
@@ -23713,7 +23988,14 @@
   "kod": "hu",
   "lat": 46.418,
   "lon": 20.33,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tornyai János Múzeum",
+    "naziv_en": "Tornyai János Múzeum",
+    "osm": "way/315446929",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 79,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -23735,7 +24017,8 @@
     "tekst": "Hodmezevašarhelj ili Vašaršelj, grad je u Čongradsko-čanadskoj županiji u mađarskoj oblasti Regija velike južne ravnice. Sedište date županije je u obližnjem Segedinu, pa Hodmezevašarhelj spada među najveće gradove u Mađarskoj koji nisu sedišta županija.",
     "izvor": "https://sr.wikipedia.org/wiki/Ходмезевашархељ"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Tihanj": {
   "en": "Tihany",
@@ -23756,7 +24039,28 @@
      "izvor": "https://commons.wikimedia.org/wiki/File:Tihanycivertanlegi1.jpg"
     }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "tihanj.webp",
+   "autor": "wyx",
+   "licenca": "CC BY-SA 2.5 hu",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5/hu/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ap%C3%A1ts%C3%A1gi_templom_(10483._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_10.jpg",
+   "w": 1200,
+   "h": 660
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tihany is a village on the northern shore of Lake Balaton on the Tihany Peninsula. The whole peninsula is a historical district. The center of the district is the Benedictine Tihany Abbey, which was founded in 1055 AD by András I, who is buried in the crypt. The founding charter of this abbey is the first extant record of Hungarian language, preserved in Pannonhalma Benedictine Archabbey.",
+    "izvor": "https://en.wikipedia.org/wiki/Tihany"
+   },
+   "sr": {
+    "tekst": "Tihanj je opština u Mađarskoj koji se nalazi na severnoj obali jezera Balaton u županiju Vesprem. Tihanj je popularna turistička destinacija sa bogatom kulturnom nasleđu. Osnivački diplomu manastira Tihanj sadrži prvi pisani sećanje na mađarskom jeziku. Tihanj nalazi se na poluostrvu Tihanj.",
+    "izvor": "https://sr.wikipedia.org/wiki/Тихањ"
+   }
+  }
  },
  "Debrecin": {
   "en": "Debrecen",
@@ -23832,7 +24136,9 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:R%C3%A1ckeve,_Savoyai-kast%C3%A9ly.JPG",
    "w": 1200,
    "h": 900
-  }
+  },
+  "visina": 97,
+  "opis_provera": "2026-12-31"
  },
  "Stoni Beograd": {
   "en": "Székesfehérvár",
@@ -23851,7 +24157,28 @@
     "naziv_en": "St. Stephen's Cathedral",
     "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "stoni-beograd.webp",
+   "autor": "Kontiki",
+   "licenca": "CC BY-SA 2.5 hu",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5/hu/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:V._Zichy-h%C3%A1z,_k%C3%A9s%C5%91bb_Magyar_sz%C3%A1ll%C3%B3_(3831._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k).jpg",
+   "w": 1200,
+   "h": 493
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Székesfehérvár, known colloquially as Fehérvár, is a city in central Hungary, and the country's ninth-largest city. It is the regional capital of Central Transdanubia, and the centre of Fejér County and Székesfehérvár District. The area is an important rail and road junction between Lake Balaton and Lake Velence.",
+    "izvor": "https://en.wikipedia.org/wiki/Székesfehérvár"
+   },
+   "sr": {
+    "tekst": "Stoni Beograd je deveti po veličini grad u Mađarskoj, smešten u središnjem delu države. Stoni Beograd je regionalni centar Centralne prekodunavske regije i glavni grad županije Fejer. Grad Stoni Beograd je poznat kao drevna prestonica mađarskih kraljeva. Ovde se nalazi stadion MOL arena Šošto.",
+    "izvor": "https://sr.wikipedia.org/wiki/Стони_Београд"
+   }
+  }
  },
  "Đer": {
   "en": "Győr",
@@ -23877,7 +24204,19 @@
   "lat": 46.35,
   "lon": 18.706,
   "znamenitosti": [],
-  "foto_provera": "2026-12-30"
+  "foto_provera": "2026-12-30",
+  "visina": 90,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Szekszárd is a small city in southern Hungary and the capital of Tolna County.",
+    "izvor": "https://en.wikipedia.org/wiki/Szekszárd"
+   },
+   "sr": {
+    "tekst": "Seksard grad je i sedište županije Tolna u mađarskoj oblasti Južna prekodunavska regija, na jugu Mađarske. Seksard je najmanje županijsko središte u Mađarskoj.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сексард"
+   }
+  }
  },
  "Tata": {
   "en": "Tata",
@@ -23903,7 +24242,9 @@
     "naziv_en": "Old Lake",
     "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Segedin": {
   "en": "Szeged",
@@ -23939,6 +24280,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Ferenc_M%C3%B3ra_Museum_2021-03-02,_Szeged.jpg",
    "w": 1200,
    "h": 800
+  },
+  "visina": 80,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Szeged is the third largest city of Hungary, the largest city and regional centre of the Southern Great Plain and the county seat of Csongrád-Csanád county. The University of Szeged is one of the most distinguished universities in Hungary.",
+    "izvor": "https://en.wikipedia.org/wiki/Szeged"
+   },
+   "sr": {
+    "tekst": "Segedin grad je u južnoj Mađarskoj na ušću reke Moriš u Tisu. Predstavlja regionalni centar jugoistočnog dela zemlje i glavni grad županije Čongrad-Čanad.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сегедин"
+   }
   }
  },
  "Ferterakoš": {
@@ -23973,7 +24326,17 @@
   "kod": "hu",
   "lat": 46.931,
   "lon": 20.096,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "tisakecke.webp",
+   "autor": "Civertan",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Tiszak%C3%A9cske_l%C3%A9gifot%C3%B3.jpg",
+   "w": 480,
+   "h": 338
+  }
  },
  "Cegled": {
   "en": "Cegléd",
@@ -24032,7 +24395,8 @@
   "kod": "hu",
   "lat": 47.62,
   "lon": 20.758,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31"
  },
  "Balatonboglar": {
   "en": "Balatonboglár",
@@ -24070,7 +24434,19 @@
   "kod": "hu",
   "lat": 47.231,
   "lon": 16.622,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Szombathely is a city in Hungary. It is the administrative centre of Vas County in the west of the country, located near the border with Austria. Szombathely lies by the streams Perint and Gyöngyös, where the Alpokalja mountains meet the Little Hungarian Plain. The oldest city in Hungary, Szombathely is known as the birthplace of Saint Martin of Tours.",
+    "izvor": "https://en.wikipedia.org/wiki/Szombathely"
+   },
+   "sr": {
+    "tekst": "Sombathelj grad je u Vaš županiji u mađarskoj oblasti Zapadna prekodunavska regija, u oblasti zapadne Mađarske. Sombathelj je u Mađarskoj poznat kao njen najstariji grad. Ovde postoji FK Šabarija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сомбатхељ"
+   }
+  }
  },
  "Zamardi": {
   "en": "Zamárdi",
@@ -24098,7 +24474,8 @@
     "tekst": "Nađmaroš je naselje u centralnoj Mađarskoj. Nađmaroš je veće naselje u okviru peštanske županije.",
     "izvor": "https://sr.wikipedia.org/wiki/Нађмарош"
    }
-  }
+  },
+  "visina": 100
  },
  "Matrahaza": {
   "en": "Mátraháza",
@@ -24106,7 +24483,32 @@
   "kod": "hu",
   "lat": 47.871,
   "lon": 19.977,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Thuróczy Lajos-kilátó",
+    "naziv_en": "Thuróczy Lajos Lookout Tower",
+    "osm": "way/823590421",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Nagy Lipót",
+    "naziv_en": "Nagy Lipót",
+    "osm": "node/1833366738",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mátra Múzeum",
+    "naziv_en": "Mátra Múzeum",
+    "osm": "way/158014668",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kozmáry-kilátó",
+    "naziv_en": "Kozmáry-kilátó",
+    "osm": "way/865987868",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 709,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -24115,7 +24517,8 @@
     "tekst": "Mátraháza is resort place of the town of Gyöngyös in Heves county, Hungary, in the Mátra mountain range. The territory of Mátraháza have an own postal code: 3233. It is 14.4 km away from the town center. The highest peak of Hungary, the Kékes is 3.7 km away from the resort place.",
     "izvor": "https://en.wikipedia.org/wiki/Mátraháza"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Felšetarkanj": {
   "en": "Felsőtárkány",
@@ -24171,7 +24574,15 @@
   "lat": 47.476,
   "lon": 18.515,
   "znamenitosti": [],
-  "foto_provera": "2026-12-30"
+  "foto_provera": "2026-12-30",
+  "visina": 192,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Szár is a village in Fejér county, Hungary. The village is located in the Bicske district, on the plateau between the Vértes and Gerecse mountains, on 22.63 km2, in a typical village environment.",
+    "izvor": "https://en.wikipedia.org/wiki/Szár"
+   }
+  }
  },
  "Sokolja": {
   "en": "Szokolya",
@@ -24179,7 +24590,15 @@
   "kod": "hu",
   "lat": 47.866,
   "lon": 19.01,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Szokolya is a village in Pest county, Hungary. Szokolya is a village of two thousand residents in the largest basin of the Börzsöny Hills. The Morgó Brook runs across the village. The area is a tourist destination, 45–50 minutes from Budapest by car and on the Eurovelo bicycle route. The Nagyhideg-Hegy ski centre is open in the winter.",
+    "izvor": "https://en.wikipedia.org/wiki/Szokolya"
+   }
+  }
  },
  "Sentandreja": {
   "en": "Szentendre",
@@ -24220,6 +24639,17 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:SzentendreiSkanzenFotoThalerTamas29.jpg",
    "w": 1200,
    "h": 644
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Szentendre, also known as Saint Andrew, is a riverside town in Pest County, Hungary, between the capital city Budapest and Pilis-Visegrád Mountains. The town is known for its museums, galleries, and artists. Due to its historic architecture along with easy accessibility via rail and river, it has become a destination for tourists staying in Budapest.",
+    "izvor": "https://en.wikipedia.org/wiki/Szentendre"
+   },
+   "sr": {
+    "tekst": "Sentandreja je grad u Mađarskoj. Sentandreja se nalazi oko 20 km severozapadno od Budimpešte, na desnoj obali jednog od rukavaca Dunava. Grad je poznat po muzejima, galerijama i umetnicima. Zbog svoje slikovitosti i dobrih komunikacionih veza sa Budimpeštom, Sentandreja je postala popularna turistička destinacija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сентандреја"
+   }
   }
  },
  "Matrafired": {
@@ -24368,7 +24798,8 @@
     "tekst": "Nirnberg je grad u Nemačkoj. Predstavlja privredni i kulturni centar Frankonije i ujedno je njen najveći grad, smešten u severnom delu nemačke pokrajine Bavarske. Nalazi se na reci Pegnic, koja u blizini susednog grada Firta sjedinjenjem sa Rednicom stvara reku Regnic.",
     "izvor": "https://sr.wikipedia.org/wiki/Нирнберг"
    }
-  }
+  },
+  "visina": 312
  },
  "Hajdelberg": {
   "en": "Heidelberg",
@@ -24445,6 +24876,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Regensburger_Altstadt_von_oben_.jpg",
    "w": 1200,
    "h": 675
+  },
+  "visina": 340,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Regensburg is a city in eastern Bavaria, at the confluence of the rivers Danube, Naab and Regen, Danube's northernmost point. It is the capital of the Upper Palatinate subregion of the state. From its foundation as an imperial Roman river fort, the city has been the political, economic, and cultural centre of the surrounding region.",
+    "izvor": "https://en.wikipedia.org/wiki/Regensburg"
+   },
+   "sr": {
+    "tekst": "Regensburg grad je u njemačkoj saveznoj državi Bavarska. Grad je važno rečno pristanište na Dunavu. Od industrije ima razvijenu mašinsku, elektrotehničku, brodogradnju, drvnu, industriju nameštaja, hartije, tekstilnu, prehrambenu i industriju kože i duvana. Ima univerzitet od 1965. godine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Регензбург"
+   }
   }
  },
  "Dizeldorf": {
@@ -24519,7 +24962,17 @@
     "naziv_en": "Fishermen's Quarter",
     "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ulm.webp",
+   "autor": "Uoaei1",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ulm_Panorama_01.jpg",
+   "w": 1200,
+   "h": 584
+  }
  },
  "Bremen": {
   "en": "Bremen",
@@ -24667,7 +25120,8 @@
   "lon": 8.214,
   "znamenitosti": [],
   "foto_provera": "2026-12-30",
-  "opis_provera": "2026-12-30"
+  "opis_provera": "2026-12-30",
+  "visina": 4
  },
  "Libek": {
   "en": "Lübeck",
@@ -25304,7 +25758,17 @@
     "naziv_en": "Lake Wörth",
     "foto_provera": "2026-12-30"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "velden.webp",
+   "autor": "E.peiffer@gmx.net at German Wikipedia ( Original text: E.peiffer@gmx.n",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Velden_Bucht_(Blick_von_S%C3%BCden).jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Ebenze": {
   "en": "Ebensee",
@@ -25379,7 +25843,55 @@
   "kod": "at",
   "lat": 48.157,
   "lon": 14.024,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Burgmuseum",
+    "naziv_en": "Burgmuseum",
+    "osm": "node/490174610",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schloss Pollheim",
+    "naziv_en": "Schloss Pollheim",
+    "osm": "node/9116418032",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Minoriten Wels",
+    "naziv_en": "Minoriten Wels",
+    "osm": "way/23692761",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ledererturm",
+    "naziv_en": "Ledererturm",
+    "osm": "way/23696743",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Burg Wels",
+    "naziv_en": "Burg Wels",
+    "osm": "way/23697066",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Welios",
+    "naziv_en": "Welios",
+    "osm": "way/24968628",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vels.webp",
+   "autor": "Eweht",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Wels_-_Ansicht_v_Marienwarte_-_2023_11_02-2.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Bad Radkersburg": {
   "en": "Bad Radkersburg",
@@ -25430,7 +25942,8 @@
   "lon": 13.35,
   "znamenitosti": [],
   "foto_provera": "2026-12-30",
-  "opis_provera": "2026-12-30"
+  "opis_provera": "2026-12-30",
+  "visina": 492
  },
  "Baden": {
   "en": "Baden bei Wien",
@@ -25532,7 +26045,17 @@
   "kod": "at",
   "lat": 47.652,
   "lon": 12.318,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "valhze.webp",
+   "autor": "Brandauer Werner",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Walchsee.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Bil": {
   "en": "Biel/Bienne",
@@ -25577,6 +26100,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:St.Gallen_vonDreiweieren_09.jpg",
    "w": 1200,
    "h": 798
+  },
+  "visina": 745,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "St. Gallen is a Swiss city and the capital of the canton of St. Gallen. It evolved from the hermitage of Saint Gall, founded in the 7th century. Today, it is a small urban agglomeration and represents the center of eastern Switzerland. Its economy consists mainly of the service sector. The city is home to the University of St. Gallen, one of the top 10 business schools in Europe.",
+    "izvor": "https://en.wikipedia.org/wiki/St._Gallen"
+   },
+   "sr": {
+    "tekst": "Sankt Galen je osmi po veličini grad u Švajcarskoj. Grad je sedište istoimenog kantona Sankt Galen, kao i njegov najveći grad i kulturno i privredno središte. Grad je takođe sedište istoimenog okruga Sankt Galen.",
+    "izvor": "https://sr.wikipedia.org/wiki/Санкт_Гален"
+   }
   }
  },
  "Uster": {
@@ -25585,7 +26120,17 @@
   "kod": "ch",
   "lat": 47.347,
   "lon": 8.719,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "uster.webp",
+   "autor": "Roland zh",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Uster_-_Kirchuster_-_Schloss_Turm_2015-09-20_15-57-44.JPG",
+   "w": 1200,
+   "h": 675
+  }
  },
  "Bazel": {
   "en": "Basel",
@@ -25681,7 +26226,44 @@
   "kod": "ch",
   "lat": 47.391,
   "lon": 8.045,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Linde von Linn",
+    "naziv_en": "Linde von Linn",
+    "osm": "node/289150598",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schloss Wartenfels",
+    "naziv_en": "Schloss Wartenfels",
+    "osm": "node/409181646",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Chestenberg",
+    "naziv_en": "Chestenberg",
+    "osm": "node/623409128",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ruine Urgiz",
+    "naziv_en": "Ruine Urgiz",
+    "osm": "node/736649042",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ruine Kienberg-Heidegg",
+    "naziv_en": "Ruine Kienberg-Heidegg",
+    "osm": "node/972507467",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schloss Wildenstein",
+    "naziv_en": "Schloss Wildenstein",
+    "osm": "node/1563004916",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 405,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -25703,7 +26285,8 @@
     "tekst": "Arau je grad u severnoj Švajcarskoj i glavni grad istoimenog kantona Argau.",
     "izvor": "https://sr.wikipedia.org/wiki/Арау"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Lauterbrunen": {
   "en": "Lauterbrunnen",
@@ -25849,7 +26432,8 @@
     "tekst": "Oberwald is a village in the municipality of Obergoms in Goms District in the canton of Valais in Switzerland. It is also the startpoint of the Furka Tunnel and is served by Oberwald railway station. Oberwald was an independent municipality until January 1, 2009, when it merged with Ulrichen and Obergesteln to form the municipality of Obergoms.",
     "izvor": "https://en.wikipedia.org/wiki/Oberwald"
    }
-  }
+  },
+  "visina": 1436
  },
  "Vinterthur": {
   "en": "Winterthur",
@@ -25857,7 +26441,17 @@
   "kod": "ch",
   "lat": 47.499,
   "lon": 8.724,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vinterthur.webp",
+   "autor": "JoachimKohler-HB",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Blick_auf_die_Winterthurer_Altstadt.jpg",
+   "w": 1200,
+   "h": 801
+  }
  },
  "Grengiols": {
   "en": "Grengiols",
@@ -26056,7 +26650,58 @@
   "kod": "nl",
   "lat": 52.303,
   "lon": 4.86,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Anne Frank Huis",
+    "naziv_en": "Anne Frank House",
+    "osm": "way/601081859",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/amstelven-anne-frank-huis.webp",
+     "autor": "Dietmar Rabich",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Anne-Frank-Huis_--_2015_--_7185.jpg"
+    }
+   },
+   {
+    "naziv": "Dam",
+    "naziv_en": "Dam Square",
+    "osm": "way/94756489",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/amstelven-dam.webp",
+     "autor": "Fernando",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dam_Square_2024.jpg"
+    }
+   },
+   {
+    "naziv": "Nationaal Monument",
+    "naziv_en": "National Monument",
+    "osm": "way/168680619",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Bloemenmarkt",
+    "naziv_en": "Flower Market",
+    "osm": "way/145953534",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Rembrandthuis",
+    "naziv_en": "Rembrandt House",
+    "osm": "node/250624673",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Oude Kerk",
+    "naziv_en": "Old Church",
+    "osm": "way/57857592",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 0,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -26078,7 +26723,8 @@
     "tekst": "Amstelven je grad Holandije, u pokrajini Severna Holandija.",
     "izvor": "https://sr.wikipedia.org/wiki/Амстелвен"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Venlo": {
   "en": "Venlo",
@@ -26086,7 +26732,54 @@
   "kod": "nl",
   "lat": 51.37,
   "lon": 6.172,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Nordkanal",
+    "naziv_en": "Nordkanal",
+    "osm": "relation/5269811",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Abdij Ulingsheide",
+    "naziv_en": "Abbey Ulingsheide",
+    "osm": "relation/11600138",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Nettemündung",
+    "naziv_en": "Nettemündung",
+    "osm": "node/32623075",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gebroken Slot",
+    "naziv_en": "Gebroken Slot",
+    "osm": "node/1237451294",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Dorfstube Wankum",
+    "naziv_en": "Dorfstube Wankum",
+    "osm": "node/1421339197",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Keramiekcentrum Tiendschuur Tegelen",
+    "naziv_en": "Keramiekcentrum Tiendschuur Tegelen",
+    "osm": "node/2484857520"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "venlo.webp",
+   "autor": "giggel",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Venlo_%E2%80%93_Parade_-_panoramio.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Breda": {
   "en": "Breda",
@@ -26176,7 +26869,17 @@
      "izvor": "https://commons.wikimedia.org/wiki/File:Utrecht_Canals_Aerial_View_-_July_2006.jpg"
     }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "utreht.webp",
+   "autor": "Sebastiaan ter Burg from Utrecht, The Netherlands",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Utrecht_(16295236803).jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Teksel": {
   "en": "Texel",
@@ -26184,7 +26887,15 @@
   "kod": "nl",
   "lat": 53.055,
   "lon": 4.797,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Texel is a municipality and an island with a population of 13,846 in North Holland, Netherlands. It is the largest and most populated island of the West Frisian Islands in the Wadden Sea. The island is situated north of Den Helder, northeast of Noorderhaaks, and southwest of Vlieland.",
+    "izvor": "https://en.wikipedia.org/wiki/Texel"
+   }
+  }
  },
  "Teršeling": {
   "en": "Terschelling",
@@ -26192,7 +26903,24 @@
   "kod": "nl",
   "lat": 53.36,
   "lon": 5.215,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "terseling.webp",
+   "autor": "jhellingman",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Brandaris,_Terschelling_-_panoramio_(1).jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Terschelling is a municipality and an island in the northern Netherlands, one of the West Frisian Islands. It is situated between the islands of Vlieland and Ameland. Wadden Islanders are known for their resourcefulness in using anything and everything that washes ashore. With few trees to use for timber, most of the farms and barns are built with masts recovered from shipwrecks.",
+    "izvor": "https://en.wikipedia.org/wiki/Terschelling"
+   }
+  }
  },
  "Dordreht": {
   "en": "Dordrecht",
@@ -26251,6 +26979,17 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Saint-Tropez_-_Vue_g%C3%A9n%C3%A9rale,_%C3%A9glise,_phare.jpg",
    "w": 1200,
    "h": 797
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Saint-Tropez is a commune in the Var department and the region of Provence-Alpes-Côte d'Azur, Southern France. It is 68 kilometres west of Nice and 100 kilometres east of Marseille, on the French Riviera, of which it is one of the best-known towns. The adjacent narrow body of water is the Gulf of Saint-Tropez, stretching to Sainte-Maxime to the north under the Massif des Maures.",
+    "izvor": "https://en.wikipedia.org/wiki/Saint-Tropez"
+   },
+   "sr": {
+    "tekst": "Sen Trope je mala luka u francuskom departmanu Var. Nalazi se na Azurnoj obali. U mestu živi oko 5.500 ljudi. Tokom godine, Sen Trope poseti oko 5 miliona turista. Ovo ribarsko selo se u 19. veku transformisalo u okupljalište umetnika. Od 1950. ovde su počeli da dolaze bogataši, a mesto je dobilo imidž ekskluzivnosti. Imena koja se vezuju za Sen Trope su Brižit Bardo i glumac Luj de Fines.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сен_Тропе"
+   }
   }
  },
  "Poatje": {
@@ -26298,7 +27037,8 @@
     "tekst": "Poatje ili Poatjer je grad u Francuskoj. Glavni je grad deparmana Vijena i regiona Nova Akvitanija. Poznat je kao univerzitetski grad sa više od 27.000 studenata. Grad leži na reci Klen.",
     "izvor": "https://sr.wikipedia.org/wiki/Поатје"
    }
-  }
+  },
+  "visina": 93
  },
  "Ansi": {
   "en": "Annecy",
@@ -26400,7 +27140,8 @@
     "tekst": "Nant je grad u zapadnoj Francuskoj u departmanu Atlantska Loara. Nant je jedna od glavnih luka Francuske.",
     "izvor": "https://sr.wikipedia.org/wiki/Нант"
    }
-  }
+  },
+  "visina": 8
  },
  "Kan": {
   "en": "Caen",
@@ -26514,7 +27255,65 @@
   "kod": "fr",
   "lat": 47.751,
   "lon": 7.336,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Musée National de l'Automobile - Collection Schlumpf",
+    "naziv_en": "Musée National de l'Automobile - Collection Schlumpf",
+    "osm": "way/449007880",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Cité du train",
+    "naziv_en": "Cité du train",
+    "osm": "node/4551159534",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/miluz-cite-du-train.webp",
+     "autor": "Mauritsvink",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cite_du_train.JPG"
+    }
+   },
+   {
+    "naziv": "Temple Saint-Étienne",
+    "naziv_en": "Temple Saint-Étienne",
+    "osm": "way/28706366",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/miluz-temple-saint-etienne.webp",
+     "autor": "Florian K.",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dom_von_Mulhouse.JPG"
+    }
+   },
+   {
+    "naziv": "Musée de l'Impression sur Étoffes",
+    "naziv_en": "Musée de l'Impression sur Étoffes",
+    "osm": "way/45841480",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée des Beaux-Arts de Mulhouse",
+    "naziv_en": "Musée des Beaux-Arts de Mulhouse",
+    "osm": "node/343385574",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/miluz-musee-des-beaux-arts-de-mulhouse.webp",
+     "autor": "Ji-Elle",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_beaux-arts_de_Mulhouse_(2).jpg"
+    }
+   },
+   {
+    "naziv": "Musée Electropolis",
+    "naziv_en": "Musée Electropolis",
+    "osm": "node/369752515",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 242,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -26536,7 +27335,8 @@
     "tekst": "Miluz grad je u istočnoj Francuskoj. Nalazi se u regiji Alzas i departmanu Gornja Rajna. Grad se nalazi na strateškom mestu blizu same tromeđe Francuske, Nemačke i Švajcarske.",
     "izvor": "https://sr.wikipedia.org/wiki/Милуз"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Birmingem": {
   "en": "Birmingham",
@@ -26745,6 +27545,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Portsmouth_Guildhall_-_geograph.org.uk_-_5431834.jpg",
    "w": 1024,
    "h": 755
+  },
+  "visina": 8,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Portsmouth is a port city and unitary authority in Hampshire, England. Most of Portsmouth is located on Portsea Island off the south coast of England in the Solent, making Portsmouth the only city in England not located primarily on the mainland. The city is located 22 miles south-east of Southampton, 50 miles west of Brighton and Hove, and 74 miles south-west of London.",
+    "izvor": "https://en.wikipedia.org/wiki/Portsmouth"
+   },
+   "sr": {
+    "tekst": "Portsmut je grad u Ujedinjenom Kraljevstvu u Engleskoj u istorijskoj grofoviji Hempšir. Osnovan je 1180 godine, a od 1926 ima status grada. Nalazi se oko i na ostrvu Portsi. U gradu se nalazi Univerzitet Portsmut.",
+    "izvor": "https://sr.wikipedia.org/wiki/Портсмут"
+   }
   }
  },
  "Čester": {
@@ -26817,7 +27629,17 @@
      "izvor": "https://commons.wikimedia.org/wiki/File:VarnaArchMuseum.JPG"
     }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "varna.webp",
+   "autor": "No machine-readable author provided. Extrawurst assumed (based on copy",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:VarnaArchMuseum.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Nova Gorica": {
   "en": "Nova Gorica",
@@ -26852,7 +27674,8 @@
     "tekst": "Nova Gorica je jedan od većih gradova u Sloveniji i najvažnije naselje Goriške regije, odnosno najzapadnijeg dela države. Nova Gorica je i upravno središte istoimene opštine Nova Gorica. Nova Gorica ima grada-blizanca, grad Goricu, u Italiji, sa kojom je činila celinu do kraja Drugog svetskog rata.",
     "izvor": "https://sr.wikipedia.org/wiki/Нова_Горица"
    }
-  }
+  },
+  "visina": 104
  },
  "Trbovlje": {
   "en": "Trbovlje",
@@ -26868,7 +27691,17 @@
     "foto_provera": "2026-12-30"
    }
   ],
-  "osm_provera": "2026-12-30"
+  "osm_provera": "2026-12-30",
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "trbovlje.webp",
+   "autor": "Viktar Palstsiuk",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Trbovlje,_Slovenia.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Sečovlje": {
   "en": "Sečovlje",
@@ -26924,6 +27757,17 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Secovlje_Slovenia_1.jpg",
    "w": 1200,
    "h": 833
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sečovlje is a settlement in the Municipality of Piran in the Littoral region of Slovenia.",
+    "izvor": "https://en.wikipedia.org/wiki/Sečovlje"
+   },
+   "sr": {
+    "tekst": "Sečovlje je naseljeno mesto u opštini Piran, Obalno-kraška regija, Slovenija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сечовље"
+   }
   }
  },
  "Bovec": {
@@ -26983,13 +27827,50 @@
   "znamenitosti": [
    {
     "naziv": "Ergela Lipica",
-    "naziv_en": "Lipica Stud Farm"
+    "naziv_en": "Lipica Stud Farm",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sezana-ergela-lipica.webp",
+     "autor": "János Korom Dr. from Wien, Austria",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lipica_(65)_(3992793160).jpg"
+    }
    },
    {
     "naziv": "Škocjanske jame",
-    "naziv_en": "Škocjan Caves"
+    "naziv_en": "Škocjan Caves",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sezana-skocjanske-jame.webp",
+     "autor": "Lander at Slovenian Wikipedia",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:SkocjanskeJame_2013jpg.jpg"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sezana.webp",
+   "autor": "Samo Onič",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Se%C5%BEana_2012_Samo_Oni%C4%8D.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sežana is a town in the Slovenian Littoral region of Slovenia, near the border with Italy. It is the seat of the Municipality of Sežana. Sežana is located on the Karst Plateau, 17 kilometres from Trieste, Italy, and 80 km from Ljubljana, the capital city of Slovenia.",
+    "izvor": "https://en.wikipedia.org/wiki/Sežana"
+   },
+   "sr": {
+    "tekst": "Sežana je grad i upravno središte istoimene opštine Sežana, koja pripada Obalno-Kraškoj regiji u Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сежана"
+   }
+  }
  },
  "Ormož": {
   "en": "Ormož",
@@ -26997,7 +27878,29 @@
   "kod": "si",
   "lat": 46.411,
   "lon": 16.154,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 195,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ormoz.webp",
+   "autor": "Ajznponar",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ormoz,_Kerencicev_trg_01.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Ormož is a town in the traditional region of Prlekija, part of Styria, in northeastern Slovenia. It lies on the left bank of the Drava River and borders with Croatia on the opposite bank of the river. It is the administrative seat of the Municipality of Ormož.",
+    "izvor": "https://en.wikipedia.org/wiki/Ormož"
+   },
+   "sr": {
+    "tekst": "Ormož je grad i upravno središte istoimene opštine Ormož, koja pripada Podravskoj regiji u Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ормож"
+   }
+  }
  },
  "Izola": {
   "en": "Izola",
@@ -27008,9 +27911,32 @@
   "znamenitosti": [
    {
     "naziv": "Stari grad i luka",
-    "naziv_en": "Izola Old Town"
+    "naziv_en": "Izola Old Town",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 29,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "izola.webp",
+   "autor": "Petar Milošević",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Izola,_mestno_jedro_z_marino.jpg",
+   "w": 1200,
+   "h": 803
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Izola is a town in southwestern Slovenia on the Adriatic coast of the Littoral traditional region. It is the seat of the Municipality of Izola and is one of the three major towns of Slovenian Istria.",
+    "izvor": "https://en.wikipedia.org/wiki/Izola"
+   },
+   "sr": {
+    "tekst": "Izola y severozapadnoj Istri je jedan od gradova u Sloveniji i važno mesto slovenačke Istre. To je i upravno središte istoimene opštine Izola.",
+    "izvor": "https://sr.wikipedia.org/wiki/Изола"
+   }
+  }
  },
  "Celje": {
   "en": "Celje",
@@ -27021,13 +27947,44 @@
   "znamenitosti": [
    {
     "naziv": "Stari grad Celje",
-    "naziv_en": "Celje Castle"
+    "naziv_en": "Celje Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/celje-stari-grad-celje.webp",
+     "autor": "Vid Pogacnik",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Celje_Castle_panorama.jpg"
+    }
    },
    {
     "naziv": "Šmartinsko jezero",
-    "naziv_en": "Lake Šmartno"
+    "naziv_en": "Lake Šmartno",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 239,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "celje.webp",
+   "autor": "Reisevogel",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Celjski_dom_in_Celje.jpg",
+   "w": 1200,
+   "h": 788
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Celje is the third-largest city in Slovenia. It is a regional center of the traditional Slovenian region of Styria and the administrative seat of the Urban Municipality of Celje.",
+    "izvor": "https://en.wikipedia.org/wiki/Celje"
+   },
+   "sr": {
+    "tekst": "Celje je grad u Sloveniji i najvažnije naselje Savinjske regije. Celje je i upravno središte istoimene opštine Celje.",
+    "izvor": "https://sr.wikipedia.org/wiki/Цеље"
+   }
+  }
  },
  "Markovci": {
   "en": "Markovci",
@@ -27035,7 +27992,29 @@
   "kod": "si",
   "lat": 46.393,
   "lon": 15.935,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 217,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "markovci.webp",
+   "autor": "Vekoslav Kramarič",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Postcard_of_Markovci.jpg",
+   "w": 1070,
+   "h": 681
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Markovci is a settlement in northeastern Slovenia. It is the seat of the Municipality of Markovci. It lies southeast of Ptuj next to Lake Ptuj, a reservoir on the Drava River. The area is part of the traditional region of Styria. The municipality is now included in the Drava Statistical Region.",
+    "izvor": "https://en.wikipedia.org/wiki/Markovci"
+   },
+   "sr": {
+    "tekst": "Markovci je naselje i upravno središte istoimene opštine Markovci, koja pripada Podravskoj regiji u Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Марковци_(Словенија)"
+   }
+  }
  },
  "Maribor": {
   "en": "Maribor",
@@ -27046,17 +28025,49 @@
   "znamenitosti": [
    {
     "naziv": "Stara trta, najstarija loza na svetu",
-    "naziv_en": "Old Vine House"
+    "naziv_en": "Old Vine House",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Lent",
-    "naziv_en": "Lent"
+    "naziv_en": "Lent",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Pohorje",
-    "naziv_en": "Pohorje"
+    "naziv_en": "Pohorje",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/maribor-pohorje.webp",
+     "autor": "Andrej Jakobčič",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mariborsko_pohorje_panorama.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 267,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "maribor.webp",
+   "autor": "Vlada Republike Slovenije",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Mariborski_Glavni_trg.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Maribor is the second-largest city in Slovenia and the largest city of the traditional region of Lower Styria. It is the seat of the Urban Municipality of Maribor and the Drava Statistical Region. Maribor is also the economic, administrative, educational, and cultural centre of eastern Slovenia.",
+    "izvor": "https://en.wikipedia.org/wiki/Maribor"
+   },
+   "sr": {
+    "tekst": "Maribor drugi je po veličini grad i jedna od 11 gradskih opština u Sloveniji sa 96.209 stanovnika, kao i sedište gradske opštine Maribor. Maribor leži na 269,5 m nadmorske visine, 15° 39' 12\" geografske dužine i 46° 33' 39\" geografske širine. Predstavlja regionalno središte pokrajine Štajerske, koja se u stvari većim delom prostire u susednoj Austriji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Марибор"
+   }
+  }
  },
  "Mozirje": {
   "en": "Mozirje",
@@ -27064,7 +28075,29 @@
   "kod": "si",
   "lat": 46.339,
   "lon": 14.963,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 330,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "mozirje.webp",
+   "autor": "KrmezljavKuza",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Center_of_Mozirje.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Mozirje is a small town on the Savinja River in northern Slovenia. It is the seat of the Municipality of Mozirje. The area is part of the traditional region of Styria. It is now included in the Savinja Statistical Region.",
+    "izvor": "https://en.wikipedia.org/wiki/Mozirje"
+   },
+   "sr": {
+    "tekst": "Mozirje je gradić i upravno središte istoimene opštine Mozirje, koja pripada Savinjskoj regiji u Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мозирје"
+   }
+  }
  },
  "Radovljica": {
   "en": "Radovljica",
@@ -27075,13 +28108,37 @@
   "znamenitosti": [
    {
     "naziv": "Stari trg",
-    "naziv_en": "Linhart Square"
+    "naziv_en": "Linhart Square",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Muzej pčelarstva",
-    "naziv_en": "Museum of Apiculture"
+    "naziv_en": "Museum of Apiculture",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 472,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "radovljica.webp",
+   "autor": "Miran Hladnik",
+   "licenca": "CC BY-SA 2.5 si",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5/si/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Radovljica_(3).jpg",
+   "w": 1024,
+   "h": 768
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Radovljica is a town in the Upper Carniola region of northern Slovenia. It is the administrative seat of the Municipality of Radovljica.",
+    "izvor": "https://en.wikipedia.org/wiki/Radovljica"
+   },
+   "sr": {
+    "tekst": "Radovljica je grad i upravno središte istoimene opštine Radovljica, koja pripada Gorenjskoj regiji u Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Радовљица"
+   }
+  }
  },
  "Kranjska Gora": {
   "en": "Kranjska Gora",
@@ -27092,13 +28149,51 @@
   "znamenitosti": [
    {
     "naziv": "Jezero Jasna",
-    "naziv_en": "Lake Jasna"
+    "naziv_en": "Lake Jasna",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kranjska-gora-jezero-jasna.webp",
+     "autor": "Adam",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_(40186131781).jpg"
+    }
    },
    {
     "naziv": "Planica, skakaonice",
-    "naziv_en": "Planica Nordic Centre"
+    "naziv_en": "Planica Nordic Centre",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kranjska-gora-planica-skakaonice.webp",
+     "autor": "Eleassar",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Planica_s_Ciprnika_DP_2016-07-24.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 898,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kranjska-gora.webp",
+   "autor": "benj500",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kranjska_Gora-2736048.jpg",
+   "w": 1200,
+   "h": 674
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kranjska Gora is a town in northwestern Slovenia, on the Sava Dolinka River in the Upper Carniola region, close to the Austrian and Italian borders. It is the seat of the Municipality of Kranjska Gora. The tripoint between Austria, Italy and Slovenia lies on the mountain of Dreiländereck, known as Peč in Slovenia.",
+    "izvor": "https://en.wikipedia.org/wiki/Kranjska_Gora"
+   },
+   "sr": {
+    "tekst": "Kranjska Gora je gradić i upravno središte istoimene opštine Kranjska Gora, koja pripada Gorenjskoj regiji u Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Крањска_Гора"
+   }
+  }
  },
  "Postojna": {
   "en": "Postojna",
@@ -27109,13 +28204,51 @@
   "znamenitosti": [
    {
     "naziv": "Postojnska jama",
-    "naziv_en": "Postojna Cave"
+    "naziv_en": "Postojna Cave",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/postojna-postojnska-jama.webp",
+     "autor": "Ivan Ivankovic from Dubrovnik, Croatia",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Postojna_(22206343750).jpg"
+    }
    },
    {
     "naziv": "Predjamski grad",
-    "naziv_en": "Predjama Castle"
+    "naziv_en": "Predjama Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/postojna-predjamski-grad.webp",
+     "autor": "Lettkemann",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:H%C3%B6hlenburg_Predjama_in_Slovenien.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 575,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "postojna.webp",
+   "autor": "Tiia Monto",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Postojna_cave_mansion.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Postojna is a town in the traditional region of Inner Carniola, southwestern Slovenia, 35 kilometers from Trieste, Italy. It is the seat of the Municipality of Postojna. It includes the hamlet of Ravbarkomanda to the northeast.",
+    "izvor": "https://en.wikipedia.org/wiki/Postojna"
+   },
+   "sr": {
+    "tekst": "Postojna grad je u jugozapadnom delu Slovenije, u Primorsko-notranjskoj regiji. Upravno je središte istoimene opštine Postojna i jedno od važnijih saobraćajnih središta jugozapadne Slovenije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Постојна"
+   }
+  }
  },
  "Škofja Loka": {
   "en": "Škofja Loka",
@@ -27153,7 +28286,28 @@
   "kod": "si",
   "lat": 46.337,
   "lon": 15.426,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "slovenske-konjice.webp",
+   "autor": "Shabicht",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Gonobitz_church.jpg",
+   "w": 960,
+   "h": 538
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Slovenske Konjice is a town in northeastern Slovenia. It is the seat of the Municipality of Slovenske Konjice. The area is part of the traditional region of Styria.",
+    "izvor": "https://en.wikipedia.org/wiki/Slovenske_Konjice"
+   },
+   "sr": {
+    "tekst": "Slovenske Konjice je grad i upravno središte istoimene opštine Slovenske Konjice, koja pripada Savinjskoj regiji u Republici Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Словенске_Коњице"
+   }
+  }
  },
  "Portorož": {
   "en": "Portorož",
@@ -27164,13 +28318,44 @@
   "znamenitosti": [
    {
     "naziv": "Sečoveljske solane",
-    "naziv_en": "Sečovlje Saltpans"
+    "naziv_en": "Sečovlje Saltpans",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/portoroz-secoveljske-solane.webp",
+     "autor": "Jeroen Komen from Utrecht, Netherlands",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Salt_fields_near_Piran,_Slovenia_(19629102184).jpg"
+    }
    },
    {
     "naziv": "Piran, Tartinijev trg",
-    "naziv_en": "Tartini Square Piran"
+    "naziv_en": "Tartini Square Piran",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 13,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "portoroz.webp",
+   "autor": "János Korom Dr. from Wien, Austria",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Portoroz_(3956393456).jpg",
+   "w": 1200,
+   "h": 797
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Portorož is a Slovenian Adriatic seaside resort and spa settlement located in the Municipality of Piran in southwestern Slovenia. Its modern development began in the late 19th century with the vogue for the first health resorts. In the early 20th century Portorož became one of the grandest seaside resorts in the Adriatic, along with Opatija, Lido and Grado, then as part of the Austrian Littoral.",
+    "izvor": "https://en.wikipedia.org/wiki/Portorož"
+   },
+   "sr": {
+    "tekst": "Portorož je grad na Jadranskom moru i jedan je od najvećih turističkih centara u Sloveniji. U Portorožu postoji marina, kazino, veliki broj hotela, kongresni centar i nekoliko sportskih objekata. U blizini grada, u Sečovlju, se nalazi Aerodrom Portorož.",
+    "izvor": "https://sr.wikipedia.org/wiki/Порторож"
+   }
+  }
  },
  "Senožeče": {
   "en": "Senožeče",
@@ -27178,7 +28363,49 @@
   "kod": "si",
   "lat": 45.72,
   "lon": 14.042,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Grad Prestranek",
+    "naziv_en": "Grad Prestranek",
+    "osm": "way/264851396",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ajdovščina",
+    "naziv_en": "Ajdovščina",
+    "osm": "way/1267788687",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/senozece-ajdovscina.webp",
+     "autor": "Doremo",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ajdov%C5%A1%C4%8Dina_Slovenia_2.jpg"
+    }
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "senozece.webp",
+   "autor": "Sl-Ziga",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Senozece1.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Senožeče is a settlement in the Municipality of Divača in the Littoral region of Slovenia.",
+    "izvor": "https://en.wikipedia.org/wiki/Senožeče"
+   },
+   "sr": {
+    "tekst": "Senožeče je naseljeno mesto u opštini Divača, Obalno-Kraška regija, Slovenija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сеножече"
+   }
+  }
  },
  "Vipava": {
   "en": "Vipava",
@@ -27186,7 +28413,8 @@
   "kod": "si",
   "lat": 45.846,
   "lon": 13.963,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31"
  },
  "Tolmin": {
   "en": "Tolmin",
@@ -27197,9 +28425,20 @@
   "znamenitosti": [
    {
     "naziv": "Tolminska korita",
-    "naziv_en": "Tolmin Gorges"
+    "naziv_en": "Tolmin Gorges",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "tolmin.webp",
+   "autor": "Krzysztof Golik",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:View_of_Tolmin_(2).jpg",
+   "w": 1200,
+   "h": 595
+  }
  },
  "Podbrdo": {
   "en": "Podbrdo",
@@ -27207,7 +28446,20 @@
   "kod": "si",
   "lat": 46.212,
   "lon": 13.972,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 900,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Podbrdo is a settlement in the Municipality of Tolmin in the Littoral region of Slovenia. It lies in narrow valley of the Bača River, next to the Bohinj Railway line at the end of the longest railway tunnel in Slovenia and next to the road from Bohinjska Bistrica and Železniki across Petrovo Brdo towards Most na Soči.",
+    "izvor": "https://en.wikipedia.org/wiki/Podbrdo,_Tolmin"
+   },
+   "sr": {
+    "tekst": "Podbrdo je naseljeno mesto u opštini Tolmin, Goriška regija, Slovenija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Подбрдо_(Толмин)"
+   }
+  }
  },
  "Črna na Koroškem": {
   "en": "Črna na Koroškem",
@@ -27223,7 +28475,29 @@
   "kod": "si",
   "lat": 46.461,
   "lon": 13.939,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 828,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "mojstrana.webp",
+   "autor": "Wikimedia Commons",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Mojstrana.JPG",
+   "w": 1200,
+   "h": 717
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Mojstrana is a village in the Municipality of Kranjska Gora in the Upper Carniola region of Slovenia.",
+    "izvor": "https://en.wikipedia.org/wiki/Mojstrana"
+   },
+   "sr": {
+    "tekst": "Mojstrana je naseljeno mesto u opštini Kranjska Gora, Gorenjska regija, Slovenija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мојстрана"
+   }
+  }
  },
  "Velika planina": {
   "en": "Velika Planina",
@@ -27234,9 +28508,20 @@
   "znamenitosti": [
    {
     "naziv": "Pastirsko naselje",
-    "naziv_en": "Velika Planina Herdsmen's Settlement"
+    "naziv_en": "Velika Planina Herdsmen's Settlement",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "velika-planina.webp",
+   "autor": "MPhernambucq",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Velika_Planina.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Ribnica": {
   "en": "Ribnica",
@@ -27244,7 +28529,10 @@
   "kod": "si",
   "lat": 45.739,
   "lon": 14.727,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 493,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Majšperk": {
   "en": "Majšperk",
@@ -27252,7 +28540,29 @@
   "kod": "si",
   "lat": 46.352,
   "lon": 15.734,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 235,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "majsperk.webp",
+   "autor": "Vekoslav Kramarič",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Postcard_of_Maj%C5%A1perk.jpg",
+   "w": 1200,
+   "h": 752
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Majšperk is a settlement in the Municipality of Majšperk in northeastern Slovenia. It is the seat of the municipality. The area is part of the traditional region of Styria. The municipality is now included in the Drava Statistical Region.",
+    "izvor": "https://en.wikipedia.org/wiki/Majšperk"
+   },
+   "sr": {
+    "tekst": "Majšperk je naselje i upravno središte istoimene opštine Majšperk, koja pripada Podravskoj regiji u Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мајшперк"
+   }
+  }
  },
  "Plovdiv": {
   "en": "Plovdiv",
@@ -27263,17 +28573,42 @@
   "znamenitosti": [
    {
     "naziv": "Antičko pozorište",
-    "naziv_en": "Ancient Theatre of Plovdiv"
+    "naziv_en": "Ancient Theatre of Plovdiv",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Stari grad",
-    "naziv_en": "Plovdiv Old Town"
+    "naziv_en": "Plovdiv Old Town",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Četvrt Kapana",
-    "naziv_en": "Kapana District"
+    "naziv_en": "Kapana District",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 164,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "plovdiv.webp",
+   "autor": "Община Пловдив",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%BE%D0%B2%D0%B4%D0%B8%D0%B2.jpg",
+   "w": 1200,
+   "h": 674
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Plovdiv is the second-largest city in Bulgaria and the most populous city in the Bulgarian part of the historic region of Thrace, located 144 km southeast of the capital Sofia. It is considered the oldest European continually inhabited city, having been inhabited since c. 6,000 BCE.",
+    "izvor": "https://en.wikipedia.org/wiki/Plovdiv"
+   },
+   "sr": {
+    "tekst": "Plovdiv grad je u Bugarskoj. To je drugi po veličini grad Bugarske i sedište istoimene Plovdivske oblasti. Grad ima istoriju dugu 8000 godina i spada u najstarije evropske gradove.",
+    "izvor": "https://sr.wikipedia.org/wiki/Пловдив"
+   }
+  }
  },
  "Bilka": {
   "en": "Bilka",
@@ -27281,7 +28616,10 @@
   "kod": "bg",
   "lat": 42.905,
   "lon": 27.558,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 170,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Momčilgrad": {
   "en": "Momchilgrad",
@@ -27289,7 +28627,29 @@
   "kod": "bg",
   "lat": 41.528,
   "lon": 25.411,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 271,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "momcilgrad.webp",
+   "autor": "Vassia Atanassova - Spiritia",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Momchilgrad-square.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Momchilgrad is a town in the very south of Bulgaria, part of Kardzhali Province in the southern part of the Eastern Rhodopes. According to the 2011 census, Momchilgrad is the largest Bulgarian settlement with a Turkish majority.",
+    "izvor": "https://en.wikipedia.org/wiki/Momchilgrad"
+   },
+   "sr": {
+    "tekst": "Momčilgrad grad je u Republici Bugarskoj, u južnom delu zemlje, sedište istoimene opštine Momčilgrad u okviru Krdžalijske oblasti.",
+    "izvor": "https://sr.wikipedia.org/wiki/Момчилград"
+   }
+  }
  },
  "Trjavna": {
   "en": "Tryavna",
@@ -27297,7 +28657,17 @@
   "kod": "bg",
   "lat": 42.867,
   "lon": 25.491,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "trjavna.webp",
+   "autor": "Nenko Lazarov",
+   "licenca": "CC BY 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Tryavna-imagesfrombulgaria.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Bansko": {
   "en": "Bansko",
@@ -27308,9 +28678,32 @@
   "znamenitosti": [
    {
     "naziv": "Crkva Svete Trojice",
-    "naziv_en": "Holy Trinity Church"
+    "naziv_en": "Holy Trinity Church",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 917,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "bansko.webp",
+   "autor": "www.bdmundo.com",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bansko_ski_resort_(23917454674).jpg",
+   "w": 1200,
+   "h": 798
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Bansko is a town in southwestern Bulgaria, located in Blagoevgrad Oblast near the city of Razlog. Once mainly a stockbreeding and travelling merchant community, the town is now an international centre for winter and summer tourism. More recently Bansko has become a known hotspot for digital nomads driven in part by the relative affordability of the location combined with its natural scenery.",
+    "izvor": "https://en.wikipedia.org/wiki/Bansko"
+   },
+   "sr": {
+    "tekst": "Bansko je grad i skijalište u Republici Bugarskoj, u jugozapadnom delu zemlje, sedište istoimene opštine Bansko u okviru Blagoevgradske oblasti. Bansko je poznato kao važno odredište zimskog turizma u Bugarskoj. Razvoju turizma doprinelo je i staro očuvano jezgro Banskog u duhu balkanske narodne arhitekture.",
+    "izvor": "https://sr.wikipedia.org/wiki/Банско_(Бугарска)"
+   }
+  }
  },
  "Taža": {
   "en": "Tazha",
@@ -27318,7 +28711,9 @@
   "kod": "bg",
   "lat": 42.65,
   "lon": 25.07,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Kazanlak": {
   "en": "Kazanlak",
@@ -27329,13 +28724,44 @@
   "znamenitosti": [
    {
     "naziv": "Tračka grobnica",
-    "naziv_en": "Thracian Tomb of Kazanlak"
+    "naziv_en": "Thracian Tomb of Kazanlak",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kazanlak-tracka-grobnica.webp",
+     "autor": "Kmrakmra",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kazanluk_1.jpg"
+    }
    },
    {
     "naziv": "Muzej ruže",
-    "naziv_en": "Museum of the Rose"
+    "naziv_en": "Museum of the Rose",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 358,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kazanlak.webp",
+   "autor": "Nikolai Karaneschev",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D0%BB%D1%8A%D0%BA_-_panoramio_(33).jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "It is located in the middle of the Kazanlak Valley, at the foot of the Balkan Mountains, which forms the eastern part of the Rose Valley. It is the administrative centre of the homonymous Kazanlak Municipality. The ancient Thracian city of Seuthopolis was situated near the town.",
+    "izvor": "https://en.wikipedia.org/wiki/Kazanlak"
+   },
+   "sr": {
+    "tekst": "Kazanlak je značajan grad u Republici Bugarskoj, u središnjem delu zemlje. Grad je drugo po važnosti gradsko naselje unutar Starozagorske oblasti i najveći grad u Bugarskoj bez položaja središta oblasti. Grad Kazanlak je poznat u državi i u svetu kao središte \"Doline ruža\", gde se ruže gaje i dobija ružino ulje, važna sirovina za kozmetičku industriju.",
+    "izvor": "https://sr.wikipedia.org/wiki/Казанлак"
+   }
+  }
  },
  "Pamporovo": {
   "en": "Pamporovo",
@@ -27343,7 +28769,25 @@
   "kod": "bg",
   "lat": 41.656,
   "lon": 24.69,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1563,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "pamporovo.webp",
+   "autor": "Dave Usher",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pamporovoresort.jpg",
+   "w": 800,
+   "h": 522
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Pamporovo is a popular ski resort in Smolyan Province, southern Bulgaria. It is set amongst Norway spruce forests and is primarily visited during the winter for skiing and snowboarding. It is also a popular tourist place in summer. The hub of Pamporovo comprises a number of hotels and bars. It is a family-friendly resort and suited for complete beginners and intermediates.",
+    "izvor": "https://en.wikipedia.org/wiki/Pamporovo"
+   }
+  }
  },
  "Vraca": {
   "en": "Vratsa",
@@ -27364,7 +28808,26 @@
   "kod": "bg",
   "lat": 42.767,
   "lon": 23.567,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "osm_provera": "2026-12-31",
+  "visina": 706,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "buhovo.webp",
+   "autor": "Edal Anton Lefterov",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Buhovo-town-hall.jpg",
+   "w": 1000,
+   "h": 669
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Buhovo is a town in western Bulgaria and a district within the Sofia Capital Municipality. Buhovo is located 24 km northeast of the center of the capital Sofia.",
+    "izvor": "https://en.wikipedia.org/wiki/Buhovo,_Bulgaria"
+   }
+  }
  },
  "Montana": {
   "en": "Montana",
@@ -27372,7 +28835,24 @@
   "kod": "bg",
   "lat": 43.408,
   "lon": 23.226,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Krepost „Kastra ad Montanezium“",
+    "naziv_en": "Castra ad Montanesium fortress",
+    "osm": "way/603735449",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Regionalen istoričeski muzej - Montana",
+    "naziv_en": "Regionalen istoricheski muzeĭ - Montana",
+    "osm": "way/689140445",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 147,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Ruse": {
   "en": "Ruse",
@@ -27383,9 +28863,13 @@
   "znamenitosti": [
    {
     "naziv": "Trg slobode",
-    "naziv_en": "Freedom Square"
+    "naziv_en": "Freedom Square",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 42,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Milanovo": {
   "en": "Milanovo",
@@ -27393,7 +28877,10 @@
   "kod": "bg",
   "lat": 43.117,
   "lon": 23.393,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 825,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Dragovištica": {
   "en": "Dragovishtitsa",
@@ -27401,7 +28888,18 @@
   "kod": "bg",
   "lat": 42.82,
   "lon": 23.11,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Panteon \"Majka Blgarija\"",
+    "naziv_en": "Panteon \"Majka Blgarija\"",
+    "osm": "way/463697518",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 604,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Ohrid": {
   "en": "Ohrid",
@@ -27412,17 +28910,56 @@
   "znamenitosti": [
    {
     "naziv": "Crkva Svetog Jovana Kaneo",
-    "naziv_en": "Church of St. John at Kaneo"
+    "naziv_en": "Church of St. John at Kaneo",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/ohrid-crkva-svetog-jovana-kaneo.webp",
+     "autor": "kallerna",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Church_of_St._John_at_Kaneo_6.jpg"
+    }
    },
    {
     "naziv": "Samuilova tvrđava",
-    "naziv_en": "Samuel's Fortress"
+    "naziv_en": "Samuel's Fortress",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Manastir Svetog Nauma",
-    "naziv_en": "Monastery of Saint Naum"
+    "naziv_en": "Monastery of Saint Naum",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/ohrid-manastir-svetog-nauma.webp",
+     "autor": "Petar Milošević",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Saint_Naum_Monastery_(%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%9D%D0%B0%D1%83%D0%BC_%D0%BA%D0%BE%D0%B4_%D0%9E%D1%85%D1%80%D0%B8%D0%B4%D0%B0,_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0).jpg"
+    }
    }
-  ]
+  ],
+  "visina": 696,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ohrid.webp",
+   "autor": "xiquinhosilva",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:03760-Ohrid_(16064511578).jpg",
+   "w": 1200,
+   "h": 803
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Ohrid is a city in North Macedonia and is the seat of the Ohrid Municipality. The city is rich in picturesque houses and monuments, and tourism is predominant. It is located southwest of Skopje, west of Resen and Bitola. In 1979 and in 1980, respectively, Ohrid and Lake Ohrid were accepted as Cultural and Natural World Heritage Sites by UNESCO.",
+    "izvor": "https://en.wikipedia.org/wiki/Ohrid"
+   },
+   "sr": {
+    "tekst": "Ohrid je grad u Severnoj Makedoniji, na severoistočnoj obali Ohridskog jezera i središte istoimene opštine. Leži u dnu Ohridskog polja, na osamljenoj vapnenačkoj hridi, koja rtasto zalazi i visoko se diže iznad Ohridskog jezera. Po takvom položaju na hridi došlo je slovensko ime Ohrid. Od 1980. godine su Ohrid i Ohridsko jezero na spisku svetskih baština UNESKO-a.",
+    "izvor": "https://sr.wikipedia.org/wiki/Охрид"
+   }
+  }
  },
  "Bitolj": {
   "en": "Bitola",
@@ -27433,13 +28970,44 @@
   "znamenitosti": [
    {
     "naziv": "Širok sokak",
-    "naziv_en": "Shirok Sokak"
+    "naziv_en": "Shirok Sokak",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Heraklea Linkestis",
-    "naziv_en": "Heraclea Lyncestis"
+    "naziv_en": "Heraclea Lyncestis",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/bitolj-heraklea-linkestis.webp",
+     "autor": "Revizionist at Macedonian Wikipedia",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ancientbitola.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 612,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "bitolj.webp",
+   "autor": "Tommyy882",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ambientalna_ulica_Marsal_Tito-Bitola_(10).jpg",
+   "w": 1200,
+   "h": 721
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Bitola is a city in the southwestern part of North Macedonia. It is located in the southern part of the Pelagonia valley, surrounded by the Baba, Nidže, and Kajmakčalan mountain ranges, 14 kilometres north of the Medžitlija-Níki border crossing with Greece.",
+    "izvor": "https://en.wikipedia.org/wiki/Bitola"
+   },
+   "sr": {
+    "tekst": "Bitolj, poznat i kao grad konzula, je grad u jugozapadnom delu Severne Makedonije, u regionu Pelagonija. Grad je okružen planinama Baba i Nidže, na reci Dragor, u centru najprostranije makedonske kotline Pelagonije, na 13 km severno od granice sa Grčkom i na nadmorskoj visini od 615 m. Bitolj je administrativni, kulturni, ekonomski, industrijski, obrazovni i naučni centar.",
+    "izvor": "https://sr.wikipedia.org/wiki/Битољ"
+   }
+  }
  },
  "Popova Šapka": {
   "en": "Popova Shapka",
@@ -27447,7 +29015,10 @@
   "kod": "mk",
   "lat": 42.013,
   "lon": 20.883,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1735,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Gent": {
   "en": "Ghent",
@@ -27458,13 +29029,37 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Gravensten",
-    "naziv_en": "Gravensteen"
+    "naziv_en": "Gravensteen",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Katedrala Svetog Bava",
-    "naziv_en": "St Bavo's Cathedral"
+    "naziv_en": "St Bavo's Cathedral",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 12,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "gent.webp",
+   "autor": "Michielverbeek",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Gent,_de_Graslei_vanaf_de_Korenlei_met_oeg24758tm61%2B25159_IMG_0447_2021-08-13_18.37.jpg",
+   "w": 1200,
+   "h": 801
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Ghent is a city and a municipality in the East Flanders province of the Flemish Region of Belgium. It is the capital and largest city of the province and the third largest in the country, after Brussels and Antwerp. It is a port and university city. The city originally started as a settlement at the confluence of the Rivers Scheldt and Leie.",
+    "izvor": "https://en.wikipedia.org/wiki/Ghent"
+   },
+   "sr": {
+    "tekst": "Gent, Hent ili Gan je opština u Belgiji u regionu Flandrija u pokrajini Istočna Flandrija. Grad je lučki, železnički i univerzitetski centar. Na Univerzitetu u Gentu studira 24.000 studenata.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гент"
+   }
+  }
  },
  "Vize": {
   "en": "Visé",
@@ -27480,7 +29075,25 @@
   "kod": "be",
   "lat": 51.033,
   "lon": 2.864,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 6,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "diksmujde.webp",
+   "autor": "Willemdd",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Diksmuide_stadhuis,_belfort,_St_Niclaas.jpg",
+   "w": 800,
+   "h": 533
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Diksmuide is a Belgian city and municipality in the Flemish province of West Flanders. The municipality comprises the city of Diksmuide proper and the former communes of Beerst, Esen, Kaaskerke, Keiem, Lampernisse, Leke, Nieuwkapelle, Oostkerke, Oudekapelle, Pervijze, Sint-Jacobs-Kapelle, Stuivekenskerke, Vladslo and Woumen.",
+    "izvor": "https://en.wikipedia.org/wiki/Diksmuide"
+   }
+  }
  },
  "Torhaut": {
   "en": "Torhout",
@@ -27488,7 +29101,17 @@
   "kod": "be",
   "lat": 51.066,
   "lon": 3.1,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "torhaut.webp",
+   "autor": "User:LimoWreck",
+   "licenca": "CC BY 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Torhout_-_City_hall_1.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Nivport": {
   "en": "Nieuwpoort",
@@ -27496,7 +29119,10 @@
   "kod": "be",
   "lat": 51.13,
   "lon": 2.751,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 4,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Briž": {
   "en": "Bruges",
@@ -27507,17 +29133,49 @@
   "znamenitosti": [
    {
     "naziv": "Zvonik",
-    "naziv_en": "Belfry of Bruges"
+    "naziv_en": "Belfry of Bruges",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/briz-zvonik.webp",
+     "autor": "Adiel lo",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Brugge_Belfort_HDR.jpg"
+    }
    },
    {
     "naziv": "Trg Markt",
-    "naziv_en": "Markt"
+    "naziv_en": "Markt",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Jezero ljubavi",
-    "naziv_en": "Minnewater"
+    "naziv_en": "Minnewater",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 6,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "briz.webp",
+   "autor": "Zairon",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+   "w": 1200,
+   "h": 769
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Bruges is the capital and largest city of the province of West Flanders, in the Flemish Region of Belgium. The predominant language is Dutch. The area of the whole city amounts to more than 14,099 hectares, including 1,075 hectares off the coast, at Zeebrugge. The historic city center is a prominent World Heritage Site of UNESCO. It is oval and about 430 hectares in size.",
+    "izvor": "https://en.wikipedia.org/wiki/Bruges"
+   },
+   "sr": {
+    "tekst": "Briž je opština u Belgiji u regionu Flandrija u pokrajini Zapadna Flandrija. Nalazi se na severozapadu zemlje. Istorijski centar grada se nalazi na listi Svetske baštine UNESKO. Jajastog je oblika i površine oko 430 hektara. Površina celog grada je nešto veća od 13.840 ha, uključujući 1.075 ha obale Zebriža.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бриж"
+   }
+  }
  },
  "Genk": {
   "en": "Genk",
@@ -27525,7 +29183,29 @@
   "kod": "be",
   "lat": 50.965,
   "lon": 5.501,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 81,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "genk.webp",
+   "autor": "Sonuwe",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Genk_-_Sint-Martinuskerk.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Genk is a municipality and city located in the Belgian province of Limburg near Hasselt. The municipality comprises only the town of Genk itself. It is one of the most important industrial towns in Flanders, located on the Albert Canal, between Antwerp and Liège.",
+    "izvor": "https://en.wikipedia.org/wiki/Genk"
+   },
+   "sr": {
+    "tekst": "Genk je opština u Belgiji u regionu Flandrija u pokrajini Limburg.",
+    "izvor": "https://sr.wikipedia.org/wiki/Генк"
+   }
+  }
  },
  "Leken": {
   "en": "Løkken",
@@ -27533,7 +29213,10 @@
   "kod": "dk",
   "lat": 57.37,
   "lon": 9.715,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 7,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Orhus": {
   "en": "Aarhus",
@@ -27544,13 +29227,51 @@
   "znamenitosti": [
    {
     "naziv": "Stari grad, muzej na otvorenom",
-    "naziv_en": "Den Gamle By"
+    "naziv_en": "Den Gamle By",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/orhus-stari-grad-muzej-na-otvorenom.webp",
+     "autor": "Zairon",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Aarhus_Den_Gamle_By_16.JPG"
+    }
    },
    {
     "naziv": "Muzej ARoS",
-    "naziv_en": "ARoS Aarhus Art Museum"
+    "naziv_en": "ARoS Aarhus Art Museum",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/orhus-muzej-aros.webp",
+     "autor": "Erik Christensen",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Aros.Arhus.1.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 5,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "orhus.webp",
+   "autor": "SmartDrones Aarhus",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Drone_photo_of_Dokk1_in_Aarhus,_Denmark.jpg",
+   "w": 1200,
+   "h": 857
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Aarhus is the second-largest city in Denmark and the seat of Aarhus Municipality. It is located on the eastern shore of Jutland in the Kattegat sea and approximately 187 kilometres northwest of Copenhagen. The first Christian church was built there around the year 900 and later in the Viking Age the town was fortified with defensive ramparts.",
+    "izvor": "https://en.wikipedia.org/wiki/Aarhus"
+   },
+   "sr": {
+    "tekst": "Orhus je po veličini drugi grad u Danskoj i najveći u kopnenom delu države, na poluostrvu Jiland. Stoga se i grad naziva „Prestonicom Jilanda“. Grad je najveći grad pokrajine Središnje Danske, gde sa okolnim naseljima čini jednu od opština, Opštinu Orhus. Orhus je glavna luka Danske, a pored toga je i važno privredno, kulturno i političko središte države sa veoma cenjenim Univerzitetom Orhus.",
+    "izvor": "https://sr.wikipedia.org/wiki/Орхус"
+   }
+  }
  },
  "Geteborg": {
   "en": "Gothenburg",
@@ -27561,17 +29282,56 @@
   "znamenitosti": [
    {
     "naziv": "Zabavni park Liseberg",
-    "naziv_en": "Liseberg"
+    "naziv_en": "Liseberg",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/geteborg-zabavni-park-liseberg.webp",
+     "autor": "Albin Olsson",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lisebergsportal_kv%C3%A4ll.jpg"
+    }
    },
    {
     "naziv": "Park Slotskogen",
-    "naziv_en": "Slottsskogen"
+    "naziv_en": "Slottsskogen",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/geteborg-park-slotskogen.webp",
+     "autor": "BIL",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Slottskogen1.jpg"
+    }
    },
    {
     "naziv": "Četvrt Haga",
-    "naziv_en": "Haga"
+    "naziv_en": "Haga",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 8,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "geteborg.webp",
+   "autor": "Bengt Nyman from Vaxholm, Sweden",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:G%C3%B6teborg_2503_stitch_(28573994096).jpg",
+   "w": 1200,
+   "h": 589
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Gothenburg is the second-largest city in Sweden, after the capital Stockholm, and the fifth-largest in the Nordic countries. King Gustavus Adolphus founded Gothenburg by royal charter in 1621 as a heavily fortified trading colony.",
+    "izvor": "https://en.wikipedia.org/wiki/Gothenburg"
+   },
+   "sr": {
+    "tekst": "Geteborg drugi je po veličini i značaju grad Švedske i središte njenog jugozapadnog dela. Grad ima značaj izvan granica države, pa se smatra petim po značaju gradom u Nordijskim državama. Geteborg je istovremeno i jedna od opština u okviru Vestra Jetaland okruga. Geteborg je danas kosmopolitski grad i kulturno, privredno i upravno središte severne Evrope.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гетеборг"
+   }
+  }
  },
  "Karlshamn": {
   "en": "Karlshamn",
@@ -27579,7 +29339,29 @@
   "kod": "se",
   "lat": 56.171,
   "lon": 14.863,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 10,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "karlshamn.webp",
+   "autor": "Entheta",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Karlshamntorg1.jpg",
+   "w": 1200,
+   "h": 781
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Karlshamn is a locality and the seat of Karlshamn Municipality in Blekinge County, Sweden. Karlshamn received a Royal Charter and city privileges in 1664, when King Charles X Gustav, in Swedish Karl, realized the strategic location near the Baltic Sea. In 1666 the town was named Karlshamn, meaning Karl's Port in honour of the Swedish king.",
+    "izvor": "https://en.wikipedia.org/wiki/Karlshamn"
+   },
+   "sr": {
+    "tekst": "Karlshamn grad je u Švedskoj, u južnom delu države. Grad je u okviru Blekinškog okruga, gde je drugi grad po veličini. Karlshamn je istovremeno i sedište istoimene opštine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Карлсхамн"
+   }
+  }
  },
  "Jenčeping": {
   "en": "Jönköping",
@@ -27587,7 +29369,20 @@
   "kod": "se",
   "lat": 57.782,
   "lon": 14.162,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 102,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Jönköping is a city in southern Sweden with 112,766 inhabitants. Jönköping is situated on the southern shore of Sweden's second largest lake, Vättern, in the province of Småland. Jönköping is the seat of a district court and a court of appeal as well as the Swedish National Courts Administration. It is also the seat of the Swedish Board of Agriculture.",
+    "izvor": "https://en.wikipedia.org/wiki/Jönköping"
+   },
+   "sr": {
+    "tekst": "Jenćeping je jedan od velikih gradova u Švedskoj, u južnom delu države. Grad je u okviru Jenćepinškog okruga i njegovo je upravno sedište i najveći grad. Jenćeping je istovremeno i sedište istoimene opštine. Jenćeping je danas poznat kao grad u kome je nastalo veliko preduzeće \"Huskvarna\".",
+    "izvor": "https://sr.wikipedia.org/wiki/Јенћепинг"
+   }
+  }
  },
  "Helsingborg": {
   "en": "Helsingborg",
@@ -27598,9 +29393,32 @@
   "znamenitosti": [
    {
     "naziv": "Kula Černan",
-    "naziv_en": "Kärnan"
+    "naziv_en": "Kärnan",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 13,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "helsingborg.webp",
+   "autor": "This image was produced by me, David Castor ( user:dcastor ). The pict",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Inre_hamnen_i_Helsingborg.jpg",
+   "w": 1200,
+   "h": 653
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Helsingborg is a city and the seat of Helsingborg Municipality, Scania, Sweden. Helsingborg is the central urban area of northwestern Scania and Sweden's closest point to Denmark: the Danish city Helsingør is clearly visible about 4 km to the west on the other side of the Öresund. Historic Helsingborg, with its many old buildings, is a scenic coastal city.",
+    "izvor": "https://en.wikipedia.org/wiki/Helsingborg"
+   },
+   "sr": {
+    "tekst": "Helsingborg je jedan od velikih gradova u Švedskoj, u južnom delu države. Grad je u okviru Skanskog okruga, gde je drugi grad po veličini i značaju. Helsingborg je istovremeno i sedište istoimene opštine. Helsingborg je najveći grad u Švedskoj, koji istovremeno nije i sedište okruga.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хелсингборг"
+   }
+  }
  },
  "Selen": {
   "en": "Sälen",
@@ -27608,7 +29426,24 @@
   "kod": "se",
   "lat": 61.157,
   "lon": 13.264,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "selen.webp",
+   "autor": "Picture by me ( User:Notwist )",
+   "licenca": "CC BY 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sunset_and_snow_in_S%C3%A4len.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sälen is a locality situated in Malung-Sälen Municipality, Dalarna County, Sweden with 652 inhabitants in 2010. Despite its small population, Sälen receives many tourists every winter. Sälen is best known for hosting the start of Vasaloppet, the oldest and largest cross country ski race in the world, with over 15,000 participants in the main race alone.",
+    "izvor": "https://en.wikipedia.org/wiki/Sälen"
+   }
+  }
  },
  "Lidinge": {
   "en": "Lidingö",
@@ -27616,7 +29451,29 @@
   "kod": "se",
   "lat": 59.363,
   "lon": 18.135,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 39,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "lidinge.webp",
+   "autor": "Lidingo",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Liding%C3%B6_centrum_torget.jpg",
+   "w": 1200,
+   "h": 794
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Lidingö, also known in its definite form Lidingön and as Lidingölandet, is an island in the inner Stockholm archipelago, northeast of Stockholm, Sweden. It is the seat of government of the Lidingö Municipality, Stockholm County. Lidingö's qualities have attracted affluent residents such as Björn Ulvaeus, Agnetha Fältskog, Anni-Frid Lyngstad and Benny Andersson of ABBA.",
+    "izvor": "https://en.wikipedia.org/wiki/Lidingö"
+   },
+   "sr": {
+    "tekst": "Lidinge grad je u Švedskoj, u krajnje istočnom delu države. Grad je u okviru Stokholmskog okruga, je značajno predgrađe grada Stokholma. Lidinge je istovremeno i sedište istoimene opštine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Лидинге"
+   }
+  }
  },
  "Gol": {
   "en": "Gol",
@@ -27624,7 +29481,10 @@
   "kod": "no",
   "lat": 60.702,
   "lon": 8.946,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 222,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Holmestrand": {
   "en": "Holmestrand",
@@ -27632,7 +29492,16 @@
   "kod": "no",
   "lat": 59.489,
   "lon": 10.316,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 2,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Holmestrand is a town in Holmestrand Municipality in Vestfold county, Norway. The town is the administrative centre of the municipality. It is located along the shore of the Ytre Oslofjord, about 13 kilometres northwest of the town of Horten and about 12 kilometres south of the village of Sande i Vestfold. The large town of Drammen lies about 30 kilometres to the north.",
+    "izvor": "https://en.wikipedia.org/wiki/Holmestrand"
+   }
+  }
  },
  "Longjirbijen": {
   "en": "Longyearbyen",
@@ -27643,9 +29512,39 @@
   "znamenitosti": [
    {
     "naziv": "Muzej Svalbarda",
-    "naziv_en": "Svalbard Museum"
+    "naziv_en": "Svalbard Museum",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/longjirbijen-muzej-svalbarda.webp",
+     "autor": "In Vitrio",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Svalbard_Museum_outside.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 11,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "longjirbijen.webp",
+   "autor": "Bjørn Christian Tørrissen",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Longyearbyen-spisshus-2022.jpg",
+   "w": 1200,
+   "h": 817
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Longyearbyen is the capital and largest settled area of Svalbard, and one of the world's northernmost settlements, with an estimated population of around 2,400–2,800. It stretches along the foot of the left bank of the Longyear Valley and on the shore of Adventfjorden, the short estuary leading into Isfjorden on the west coast of Spitsbergen, the island's broadest inlet.",
+    "izvor": "https://en.wikipedia.org/wiki/Longyearbyen"
+   },
+   "sr": {
+    "tekst": "Longjerbijen je najveći i glavni grad norveške prekomorske teritorije Svalbard. Naselje se nalazi na Špicbergenu, najvećem ostrvu Svalbarda odnosno Špicberških ostrva. Tokom 2015. godine naselje je pogodila lavina koja je uništila više kuća. Nalazi na više od 78 stepeni severne geografske širine i najsevernije je naseljeno mesto na svetu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Лонгјербијен"
+   }
+  }
  },
  "Sandnes": {
   "en": "Sandnes",
@@ -27653,7 +29552,29 @@
   "kod": "no",
   "lat": 58.852,
   "lon": 5.735,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 2,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sandnes.webp",
+   "autor": "Alexey Topolyanskiy",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Sandnes,_Norway_in_2015.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sandnes is a city and municipality in Rogaland, Norway. It lies immediately south of Stavanger, and together the Stavanger/Sandnes area is the third-largest urban area in Norway. The urban city of Sandnes lies in the extreme western part of the vast municipality and it makes up about 5% of the total land area of the municipality.",
+    "izvor": "https://en.wikipedia.org/wiki/Sandnes"
+   },
+   "sr": {
+    "tekst": "Sandnes je po značajan grad u Norveškoj. Grad je u okviru pokrajine Zapadne Norveške i drugo je po veličini naselje okruga Rogaland.",
+    "izvor": "https://sr.wikipedia.org/wiki/Санднес"
+   }
+  }
  },
  "Aveiro": {
   "en": "Aveiro",
@@ -27664,13 +29585,18 @@
   "znamenitosti": [
    {
     "naziv": "Kanali i čamci moliseiro",
-    "naziv_en": "Aveiro Canals"
+    "naziv_en": "Aveiro Canals",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Plaža Kosta Nova",
-    "naziv_en": "Costa Nova"
+    "naziv_en": "Costa Nova",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 16,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Liverpul": {
   "en": "Liverpool",
@@ -27681,13 +29607,44 @@
   "znamenitosti": [
    {
     "naziv": "Albert dok",
-    "naziv_en": "Royal Albert Dock"
+    "naziv_en": "Royal Albert Dock",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Katedrala u Liverpulu",
-    "naziv_en": "Liverpool Cathedral"
+    "naziv_en": "Liverpool Cathedral",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/liverpul-katedrala-u-liverpulu.webp",
+     "autor": "calflier001",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:LIVERPOOL_ANGLICAN_CATHEDRAL_SEP2012_(7916053494).jpg"
+    }
    }
-  ]
+  ],
+  "visina": 13,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "liverpul.webp",
+   "autor": "Peter Tarleton",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pier_Head,_Liverpool_-_geograph.org.uk_-_3059094.jpg",
+   "w": 1200,
+   "h": 604
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Liverpool is a port city and metropolitan borough in Merseyside, England. It is situated on the eastern side of the Mersey Estuary, near the Irish Sea, 178 miles north-west of London. Established as a borough in Lancashire in 1207, Liverpool became significant in the late 17th century when the Port of Liverpool was heavily involved in the Atlantic slave trade.",
+    "izvor": "https://en.wikipedia.org/wiki/Liverpool"
+   },
+   "sr": {
+    "tekst": "Liverpul je grad u Ujedinjenom Kraljevstvu u Engleskoj. Nalazi se na ušću reke Mersi u Irsko more. Po tome je Liverpul treći najveći grad Engleske, a četvrti u UK. U široj okolini Liverpula živi oko 2 miliona ljudi. Grad je bio važan deo industrijske revolucije u Velikoj Britaniji i vitalno središte trgovine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ливерпул"
+   }
+  }
  },
  "Milton Kins": {
   "en": "Milton Keynes",
@@ -27695,7 +29652,29 @@
   "kod": "gb",
   "lat": 52.041,
   "lon": -0.759,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 102,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "milton-kins.webp",
+   "autor": "Cnyborg",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:MiltonKeynesChristtheCornerstone01.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Milton Keynes is a city in Buckinghamshire, England, about 50 miles north-west of London. The River Great Ouse forms the northern boundary of the urban area; a tributary, the River Ouzel, meanders through its linear parks and balancing lakes. Approximately 25% of the urban area is parkland or woodland, including two Sites of Special Scientific Interest.",
+    "izvor": "https://en.wikipedia.org/wiki/Milton_Keynes"
+   },
+   "sr": {
+    "tekst": "Milton Kins, poznat i po skraćenici MK, naseljeno je mesto u engleskoj grofoviji Bakingamšir.",
+    "izvor": "https://sr.wikipedia.org/wiki/Милтон_Кинс"
+   }
+  }
  },
  "Vindzor": {
   "en": "Windsor",
@@ -27708,7 +29687,17 @@
     "naziv": "Zamak Vindzor",
     "naziv_en": "Windsor Castle"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vindzor.webp",
+   "autor": "Diliff",
+   "licenca": "CC BY 2.5",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Glazgov": {
   "en": "Glasgow",
@@ -27719,13 +29708,51 @@
   "znamenitosti": [
    {
     "naziv": "Muzej Kelvingrouv",
-    "naziv_en": "Kelvingrove Art Gallery and Museum"
+    "naziv_en": "Kelvingrove Art Gallery and Museum",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/glazgov-muzej-kelvingrouv.webp",
+     "autor": "瑞丽江的河水",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kelvingrove_Art_Gallery_and_Museum_-_aerial_-_2025-04-17.jpg"
+    }
    },
    {
     "naziv": "Katedrala u Glazgovu",
-    "naziv_en": "Glasgow Cathedral"
+    "naziv_en": "Glasgow Cathedral",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/glazgov-katedrala-u-glazgovu.webp",
+     "autor": "No machine-readable author provided. Julesn84 assumed (based",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Glasgow-cathedral-may-2007.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 35,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "glazgov.webp",
+   "autor": "瑞丽江的河水",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Glasgow_-_aerial_-_2025-04-17_14.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Glasgow is the most populous city in Scotland, located on the banks of the River Clyde in west central Scotland. Glasgow is a leading city in Scotland for university education and research, finance, industry, commerce, shopping, culture and fashion, and was commonly referred to as the \"second city of the British Empire\" for much of the Victorian and Edwardian eras.",
+    "izvor": "https://en.wikipedia.org/wiki/Glasgow"
+   },
+   "sr": {
+    "tekst": "Glazgov je grad u Ujedinjenom Kraljevstvu u Škotskoj. Grad se nalazi na reci Klajd i zapadnoj obali Škotske. Glazgov je centar brodogradnje, i za razliku od Londona ili prestonice Škotske Edinburga, važi za grad industrije i radništva. U gradu se nalazi katedrala iz 12. veka, tri univerziteta i Umetnička škola Glazgova.",
+    "izvor": "https://sr.wikipedia.org/wiki/Глазгов"
+   }
+  }
  },
  "Oksford": {
   "en": "Oxford",
@@ -27736,13 +29763,51 @@
   "znamenitosti": [
    {
     "naziv": "Redklif kamera",
-    "naziv_en": "Radcliffe Camera"
+    "naziv_en": "Radcliffe Camera",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/oksford-redklif-kamera.webp",
+     "autor": "Diliff",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera,_Oxford_-_Oct_2006.jpg"
+    }
    },
    {
     "naziv": "Bodlijanska biblioteka",
-    "naziv_en": "Bodleian Library"
+    "naziv_en": "Bodleian Library",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/oksford-bodlijanska-biblioteka.webp",
+     "autor": "Honcques Laus",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bibliotheca_Bodleiana.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 59,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "oksford.webp",
+   "autor": "Tony Hisgett from Birmingham, UK",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Museum_of_Oxford_(5652685943).jpg",
+   "w": 1200,
+   "h": 891
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Oxford is a cathedral city and non-metropolitan district in Oxfordshire, England, of which it is the county town. The city is home to the University of Oxford, the oldest university in the English-speaking world; it has buildings in every style of English architecture since late Anglo-Saxon.",
+    "izvor": "https://en.wikipedia.org/wiki/Oxford"
+   },
+   "sr": {
+    "tekst": "Oksford je grad u Ujedinjenom Kraljevstvu u Engleskoj u grofoviji Oksfordšir. Nalazi se oko 60 km severozapadno od Londona. U Oksfordu se reka Červel uliva u reku Temzu. Oksfordski univerzitet je najstariji univerzitet u zemljama u kojima se govori engleski jezik. Za razliku od svog univerzitetskog rivala Kembridža, Oksford je i industrijski grad. Oksford zovu „gradom usnulih tornjeva“.",
+    "izvor": "https://sr.wikipedia.org/wiki/Оксфорд"
+   }
+  }
  },
  "Blekpul": {
   "en": "Blackpool",
@@ -27753,9 +29818,39 @@
   "znamenitosti": [
    {
     "naziv": "Toranj u Blekpulu",
-    "naziv_en": "Blackpool Tower"
+    "naziv_en": "Blackpool Tower",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/blekpul-toranj-u-blekpulu.webp",
+     "autor": "Nathanemmison",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Blackpool_Tower_05082017_(cropped).jpg"
+    }
    }
-  ]
+  ],
+  "visina": 16,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "blekpul.webp",
+   "autor": "Mark S Jobling",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Blackpool_tower_and_illuminations.jpg",
+   "w": 1177,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Blackpool is a seaside town in Lancashire, England. It is located on the Irish Sea coast of the Fylde peninsula, approximately 27 miles north of Liverpool and 14 miles west of Preston. It is the main settlement in the borough of the same name. Blackpool was originally a hamlet; it began to grow in the mid-eighteenth century, when sea bathing for health purposes became fashionable.",
+    "izvor": "https://en.wikipedia.org/wiki/Blackpool"
+   },
+   "sr": {
+    "tekst": "Blekpul je grad u Ujedinjenom Kraljevstvu u Engleskoj.",
+    "izvor": "https://sr.wikipedia.org/wiki/Блекпул"
+   }
+  }
  },
  "Kan (Azurna obala)": {
   "en": "Cannes",
@@ -27766,13 +29861,44 @@
   "znamenitosti": [
    {
     "naziv": "Bulevar Kroazet",
-    "naziv_en": "Boulevard de la Croisette"
+    "naziv_en": "Boulevard de la Croisette",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Stara četvrt Le Suke",
-    "naziv_en": "Le Suquet"
+    "naziv_en": "Le Suquet",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kan-azurna-obala-stara-cetvrt-le-suke.webp",
+     "autor": "Alistair Cunningham",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:From_the_ferry_to_Ile_Sainte_Marguerite_-_panoramio_-_Alistair_Cunningham.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kan-azurna-obala.webp",
+   "autor": "Spike",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cannes_from_Suquet_Tower_03.jpg",
+   "w": 1200,
+   "h": 579
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Cannes is a resort city located on the French Riviera. It is located in the Alpes-Maritimes department of Provence-Alpes-Côte d'Azur, and is the host city of the annual Cannes Film Festival, Midem, and Cannes Lions International Festival of Creativity. The city is known for its association with the rich and famous, its luxury hotels and restaurants, and for several conferences.",
+    "izvor": "https://en.wikipedia.org/wiki/Cannes"
+   },
+   "sr": {
+    "tekst": "Kan grad je u Francuskoj u regionu Primorski Alpi koji se nalazi zapadno od ušća reke Var i jugozapadno od Nice na Azurnoj obali.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кан"
+   }
+  }
  },
  "Marsej": {
   "en": "Marseille",
@@ -27783,13 +29909,51 @@
   "znamenitosti": [
    {
     "naziv": "Stara luka",
-    "naziv_en": "Old Port of Marseille"
+    "naziv_en": "Old Port of Marseille",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/marsej-stara-luka.webp",
+     "autor": "Ingo Mehling",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Marseille_Old_Port.jpg"
+    }
    },
    {
     "naziv": "Bazilika Notr Dam de la Gard",
-    "naziv_en": "Notre-Dame de la Garde"
+    "naziv_en": "Notre-Dame de la Garde",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/marsej-bazilika-notr-dam-de-la-gard.webp",
+     "autor": "Benh LIEU SONG",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 11,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "marsej.webp",
+   "autor": "Benh LIEU SONG",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Marseille is a city in southern France, the prefecture of the Bouches-du-Rhône department and of the Provence-Alpes-Côte d'Azur region. Situated in Provence, it marks the eastern end of the Côte Bleue on the Mediterranean coast. Founded c. 600 BC by Greek settlers, Marseille is the oldest city in France, as well as one of Europe's oldest continuously inhabited settlements.",
+    "izvor": "https://en.wikipedia.org/wiki/Marseille"
+   },
+   "sr": {
+    "tekst": "Marselj je grad u Francuskoj. Najvažnija je luka Francuske, kao i treća luka Evrope po veličini. Grad se nalazi na obali Lionskog zaliva, koji pripada Mediteranu. Marselj je glavni grad departmana Ušće Rone u regionu Provansa-Alpi-Azurna obala.",
+    "izvor": "https://sr.wikipedia.org/wiki/Марсељ"
+   }
+  }
  },
  "Lil": {
   "en": "Lille",
@@ -27800,13 +29964,37 @@
   "znamenitosti": [
    {
     "naziv": "Veliki trg",
-    "naziv_en": "Grand Place"
+    "naziv_en": "Grand Place",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Palata lepih umetnosti",
-    "naziv_en": "Palais des Beaux-Arts"
+    "naziv_en": "Palais des Beaux-Arts",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 30,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "lil.webp",
+   "autor": "Trougnouf (Benoit Brummer)",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:BOZAR_(DSCF7462).jpg",
+   "w": 1070,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Lille is a city in the northern part of France, within French Flanders. Sited along the Deûle river, near France's border with Belgium, it is the capital of the Hauts-de-France region, the prefecture of the Nord department, and the main city of the European Metropolis of Lille. It is also the seat of the European Union Customs Authority.",
+    "izvor": "https://en.wikipedia.org/wiki/Lille"
+   },
+   "sr": {
+    "tekst": "Lil grad je u severnoj Francuskoj. To je glavni grad departmana Sever i regiona O de Frans.",
+    "izvor": "https://sr.wikipedia.org/wiki/Лил"
+   }
+  }
  },
  "Strazbur": {
   "en": "Strasbourg",
@@ -27817,13 +30005,43 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala u Strazburu",
-    "naziv_en": "Strasbourg Cathedral"
+    "naziv_en": "Strasbourg Cathedral",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/strazbur-katedrala-u-strazburu.webp",
+     "autor": "Diliff",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg"
+    }
    },
    {
     "naziv": "Četvrt Petit Frans",
-    "naziv_en": "Petite France"
+    "naziv_en": "Petite France",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "strazbur.webp",
+   "autor": "Jonathan Martz",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral.jpg",
+   "w": 1189,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Strasbourg is a prefecture and commune, and the largest city of the Grand Est region of northeastern France, in the historic region of Alsace. It is the prefecture of the Bas-Rhin department and the official seat of the European Parliament. An organization separate from the European Union, the Council of Europe is also located in the city.",
+    "izvor": "https://en.wikipedia.org/wiki/Strasbourg"
+   },
+   "sr": {
+    "tekst": "Strazbur je prefektura i najveći grad u regionu Grand Est na istoku Francuske. Nalazi se na granici sa Nemačkom u istorijskom regionu Alzasa. Zvanično je sedište Evropskog parlamenta. U gradu je razvijena trgovina vinom, hmeljom, i duvanom. Strazbur poseduje katedralu u gotičkom stilu, univerzitet, konzervatorijum i akademiju.",
+    "izvor": "https://sr.wikipedia.org/wiki/Стразбур"
+   }
+  }
  },
  "Troa": {
   "en": "Troyes",
@@ -27834,9 +30052,27 @@
   "znamenitosti": [
    {
     "naziv": "Katedrala u Troau",
-    "naziv_en": "Troyes Cathedral"
+    "naziv_en": "Troyes Cathedral",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/troa-katedrala-u-troau.webp",
+     "autor": "DXR",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-Pierre-et-Saint-Paul,_Troyes,_West_view_20140509_1.jpg"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "troa.webp",
+   "autor": "KBWEi at German Wikipedia ( Original text: KBWEi 21:50, 14. Okt. 2007 ",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Troyes_centre_ville1.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Van": {
   "en": "Vannes",
@@ -27844,7 +30080,8 @@
   "kod": "fr",
   "lat": 47.658,
   "lon": -2.76,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31"
  },
  "Ser": {
   "en": "Serres",
@@ -27852,6 +30089,54 @@
   "kod": "gr",
   "lat": 41.086,
   "lon": 23.548,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Acropolis of Serres",
+    "naziv_en": "Acropolis of Serres",
+    "osm": "node/12013136283",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Archaeological Museum of Serres",
+    "naziv_en": "Archaeological Museum of Serres",
+    "osm": "node/12013137038",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/ser-archaeological-museum-of-serres.webp",
+     "autor": "Prof. Vlasis Vlasidis",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Macedonian_Museums-22-Arx_Serrvn-106.jpg"
+    }
+   },
+   {
+    "naziv": "Sarakatsani Folk Museum",
+    "naziv_en": "Sarakatsani Folk Museum",
+    "osm": "way/553216624",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ser.webp",
+   "autor": "Мико",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Saints_Theodore_Tyro_and_Theodore_Stratelates_Church,_Serres_072.jpg",
+   "w": 1200,
+   "h": 803
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Serres is a city in Macedonia, Greece. It is the capital of the Serres regional unit and the second largest city in the region of Central Macedonia, after Thessaloniki. Serres is one of the administrative and economic centers of Northern Greece.",
+    "izvor": "https://en.wikipedia.org/wiki/Serres"
+   },
+   "sr": {
+    "tekst": "Ser je grad i sedište istoimene opštine i okruga, na istoku periferije Središnja Makedonija. Grad je udaljen oko 69 km od najbližeg većeg grada Soluna.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сер_(град)"
+   }
+  }
  }
 }

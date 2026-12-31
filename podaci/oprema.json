@@ -1,6 +1,22 @@
 {
  "vesti": [
   {
+   "naslov": "AW’s 10 most-read stories of 2026",
+   "link": "https://athleticsweekly.com/news/aws-10-most-read-stories-of-2026-1040014728/",
+   "datum": "2026-12-31",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "From a foot that “exploded” to a sand pit nobody had raked, these are the articles you clicked on most"
+  },
+  {
+   "naslov": "DyanFish Dyna Trail Earth Catfish Review: 5 Comparisons",
+   "link": "https://www.roadtrailrun.com/2026/12/dyanfish-dyna-trail-review-5-comparisons.html",
+   "datum": "2026-12-30",
+   "izvor": "RoadTrailRun",
+   "tema": "patike",
+   "opis": ""
+  },
+  {
    "naslov": "Mizuno Hyperwarp Pure 2 Review: Pure, unfiltered fun",
    "link": "https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-pure-2-review/",
    "datum": "2026-12-30",
@@ -47,6 +63,14 @@
    "izvor": "Marathon Handbook",
    "tema": "price",
    "opis": "Watch or listen to the latest episode of For Better Or For Worse below. More From For Better Or For Worse"
+  },
+  {
+   "naslov": "Jenny Meadows and Trevor Painter lead athletics names in New Year Honours",
+   "link": "https://athleticsweekly.com/news/jenny-meadows-and-trevor-painter-lead-athletics-names-in-new-year-honours-1040014729/",
+   "datum": "2026-12-30",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "Jenny Meadows and Trevor Painter have each been made an MBE for services to athletics in the King’s New Year"
   },
   {
    "naslov": "2026: the year in athletics",
@@ -177,22 +201,6 @@
    "opis": "Chen Lin ran 11:19:05 to finish first at the Torx CHN100, and her coach is preparing an appeal before Tuesday's deadline."
   },
   {
-   "naslov": "Patrick Dever and Louise Small win Ribble Valley 10km",
-   "link": "https://athleticsweekly.com/news/patrick-dever-and-louise-small-win-ribble-valley-10km-1040014720/",
-   "datum": "2026-12-28",
-   "izvor": "Athletics Weekly",
-   "tema": "price",
-   "opis": "Marathon man takes the North of England title on his return to racing, while a 15-year-old leads the way in"
-  },
-  {
-   "naslov": "Remembering the athletics figures who died in 2026",
-   "link": "https://athleticsweekly.com/news/remembering-the-athletics-figures-who-died-in-2026-1040014602/",
-   "datum": "2026-12-28",
-   "izvor": "Athletics Weekly",
-   "tema": "price",
-   "opis": "Ciara Mageean’s courage touched people far beyond the track and hers is among many losses felt deeply by the sport"
-  },
-  {
    "naslov": "ASICS Trabuco Max 6 Review: 3 Comparisons",
    "link": "https://www.roadtrailrun.com/2026/12/asics-trabuco-max-6-review-3-comparisons.html",
    "datum": "2026-12-27",
@@ -319,14 +327,6 @@
    "izvor": "DC Rainmaker",
    "tema": "satovi",
    "opis": "It’s the end of December—and you know what that means: It’s time for the annual (and always sprawling) - Sportswatch Year in Review video! This marks…"
-  },
-  {
-   "naslov": "Runsifly Flare Elite Review: 2 Comparisons",
-   "link": "https://www.roadtrailrun.com/2026/12/runsifly-flare-elite-review-2.html",
-   "datum": "2026-12-22",
-   "izvor": "RoadTrailRun",
-   "tema": "patike",
-   "opis": ""
   },
   {
    "naslov": "Brooks surprised us at TRE 2026 (And we can't wait for 2027)",
