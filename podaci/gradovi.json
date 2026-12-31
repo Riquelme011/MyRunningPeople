@@ -16162,7 +16162,58 @@
   "kod": "ee",
   "lat": 59.44,
   "lon": 24.75,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tallinna teletorn",
+    "naziv_en": "Tallinn TV Tower",
+    "osm": "way/26918147",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Niguliste kirik",
+    "naziv_en": "St. Nicholas Church",
+    "osm": "way/26889447",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Toompea loss",
+    "naziv_en": "Toompea Castle",
+    "osm": "relation/3502552",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/talin-toompea-loss.webp",
+     "autor": "Abrget47j",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Toompea_loss_2014.jpg"
+    }
+   },
+   {
+    "naziv": "Raeapteek",
+    "naziv_en": "Town Hall Pharmacy",
+    "osm": "node/600228722",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Lennusadam",
+    "naziv_en": "Seaplane Harbour",
+    "osm": "way/26881759",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/talin-lennusadam.webp",
+     "autor": "Rene Seeman",
+     "licenca": "CC BY-SA 3.0 ee",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tallinna_vesilennukite_angaarid..jpg"
+    }
+   },
+   {
+    "naziv": "Eesti Meremuuseum",
+    "naziv_en": "Estonian Maritime Museum",
+    "osm": "node/687057482",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "talin.webp",
@@ -16184,7 +16235,8 @@
     "tekst": "Talin glavni je grad i najveće naselje Estonije. Nalazi se na severnoj obali Baltičkog mora, u Finskom zalivu. na oko 80 km južno od Helsinkija. Grad je i upravno središte okruga Harju. Kao glavni grad Estonije, Talin je upravno, trgovačko i industrijsko središte i važna je putnička luka. Jedan je od najstarijih i najvećih gradova u severoistočnoj Evropi.",
     "izvor": "https://sr.wikipedia.org/wiki/Талин"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Minster": {
   "en": "Münster",
@@ -24830,7 +24882,44 @@
   "kod": "hu",
   "lat": 47.866,
   "lon": 19.01,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Visegrádi fellegvár",
+    "naziv_en": "Visegrád Citadel",
+    "osm": "way/121239989",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Szent Kereszt felmagasztalása templom",
+    "naziv_en": "Szent Kereszt felmagasztalása templom",
+    "osm": "way/368678275",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "BURGUS contra castrum",
+    "naziv_en": "Limes: BURGUS, late Roman castle, Verőcemaros-Dunamező",
+    "osm": "node/1764314056",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "CIRPI Castrum",
+    "naziv_en": "Limes: CIRPI, late Roman castellum, Dunabogdány",
+    "osm": "node/9646981182",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Julianus-barát kilátótorony",
+    "naziv_en": "Julianus-barát kilátótorony",
+    "osm": "way/371166426",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kövesmező",
+    "naziv_en": "Kövesmező",
+    "osm": "node/685420342",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
   "opis": {
@@ -24839,7 +24928,8 @@
     "izvor": "https://en.wikipedia.org/wiki/Szokolya"
    }
   },
-  "visina": 186
+  "visina": 186,
+  "osm_provera": "2026-12-31"
  },
  "Sentandreja": {
   "en": "Szentendre",
@@ -30460,10 +30550,62 @@
   "kod": "dk",
   "lat": 57.37,
   "lon": 9.715,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Børglum Kloster",
+    "naziv_en": "Børglum Abbey",
+    "osm": "way/95005199",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/leken-brglum-kloster.webp",
+     "autor": "Matthias Schalk , Germany",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Boerglum-Kloster.jpg"
+    }
+   },
+   {
+    "naziv": "Rubjerg Knude Fyr",
+    "naziv_en": "Rubjerg Knude lighthouse",
+    "osm": "way/110889245",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/leken-rubjerg-knude-fyr.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lighthouse_Rubjerg_Knude,_Denmark,_2004_ubt.jpeg"
+    }
+   },
+   {
+    "naziv": "Boelshøi",
+    "naziv_en": "Boelshøi",
+    "osm": "node/5306778542",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Tinghøj",
+    "naziv_en": "Tinghøj",
+    "osm": "node/5306798715",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Bette Tølhøj",
+    "naziv_en": "Bette Tølhøj",
+    "osm": "node/5427279365",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Falken",
+    "naziv_en": "Falken",
+    "osm": "node/8916013551",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 7,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Orhus": {
   "en": "Aarhus",
@@ -33762,7 +33904,40 @@
   "kod": "tr",
   "lat": 38.323,
   "lon": 26.303,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Çeşme Müzesi",
+    "naziv_en": "Çeşme Museum",
+    "osm": "node/2435585670",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/cesme-cesme-muzesi.webp",
+     "autor": "Nedim Ardoğa",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%C3%87e%C5%9Fme_Museum.jpg"
+    }
+   },
+   {
+    "naziv": "Alaçatı Yel Değirmenleri",
+    "naziv_en": "Alaçatı Yel Değirmenleri",
+    "osm": "node/12992886883",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Çeşme Kalesi",
+    "naziv_en": "Çeşme Kalesi",
+    "osm": "relation/15606421",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/cesme-cesme-kalesi.webp",
+     "autor": "David Broad",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cesme_Castle,_Turkey_-_panoramio.jpg"
+    }
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "cesme.webp",
@@ -33784,7 +33959,8 @@
     "tekst": "Češme je poznato letovalište u blizini Izmira, na obali Egejskog mora u azijskom delu Turske. Najverovatnije se u Češmeu nalazio starogrčki polis Buteja. U 5. veku pre nove ere, Buteja je bila zavisna od Eritreje i plaćala je danak Atini kao član Delskog saveza. Sve do 16. septembra 1922. Grci su činili većinu Češmea i njegove okoline.",
     "izvor": "https://sr.wikipedia.org/wiki/Чешме"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Kemer": {
   "en": "Kemer",
@@ -33792,7 +33968,20 @@
   "kod": "tr",
   "lat": 36.598,
   "lon": 30.56,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Faselis",
+    "naziv_en": "Phaselis Ancient City",
+    "osm": "relation/9978345",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Olympos Teleferik",
+    "naziv_en": "Olympos Teleferik",
+    "osm": "node/432009306",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 13,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -33810,7 +33999,8 @@
     "tekst": "Kemer is a seaside resort, municipality and district of Antalya Province, Turkey. It is on the Mediterranean coast, 43 km west of the city of Antalya, on the Turkish Riviera. Kemer is on the Gulf of Antalya, 53 km of sea coast with the skirts of the western Taurus Mountains behind. The coast has the typical Mediterranean hot, dry weather and warm sea.",
     "izvor": "https://en.wikipedia.org/wiki/Kemer"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Ankara": {
   "en": "Ankara",
@@ -33888,7 +34078,8 @@
     "tekst": "Giresun je grad u Turskoj u vilajetu Giresun.",
     "izvor": "https://sr.wikipedia.org/wiki/Гиресун"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Dijarbakir": {
   "en": "Diyarbakır",
@@ -34742,7 +34933,8 @@
   "znamenitosti": [],
   "visina": 223,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Susak": {
   "en": "Susak",
@@ -35113,7 +35305,51 @@
   "kod": "pl",
   "lat": 49.424,
   "lon": 20.484,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Trzy Korony (Okrąglica)",
+    "naziv_en": "Three Crowns",
+    "osm": "node/253737989",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zamek Dunajec",
+    "naziv_en": "Zamek Dunajec",
+    "osm": "way/166829010",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zamek Pieniński",
+    "naziv_en": "Pieniny Castle",
+    "osm": "node/2486976828",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/scavnjica-zamek-pieninski.webp",
+     "autor": "Aneta Pawska",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Zamek_Pieni%C5%84ski,_ruiny.jpg"
+    }
+   },
+   {
+    "naziv": "Červený kláštor",
+    "naziv_en": "Červený kláštor",
+    "osm": "way/1152789427",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Janosikowy Skok",
+    "naziv_en": "Janosikowy Skok",
+    "osm": "node/4980656271",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mała Radziejowa",
+    "naziv_en": "Mała Radziejowa",
+    "osm": "node/848664444",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "scavnjica.webp",
@@ -35135,7 +35371,8 @@
     "tekst": "Ščavnjica je grad u Poljskoj u Vojvodstvu Malopoljskom u Povjatu novotarskom.",
     "izvor": "https://sr.wikipedia.org/wiki/Шчавњица"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Valbžih": {
   "en": "Wałbrzych",
@@ -36406,10 +36643,55 @@
   "kod": "it",
   "lat": 43.63,
   "lon": 11.21,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Castello di Cintoia",
+    "naziv_en": "Castello di Cintoia",
+    "osm": "node/317671482",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo d'Arte sacra di Tavarnelle in Val di Pesa",
+    "naziv_en": "Museo d'Arte sacra di Tavarnelle in Val di Pesa",
+    "osm": "node/601362111",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "L'Albergaccio di Niccolò Machiavelli",
+    "naziv_en": "L'Albergaccio di Niccolò Machiavelli",
+    "osm": "node/602271572",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pinacoteca della Certosa",
+    "naziv_en": "Pinacoteca della Certosa",
+    "osm": "node/914769618",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Semifonte",
+    "naziv_en": "Semifonte",
+    "osm": "node/918374893",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/merkatale-val-di-peza-semifonte.webp",
+     "autor": "Vignaccia76",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cappella_di_semifonte_(FI).jpg"
+    }
+   },
+   {
+    "naziv": "Museo d'arte sacra di San Francesco",
+    "naziv_en": "Museo d'arte sacra di San Francesco",
+    "osm": "node/1088111695",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 242,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Arko": {
   "en": "Arco",
@@ -37637,7 +37919,26 @@
   "kod": "hu",
   "lat": 47.931,
   "lon": 20.196,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kisnánai vár",
+    "naziv_en": "Kisnánai vár",
+    "osm": "node/1158771021",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Tardos-bérc (Vár-bérc)",
+    "naziv_en": "Tardos-bérc (Vár-bérc)",
+    "osm": "node/2974756570",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Siroki vár",
+    "naziv_en": "Siroki vár",
+    "osm": "way/166545871",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 231,
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
@@ -37646,7 +37947,8 @@
     "tekst": "Sirok is a village in Heves County, Hungary, in the Mátra mountain range, beside of the Tarna River. Kőkút is located 5.2 km southwest of the center of the village, which is an other inner area of 185 people with its own railway stop. Next to the road leading there is Sirok's own railway stop, 3.5 km from the center.",
     "izvor": "https://en.wikipedia.org/wiki/Sirok"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Tivat": {
   "en": "Tivat",
@@ -37684,7 +37986,88 @@
   "kod": "rs",
   "lat": 43.294,
   "lon": 22.007,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Niška tvrđava",
+    "naziv_en": "Niš Fortress",
+    "osm": "node/2306977248",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Izdanak loze Stare trte",
+    "naziv_en": "Burgeon of the Oldest Vine",
+    "osm": "node/14104162035",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ćele-kula",
+    "naziv_en": "Skull Tower",
+    "osm": "way/292209433",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/niska-banja-cele-kula.webp",
+     "autor": "martijnmunneke",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Skull_Tower_detail.jpg"
+    }
+   },
+   {
+    "naziv": "Narodni muzej",
+    "naziv_en": "Archaeological Hall",
+    "osm": "way/474585794",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Spomen-park Bubanj",
+    "naziv_en": "Bubanj Memorial Park",
+    "osm": "node/6788181966",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/niska-banja-spomen-park-bubanj.webp",
+     "autor": "Mikica Andrejic",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Spomen_park_Bubanj.JPG"
+    }
+   },
+   {
+    "naziv": "Medijana",
+    "naziv_en": "Mediana",
+    "osm": "way/296184228",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/niska-banja-medijana.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Medijana_mozaik.jpg"
+    }
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 488,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "niska-banja.webp",
+   "autor": "The original uploader was Intermedichbo at Serbian Wikipedia .",
+   "licenca": "CC BY 3.0 rs",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0/rs/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ni%C5%A1ka_Banja_potok.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Niška Banja is a town and one of five city municipalities which constitute the city of Niš. It is also one of the spa resorts in Serbia. It is located 9 kilometres east of Niš.",
+    "izvor": "https://en.wikipedia.org/wiki/Niška_Banja"
+   },
+   "sr": {
+    "tekst": "Niška Banja je gradsko naselje u gradskoj opštini Niška Banja na području grada Niša u Nišavskom okrugu. Niška Banja spada u II grupu najrazvijenijih banja Srbije zajedno sa Banjom Koviljačom, Bukovičkom Banjom i Mataruškom Banjom, koje, pojedinačno gledano, ostvaruju preko 100.000 noćenja godišnje, sa relativno razvijenom lečilišnom funkcijom, solidnom materijalnom bazom i povoljnim položajem.",
+    "izvor": "https://sr.wikipedia.org/wiki/Нишка_Бања"
+   }
+  }
  },
  "Cer": {
   "en": "Cer",
@@ -37692,7 +38075,46 @@
   "kod": "rs",
   "lat": 44.602,
   "lon": 19.489,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Spomen-kosturnica na Ceru",
+    "naziv_en": "Memorial Ossuary, Cer",
+    "osm": "way/715909620",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/cer-spomen-kosturnica-na-ceru.webp",
+     "autor": "Ванилица",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Spomen-kosturnica_na_Ceru_002.jpg"
+    }
+   },
+   {
+    "naziv": "Manastir Radovašnica",
+    "naziv_en": "Radovasnica Monastery",
+    "osm": "way/1560997298",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ranovizantijsko utvrđenje Konjuša",
+    "naziv_en": "Ranovizantijsko utvrdjenje Konjusa",
+    "osm": "node/8954818391",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 461,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "cer.webp",
+   "autor": "Ванилица",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Spomen-kosturnica_na_Ceru_002.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31"
  },
  "Arilje": {
   "en": "Arilje",
@@ -37700,7 +38122,43 @@
   "kod": "rs",
   "lat": 43.753,
   "lon": 20.096,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Železnički muzej uzanog koloseka Požega",
+    "naziv_en": "Zeleznicki muzej uzanog koloseka Pozega",
+    "osm": "way/1106165263",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Dragačevska pećina",
+    "naziv_en": "Dragacevska pecina",
+    "osm": "node/9557467030",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 336,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "arilje.webp",
+   "autor": "ZoranCvetkovic (http://www.srbijaplus.net/)",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Arilje-pogled-selo-6733.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Arilje is a town and municipality located in the Zlatibor District of southwestern Serbia.",
+    "izvor": "https://en.wikipedia.org/wiki/Arilje"
+   },
+   "sr": {
+    "tekst": "Arilje je gradsko naselje u Srbiji i sedište istoimene opštine u Zlatiborskom upravnom okrugu. Arilje je najpoznatije po Crkvi svetog Ahilija koju je podigao za svoju zadužbinu kralj Dragutin 1296. godine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ариље"
+   }
+  }
  },
  "Hajdukovo": {
   "en": "Hajdukovo",
@@ -37708,7 +38166,61 @@
   "kod": "rs",
   "lat": 46.103,
   "lon": 19.853,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Crkvine",
+    "naziv_en": "Árpád-era church ruins and cemetery in Kishorgos",
+    "osm": "way/1067174966",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Žabina humka",
+    "naziv_en": "Zabina humka",
+    "osm": "node/8973972062",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ciglana Male Pijace",
+    "naziv_en": "Male Pijace brickyard",
+    "osm": "way/967826539",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Bela humka",
+    "naziv_en": "Bela humka",
+    "osm": "node/9865648916",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Vaškapu",
+    "naziv_en": "Vaskapu",
+    "osm": "way/360924179",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 99,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "hajdukovo.webp",
+   "autor": "No machine-readable author provided. Luftburger~commonswiki assumed (b",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Hajduj1.jpg",
+   "w": 640,
+   "h": 480
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Hajdukovo is a village located in the administrative area of the City of Subotica, in the North Bačka District, Vojvodina, Serbia.",
+    "izvor": "https://en.wikipedia.org/wiki/Hajdukovo"
+   },
+   "sr": {
+    "tekst": "Hajdukovo je naselje u gradu Subotici, u Severnobačkom okrugu, u Srbiji. Jezgro regije je jezero Ludaš, a samo naselje leži na njegovoj severnoj obali. Hajdukovu pripada i seoce Nosa sa istoka, a obližnji salaški šorevi Čurgo i Ludaški šor se nalaze zapadno od naselja, na zapadnoj obali jezera. Na ovom području sva naseljena mesta leže oko jezera, ukljućujući i Šupljak na jugu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хајдуково"
+   }
+  }
  },
  "Mon Sen Mišel": {
   "en": "Mont-Saint-Michel",
@@ -37716,7 +38228,74 @@
   "kod": "fr",
   "lat": 48.636,
   "lon": -1.511,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Mont Saint-Michel",
+    "naziv_en": "Mont Saint-Michel",
+    "osm": "way/211285890",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/mon-sen-misel-mont-saint-michel.webp",
+     "autor": "Amaustan",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_vu_du_ciel.jpg"
+    }
+   },
+   {
+    "naziv": "Musée Maritime",
+    "naziv_en": "Musée Maritime",
+    "osm": "node/9932144762",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Logis Tiphaine-de-Raguenel",
+    "naziv_en": "Logis Tiphaine-de-Raguenel",
+    "osm": "way/41665649",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "La Roche Longue",
+    "naziv_en": "La Roche Longue",
+    "osm": "node/2955847249",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ecomusée de la Baie du Mont-Saint-Michel",
+    "naziv_en": "Ecomusée de la Baie du Mont-Saint-Michel",
+    "osm": "node/3626846340",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Prieuré d'Ardevon",
+    "naziv_en": "Prieuré d'Ardevon",
+    "osm": "way/96737911",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 6,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "mon-sen-misel.webp",
+   "autor": "Amaustan",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_vu_du_ciel.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Mont-Saint-Michel is a tidal island and mainland commune in Normandy, France. The island lies approximately one kilometre off France's north-western coast, at the mouth of the Couesnon River near Avranches and is 7 hectares in area. The mainland part of the commune is 393 hectares in area so that the total surface of the commune is 400 hectares.",
+    "izvor": "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+   },
+   "sr": {
+    "tekst": "Mon Sen Mišel je stenovito ostrvo u kanalu Lamanš na ušću reke Kesnon, oko kilometar udaljeno od obale Normandije. Nalazi se u blizini grada Avranš i granice Bretanje u departmanu Donja Normandija. Ostrvo je čuveno po svom benediktinskom manastiru, koji dominira ovim ostrvom površine 55.000 m². Ova utvrđena opatija je jedan od najboljih primera francuske srednjovekovne arhitekture.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мон_Сен_Мишел"
+   }
+  }
  },
  "Avinjon": {
   "en": "Avignon",
@@ -37724,7 +38303,74 @@
   "kod": "fr",
   "lat": 43.949,
   "lon": 4.806,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Palais des Papes",
+    "naziv_en": "Popes' Palace",
+    "osm": "relation/1253164",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pont Saint-Bénezet",
+    "naziv_en": "Pont Saint-Bénezet",
+    "osm": "way/1480626122",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/avinjon-pont-saint-benezet.webp",
+     "autor": "Henk Monster",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%22Sur_le_Pont_d%27Avignon_on_y_danse%22_is_the_famous_song,_but_now_we_see_only_many_tourist_just_standing_there_-_panoramio.jpg"
+    }
+   },
+   {
+    "naziv": "Place de l'Horloge",
+    "naziv_en": "Place de l'Horloge",
+    "osm": "relation/8516861",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée Lapidaire",
+    "naziv_en": "Musée Lapidaire",
+    "osm": "way/83784740",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château de Fargues",
+    "naziv_en": "Château de Fargues",
+    "osm": "relation/1390125",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée du Petit Palais",
+    "naziv_en": "Musée du Petit Palais",
+    "osm": "node/309712990",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 24,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "avinjon.webp",
+   "autor": "OT Avignon",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_2_JP_Campomar.jpg",
+   "w": 1200,
+   "h": 782
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Avignon is the prefecture of the Vaucluse department in the Provence-Alpes-Côte d'Azur region of southern France. Between 1309 and 1377, during the Avignon Papacy, seven successive popes resided in Avignon and in 1348 Pope Clement VI bought the town from Joanna I of Naples. Papal control persisted until 1791 when during the French Revolution it became part of France.",
+    "izvor": "https://en.wikipedia.org/wiki/Avignon"
+   },
+   "sr": {
+    "tekst": "Avinjon grad je u Provansi u južnoj Francuskoj na istočnoj obali reke Rone. Administrativno je sedište departmana Vokliz. Na drugoj obali Rone se nalazi grad Vilnev le Avinjon u departmanu Gar. Stari grad Avinjon sa srednjovekovnim kućama okružen je gradskim zidinama. Stari grad sa gotičkom Papskom palatom iz 14. veka i mostom Svetog Benezea iz 12. veka je pod zaštitom UNESKO-a.",
+    "izvor": "https://sr.wikipedia.org/wiki/Авињон"
+   }
+  }
  },
  "Tur": {
   "en": "Tours",
@@ -37732,7 +38378,29 @@
   "kod": "fr",
   "lat": 47.394,
   "lon": 0.685,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 52,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "tur.webp",
+   "autor": "Jules78120",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Tram_et_h%C3%B4tel_de_ville_de_Tours.JPG",
+   "w": 1200,
+   "h": 821
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tours is the largest city in the region of Centre-Val de Loire, France. It is the prefecture of the department of Indre-et-Loire. Tours sits on the lower reaches of the Loire, between Orléans and the Atlantic coast. Formerly named Caesarodunum by its founder, Roman Emperor Augustus, it possesses one of the largest amphitheaters of the Roman Empire, the Tours Amphitheatre.",
+    "izvor": "https://en.wikipedia.org/wiki/Tours"
+   },
+   "sr": {
+    "tekst": "Tur grad je u centralnoj Francuskoj u regionu Centar, u departmanu Endr i Loara. Centar je francuske istorijske regije Turena. Tur je najveći grad u regionu Centar, ali nije administrativno središte regiona, već je to drugi po veličini grad Orlean. Smešten je na donjem toku reke Loare, između Orleana i atlantske obale. Na jugu grada protiče reka Šer.",
+    "izvor": "https://sr.wikipedia.org/wiki/Тур_(град)"
+   }
+  }
  },
  "Kolmar": {
   "en": "Colmar",
@@ -37740,7 +38408,29 @@
   "kod": "fr",
   "lat": 48.079,
   "lon": 7.358,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 188,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kolmar.webp",
+   "autor": "--sinava-- from Berlin",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:View_of_%C3%89glise_Saint-Martin_(43833049001).jpg",
+   "w": 1200,
+   "h": 860
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Colmar is a city and commune in the Haut-Rhin department and Alsace region of north-eastern France. The third-largest commune in Alsace, it is the seat of the prefecture of the Haut-Rhin department and of the subprefecture of the Colmar-Ribeauvillé arrondissement. Colmar was first mentioned in the 9th century and grew into an important medieval trading town within the Holy Roman Empire.",
+    "izvor": "https://en.wikipedia.org/wiki/Colmar"
+   },
+   "sr": {
+    "tekst": "Kolmar grad je u severoistočnoj Francuskoj u regionu Alzas, u departmanu Gornja Rajna. Kolmar se nalazi u relativno ravnom području gde se rečica Lauh uliva u reku Il, oko 20 kilometara zapadno od Rajne, na istočnim padinama Vogeza. To je približno sredokraća puta od Bazela do Strazbura. Grad je poznat po sunčanoj i sušnoj mikroklimi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Колмар"
+   }
+  }
  },
  "Sen Žil Kroa de Vi": {
   "en": "Saint-Gilles-Croix-de-Vie",
@@ -37748,7 +38438,25 @@
   "kod": "fr",
   "lat": 46.697,
   "lon": -1.945,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 3,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sen-zil-kroa-de-vi.webp",
+   "autor": "Splashview",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:St_gilles.jpg",
+   "w": 1200,
+   "h": 699
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Saint-Gilles-Croix-de-Vie is a commune in the Vendée department, region of Pays de la Loire, western France. It is situated on the Côte de Lumière. The community originated in 1967 from the unification of two communities on either side of the estuary of the river the Vie, Saint-Gilles-sur-Vie and Croix-de-Vie.",
+    "izvor": "https://en.wikipedia.org/wiki/Saint-Gilles-Croix-de-Vie"
+   }
+  }
  },
  "Mazan": {
   "en": "Mazan",
@@ -37756,6 +38464,24 @@
   "kod": "fr",
   "lat": 44.056,
   "lon": 5.127,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 152,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "mazan.webp",
+   "autor": "Véronique PAGNIER",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Mazan_-_ND_de_Pareloup.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Mazan is a commune in the Vaucluse department in the Provence-Alpes-Côte d'Azur region in southeastern France.",
+    "izvor": "https://en.wikipedia.org/wiki/Mazan"
+   }
+  }
  }
 }
