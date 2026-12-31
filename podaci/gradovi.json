@@ -14873,7 +14873,86 @@
   "kod": "gb",
   "lat": 55.95,
   "lon": -3.19,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Edinburški zamak",
+    "naziv_en": "Edinburgh Castle",
+    "osm": "way/4301292",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/edinburg-edinburski-zamak.webp",
+     "autor": "瑞丽江的河水",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_-_aerial_-_2025-04-19_01_(cropped).jpg"
+    }
+   },
+   {
+    "naziv": "HMY Britannia",
+    "naziv_en": "HMY Britannia",
+    "osm": "way/99889822",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/edinburg-hmy-britannia.webp",
+     "autor": "Ben Salter from Wales",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Farewell_Brittania_(1453882710)_(3).jpg"
+    }
+   },
+   {
+    "naziv": "Craigmillar Castle",
+    "naziv_en": "Craigmillar Castle",
+    "osm": "way/61161239",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/edinburg-craigmillar-castle.webp",
+     "autor": "Photograph by Stuart Yeates , from en:Flickr",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Craigmillar_Castle.jpg"
+    }
+   },
+   {
+    "naziv": "St Giles' Cathedral",
+    "naziv_en": "St Giles' Cathedral",
+    "osm": "way/42407060",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/edinburg-st-giles-cathedral.webp",
+     "autor": "Carlos Delgado",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:St_Giles_Cathedral_-_01.jpg"
+    }
+   },
+   {
+    "naziv": "National Museum of Scotland",
+    "naziv_en": "National Museum of Scotland",
+    "osm": "way/1593033376",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/edinburg-national-museum-of-scotland.webp",
+     "autor": "No machine-readable author provided. Maccoinnich~commonswiki",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Museum_of_Scotland.jpg"
+    }
+   },
+   {
+    "naziv": "The Scottish Parliament",
+    "naziv_en": "The Scottish Parliament",
+    "osm": "relation/4599",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/edinburg-the-scottish-parliament.webp",
+     "autor": "Colin",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Scottish_Parliament_Debating_Chamber_3.jpg"
+    }
+   }
+  ],
   "visina": 86,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -14895,7 +14974,8 @@
     "tekst": "Edinburg je grad u Ujedinjenom Kraljevstvu i glavni je grad Škotske. Smešten je u Lotijan dolini, na južnoj obali reke Fert ov Fort. Edinburg je prestonica Škotske još od 1437. i sedište je škotske samoupravne vlade. On je takođe i centar Generalne skupštine škotskih crkava i dom nacionalnih ustanova, kao što su Nacionalni muzej Škotske, Nacionalna biblioteka i Nacionalna galerija Škotske.",
     "izvor": "https://sr.wikipedia.org/wiki/Единбург"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Brizbejn": {
   "en": "Brisbane",
@@ -26818,7 +26898,44 @@
   "kod": "at",
   "lat": 46.688,
   "lon": 15.987,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Grad Gornja Radgona",
+    "naziv_en": "Gornja Radgona Castle",
+    "osm": "relation/1933952",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Burgruine Klöch",
+    "naziv_en": "Burgruine Klöch",
+    "osm": "node/924132185",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Weinbaumuseum",
+    "naziv_en": "Weinbaumuseum",
+    "osm": "node/924199040",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Hl. Franz von Assisi",
+    "naziv_en": "Hl. Franz von Assisi",
+    "osm": "node/1504236631",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Stadtmuseum Bad Radkersburg (ehemals Zeughaus)",
+    "naziv_en": "Stadtmuseum Bad Radkersburg (ehemals Zeughaus)",
+    "osm": "way/127756426",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kulturhof-Johannes-Aquila",
+    "naziv_en": "Kulturhof-Johannes-Aquila",
+    "osm": "way/127817854",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 211,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -26840,7 +26957,8 @@
     "tekst": "Bad Radkersburg grad je u Austriji, smešten u jugoistočnom delu države. Značajan je grad u pokrajini Štajerskoj, kao sedište istoimenog okruga Radkersburg. Bad Radkersburg je poznata banja u Štajerskoj. Istovremeno je grad najosunčanije mesto u celoj Austriji.",
     "izvor": "https://sr.wikipedia.org/wiki/Бад_Радкерсбург"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Mandarfen": {
   "en": "Mandarfen",
@@ -27122,7 +27240,51 @@
   "kod": "ch",
   "lat": 47.137,
   "lon": 7.247,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Pasquart",
+    "naziv_en": "Pasquart Kunsthaus",
+    "osm": "node/4358946504",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Taubenlochschlucht",
+    "naziv_en": "Taubenlochschlucht",
+    "osm": "node/5471565412",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "NMB Neues Museum Biel / NMB Nouveau Musée Bienne",
+    "naziv_en": "NMB Neues Museum Biel / NMB Nouveau Musée Bienne",
+    "osm": "node/7056606110",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kloster Gottstatt",
+    "naziv_en": "Monastery Gottstatt",
+    "osm": "way/757716299",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/bil-kloster-gottstatt.webp",
+     "autor": "Hjschlunegger",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kloster_Gottstatt.JPG"
+    }
+   },
+   {
+    "naziv": "Burg/Bourg",
+    "naziv_en": "Burg/Bourg",
+    "osm": "relation/1849763",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Cité du Temps / Omega Museum",
+    "naziv_en": "Cité du Temps / Omega Museum",
+    "osm": "node/5109096088",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 437,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -27135,7 +27297,8 @@
     "tekst": "Bil/Bjen je deseti po veličini grad u Švajcarskoj. Bil/Bjen je drugi po veličini grad u okviru Kantona Bern.",
     "izvor": "https://sr.wikipedia.org/wiki/Бил/Бјен"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Sankt Galen": {
   "en": "St. Gallen",
@@ -34680,7 +34843,14 @@
   "kod": "tr",
   "lat": 38.67,
   "lon": 26.758,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Beş Kapılar Kalesi",
+    "naziv_en": "Five Gates",
+    "osm": "relation/15582854",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 25,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -34698,7 +34868,8 @@
     "tekst": "Foça is a municipality and district of İzmir Province, Turkey. The town of Foça is situated at about 69 km northwest of İzmir's city center on the Aegean coast. The district has a settlement and former municipality named Yenifoça, also along the Aegean Sea shore and at a distance of 20 km from Foça proper. For this reason, Foça itself is locally often called as Eskifoça in daily parlance.",
     "izvor": "https://en.wikipedia.org/wiki/Foça"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Bursa": {
   "en": "Bursa",
@@ -37463,7 +37634,33 @@
   "kod": "it",
   "lat": 46.161,
   "lon": 10.765,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Museo delle guide",
+    "naziv_en": "Museo delle guide",
+    "osm": "node/335605379",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Cascate Nardis",
+    "naziv_en": "Cascate Nardis",
+    "osm": "node/2536387433",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/pincolo-cascate-nardis.webp",
+     "autor": "User:AlchemyGarlet",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ho_scattato_questa_foto_il_7-7-2013_2013-09-08_11-49.jpg"
+    }
+   },
+   {
+    "naziv": "Museo del Vetro",
+    "naziv_en": "Museo del Vetro",
+    "osm": "way/87534211",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 844,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -37485,7 +37682,8 @@
     "tekst": "Pincolo je naselje u Italiji u okrugu Trento, regionu Trentino-Južni Tirol. Naselje se nalazi na nadmorskoj visini od 778 m.",
     "izvor": "https://sr.wikipedia.org/wiki/Пинцоло_(Тренто)"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Val Gardena": {
   "en": "Val Gardena",
@@ -38635,7 +38833,51 @@
   "kod": "fr",
   "lat": 43.493,
   "lon": -1.475,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Rocher de la Vierge",
+    "naziv_en": "Rocher de la Vierge",
+    "osm": "node/4301924529",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château-Neuf",
+    "naziv_en": "Château-Neuf",
+    "osm": "node/706302358",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château-Vieux",
+    "naziv_en": "Château-Vieux",
+    "osm": "relation/1128608",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée Basque et de l'histoire de Bayonne",
+    "naziv_en": "Musée Basque et de l'histoire de Bayonne",
+    "osm": "node/631661850",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château Lota",
+    "naziv_en": "Château Lota",
+    "osm": "way/74932800",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée Bonnat-Helleu",
+    "naziv_en": "Musée Bonnat-Helleu",
+    "osm": "way/1338023080",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/bajon-musee-bonnat-helleu.webp",
+     "autor": "Jvillafruela",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Bonnat-Helleu_2014-09-02.jpg"
+    }
+   }
+  ],
   "visina": 10,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -38657,7 +38899,8 @@
     "tekst": "Bajon grad je na krajnjem jugozapadu Francuske u regionu Nova Akvitanija. Administrativno pripada departmanu Atlantski Pirineji. Područje oko Bajona se smatra francuskim delom Baskije. Kroz Bajona se spajaju reke Adur i Niv. Mesto Bajon je poznato po bajonetima.",
     "izvor": "https://sr.wikipedia.org/wiki/Бајон_(Атлантски_Пиринеји)"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Le Sabl d’Olon": {
   "en": "Les Sables-d'Olonne",
@@ -39715,7 +39958,38 @@
   "kod": "si",
   "lat": 46.224,
   "lon": 14.172,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Spomenik dražgoške bitke",
+    "naziv_en": "Spomenik dražgoške bitke",
+    "osm": "way/311089716",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Plavž",
+    "naziv_en": "Plavž",
+    "osm": "way/383967358",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pusti grad",
+    "naziv_en": "Pusti grad",
+    "osm": "way/483232334",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Starološki grad",
+    "naziv_en": "Starološki grad",
+    "osm": "way/943475761",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Vešterski mlin",
+    "naziv_en": "Vešterski mlin",
+    "osm": "way/1023029667",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 496,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -39737,7 +40011,8 @@
     "tekst": "Železniki je gradić i upravno središte istoimene opštine Železniki, koja pripada Gorenjskoj regiji u Sloveniji.",
     "izvor": "https://sr.wikipedia.org/wiki/Железники"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Molsem": {
   "en": "Molsheim",
@@ -39887,7 +40162,51 @@
   "kod": "fr",
   "lat": 45.07,
   "lon": 5.551,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Fontaine Ardente",
+    "naziv_en": "Fontaine Ardente",
+    "osm": "node/748776326",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Le Pieu",
+    "naziv_en": "Le Pieu",
+    "osm": "node/1390589507",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Moucherotte",
+    "naziv_en": "Moucherotte",
+    "osm": "node/1508804918",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/vilar-de-lans-moucherotte.webp",
+     "autor": "No machine-readable author provided. Gemini1980 assumed (bas",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Moucherotte.JPG"
+    }
+   },
+   {
+    "naziv": "Montagne de Grand Rochefort",
+    "naziv_en": "Montagne de Grand Rochefort",
+    "osm": "node/5837757169",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Maison du Patrimoine",
+    "naziv_en": "Maison du Patrimoine",
+    "osm": "way/54051565",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château de Montolivet",
+    "naziv_en": "Château de Montolivet",
+    "osm": "way/71150030",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 1042,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -39905,7 +40224,8 @@
     "tekst": "Villard-de-Lans is a commune in the Isère department of the Auvergne-Rhône-Alpes region in southeastern France. The town is also situated in the Vercors Massif. It was the administrative centre of the eponymous canton until the departmental elections of 2015. After the elections, Villard-de-Lans and the communes of its former canton were all incorporated into the new canton of Fontaine-Vercors.",
     "izvor": "https://en.wikipedia.org/wiki/Villard-de-Lans"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Blaj": {
   "en": "Blaye",
