@@ -43,6 +43,11 @@
 # Evropa, prvi krug
 - {naziv: "Maraton u Staroj Zagori", naziv_en: "Stara Zagora Marathon", grad: Stara Zagora, drzava: bg, mesec: "krajem marta 2027.", mesec_en: "in late March 2027", do: 2027-03-31}
 - {naziv: "Polumaraton u Sofiji", naziv_en: "Sofia Half Marathon", grad: Sofija, drzava: bg, mesec: "početkom aprila 2027.", mesec_en: "in early April 2027", do: 2027-04-30}
-- {naziv: "Istarski maraton", naziv_en: "Istrian Marathon", grad: Kopar, drzava: si, mesec: "u aprilu 2027.", mesec_en: "in April 2027", do: 2027-04-30}
 - {naziv: "Maraton Božole", naziv_en: "Beaujolais Marathon", grad: Vilfranš, drzava: fr, mesec: "u novembru 2027.", mesec_en: "in November 2027", do: 2027-11-30}
 - {naziv: "Maraton u La Rošelu", naziv_en: "La Rochelle Marathon", grad: La Rošel, drzava: fr, mesec: "krajem novembra 2027.", mesec_en: "in late November 2027", do: 2027-11-30}
+# Evropa, drugi krug
+- {naziv: "Maraton u Tirani", naziv_en: "Tirana Marathon", grad: Tirana, drzava: al, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
+- {naziv: "Novomeški polumaraton", naziv_en: "Novo Mesto Half Marathon", grad: Novo Mesto, drzava: si, mesec: "početkom oktobra 2027.", mesec_en: "in early October 2027", do: 2027-10-31}
+- {naziv: "Gradski polumaraton u Kopenhagenu", naziv_en: "Royal Copenhagen City Half", grad: Kopenhagen, drzava: dk, mesec: "u aprilu 2027.", mesec_en: "in April 2027", do: 2027-04-30}
+- {naziv: "Polumaraton u Orhusu", naziv_en: "Aarhus City Half Marathon", grad: Orhus, drzava: dk, mesec: "sredinom juna 2027.", mesec_en: "in mid-June 2027", do: 2027-06-30}
+- {naziv: "Polumaraton u Olborgu", naziv_en: "Aalborg Half Marathon", grad: Olborg, drzava: dk, mesec: "početkom maja 2027.", mesec_en: "in early May 2027", do: 2027-05-31}

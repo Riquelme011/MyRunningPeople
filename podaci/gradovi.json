@@ -26973,5 +26973,885 @@
     "izvor": "https://sr.wikipedia.org/wiki/Бовец"
    }
   }
+ },
+ "Sežana": {
+  "en": "Sežana",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 45.709,
+  "lon": 13.873,
+  "znamenitosti": [
+   {
+    "naziv": "Ergela Lipica",
+    "naziv_en": "Lipica Stud Farm"
+   },
+   {
+    "naziv": "Škocjanske jame",
+    "naziv_en": "Škocjan Caves"
+   }
+  ]
+ },
+ "Ormož": {
+  "en": "Ormož",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.411,
+  "lon": 16.154,
+  "znamenitosti": []
+ },
+ "Izola": {
+  "en": "Izola",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 45.537,
+  "lon": 13.661,
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad i luka",
+    "naziv_en": "Izola Old Town"
+   }
+  ]
+ },
+ "Celje": {
+  "en": "Celje",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.236,
+  "lon": 15.268,
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad Celje",
+    "naziv_en": "Celje Castle"
+   },
+   {
+    "naziv": "Šmartinsko jezero",
+    "naziv_en": "Lake Šmartno"
+   }
+  ]
+ },
+ "Markovci": {
+  "en": "Markovci",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.393,
+  "lon": 15.935,
+  "znamenitosti": []
+ },
+ "Maribor": {
+  "en": "Maribor",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.557,
+  "lon": 15.646,
+  "znamenitosti": [
+   {
+    "naziv": "Stara trta, najstarija loza na svetu",
+    "naziv_en": "Old Vine House"
+   },
+   {
+    "naziv": "Lent",
+    "naziv_en": "Lent"
+   },
+   {
+    "naziv": "Pohorje",
+    "naziv_en": "Pohorje"
+   }
+  ]
+ },
+ "Mozirje": {
+  "en": "Mozirje",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.339,
+  "lon": 14.963,
+  "znamenitosti": []
+ },
+ "Radovljica": {
+  "en": "Radovljica",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.344,
+  "lon": 14.175,
+  "znamenitosti": [
+   {
+    "naziv": "Stari trg",
+    "naziv_en": "Linhart Square"
+   },
+   {
+    "naziv": "Muzej pčelarstva",
+    "naziv_en": "Museum of Apiculture"
+   }
+  ]
+ },
+ "Kranjska Gora": {
+  "en": "Kranjska Gora",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.485,
+  "lon": 13.786,
+  "znamenitosti": [
+   {
+    "naziv": "Jezero Jasna",
+    "naziv_en": "Lake Jasna"
+   },
+   {
+    "naziv": "Planica, skakaonice",
+    "naziv_en": "Planica Nordic Centre"
+   }
+  ]
+ },
+ "Postojna": {
+  "en": "Postojna",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 45.775,
+  "lon": 14.214,
+  "znamenitosti": [
+   {
+    "naziv": "Postojnska jama",
+    "naziv_en": "Postojna Cave"
+   },
+   {
+    "naziv": "Predjamski grad",
+    "naziv_en": "Predjama Castle"
+   }
+  ]
+ },
+ "Škofja Loka": {
+  "en": "Škofja Loka",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.166,
+  "lon": 14.307,
+  "znamenitosti": [
+   {
+    "naziv": "Loški zamak",
+    "naziv_en": "Škofja Loka Castle"
+   }
+  ]
+ },
+ "Bohinj": {
+  "en": "Bohinj",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.279,
+  "lon": 13.886,
+  "znamenitosti": [
+   {
+    "naziv": "Bohinjsko jezero",
+    "naziv_en": "Lake Bohinj"
+   },
+   {
+    "naziv": "Slap Savica",
+    "naziv_en": "Savica Waterfall"
+   }
+  ]
+ },
+ "Slovenske Konjice": {
+  "en": "Slovenske Konjice",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.337,
+  "lon": 15.426,
+  "znamenitosti": []
+ },
+ "Portorož": {
+  "en": "Portorož",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 45.514,
+  "lon": 13.592,
+  "znamenitosti": [
+   {
+    "naziv": "Sečoveljske solane",
+    "naziv_en": "Sečovlje Saltpans"
+   },
+   {
+    "naziv": "Piran, Tartinijev trg",
+    "naziv_en": "Tartini Square Piran"
+   }
+  ]
+ },
+ "Senožeče": {
+  "en": "Senožeče",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 45.72,
+  "lon": 14.042,
+  "znamenitosti": []
+ },
+ "Vipava": {
+  "en": "Vipava",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 45.846,
+  "lon": 13.963,
+  "znamenitosti": []
+ },
+ "Tolmin": {
+  "en": "Tolmin",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.183,
+  "lon": 13.733,
+  "znamenitosti": [
+   {
+    "naziv": "Tolminska korita",
+    "naziv_en": "Tolmin Gorges"
+   }
+  ]
+ },
+ "Podbrdo": {
+  "en": "Podbrdo",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.212,
+  "lon": 13.972,
+  "znamenitosti": []
+ },
+ "Črna na Koroškem": {
+  "en": "Črna na Koroškem",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.47,
+  "lon": 14.85,
+  "znamenitosti": []
+ },
+ "Mojstrana": {
+  "en": "Mojstrana",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.461,
+  "lon": 13.939,
+  "znamenitosti": []
+ },
+ "Velika planina": {
+  "en": "Velika Planina",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.297,
+  "lon": 14.637,
+  "znamenitosti": [
+   {
+    "naziv": "Pastirsko naselje",
+    "naziv_en": "Velika Planina Herdsmen's Settlement"
+   }
+  ]
+ },
+ "Ribnica": {
+  "en": "Ribnica",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 45.739,
+  "lon": 14.727,
+  "znamenitosti": []
+ },
+ "Majšperk": {
+  "en": "Majšperk",
+  "drzava": "Slovenija",
+  "kod": "si",
+  "lat": 46.352,
+  "lon": 15.734,
+  "znamenitosti": []
+ },
+ "Plovdiv": {
+  "en": "Plovdiv",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 42.144,
+  "lon": 24.749,
+  "znamenitosti": [
+   {
+    "naziv": "Antičko pozorište",
+    "naziv_en": "Ancient Theatre of Plovdiv"
+   },
+   {
+    "naziv": "Stari grad",
+    "naziv_en": "Plovdiv Old Town"
+   },
+   {
+    "naziv": "Četvrt Kapana",
+    "naziv_en": "Kapana District"
+   }
+  ]
+ },
+ "Bilka": {
+  "en": "Bilka",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 42.905,
+  "lon": 27.558,
+  "znamenitosti": []
+ },
+ "Momčilgrad": {
+  "en": "Momchilgrad",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 41.528,
+  "lon": 25.411,
+  "znamenitosti": []
+ },
+ "Trjavna": {
+  "en": "Tryavna",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 42.867,
+  "lon": 25.491,
+  "znamenitosti": []
+ },
+ "Bansko": {
+  "en": "Bansko",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 41.838,
+  "lon": 23.488,
+  "znamenitosti": [
+   {
+    "naziv": "Crkva Svete Trojice",
+    "naziv_en": "Holy Trinity Church"
+   }
+  ]
+ },
+ "Taža": {
+  "en": "Tazha",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 42.65,
+  "lon": 25.07,
+  "znamenitosti": []
+ },
+ "Kazanlak": {
+  "en": "Kazanlak",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 42.619,
+  "lon": 25.393,
+  "znamenitosti": [
+   {
+    "naziv": "Tračka grobnica",
+    "naziv_en": "Thracian Tomb of Kazanlak"
+   },
+   {
+    "naziv": "Muzej ruže",
+    "naziv_en": "Museum of the Rose"
+   }
+  ]
+ },
+ "Pamporovo": {
+  "en": "Pamporovo",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 41.656,
+  "lon": 24.69,
+  "znamenitosti": []
+ },
+ "Vraca": {
+  "en": "Vratsa",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 43.21,
+  "lon": 23.553,
+  "znamenitosti": [
+   {
+    "naziv": "Vracata",
+    "naziv_en": "Vratsata"
+   }
+  ]
+ },
+ "Buhovo": {
+  "en": "Buhovo",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 42.767,
+  "lon": 23.567,
+  "znamenitosti": []
+ },
+ "Montana": {
+  "en": "Montana",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 43.408,
+  "lon": 23.226,
+  "znamenitosti": []
+ },
+ "Ruse": {
+  "en": "Ruse",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 43.849,
+  "lon": 25.954,
+  "znamenitosti": [
+   {
+    "naziv": "Trg slobode",
+    "naziv_en": "Freedom Square"
+   }
+  ]
+ },
+ "Milanovo": {
+  "en": "Milanovo",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 43.117,
+  "lon": 23.393,
+  "znamenitosti": []
+ },
+ "Dragovištica": {
+  "en": "Dragovishtitsa",
+  "drzava": "Bugarska",
+  "kod": "bg",
+  "lat": 42.82,
+  "lon": 23.11,
+  "znamenitosti": []
+ },
+ "Ohrid": {
+  "en": "Ohrid",
+  "drzava": "Severna Makedonija",
+  "kod": "mk",
+  "lat": 41.117,
+  "lon": 20.802,
+  "znamenitosti": [
+   {
+    "naziv": "Crkva Svetog Jovana Kaneo",
+    "naziv_en": "Church of St. John at Kaneo"
+   },
+   {
+    "naziv": "Samuilova tvrđava",
+    "naziv_en": "Samuel's Fortress"
+   },
+   {
+    "naziv": "Manastir Svetog Nauma",
+    "naziv_en": "Monastery of Saint Naum"
+   }
+  ]
+ },
+ "Bitolj": {
+  "en": "Bitola",
+  "drzava": "Severna Makedonija",
+  "kod": "mk",
+  "lat": 41.031,
+  "lon": 21.335,
+  "znamenitosti": [
+   {
+    "naziv": "Širok sokak",
+    "naziv_en": "Shirok Sokak"
+   },
+   {
+    "naziv": "Heraklea Linkestis",
+    "naziv_en": "Heraclea Lyncestis"
+   }
+  ]
+ },
+ "Popova Šapka": {
+  "en": "Popova Shapka",
+  "drzava": "Severna Makedonija",
+  "kod": "mk",
+  "lat": 42.013,
+  "lon": 20.883,
+  "znamenitosti": []
+ },
+ "Gent": {
+  "en": "Ghent",
+  "drzava": "Belgija",
+  "kod": "be",
+  "lat": 51.054,
+  "lon": 3.725,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Gravensten",
+    "naziv_en": "Gravensteen"
+   },
+   {
+    "naziv": "Katedrala Svetog Bava",
+    "naziv_en": "St Bavo's Cathedral"
+   }
+  ]
+ },
+ "Vize": {
+  "en": "Visé",
+  "drzava": "Belgija",
+  "kod": "be",
+  "lat": 50.736,
+  "lon": 5.698,
+  "znamenitosti": []
+ },
+ "Diksmujde": {
+  "en": "Diksmuide",
+  "drzava": "Belgija",
+  "kod": "be",
+  "lat": 51.033,
+  "lon": 2.864,
+  "znamenitosti": []
+ },
+ "Torhaut": {
+  "en": "Torhout",
+  "drzava": "Belgija",
+  "kod": "be",
+  "lat": 51.066,
+  "lon": 3.1,
+  "znamenitosti": []
+ },
+ "Nivport": {
+  "en": "Nieuwpoort",
+  "drzava": "Belgija",
+  "kod": "be",
+  "lat": 51.13,
+  "lon": 2.751,
+  "znamenitosti": []
+ },
+ "Briž": {
+  "en": "Bruges",
+  "drzava": "Belgija",
+  "kod": "be",
+  "lat": 51.209,
+  "lon": 3.225,
+  "znamenitosti": [
+   {
+    "naziv": "Zvonik",
+    "naziv_en": "Belfry of Bruges"
+   },
+   {
+    "naziv": "Trg Markt",
+    "naziv_en": "Markt"
+   },
+   {
+    "naziv": "Jezero ljubavi",
+    "naziv_en": "Minnewater"
+   }
+  ]
+ },
+ "Genk": {
+  "en": "Genk",
+  "drzava": "Belgija",
+  "kod": "be",
+  "lat": 50.965,
+  "lon": 5.501,
+  "znamenitosti": []
+ },
+ "Leken": {
+  "en": "Løkken",
+  "drzava": "Danska",
+  "kod": "dk",
+  "lat": 57.37,
+  "lon": 9.715,
+  "znamenitosti": []
+ },
+ "Orhus": {
+  "en": "Aarhus",
+  "drzava": "Danska",
+  "kod": "dk",
+  "lat": 56.157,
+  "lon": 10.211,
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad, muzej na otvorenom",
+    "naziv_en": "Den Gamle By"
+   },
+   {
+    "naziv": "Muzej ARoS",
+    "naziv_en": "ARoS Aarhus Art Museum"
+   }
+  ]
+ },
+ "Geteborg": {
+  "en": "Gothenburg",
+  "drzava": "Švedska",
+  "kod": "se",
+  "lat": 57.709,
+  "lon": 11.975,
+  "znamenitosti": [
+   {
+    "naziv": "Zabavni park Liseberg",
+    "naziv_en": "Liseberg"
+   },
+   {
+    "naziv": "Park Slotskogen",
+    "naziv_en": "Slottsskogen"
+   },
+   {
+    "naziv": "Četvrt Haga",
+    "naziv_en": "Haga"
+   }
+  ]
+ },
+ "Karlshamn": {
+  "en": "Karlshamn",
+  "drzava": "Švedska",
+  "kod": "se",
+  "lat": 56.171,
+  "lon": 14.863,
+  "znamenitosti": []
+ },
+ "Jenčeping": {
+  "en": "Jönköping",
+  "drzava": "Švedska",
+  "kod": "se",
+  "lat": 57.782,
+  "lon": 14.162,
+  "znamenitosti": []
+ },
+ "Helsingborg": {
+  "en": "Helsingborg",
+  "drzava": "Švedska",
+  "kod": "se",
+  "lat": 56.047,
+  "lon": 12.695,
+  "znamenitosti": [
+   {
+    "naziv": "Kula Černan",
+    "naziv_en": "Kärnan"
+   }
+  ]
+ },
+ "Selen": {
+  "en": "Sälen",
+  "drzava": "Švedska",
+  "kod": "se",
+  "lat": 61.157,
+  "lon": 13.264,
+  "znamenitosti": []
+ },
+ "Lidinge": {
+  "en": "Lidingö",
+  "drzava": "Švedska",
+  "kod": "se",
+  "lat": 59.363,
+  "lon": 18.135,
+  "znamenitosti": []
+ },
+ "Gol": {
+  "en": "Gol",
+  "drzava": "Norveška",
+  "kod": "no",
+  "lat": 60.702,
+  "lon": 8.946,
+  "znamenitosti": []
+ },
+ "Holmestrand": {
+  "en": "Holmestrand",
+  "drzava": "Norveška",
+  "kod": "no",
+  "lat": 59.489,
+  "lon": 10.316,
+  "znamenitosti": []
+ },
+ "Longjirbijen": {
+  "en": "Longyearbyen",
+  "drzava": "Norveška",
+  "kod": "no",
+  "lat": 78.223,
+  "lon": 15.647,
+  "znamenitosti": [
+   {
+    "naziv": "Muzej Svalbarda",
+    "naziv_en": "Svalbard Museum"
+   }
+  ]
+ },
+ "Sandnes": {
+  "en": "Sandnes",
+  "drzava": "Norveška",
+  "kod": "no",
+  "lat": 58.852,
+  "lon": 5.735,
+  "znamenitosti": []
+ },
+ "Aveiro": {
+  "en": "Aveiro",
+  "drzava": "Portugal",
+  "kod": "pt",
+  "lat": 40.641,
+  "lon": -8.654,
+  "znamenitosti": [
+   {
+    "naziv": "Kanali i čamci moliseiro",
+    "naziv_en": "Aveiro Canals"
+   },
+   {
+    "naziv": "Plaža Kosta Nova",
+    "naziv_en": "Costa Nova"
+   }
+  ]
+ },
+ "Liverpul": {
+  "en": "Liverpool",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 53.408,
+  "lon": -2.992,
+  "znamenitosti": [
+   {
+    "naziv": "Albert dok",
+    "naziv_en": "Royal Albert Dock"
+   },
+   {
+    "naziv": "Katedrala u Liverpulu",
+    "naziv_en": "Liverpool Cathedral"
+   }
+  ]
+ },
+ "Milton Kins": {
+  "en": "Milton Keynes",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 52.041,
+  "lon": -0.759,
+  "znamenitosti": []
+ },
+ "Vindzor": {
+  "en": "Windsor",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 51.482,
+  "lon": -0.61,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Vindzor",
+    "naziv_en": "Windsor Castle"
+   }
+  ]
+ },
+ "Glazgov": {
+  "en": "Glasgow",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 55.864,
+  "lon": -4.252,
+  "znamenitosti": [
+   {
+    "naziv": "Muzej Kelvingrouv",
+    "naziv_en": "Kelvingrove Art Gallery and Museum"
+   },
+   {
+    "naziv": "Katedrala u Glazgovu",
+    "naziv_en": "Glasgow Cathedral"
+   }
+  ]
+ },
+ "Oksford": {
+  "en": "Oxford",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 51.752,
+  "lon": -1.258,
+  "znamenitosti": [
+   {
+    "naziv": "Redklif kamera",
+    "naziv_en": "Radcliffe Camera"
+   },
+   {
+    "naziv": "Bodlijanska biblioteka",
+    "naziv_en": "Bodleian Library"
+   }
+  ]
+ },
+ "Blekpul": {
+  "en": "Blackpool",
+  "drzava": "Velika Britanija",
+  "kod": "gb",
+  "lat": 53.814,
+  "lon": -3.05,
+  "znamenitosti": [
+   {
+    "naziv": "Toranj u Blekpulu",
+    "naziv_en": "Blackpool Tower"
+   }
+  ]
+ },
+ "Kan (Azurna obala)": {
+  "en": "Cannes",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 43.553,
+  "lon": 7.017,
+  "znamenitosti": [
+   {
+    "naziv": "Bulevar Kroazet",
+    "naziv_en": "Boulevard de la Croisette"
+   },
+   {
+    "naziv": "Stara četvrt Le Suke",
+    "naziv_en": "Le Suquet"
+   }
+  ]
+ },
+ "Marsej": {
+  "en": "Marseille",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 43.296,
+  "lon": 5.37,
+  "znamenitosti": [
+   {
+    "naziv": "Stara luka",
+    "naziv_en": "Old Port of Marseille"
+   },
+   {
+    "naziv": "Bazilika Notr Dam de la Gard",
+    "naziv_en": "Notre-Dame de la Garde"
+   }
+  ]
+ },
+ "Lil": {
+  "en": "Lille",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 50.629,
+  "lon": 3.057,
+  "znamenitosti": [
+   {
+    "naziv": "Veliki trg",
+    "naziv_en": "Grand Place"
+   },
+   {
+    "naziv": "Palata lepih umetnosti",
+    "naziv_en": "Palais des Beaux-Arts"
+   }
+  ]
+ },
+ "Strazbur": {
+  "en": "Strasbourg",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 48.573,
+  "lon": 7.752,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Strazburu",
+    "naziv_en": "Strasbourg Cathedral"
+   },
+   {
+    "naziv": "Četvrt Petit Frans",
+    "naziv_en": "Petite France"
+   }
+  ]
+ },
+ "Troa": {
+  "en": "Troyes",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 48.297,
+  "lon": 4.074,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Troau",
+    "naziv_en": "Troyes Cathedral"
+   }
+  ]
+ },
+ "Van": {
+  "en": "Vannes",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 47.658,
+  "lon": -2.76,
+  "znamenitosti": []
+ },
+ "Ser": {
+  "en": "Serres",
+  "drzava": "Grčka",
+  "kod": "gr",
+  "lat": 41.086,
+  "lon": 23.548,
+  "znamenitosti": []
  }
 }

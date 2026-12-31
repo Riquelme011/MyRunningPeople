@@ -36,7 +36,7 @@
 - {naziv: Polumaraton u Parizu, naziv_en: "Paris Half Marathon", datum: 2027-03-07, grad: Pariz, distance: ["21,1 km"], vrsta: ulica, link: ""}
 - {naziv: Maraton u Tokiju, naziv_en: "Tokyo Marathon", datum: 2027-03-07, grad: Tokio, distance: ["42,2 km"], vrsta: ulica, link: "https://www.marathon.tokyo/en/"}
 - {naziv: Maraton u Barseloni, naziv_en: "Barcelona Marathon", datum: 2027-03-14, grad: Barselona, distance: ["42,2 km"], vrsta: ulica, start: "Passeig de Gràcia", vreme: "08:30", link: ""}
-- {naziv: Maraton u Parizu, naziv_en: "Paris Marathon", datum: 2027-04-04, grad: Pariz, distance: ["42,2 km"], vrsta: ulica, start: "Avenue des Champs-Élysées", link: "https://www.asicsmarathondeparis.com/"}
+- {naziv: Maraton u Parizu, naziv_en: "Paris Marathon", datum: 2027-04-04, potvrdjeno: false, grad: Pariz, distance: ["42,2 km"], vrsta: ulica, start: "Avenue des Champs-Élysées", link: "https://www.asicsmarathondeparis.com/"}
 - {naziv: "Stramilano, polumaraton u Milanu", naziv_en: "Stramilano Half Marathon", datum: 2027-03-21, grad: Milano, distance: ["5 km", "10 km", "21,1 km"], vrsta: ulica, start: "Piazza Castello", start_en: "Piazza Castello", vreme: "08:30", link: "https://www.stramilano.it/runs/stramilano-half-marathon-21-km/?lang=en", napomena: "Ako ne živiš u Italiji, za polumaraton ti trebaju RunCard (izdaje ga FIDAL) i lekarsko uverenje za takmičarsku atletiku: pregled, analiza urina, EKG u mirovanju i pod opterećenjem i spirometrija. Trkači van EU šalju organizatoru i kopiju vize ili dozvole boravka, pa ako ti viza ne treba, pitaj ga šta da pošalješ.", napomena_en: "If you do not live in Italy, the half marathon needs a RunCard (issued by FIDAL) and a medical certificate for competitive athletics: check-up, urine test, resting and stress ECG, and spirometry. Runners from outside the EU also send the organiser a copy of a visa or residence permit, so if you do not need a visa, ask what to send."}
 - {naziv: Maraton u Milanu, naziv_en: "Milan Marathon", datum: 2027-04-04, grad: Milano, distance: ["42,2 km"], vrsta: ulica, link: ""}
 - {naziv: "Maraton Santa Eulària, Ibica", naziv_en: "Santa Eulària Ibiza Marathon", datum: 2027-04-10, grad: Ibica, distance: ["12 km", "22 km", "42,2 km"], vrsta: ulica, link: ""}
@@ -648,7 +648,7 @@
 - {naziv: "Polumaraton u Miluzu", naziv_en: "Mulhouse Half Marathon", datum: 2027-03-21, grad: "Miluz", drzava: fr, distance: ["21,1 km"], vrsta: ulica}
 - {naziv: "Maraton Poatje-Futuroskop", naziv_en: "Poitiers-Futuroscope Marathon", datum: 2027-04-11, grad: "Poatje", drzava: fr, distance: ["42,2 km"], vrsta: ulica}
 - {naziv: "Maraton na jezeru Ansi", naziv_en: "Lake Annecy Marathon", datum: 2027-04-25, grad: "Ansi", drzava: fr, distance: ["42,2 km"], vrsta: ulica}
-- {naziv: "Maraton u Nantu", naziv_en: "Nantes Marathon", datum: 2027-04-25, grad: "Nant", drzava: fr, distance: ["42,2 km"], vrsta: ulica}
+- {naziv: "Maraton u Nantu", naziv_en: "Nantes Marathon", datum: 2027-04-25, grad: "Nant", drzava: fr, distance: ["21,1 km", "42,2 km"], vrsta: ulica}
 - {naziv: "Maraton slobode, Kan", naziv_en: "Liberty Marathon, Caen", datum: 2027-06-13, grad: "Kan", drzava: fr, distance: ["42,2 km"], vrsta: ulica}
 - {naziv: "Run in Lyon", naziv_en: "Run in Lyon", datum: 2027-10-03, grad: "Lion", drzava: fr, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica}
 - {naziv: "Polumaraton u Kembridžu", naziv_en: "Cambridge Half Marathon", datum: 2027-03-14, grad: "Kembridž", drzava: gb, distance: ["21,1 km"], vrsta: ulica}
@@ -656,16 +656,123 @@
 - {naziv: "Polumaraton u Invernesu", naziv_en: "Inverness Half Marathon", datum: 2027-03-14, grad: "Invernes", drzava: gb, distance: ["5 km", "21,1 km"], vrsta: ulica}
 - {naziv: "Konemara maraton", naziv_en: "Connemarathon", datum: 2027-04-25, grad: "Konemara", drzava: ie, distance: ["42,2 km"], vrsta: ulica}
 - {naziv: "Velika trka u Birmingemu", naziv_en: "Great Birmingham Run", datum: 2027-05-02, grad: "Birmingem", drzava: gb, distance: ["21,1 km"], vrsta: ulica}
-- {naziv: "Velika trka u Bristolu", naziv_en: "Great Bristol Run", datum: 2027-05-08, grad: "Bristol", drzava: gb, distance: ["10 km", "21,1 km"], vrsta: ulica}
+- {naziv: "Velika trka u Bristolu", naziv_en: "Great Bristol Run", datum: 2027-05-08, kraj: 2027-05-09, grad: "Bristol", drzava: gb, distance: ["10 km", "21,1 km"], vrsta: ulica}
 - {naziv: "Polumaraton u Česteru", naziv_en: "Chester Half Marathon", datum: 2027-05-16, grad: "Čester", drzava: gb, distance: ["21,1 km"], vrsta: ulica}
-- {naziv: "Velika trka u Mančesteru", naziv_en: "Great Manchester Run", datum: 2027-05-22, grad: "Mančester", drzava: gb, distance: ["10 km", "21,1 km"], vrsta: ulica}
+- {naziv: "Velika trka u Mančesteru", naziv_en: "Great Manchester Run", datum: 2027-05-22, kraj: 2027-05-23, grad: "Mančester", drzava: gb, distance: ["10 km", "21,1 km"], vrsta: ulica}
 - {naziv: "Big Half, London", naziv_en: "The Big Half, London", datum: 2027-09-05, grad: "London", drzava: gb, distance: ["21,1 km"], vrsta: ulica}
 - {naziv: "Velika južna trka, Portsmut", naziv_en: "Great South Run, Portsmouth", datum: 2027-10-16, kraj: 2027-10-17, grad: "Portsmut", drzava: gb, distance: ["16,1 km"], vrsta: ulica}
 - {naziv: "Maraton u Bratislavi", naziv_en: "Bratislava Marathon", datum: 2027-04-11, grad: "Bratislava", drzava: sk, distance: ["4,2 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica}
 - {naziv: "Maraton u Varni", naziv_en: "Varna Marathon", datum: 2027-05-16, grad: "Varna", drzava: bg, distance: ["10,5 km", "21,1 km", "42,2 km"], vrsta: ulica, potvrdjeno: false}
 - {naziv: "Knap trail", naziv_en: "Knap Trail", datum: 2027-01-09, grad: "Trbovlje", drzava: si, distance: ["16 km", "30 km", "50 km"], vrsta: trail}
-- {naziv: "S1 Trail, La Corsa della Bora", naziv_en: "S1 Trail, La Corsa della Bora", datum: 2027-01-10, grad: "Nova Gorica", drzava: si, distance: ["7 km", "21 km", "29 km", "42,2 km", "57 km", "81 km", "164 km"], vrsta: trail, napomena: "Trči se u kraju uz granicu Slovenije i Italije, prema Trstu.", napomena_en: "Run in the borderland of Slovenia and Italy, towards Trieste."}
-- {naziv: "Trka od granice do granice", naziv_en: "Border to Border Run", datum: 2027-01-17, grad: "Sečovlje", drzava: si, distance: ["18 km", "26 km", "32 km", "44 km"], vrsta: trail}
+- {naziv: "S1 Trail, La Corsa della Bora", naziv_en: "S1 Trail, La Corsa della Bora", datum: 2027-01-09, kraj: 2027-01-10, grad: "Nova Gorica", drzava: si, distance: ["7 km", "21 km", "29 km", "42,2 km", "57 km", "81 km", "164 km"], vrsta: trail, napomena: "Trči se u kraju uz granicu Slovenije i Italije, prema Trstu.", napomena_en: "Run in the borderland of Slovenia and Italy, towards Trieste."}
+- {naziv: "Trka od granice do granice", naziv_en: "Border to Border Run", datum: 2027-01-17, grad: "Sečovlje", drzava: si, distance: ["18 km", "26 km", "32 km", "44 km"], vrsta: ulica}
 - {naziv: "Maraton u Bovecu", naziv_en: "Bovec Marathon", datum: 2027-09-04, grad: "Bovec", drzava: si, distance: ["8 km", "21,1 km", "42,2 km"], vrsta: ulica, potvrdjeno: false}
 - {naziv: "Novogodišnja trka u Osijeku", naziv_en: "Osijek New Year Run", datum: 2027-01-01, grad: "Osijek", drzava: hr, distance: ["3 km"], vrsta: ulica}
 - {naziv: "Neptun trail", naziv_en: "Neptun Trail", datum: 2027-01-16, grad: "Osijek", drzava: hr, distance: ["12 km", "21,1 km"], vrsta: trail}
+# Evropa, drugi krug 31.12.2026.
+- {naziv: "Mali kraški maraton", naziv_en: "Little Karst Marathon", datum: 2027-03-21, grad: "Sežana", drzava: si, distance: ["6,2 km", "10,4 km", "21,1 km"], vrsta: ulica, link: "https://www.kraskimaraton.si/"}
+- {naziv: "Uskršnja trka oko Šmartinskog jezera", naziv_en: "Easter Run around Lake Šmartno", datum: 2027-03-28, grad: "Celje", drzava: si, distance: [], vrsta: ulica}
+- {naziv: "Polumaraton u Ormožu", naziv_en: "Ormož Half Marathon", datum: 2027-04-04, grad: "Ormož", drzava: si, distance: ["21,1 km"], vrsta: ulica}
+- {naziv: "Istarski maraton", naziv_en: "Istrian Marathon", datum: 2027-04-11, grad: "Izola", drzava: si, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica, vreme: "08:00", link: "https://tekaski-koledar.si/en/races/2027/r000007-luka-koper-13-istrski-maraton/", napomena: "Trči se uz more, na slovenačkoj obali.", napomena_en: "Run by the sea, on the Slovenian coast."}
+- {naziv: "Hop na Grad, trka na Ljubljanski zamak", naziv_en: "Hop na Grad, Ljubljana Castle Run", datum: 2027-04-18, grad: "Ljubljana", drzava: si, distance: [], vrsta: ulica}
+- {naziv: "Markoton", naziv_en: "Markoton", datum: 2027-04-24, grad: "Markovci", drzava: si, distance: ["5 km", "10 km", "21,1 km"], vrsta: ulica}
+- {naziv: "Wings for Life World Run Ljubljana", naziv_en: "Wings for Life World Run Ljubljana", datum: 2027-05-09, grad: "Ljubljana", drzava: si, distance: [], vrsta: ulica}
+- {naziv: "Noćna trka u Celju", naziv_en: "Celje Night Run", datum: 2027-05-15, grad: "Celje", drzava: si, distance: ["5 km", "10 km"], vrsta: ulica, link: "https://www.sportoroz.eu/info/promo-run/"}
+- {naziv: "Trail Celje", naziv_en: "Trail Celje", datum: 2027-05-15, grad: "Celje", drzava: si, distance: ["4 km", "9 km", "15 km", "21 km", "35 km", "50 km"], vrsta: trail, link: "https://www.sportoroz.eu/info/promo-run/"}
+- {naziv: "Maraton Savinja", naziv_en: "Savinja Marathon", datum: 2027-06-05, grad: "Mozirje", drzava: si, distance: [], vrsta: ulica}
+- {naziv: "Noćna trka u Mariboru", naziv_en: "Maribor Night Run", datum: 2027-06-12, grad: "Maribor", drzava: si, distance: ["5 km", "10 km"], vrsta: ulica, link: "https://www.sportoroz.eu/info/promo-run/"}
+- {naziv: "Trail Maribor", naziv_en: "Trail Maribor", datum: 2027-06-12, grad: "Maribor", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Trka četiri mosta, Škofja Loka", naziv_en: "Four Bridges Run, Škofja Loka", datum: 2027-06-19, grad: "Škofja Loka", drzava: si, distance: [], vrsta: ulica}
+- {naziv: "Radolška desetka", naziv_en: "Radovljica 10K", datum: 2027-06-24, grad: "Radovljica", drzava: si, distance: ["10 km"], vrsta: ulica}
+- {naziv: "Kranjskogorska desetka", naziv_en: "Kranjska Gora 10K", datum: 2027-08-15, grad: "Kranjska Gora", drzava: si, distance: ["10 km"], vrsta: ulica}
+- {naziv: "Postojnska trka", naziv_en: "Postojna Run", datum: 2027-08-22, grad: "Postojna", drzava: si, distance: [], vrsta: ulica}
+- {naziv: "Noćna trka Ljubljanica", naziv_en: "Ljubljanica Night Run", datum: 2027-09-11, grad: "Ljubljana", drzava: si, distance: ["5 km", "10 km"], vrsta: ulica, link: "https://www.sportoroz.eu/info/promo-run/"}
+- {naziv: "Trail Ljubljana", naziv_en: "Trail Ljubljana", datum: 2027-09-10, grad: "Ljubljana", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Trka na Šmarnu goru", naziv_en: "Šmarna Gora Run", datum: 2027-09-26, grad: "Ljubljana", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Konjički maraton", naziv_en: "Konjice Marathon", datum: 2027-09-26, grad: "Slovenske Konjice", drzava: si, distance: [], vrsta: ulica}
+- {naziv: "Noćna trka u Portorožu", naziv_en: "Portorož Night Run", datum: 2027-10-02, grad: "Portorož", drzava: si, distance: [], vrsta: ulica, link: "https://www.sportoroz.eu/info/promo-run/"}
+- {naziv: "Celjski mali maraton", naziv_en: "Celje Little Marathon", datum: 2027-11-07, grad: "Celje", drzava: si, distance: ["6,2 km", "11,1 km", "14 km", "21,1 km"], vrsta: ulica, vreme: "11:00", link: "https://www.sportoroz.eu/info/promo-run/"}
+- {naziv: "Parenzana Ultra Trail", naziv_en: "Parenzana Ultra Trail", datum: 2027-02-13, grad: "Portorož", drzava: si, distance: [], vrsta: trail, napomena: "Trasa ide između Poreča i Portoroža, kroz Hrvatsku i Sloveniju.", napomena_en: "The route links Poreč and Portorož, through Croatia and Slovenia."}
+- {naziv: "Kras trail", naziv_en: "Kras Trail", datum: 2027-03-27, grad: "Senožeče", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Ultra trail Vipavska dolina", naziv_en: "Ultra-Trail Vipava Valley", datum: 2027-04-23, grad: "Vipava", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Podbrdo trail festival", naziv_en: "Podbrdo Trail Running Festival", datum: 2027-06-18, grad: "Podbrdo", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Soča Outdoor festival", naziv_en: "Soča Outdoor Festival", datum: 2027-06-25, grad: "Tolmin", drzava: si, distance: [], vrsta: trail}
+- {naziv: "K24 ultra trail", naziv_en: "K24 Ultra Trail", datum: 2027-08-06, grad: "Črna na Koroškem", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Haloze trail", naziv_en: "Haloze Trail", datum: 2027-08-21, grad: "Majšperk", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Triglav Trail Run", naziv_en: "Triglav Trail Run", datum: 2027-08-21, grad: "Mojstrana", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Trail Velika planina", naziv_en: "Trail Velika Planina", datum: 2027-08-29, grad: "Velika planina", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Ribnica trail", naziv_en: "Ribn'ca Trail", datum: 2027-09-04, grad: "Ribnica", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Julian Alps Trail Run by UTMB", naziv_en: "Julian Alps Trail Run by UTMB", datum: 2027-09-17, grad: "Kranjska Gora", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Obala ultra trail", naziv_en: "Obala Ultra-Trail", datum: 2027-11-06, grad: "Izola", drzava: si, distance: [], vrsta: trail}
+- {naziv: "Plovdiv Run, maraton u Plovdivu", naziv_en: "Plovdiv Run Marathon", datum: 2027-04-16, kraj: 2027-04-18, grad: "Plovdiv", drzava: bg, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica, link: "https://plovdiv.run/en", napomena: "Prvo izdanje. Desetka, polumaraton i maraton su u nedelju, 18. aprila.", napomena_en: "First edition. The 10K, half marathon and marathon are on Sunday, 18 April."}
+- {naziv: "XL kmrun, Zapadni park", naziv_en: "XL kmrun, West Park", datum: 2027-01-10, grad: "Sofija", drzava: bg, distance: ["6 km", "12 km", "18 km"], vrsta: trail, link: "https://5kmrun.bg/xlrun"}
+- {naziv: "Trka Očin dol", naziv_en: "Ochin Dol Run", datum: 2027-01-10, grad: "Vraca", drzava: bg, distance: ["11,5 km", "18,2 km"], vrsta: trail}
+- {naziv: "Goljam Sečko", naziv_en: "Golyam Sechko Run", datum: 2027-01-17, grad: "Buhovo", drzava: bg, distance: ["6,5 km", "9 km", "15 km"], vrsta: trail, link: "https://trailseries.bg/"}
+- {naziv: "Pastrina Run", naziv_en: "Pastrina Run", datum: 2027-02-07, grad: "Montana", drzava: bg, distance: ["11 km", "19,5 km"], vrsta: trail, link: "https://bgeventsandguiding.com/"}
+- {naziv: "XL kmrun, Bistrica", naziv_en: "XL kmrun, Bistritsa", datum: 2027-02-14, grad: "Sofija", drzava: bg, distance: ["5,5 km", "11 km", "16,5 km"], vrsta: trail, link: "https://5kmrun.bg/xlrun"}
+- {naziv: "Jack's zimski Backyard Ultra", naziv_en: "Jack's Winter Backyard Ultra", datum: 2027-02-13, grad: "Dragovištica", drzava: bg, distance: ["6,7 km"], vrsta: trail, link: "https://jacksbackyardultra.4stupki.com/", napomena: "Krug od 6,7 km trči se svakog sata, dok ne ostane poslednji trkač.", napomena_en: "A 6.7 km loop is run every hour until one runner is left."}
+- {naziv: "Milanovo Run", naziv_en: "Milanovo Run", datum: 2027-03-07, grad: "Milanovo", drzava: bg, distance: ["11,2 km"], vrsta: trail, link: "https://bgeventsandguiding.com/"}
+- {naziv: "Prista Run", naziv_en: "Prista Run", datum: 2027-03-14, grad: "Ruse", drzava: bg, distance: ["3 km", "10 km", "19 km", "30 km"], vrsta: trail, link: "https://pristarun.compass-cross.com/"}
+- {naziv: "Kodža Kaja", naziv_en: "Kodzha Kaya", datum: 2027-04-24, grad: "Bilka", drzava: bg, distance: ["3,6 km", "14 km", "30 km", "42 km", "75 km"], vrsta: trail, link: "https://kodzha-kaya.com/"}
+- {naziv: "Rhodo Rock", naziv_en: "Rhodo Rock", datum: 2027-05-22, grad: "Momčilgrad", drzava: bg, distance: ["9 km", "21 km", "42 km", "60 km", "88 km"], vrsta: trail, link: "https://rhodo-rock.com/"}
+- {naziv: "Triglav Skyrun, Stara planina", naziv_en: "Triglav Skyrun, Balkan Mountains", datum: 2027-06-13, grad: "Taža", drzava: bg, distance: ["12 km", "20 km", "34 km"], vrsta: trail}
+- {naziv: "Trjavna ultra", naziv_en: "Tryavna Ultra", datum: 2027-07-16, grad: "Trjavna", drzava: bg, distance: ["3 km", "21 km", "25 km", "42 km", "70 km", "100 km"], vrsta: trail, link: "https://tryavna-ultra.com/"}
+- {naziv: "Persenk ultra", naziv_en: "Persenk Ultra", datum: 2027-08-18, kraj: 2027-08-22, grad: "Pamporovo", drzava: bg, distance: [], vrsta: trail, link: "https://ultramarathons.bg/en/"}
+- {naziv: "Pirin ultra", naziv_en: "Pirin Ultra", datum: 2027-09-09, grad: "Bansko", drzava: bg, distance: ["17 km", "33 km", "38 km", "68 km", "160 km"], vrsta: trail, link: "https://pirinultra.com/"}
+- {naziv: "Maraton Trački carevi", naziv_en: "Thracian Kings Marathon", datum: 2027-10-02, grad: "Kazanlak", drzava: bg, distance: ["9 km", "24 km", "44 km"], vrsta: trail}
+- {naziv: "Maraton Šri Činmoj u Skoplju", naziv_en: "Sri Chinmoy Marathon Skopje", datum: 2027-03-14, grad: "Skoplje", drzava: mk, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica, vreme: "07:00", link: "https://my.raceresult.com/389323/"}
+- {naziv: "Vodno Matka Trails", naziv_en: "Vodno-Matka Trails", datum: 2027-04-11, grad: "Skoplje", drzava: mk, distance: ["18,75 km"], vrsta: trail, vreme: "09:00"}
+- {naziv: "Ohrid Ultra-Trail", naziv_en: "Ohrid Ultra-Trail", datum: 2027-05-21, kraj: 2027-05-22, grad: "Ohrid", drzava: mk, distance: ["65 km", "105 km"], vrsta: trail, napomena: "Trči se planinom Galičicom, iznad Ohridskog jezera.", napomena_en: "Run on Mount Galičica, above Lake Ohrid."}
+- {naziv: "Ohrid trči, polumaraton", naziv_en: "Ohrid Trcha Half Marathon", datum: 2027-05-30, grad: "Ohrid", drzava: mk, distance: ["5 km", "21,1 km"], vrsta: ulica, vreme: "08:15", link: "https://www.ohridtrcat.mk/", napomena: "Prijave traju do 16. maja 2027.", napomena_en: "Entry closes on 16 May 2027."}
+- {naziv: "Pelister Unique Trail", naziv_en: "Pelister Unique Trail Marathon", datum: 2027-06-12, grad: "Bitolj", drzava: mk, distance: ["65 km"], vrsta: trail}
+- {naziv: "High Scardus ultra", naziv_en: "High Scardus Ultra", datum: 2027-09-04, grad: "Popova Šapka", drzava: mk, distance: ["56 km"], vrsta: trail}
+- {naziv: "Maraton u Skoplju", naziv_en: "Skopje Marathon", datum: 2027-10-03, grad: "Skoplje", drzava: mk, distance: ["5 km", "21,1 km", "42,2 km"], vrsta: ulica, vreme: "08:15", link: "https://skopskimaraton.com.mk/", napomena: "Prijave traju do 16. septembra 2027, ili dok se ne popune mesta. Trka na 5 km kreće u 7.45.", napomena_en: "Entry closes on 16 September 2027, or when full. The 5K starts at 7:45."}
+- {naziv: "Kalikancaros trail", naziv_en: "Kalikantzaros Trail Run", datum: 2027-01-31, grad: "Ser", drzava: gr, distance: ["8 km", "21 km"], vrsta: trail, link: "https://kalikantzaros-trail.gr/"}
+- {naziv: "Polumaraton u Gentu", naziv_en: "Ghent Half Marathon", datum: 2027-03-07, grad: "Gent", drzava: be, distance: ["5 km", "10 km", "21,1 km"], vrsta: ulica}
+- {naziv: "Maraton na Mezi", naziv_en: "Maasmarathon", datum: 2027-05-02, grad: "Vize", drzava: be, distance: ["5 km", "9,1 km", "21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Trail u spomen na belgijski front", naziv_en: "Belgian Front Memorial Trail", datum: 2027-05-08, grad: "Diksmujde", drzava: be, distance: ["5 km", "21,1 km", "84,4 km", "106,5 km"], vrsta: trail}
+- {naziv: "Noć Flandrije", naziv_en: "Night of Flanders", datum: 2027-06-18, grad: "Torhaut", drzava: be, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Maraton u Nivportu", naziv_en: "Nieuwpoort Marathon", datum: 2027-09-26, grad: "Nivport", drzava: be, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Maraton u Brižu", naziv_en: "Great Bruges Marathon", datum: 2027-10-10, grad: "Briž", drzava: be, distance: ["21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Maraton u Genku", naziv_en: "Genk Marathon", datum: 2027-10-31, grad: "Genk", drzava: be, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Maraton Leken", naziv_en: "Løkken Marathon", datum: 2027-05-09, grad: "Leken", drzava: dk, distance: ["5,5 km", "10,55 km", "21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Orestad polumaraton", naziv_en: "Ørestad Half Marathon", datum: 2027-09-05, grad: "Kopenhagen", drzava: dk, distance: ["10 km", "21,1 km"], vrsta: ulica}
+- {naziv: "Maraton u Orhusu", naziv_en: "Royal Aarhus City Marathon", datum: 2027-10-10, grad: "Orhus", drzava: dk, distance: ["42,2 km"], vrsta: ulica, napomena: "Prvo izdanje maratona.", napomena_en: "The first edition of the marathon."}
+- {naziv: "Udloppet, Karlshamn", naziv_en: "Uddloppet, Karlshamn", datum: 2027-04-11, grad: "Karlshamn", drzava: se, distance: ["4 km", "10 km", "21 km"], vrsta: ulica}
+- {naziv: "Geteborgsvarvet, polumaraton u Geteborgu", naziv_en: "Göteborgsvarvet Half Marathon", datum: 2027-05-22, grad: "Geteborg", drzava: se, distance: ["21,1 km"], vrsta: ulica, link: "https://goteborgsvarvet.se/en", napomena: "Mesta za 2027. su rasprodata. Postoji zvanična lista čekanja.", napomena_en: "Sold out for 2027. There is an official waiting list."}
+- {naziv: "Ponoćna trka u Stokholmu", naziv_en: "Midnattsloppet Stockholm", datum: 2027-08-14, grad: "Stokholm", drzava: se, distance: ["5 km", "10 km", "21,1 km"], vrsta: ulica}
+- {naziv: "Ultravasan", naziv_en: "Ultravasan", datum: 2027-08-21, grad: "Selen", drzava: se, distance: [], vrsta: trail}
+- {naziv: "Maraton u Jenčepingu", naziv_en: "Jönköping Marathon", datum: 2027-08-28, grad: "Jenčeping", drzava: se, distance: ["5 km", "21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Maraton u Helsingborgu", naziv_en: "Helsingborg Marathon", datum: 2027-09-04, grad: "Helsingborg", drzava: se, distance: ["21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Lidingeloppet", naziv_en: "Lidingöloppet", datum: 2027-09-25, grad: "Lidinge", drzava: se, distance: ["15 km", "30 km"], vrsta: trail, potvrdjeno: false}
+- {naziv: "Jesenja trka u Stokholmu", naziv_en: "Höstrusket Stockholm", datum: 2027-11-13, grad: "Stokholm", drzava: se, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Maraton polarne noći", naziv_en: "Polar Night Marathon Tromsø", datum: 2027-01-09, grad: "Tromse", drzava: no, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Maraton na zaleđenom jezeru", naziv_en: "Frozen Lake Marathon", datum: 2027-03-20, grad: "Gol", drzava: no, distance: ["21,1 km", "42,2 km"], vrsta: ulica, napomena: "Trči se po ledu.", napomena_en: "Run on ice."}
+- {naziv: "Maraton u Holmestrandu", naziv_en: "Holmestrand Marathon", datum: 2027-04-03, grad: "Holmestrand", drzava: no, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Ecotrail Oslo", naziv_en: "Ecotrail Oslo", datum: 2027-05-29, grad: "Oslo", drzava: no, distance: ["10 km", "21 km", "31 km", "50 km", "80 km"], vrsta: trail}
+- {naziv: "Maraton na Špicbergenu", naziv_en: "Spitsbergen Marathon", datum: 2027-06-05, grad: "Longjirbijen", drzava: no, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica, napomena: "Longjirbijen je na 78. stepenu severne širine, daleko iznad polarnog kruga.", napomena_en: "Longyearbyen lies at 78 degrees north, far above the Arctic Circle."}
+- {naziv: "Šumski maraton Nordmarka", naziv_en: "Nordmarka Forest Marathon", datum: 2027-06-19, grad: "Oslo", drzava: no, distance: ["21,1 km", "42,2 km", "63,3 km"], vrsta: trail}
+- {naziv: "Runfest Norveška", naziv_en: "Runfest Norway", datum: 2027-10-01, grad: "Sandnes", drzava: no, distance: ["5 km", "10 km", "21,1 km"], vrsta: ulica}
+- {naziv: "Trka tri jezera, Stavanger", naziv_en: "3-Sjøersløpet, Stavanger", datum: 2027-11-06, grad: "Stavanger", drzava: no, distance: ["21,1 km"], vrsta: ulica}
+- {naziv: "Lisabon Eco maraton", naziv_en: "Lisbon Eco Marathon", datum: 2027-04-11, grad: "Lisabon", drzava: pt, distance: ["12 km", "21,1 km", "42,2 km"], vrsta: trail}
+- {naziv: "Maraton Evrope, Aveiro", naziv_en: "Europe Marathon, Aveiro", datum: 2027-04-24, kraj: 2027-04-25, grad: "Aveiro", drzava: pt, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica, napomena: "Maraton i polumaraton su u nedelju, 25. aprila, u 8 h.", napomena_en: "The marathon and half marathon are on Sunday, 25 April, at 8:00."}
+- {naziv: "Polumaraton u Liverpulu", naziv_en: "Liverpool Half Marathon", datum: 2027-03-14, grad: "Liverpul", drzava: gb, distance: ["16,1 km", "21,1 km"], vrsta: ulica}
+- {naziv: "Polumaraton londonskih znamenitosti", naziv_en: "London Landmarks Half Marathon", datum: 2027-04-04, grad: "London", drzava: gb, distance: ["21,1 km"], vrsta: ulica}
+- {naziv: "Trkački festival u Blekpulu", naziv_en: "Blackpool Festival of Running", datum: 2027-04-25, grad: "Blekpul", drzava: gb, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Maraton u Milton Kinsu", naziv_en: "Milton Keynes Marathon", datum: 2027-05-03, grad: "Milton Kins", drzava: gb, distance: ["5 km", "10 km", "21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Hakni polumaraton, London", naziv_en: "Hackney Half Marathon, London", datum: 2027-05-16, grad: "London", drzava: gb, distance: ["5 km", "21,1 km"], vrsta: ulica}
+- {naziv: "Vindzor polumaraton", naziv_en: "Windsor Half Marathon", datum: 2027-09-26, grad: "Vindzor", drzava: gb, distance: ["21,1 km"], vrsta: ulica}
+- {naziv: "Polumaraton u Mančesteru", naziv_en: "Manchester Half Marathon", datum: 2027-10-03, grad: "Mančester", drzava: gb, distance: ["21,1 km"], vrsta: ulica}
+- {naziv: "Velika škotska trka, Glazgov", naziv_en: "Great Scottish Run, Glasgow", datum: 2027-10-03, grad: "Glazgov", drzava: gb, distance: ["10 km", "21,1 km"], vrsta: ulica, potvrdjeno: false}
+- {naziv: "Polumaraton kraljevskih parkova, London", naziv_en: "Royal Parks Half Marathon, London", datum: 2027-10-10, grad: "London", drzava: gb, distance: ["21,1 km"], vrsta: ulica, potvrdjeno: false}
+- {naziv: "Polumaraton u Oksfordu", naziv_en: "Oxford Half Marathon", datum: 2027-10-10, grad: "Oksford", drzava: gb, distance: ["21,1 km"], vrsta: ulica, potvrdjeno: false}
+- {naziv: "Maraton u Česteru", naziv_en: "Chester Marathon", datum: 2027-10-10, grad: "Čester", drzava: gb, distance: ["10 km", "21,1 km", "42,2 km"], vrsta: ulica, potvrdjeno: false}
+- {naziv: "Polumaraton u Kanu na Azurnoj obali", naziv_en: "Cannes Half Marathon", datum: 2027-02-21, grad: "Kan (Azurna obala)", drzava: fr, distance: ["21,1 km"], vrsta: ulica}
+- {naziv: "Polumaraton u Nici", naziv_en: "Nice Half Marathon", datum: 2027-04-04, grad: "Nica", drzava: fr, distance: ["21,1 km"], vrsta: ulica}
+- {naziv: "Polumaraton na jezeru Ansi", naziv_en: "Lake Annecy Half Marathon", datum: 2027-04-24, grad: "Ansi", drzava: fr, distance: ["21,1 km"], vrsta: ulica}
+- {naziv: "Trke u Strazburu", naziv_en: "Strasbourg Races", datum: 2027-05-09, grad: "Strazbur", drzava: fr, distance: ["8 km", "10 km", "21,1 km", "31,1 km"], vrsta: ulica}
+- {naziv: "Polumaraton u Troau", naziv_en: "Troyes Half Marathon", datum: 2027-05-09, grad: "Troa", drzava: fr, distance: ["21,1 km"], vrsta: ulica}
+- {naziv: "Polumaraton Ore-Van", naziv_en: "Auray-Vannes Half Marathon", datum: 2027-09-12, grad: "Van", drzava: fr, distance: ["21,1 km"], vrsta: ulica}
+- {naziv: "20 km Pariza", naziv_en: "20 km of Paris", datum: 2027-10-10, grad: "Pariz", drzava: fr, distance: ["20 km"], vrsta: ulica}
+- {naziv: "Maraton i polumaraton u Lilu", naziv_en: "Lille Marathon and Half Marathon", datum: 2027-10-17, grad: "Lil", drzava: fr, distance: ["21,1 km", "42,2 km"], vrsta: ulica}
+- {naziv: "Marsej–Kasis", naziv_en: "Marseille-Cassis", datum: 2027-10-31, grad: "Marsej", drzava: fr, distance: ["20 km"], vrsta: ulica, napomena: "Trka na 20 km preko prevoja, od Marseja do mora u Kasisu.", napomena_en: "A 20 km race over a mountain pass, from Marseille to the sea at Cassis."}

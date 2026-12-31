@@ -8,7 +8,6 @@
 - {naziv: Turopoljski polumaraton, grad: Velika Gorica, drzava: hr, datum: 2027-03-14}
 - {naziv: Trka u Hajdukovu, grad: Hajdukovo, drzava: rs, datum: 2027-03-21}
 - {naziv: Borački krš X Trail, grad: "", drzava: "", datum: 2027-03-28, vrsta: trail}
-- {naziv: Vodno Matka Trails, grad: Skoplje, drzava: mk, datum: 2027-04-11, vrsta: trail}
 - {naziv: Osječki Ferivi polumaraton, grad: Osijek, drzava: hr, datum: 2027-04-17}
 - {naziv: Griffon Trail xCRES, grad: Cres, drzava: hr, datum: 2027-05-01, vrsta: trail}
 - {naziv: The Great Refresh Mljet, grad: Mljet, drzava: hr, datum: 2027-05-01, vrsta: trail}
@@ -51,3 +50,4 @@
 - {naziv: Generali Night Run, grad: Budimpešta, drzava: hu, datum: 2027-08-28}
 - {naziv: Tapolca Rockwool Trail, grad: Tapolca, drzava: hu, datum: 2027-07-03, vrsta: trail}
 - {naziv: Maraton u Pečuju, grad: Pečuj, drzava: hu, datum: 2027-05-08}
+- {naziv: Parenzana maraton, grad: Portorož, drzava: si, datum: 2027-03-14}
