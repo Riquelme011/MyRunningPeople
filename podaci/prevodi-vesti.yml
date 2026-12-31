@@ -3,12 +3,7 @@
 # Pravila: svojim rečima, kratko (naslov do oko 90 znakova, najava jedna rečenica), bez podataka kojih nema u originalu. Nazivi modela ostaju isti.
 # „Review“ je „Testiranje: ...“, a „in-depth review“ „detaljno testiranje“; ne „test“ ni „tester“.
 # Dovoljan je naslov (n); najava (o) samo ako je original ima ili je korisna. Šta čeka prevod: python3 alat/neprevedeno.py
-"https://athleticsweekly.com/news/2026-review-the-best-of-endurance-running-on-the-track-1040014551/": {n: "Pregled 2026: najbolje na srednjim i dugim prugama", o: "Svetski rekord Džoša Kera na milju, savršena sezona Odri Vero na 800 m i istorijski rezultat sa 17 godina u Torunju."}
-"https://athleticsweekly.com/news/meetings/resolutions-at-the-double-the-rich-tradition-of-new-year-footraces-1040014266/": {n: "Novogodišnje trke: stara i bogata tradicija", o: "Velški pastir, rudari sa podešenim satovima i trka u Kornvolu kao lek za mamurluk."}
 "https://runningmagazine.ca/the-scene/how-one-runner-uses-the-treadmill-to-train-for-marathons-ultras-and-hyrox/": {n: "Kako se na traci sprema za maraton, ultru i Hyrox", o: "Rina Atijenza je nekad izbegavala traku, a sada na njoj sprema sve."}
-"https://marathonhandbook.com/soweto-marathon-prize-money-government-pay/": {n: "Južnoafrička vlada isplaćuje nagrade sa maratona u Sovetu, koje se duguju od 2025.", o: "Trkačima se duguje oko 1,2 miliona randa (69.000 dolara), među njima i Gerdi Stejn i pobednicima trke."}
-"https://marathonhandbook.com/parkrun-2026-record-participation/": {n: "Parkrun: rekordnih 2,7 miliona ljudi u 2026.", o: "Ove godine je trčao tek svaki peti prijavljeni, a skoro 60 odsto njih je iz Velike Britanije."}
-"https://athleticsweekly.com/news/opinion/cross-countrys-fixture-shuffle-leaves-athletes-out-in-the-cold-1040014605/": {n: "Novi raspored krosa: takmičari izvukli deblji kraj", o: "Županijska prvenstva u Engleskoj sada su podeljena, deo pre i deo posle Božića."}
 "https://www.roadtrailrun.com/2026/12/2026-trail-running-shoes-of-year.html": {n: "Patike godine za trejl 2026: rezultati testiranja i nagrade"}
 "https://www.irunfar.com/pleasurable-void-film-review": {n: "„Pleasurable Void“: film o prisutnosti i miru"}
 "https://www.roadtrailrun.com/2026/12/nike-stride-therma-fit-winterized.html": {n: "Testiranje: Nike Stride Therma-FIT, zimski prsluk za trčanje", o: "Vidljivost, toplota i zaštita od vetra."}
@@ -17,21 +12,15 @@
 "https://www.irunfar.com/osprey-dyna-pro-10-run-hydration-vest-review": {n: "Testiranje: Osprey Dyna Pro 10, prsluk za vodu"}
 "https://runningmagazine.ca/sections/training/how-not-to-be-an-insufferable-runner-over-the-holidays/": {n: "Kako da ne budeš naporan trkač za praznike", o: "Malo prazničnog bontona znači mnogo."}
 "https://runningmagazine.ca/the-scene/how-to-get-your-strava-year-in-sport-for-free/": {n: "Kako do godišnjeg pregleda sa Strave besplatno", o: "Stravin pregled traži pretplatu, ali postoje besplatne zamene koje prave slike od tvojih aktivnosti."}
-"https://marathonhandbook.com/adrian-ben-spinal-fracture-gym-accident/": {n: "Španski olimpijac slomio kičmu u teretani: na njega palo skoro 180 kg", o: "Adrijan Ben, prvak Evrope u dvorani na 800 m iz 2023, neće trčati dva do tri meseca i propušta celu dvoransku sezonu."}
-"https://marathonhandbook.com/comrades-marathon-athletics-south-africa/": {n: "Stoti Comrades ulazi u zvanični kalendar Južne Afrike", o: "Savez je pre četiri meseca odbio da odobri trku 13. juna, a sada razgovara sa organizatorom."}
-"https://marathonhandbook.com/taipei-marathon-influencer-sub-3-badge-ban/": {n: "Maraton u Tajpeju zabranio nastup influenseru koji je tvrdio da je trčao ispod tri sata", o: "Čip ga je zabeležio samo na startu i na cilju."}
 "https://www.roadtrailrun.com/2026/12/injinji-ultra-run-wool-mini-crew.html": {n: "Testiranje: Injinji Ultra Run Wool, vunene čarape sa prstima"}
 "https://www.roadtrailrun.com/2026/12/2026-road-running-shoes-of-year.html": {n: "Patike godine za asfalt 2026: rezultati testiranja i nagrade"}
 "https://believeintherun.com/shoe-reviews/topo-athletic-mtn-5-review/": {n: "Testiranje: Topo Athletic MTN 5, novo ime, ista odlična patika"}
-"https://www.irunfar.com/mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races": {n: "Mentalna snaga, povrede uz karbonsku ploču i oporavak posle dve trke zaredom"}
 "https://runningmagazine.ca/the-scene/best-canadian-running-moments-of-2026/": {n: "Najbolji kanadski trkački trenuci 2026.", o: "Godina nacionalnih rekorda i plasmana na svetska prvenstva."}
 "https://www.dcrainmaker.com/2026/12/massive-2026-sportswatch-year-review-desfit.html": {n: "Veliki pregled sportskih satova u 2026, sa DesFitom", o: "Godišnji video u kojem se prolazi kroz sve što je izašlo."}
 "https://www.roadtrailrun.com/2026/12/runsifly-flare-elite-review-2.html": {n: "Testiranje: Runsifly Flare Elite, dva poređenja"}
 "https://believeintherun.com/brooks-tre-2026-previews/": {n: "Brooks nas je iznenadio na sajmu TRE 2026: šta stiže 2027."}
 "https://believeintherun.com/articles/as-runners-10-things-we-don-t-want-for-christmas": {n: "Deset stvari koje trkači NE žele za Božić"}
 "https://believeintherun.com/shoe-reviews/asics-gel-nimbus-29-review/": {n: "Asics Gel-Nimbus 29 nam se sviđa, ali smo i malo zbunjeni"}
-"https://believeintherun.com/shoe-reviews/veloci-ascent-ii-review/": {n: "Veloci Ascent II: šta je bolje, a šta nije"}
-"https://believeintherun.com/articles/run-culture-dispatch-best-2026-edition": {n: "Trkačka kultura: najbolje iz 2026."}
 "https://www.mysportscience.com/post/ice-baths-and-heat-after-training-do-they-aid-recovery-or-impair-adaptation": {n: "Led i toplota posle treninga: pomažu ili smetaju?", o: "Pomažu li ledene kupke i sauna oporavku, ili koče napredak."}
 "https://www.dcrainmaker.com/2026/12/suunto-launches-fit-file-import-tool.html": {n: "Suunto ima sajt za uvoz podataka sa satova drugih marki", o: "Novi alat prebacuje snimljene treninge konkurencije."}
 "https://www.dcrainmaker.com/2026/12/garmin-forerunner-170-music-depth-review-worth.html": {n: "Garmin Forerunner 170, detaljno testiranje: da li vredi?", o: "Sat je izašao pre oko sedam meseci, zajedno sa modelom Forerunner 70."}
@@ -54,7 +43,6 @@
 "https://pubmed.ncbi.nlm.nih.gov/41618909/": {n: "Ishrana, forma i imunitet kod sportista izdržljivosti: model koji predviđa promene"}
 "https://pubmed.ncbi.nlm.nih.gov/43231300/": {n: "Ekstrakt crne ribizle sa Novog Zelanda i intervalni trening kod rekreativaca"}
 "https://pubmed.ncbi.nlm.nih.gov/43220924/": {n: "Kako se menja tehnika trčanja tokom 20 km i kakve to veze ima sa hidratacijom"}
-"https://pubmed.ncbi.nlm.nih.gov/43174865/": {n: "Gvožđe, vitamini D i B12, kalcijum i magnezijum kod trkača i triatlonaca tokom sezone"}
 "https://pubmed.ncbi.nlm.nih.gov/43225566/": {n: "Mesečno praćenje povreda kod rekreativaca uz pomoć mašinskog učenja"}
 "https://pubmed.ncbi.nlm.nih.gov/42716503/": {n: "Brzo trčanje i oporavak u profesionalnom fudbalu: starteri i rezerve"}
 "https://pubmed.ncbi.nlm.nih.gov/42612386/": {n: "Rizik od povrede pri prelasku na minimalističke patike: pregled studija"}
@@ -66,7 +54,6 @@
 "https://runningmagazine.ca/trail-running/ultrarunner-stripped-of-100k-win-in-china-over-missing-charging-cable/": {n: "Ultramaratonki u Kini oduzeta pobeda na 100 km zbog kabla za punjenje", o: "Čen Lin osporava diskvalifikaciju i tvrdi da je na trci pre toga prošla tri provere obavezne opreme."}
 "https://athleticsweekly.com/news/patrick-dever-and-louise-small-win-ribble-valley-10km-1040014720/": {n: "Patrik Dever i Luiz Smol pobednici trke Ribble Valley na 10 km", o: "Maratonac se vratio trkama i osvojio titulu severne Engleske."}
 "https://athleticsweekly.com/news/remembering-the-athletics-figures-who-died-in-2026-1040014602/": {n: "Sećanje na ljude iz atletike koji su preminuli 2026.", o: "Među njima je i Kijara Megin, čija je hrabrost dirnula ljude daleko van staze."}
-"https://athleticsweekly.com/news/2026-review-the-best-of-road-running-1040014552/": {n: "Pregled 2026: najbolje u uličnom trčanju", o: "Sabastijan Save istrčao je maraton u Londonu ispod dva sata, a svetski rekordi padali su od Lisabona do Buenos Ajresa."}
 "https://runningmagazine.ca/the-scene/south-korea-restricts-trail-races-in-national-parks-for-10-years/": {n: "Južna Koreja na 10 godina ograničava trejl trke u nacionalnim parkovima", o: "Ograničenje važi od 1. januara, radi zaštite divljih životinja i osetljive prirode."}
 "https://www.roadtrailrun.com/2026/12/sams-2026-year-in-review-run-tech.html": {n: "Semov pregled 2026: trendovi u trkačkoj tehnologiji i omiljene patike"}
 "https://www.irunfar.com/smith-pov-review": {n: "Testiranje: Smith POV, sunčane naočare"}
@@ -76,3 +63,16 @@
 "https://marathonhandbook.com/soweto-marathon-prize-money-paid-steyn/": {n: "Gerda Stejn i pobednici maratona u Sovetu 2025. dobili nagrade posle 13 meseci", o: "Novac je stigao 24. decembra, pošto je ministarstvo sporta pokrilo dug od 1,3 miliona randa, a Irvet van Zil još čeka."}
 "https://marathonhandbook.com/chen-lin-disqualified-shenzhen-100k-power-bank-cable/": {n: "Kineskinja ostala bez pobede na 100 km jer uz eksternu bateriju nije imala kabl", o: "Čen Lin je na trci Torx CHN100 prva stigla na cilj za 11:19:05, a njen trener priprema žalbu."}
 "https://pubmed.ncbi.nlm.nih.gov/43247293/": {n: "Koledž za oporavak u Australiji: iskustva iz osnivanja i vođenja"}
+"https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-pure-2-review/": {n: "Testiranje: Mizuno Hyperwarp Pure 2, čista zabava"}
+"https://www.irunfar.com/emelie-forsberg-profile": {n: "Još jednom, poslednji put: razgovor sa Emeli Forsberg"}
+"https://marathonhandbook.com/jeff-browning-cardiac-arrest-interview/": {n: "Džef Brauning: Cocodonu i Western States trčao sam sa oštećenim srcem", o: "Prvi duži intervju otkako mu je u avgustu na trci TDS stalo srce: lekar ga je, kaže, zbog lupanja srca poslao kući."}
+"https://marathonhandbook.com/cursa-dels-nassos-2026-womens-5k-world-record/": {n: "Četiri trkačice u Barseloni za doček napadaju svetski rekord na 5 km", o: "Marti Alemajo (18) nedostaju dve sekunde do rekorda Beatris Čebet u ženskoj trci (14:13), a titulu brani svetska prvakinja Likina Amebav."}
+"https://marathonhandbook.com/olympic-marathon-trials-half-marathon-qualifying-times/": {n: "Od 1. januara i polumaraton vodi na američke kvalifikacije za olimpijski maraton 2028.", o: "Norma je 1:03:00 za muškarce i 1:12:00 za žene, a tim putem je Fiona O'Kif stigla do pobede na kvalifikacijama 2024."}
+"https://marathonhandbook.com/our-2026-running-year-in-review-for-better-or-for-worse/": {n: "Trkačka 2026. godina u podkastu For Better Or For Worse", o: "Nova epizoda može da se gleda ili sluša."}
+"https://athleticsweekly.com/news/2026-the-year-in-athletics-1040014554/": {n: "Atletska 2026. godina", o: "Maraton ispod dva sata, svetski rekord na milju u Londonu i zlatno leto velikih takmičenja na domaćem terenu."}
+"https://athleticsweekly.com/news/meetings/greg-kelly-chases-new-year-sprint-hat-trick-the-hard-way-1040014718/": {n: "Greg Keli težim putem juri treću pobedu na novogodišnjem sprintu", o: "Dvostruki pobednik 1. januara u Maselburgu kreće bez prednosti, na jednoj od najstarijih trka u atletici."}
+"https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-96-review/": {n: "Ovo je najbolja Mizuno patika za trke, ali ne možeš da je kupiš"}
+"https://marathonhandbook.com/india-university-athletics-syringes-nada/": {n: "Ponovo pronađeni špricevi na univerzitetskom prvenstvu Indije u atletici", o: "Prema pisanju NNIS Sports, antidoping agencija NADA uzela je od subote do ponedeljka četiri ili pet uzoraka."}
+"https://athleticsweekly.com/news/quotes-of-the-year-2026-1040014727/": {n: "Izjave godine 2026.", o: "Od kuhinje pune kuvara do stopala koje eksplodira: šta su sve rekle zvezde atletike."}
+"https://athleticsweekly.com/news/2026-review-the-best-of-the-jumps-1040014549/": {n: "Pregled 2026: najbolje u skokovima", o: "Mondo Duplantis je opet podigao lestvicu, Đanmarko Tamberi vratio vreme unazad, a Džazmin Sojers se sjajno vratila."}
+"https://pubmed.ncbi.nlm.nih.gov/42926128/": {n: "Soda bikarbona pre trke poboljšava rezultat na 10 km kod rekreativki"}
