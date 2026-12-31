@@ -15926,7 +15926,20 @@
   "kod": "mx",
   "lat": 22.16,
   "lon": -100.99,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Bandera Monumental",
+    "naziv_en": "Monumental Flag",
+    "osm": "node/2022053404",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo Nacional de la Máscara",
+    "naziv_en": "Museum of Masks",
+    "osm": "relation/15867396",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "san-luis-potosi.webp",
@@ -15938,7 +15951,8 @@
    "h": 675
   },
   "opis_provera": "2026-12-27",
-  "visina": 1874
+  "visina": 1874,
+  "osm_provera": "2026-12-31"
  },
  "Cermat": {
   "en": "Zermatt",
@@ -15946,7 +15960,40 @@
   "kod": "ch",
   "lat": 46.02,
   "lon": 7.75,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Charles Kuonen Hängebrücke",
+    "naziv_en": "Charles Kuonen Suspension Bridge",
+    "osm": "node/6622272385",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gornergrat",
+    "naziv_en": "Gornergrat",
+    "osm": "node/434306780",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/cermat-gornergrat.webp",
+     "autor": "Johnw",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Gornergrat.jpg"
+    }
+   },
+   {
+    "naziv": "Matterhorn Museum",
+    "naziv_en": "Matterhorn Museum",
+    "osm": "node/1385837071",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/cermat-matterhorn-museum.webp",
+     "autor": "Iter1",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Matterhorn_museum.jpg"
+    }
+   }
+  ],
   "visina": 1912,
   "opis_provera": "2026-12-27",
   "opis": {
@@ -15972,7 +16019,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Matterhorn_from_Domh%C3%BCtte_-_2.jpg",
    "w": 1200,
    "h": 800
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Gold Koust": {
   "en": "Gold Coast",
@@ -15980,7 +16028,27 @@
   "kod": "au",
   "lat": -28.02,
   "lon": 153.4,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Jet Rescue",
+    "naziv_en": "Jet Rescue",
+    "osm": "way/79193603",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/gold-koust-jet-rescue.webp",
+     "autor": "Seaworld_Jet_Rescue.jpg : Forenti derivative work: Themepark",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sea_World_Jet_Rescue_(cropped).jpg"
+    }
+   },
+   {
+    "naziv": "Nickelodeon Land",
+    "naziv_en": "Nickelodeon Land",
+    "osm": "way/514921331",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 3,
   "opis_provera": "2026-12-27",
   "foto_clanci": [
@@ -15997,7 +16065,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Surfers_Paradise,_QLD_skyline.jpg",
    "w": 1200,
    "h": 758
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Viktorijini vodopadi": {
   "en": "Victoria Falls",
@@ -16029,7 +16098,79 @@
   "kod": "ru",
   "lat": 59.93,
   "lon": 30.34,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Petropavlovska tvrđava",
+    "naziv_en": "Peter and Paul Fortress",
+    "osm": "relation/227969",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sankt-peterburg-petropavlovska-tvrdjava.webp",
+     "autor": "Godot13",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Peter_and_Paul_Fortress_02.jpg"
+    }
+   },
+   {
+    "naziv": "Gosudarstvennyj Ermitaž",
+    "naziv_en": "Hermitage Museum",
+    "osm": "relation/8092294",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sankt-peterburg-gosudarstvennyj-ermitaz.webp",
+     "autor": "GAlexandrova",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:5174-3._St._Petersburg._Greater_Hermitage.jpg"
+    }
+   },
+   {
+    "naziv": "Sobor Voskresenija Hristova na Krovi",
+    "naziv_en": "The Church of Our Savior on the Spilled Blood",
+    "osm": "way/28966446",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zimnij dvorec",
+    "naziv_en": "Winter Palace",
+    "osm": "relation/69424",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sankt-peterburg-zimnij-dvorec.webp",
+     "autor": "Godot13",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Winter_Palace_(crop).jpg"
+    }
+   },
+   {
+    "naziv": "Isaakievskij sobor",
+    "naziv_en": "St Isaac's Cathedral",
+    "osm": "relation/3229838",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sankt-peterburg-isaakievskij-sobor.webp",
+     "autor": "Florstein ( Telegram: WikiPhoto.Space )",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Saint_Isaac%27s_Cathedral_in_SPB.jpeg"
+    }
+   },
+   {
+    "naziv": "Mihajlovskij zamok",
+    "naziv_en": "Saint Michael's Castle",
+    "osm": "relation/238571",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sankt-peterburg-mihajlovskij-zamok.webp",
+     "autor": "Godot13",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-St_Michael%27s_Castle_02.jpg"
+    }
+   }
+  ],
   "opis_provera": "2026-12-27",
   "opis": {
    "en": {
@@ -16057,7 +16198,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Winter_Palace.jpg",
    "w": 1200,
    "h": 800
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Kerns": {
   "en": "Cairns",
@@ -16065,7 +16207,21 @@
   "kod": "au",
   "lat": -16.92,
   "lon": 145.77,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Cairns Botanic Gardens",
+    "naziv_en": "Cairns Botanic Gardens",
+    "osm": "way/188077167",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kerns-cairns-botanic-gardens.webp",
+     "autor": "Unknown author Unknown author",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Fleckers_Botanic_Gardens,_July_2015.jpg"
+    }
+   }
+  ],
   "visina": 8,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -16087,7 +16243,8 @@
     "tekst": "Kerns je grad Australiji u saveznoj državi Kvinslend.",
     "izvor": "https://sr.wikipedia.org/wiki/Кернс"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Bogota": {
   "en": "Bogotá",
@@ -22743,7 +22900,44 @@
   "kod": "cz",
   "lat": 50.429,
   "lon": 12.996,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Královská mincovna",
+    "naziv_en": "Royal mint",
+    "osm": "node/3385901380",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pracovní tábor Svornost",
+    "naziv_en": "Labor camp Svornost",
+    "osm": "node/5268682506",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Popovský kříž",
+    "naziv_en": "Popovský kříž",
+    "osm": "node/700729044",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pomník Antona Günthera",
+    "naziv_en": "Pomník Antona Günthera",
+    "osm": "node/1737499502",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Dolní Popovská lípa",
+    "naziv_en": "Dolní Popovská lípa",
+    "osm": "node/3703934866",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kapucínský klášter v Mariánské",
+    "naziv_en": "Kapucínský klášter v Mariánské",
+    "osm": "node/5269603436",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 964,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -22765,7 +22959,8 @@
     "tekst": "Loučna pod Klinovcem grad je u Češkoj Republici. Grad se nalazi u upravnoj jedinici Ustečki kraj, u okviru kojeg pripada okrugu Homutov.",
     "izvor": "https://sr.wikipedia.org/wiki/Лоучна_под_Клиновцем"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Špindlerov Mlin": {
   "en": "Špindlerův Mlýn",
@@ -25122,7 +25317,14 @@
   "kod": "hu",
   "lat": 47.62,
   "lon": 20.758,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kiss Pál Múzeum",
+    "naziv_en": "Kiss Pál Múzeum",
+    "osm": "way/223946602",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
   "opis": {
@@ -25135,7 +25337,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Тисафиред"
    }
   },
-  "visina": 92
+  "visina": 92,
+  "osm_provera": "2026-12-31"
  },
  "Balatonboglar": {
   "en": "Balatonboglár",
@@ -28298,7 +28501,38 @@
   "kod": "ch",
   "lat": 46.373,
   "lon": 8.093,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Burgruine",
+    "naziv_en": "Burgruine",
+    "osm": "node/8930788837",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Breithorn",
+    "naziv_en": "Breithorn",
+    "osm": "node/11240396507",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Goms Bridge",
+    "naziv_en": "Goms Bridge",
+    "osm": "node/12312292447",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Regionalmuseum Binn",
+    "naziv_en": "Regionalmuseum Binn",
+    "osm": "way/374157249",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Stockalperschloss",
+    "naziv_en": "Stockalperschloss",
+    "osm": "relation/6682526",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 1036,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -28316,7 +28550,8 @@
     "tekst": "Grengiols is a municipality in the district of Raron in the canton of Valais in Switzerland.",
     "izvor": "https://en.wikipedia.org/wiki/Grengiols"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Egmond an Ze": {
   "en": "Egmond aan Zee",
@@ -30892,7 +31127,32 @@
   "kod": "bg",
   "lat": 42.867,
   "lon": 25.491,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Daskalovata kšča",
+    "naziv_en": "Daskalov House",
+    "osm": "node/1867170893",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Bačo Kiro",
+    "naziv_en": "Bacho Kiro",
+    "osm": "relation/4423824",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Staroto školo",
+    "naziv_en": "Shkoloto - School Museum",
+    "osm": "node/1867170895",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Časovnikova kula",
+    "naziv_en": "Tryavna Clock Tower",
+    "osm": "way/1110895529",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "trjavna.webp",
@@ -30914,7 +31174,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Трјавна"
    }
   },
-  "visina": 489
+  "visina": 489,
+  "osm_provera": "2026-12-31"
  },
  "Bansko": {
   "en": "Bansko",
@@ -33060,7 +33321,8 @@
     "tekst": "Äkäslompolo is a village in the municipality of Kolari in Finland's Lapland region. It is situated next to a lake of the same name, north-east of the town of Kolari. The Ylläs ski area has a total of 330 km of cross-country ski tracks, and 61 Alpine ski slopes with 29 ski lifts. In summer Äkäslompolo is popular among hikers, anglers, canoeists, and other outdoor enthusiasts.",
     "izvor": "https://en.wikipedia.org/wiki/Äkäslompolo"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Pihetunturi": {
   "en": "Pyhätunturi",
@@ -37103,7 +37365,44 @@
   "kod": "pl",
   "lat": 50.866,
   "lon": 20.628,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Muzeum Historii Kielc",
+    "naziv_en": "Muzeum Historii Kielc",
+    "osm": "node/1904638169",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeum Zabawek i Zabawy",
+    "naziv_en": "Muzeum Zabawek i Zabawy",
+    "osm": "node/1904638174",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Homo Homini",
+    "naziv_en": "Homo Homini",
+    "osm": "node/1905588114",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeum Narodowe w Kielcach",
+    "naziv_en": "Muzeum Narodowe w Kielcach",
+    "osm": "node/2350022809",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Krzyż na Bruszni",
+    "naziv_en": "Krzyż na Bruszni",
+    "osm": "node/3898932202",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Bazylika Katedralna Wniebowzięcia Najświętszej Maryi Panny",
+    "naziv_en": "Bazylika Katedralna Wniebowzięcia Najświętszej Maryi Panny",
+    "osm": "way/133727496",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 278,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -37125,7 +37424,8 @@
     "tekst": "Kjelce je grad u Poljskoj u Vojvodstvu Svetokriškom.",
     "izvor": "https://sr.wikipedia.org/wiki/Кјелце"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Londek Zdruj": {
   "en": "Lądek-Zdrój",
@@ -37133,7 +37433,44 @@
   "kod": "pl",
   "lat": 50.343,
   "lon": 16.879,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tančírna",
+    "naziv_en": "Tančírna",
+    "osm": "way/160724383",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "zámek Jánský Vrch",
+    "naziv_en": "zámek Jánský Vrch",
+    "osm": "relation/2514695",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zamek na Skale",
+    "naziv_en": "Zamek na Skale",
+    "osm": "way/253353969",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Jaskinia Radochowska",
+    "naziv_en": "Jaskinia Radochowska",
+    "osm": "node/611088550",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeum izolace, internace a integrace",
+    "naziv_en": "Muzeum izolace, internace a integrace",
+    "osm": "node/4988581568",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeum Kamieni i Minerałów",
+    "naziv_en": "Muzeum Kamieni i Minerałów",
+    "osm": "node/8325888326",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 483,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -37155,7 +37492,8 @@
     "tekst": "Londek-Zdroj grad je u Poljskoj u Vojvodstvu donjošleskom.",
     "izvor": "https://sr.wikipedia.org/wiki/Лондек-Здрој"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Zakopane": {
   "en": "Zakopane",
@@ -37523,7 +37861,44 @@
   "kod": "pl",
   "lat": 50.909,
   "lon": 15.343,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Sine Skałki",
+    "naziv_en": "Sine Skałki",
+    "osm": "node/707906064",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zwalisko",
+    "naziv_en": "Zwalisko",
+    "osm": "node/1419872179",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zamek w Świeciu",
+    "naziv_en": "Zamek w Świeciu",
+    "osm": "way/69563778",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kopalnia kwarcu \"Stanisław\"",
+    "naziv_en": "Kopalnia kwarcu \"Stanisław\"",
+    "osm": "way/314473000",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Paličník",
+    "naziv_en": "Paličník",
+    "osm": "node/343640384",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zelený vrch",
+    "naziv_en": "Zelený vrch",
+    "osm": "node/1815123498",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "sveradov-zdruj.webp",
@@ -37545,7 +37920,8 @@
     "tekst": "Svjeradov-Zdroj grad je u Poljskoj u Vojvodstvu donjošleskom.",
     "izvor": "https://sr.wikipedia.org/wiki/Свјерадов-Здрој"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Karlov": {
   "en": "Karłów",
@@ -38520,7 +38896,45 @@
   "kod": "it",
   "lat": 46.177,
   "lon": 11.829,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Castel Schenèr",
+    "naziv_en": "Castel Schenèr",
+    "osm": "node/5133728956",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ripari Villabruna",
+    "naziv_en": "Ripari Villabruna",
+    "osm": "node/9253579647",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/primjero-ripari-villabruna.webp",
+     "autor": "Scuola Sovramonte",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Riparo_Villabruna.jpg"
+    }
+   },
+   {
+    "naziv": "Casa dell'Ecomuseo del Vanoi",
+    "naziv_en": "Casa dell'Ecomuseo del Vanoi",
+    "osm": "way/432347408",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Castel Pietra",
+    "naziv_en": "Castel Pietra",
+    "osm": "way/443448393",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Palazzo delle Miniere",
+    "naziv_en": "Palazzo delle Miniere",
+    "osm": "relation/14247202",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 724,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -38538,7 +38952,8 @@
     "tekst": "The Primiero is a valley located in the eastern part of Trentino, Italy. It consists of eight municipalities: Canal San Bovo, Fiera di Primiero, Imèr, Mezzano, Sagron Mis, Siròr, Tonadico and Transacqua. In Primiero a particular Venetian dialect is spoken.",
     "izvor": "https://en.wikipedia.org/wiki/Primiero"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Gresonej": {
   "en": "Gressoney-Saint-Jean",
@@ -38546,7 +38961,44 @@
   "kod": "it",
   "lat": 45.777,
   "lon": 7.825,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Castel Savoia / Château Savoie",
+    "naziv_en": "Castel Savoia / Château Savoie",
+    "osm": "way/338168700",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Miniera Di Bochey",
+    "naziv_en": "Miniera Di Bochey",
+    "osm": "node/1270537950",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Alpenfaunamuseum",
+    "naziv_en": "Alpenfaunamuseum",
+    "osm": "node/2893773298",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Giardino Alpino Castel Savoia / Jardin botanique alpin du château Savoie",
+    "naziv_en": "Giardino Alpino Castel Savoia / Jardin botanique alpin du château Savoie",
+    "osm": "node/3086294384",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Casa Challant - Maison Fournier",
+    "naziv_en": "Casa Challant - Maison Fournier",
+    "osm": "node/3890483954",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Villa Rivetti",
+    "naziv_en": "Villa Rivetti",
+    "osm": "node/3891507794",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 1383,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -38568,7 +39020,8 @@
     "tekst": "Gresone Sen Žan je naselje u Italiji u okrugu Dolina Aoste, regionu Dolina Aoste. Naselje se nalazi na nadmorskoj visini od 1383 m.",
     "izvor": "https://sr.wikipedia.org/wiki/Гресоне_Сен_Жан"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "La Tuil": {
   "en": "La Thuile",
@@ -38576,10 +39029,48 @@
   "kod": "it",
   "lat": 45.716,
   "lon": 6.95,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "La Tour de l'Archet",
+    "naziv_en": "La Tour de l'Archet",
+    "osm": "node/7797022385",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Cromlech du Petit-Saint-Bernard",
+    "naziv_en": "Cromlech du Petit-Saint-Bernard",
+    "osm": "way/370348566",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Casa Forte Di Planaval",
+    "naziv_en": "Casa Forte Di Planaval",
+    "osm": "node/1456970217",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Fortificazioni del Colle della Croce",
+    "naziv_en": "Fortificazioni del Colle della Croce",
+    "osm": "node/1495164462",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mansio Romana",
+    "naziv_en": "Mansio Romana",
+    "osm": "node/1497260999",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ex Ricovero Magg. Sonza",
+    "naziv_en": "Ex Ricovero Magg. Sonza",
+    "osm": "node/1497776389",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 1480,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Špetar Slovena": {
   "en": "San Pietro al Natisone",
