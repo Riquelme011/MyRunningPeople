@@ -15567,7 +15567,20 @@
   "kod": "rw",
   "lat": -1.95,
   "lon": 30.06,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Campaign Against Genocide Museum",
+    "naziv_en": "Campaign Against Genocide Museum",
+    "osm": "node/6419557788",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kandt House Museum",
+    "naziv_en": "Kandt House Museum",
+    "osm": "way/173293813",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "kigali.webp",
@@ -15589,7 +15602,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Кигали"
    }
   },
-  "visina": 1549
+  "visina": 1549,
+  "osm_provera": "2026-12-31"
  },
  "Pnom Pen": {
   "en": "Phnom Penh",
@@ -15597,7 +15611,65 @@
   "kod": "kh",
   "lat": 11.56,
   "lon": 104.92,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tuol Sleng Genocide Museum",
+    "naziv_en": "Tuol Sleng Genocide Museum",
+    "osm": "way/173272044",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/pnom-pen-tuol-sleng-genocide-museum.webp",
+     "autor": "Michael Gruijters at Dutch Wikipedia",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tuol_Sleng.jpg"
+    }
+   },
+   {
+    "naziv": "Independence Monument",
+    "naziv_en": "Independence Monument",
+    "osm": "way/311065501",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "National Museum of Cambodia",
+    "naziv_en": "National Museum of Cambodia",
+    "osm": "way/446075047",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/pnom-pen-national-museum-of-cambodia.webp",
+     "autor": "Christophe95",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_National_Museum_of_Cambodia.jpg"
+    }
+   },
+   {
+    "naziv": "Royal Palace",
+    "naziv_en": "Royal Palace",
+    "osm": "way/1315431760",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Cambodia-Vietnam Friendship Monument",
+    "naziv_en": "Cambodia-Vietnam Friendship Monument",
+    "osm": "way/311065474",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/pnom-pen-cambodia-vietnam-friendship-monument.webp",
+     "autor": "Tung Duong",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Vietnam_Cambodia_Friendshiip_Monument.jpg"
+    }
+   },
+   {
+    "naziv": "Wat Phnom Pagoda",
+    "naziv_en": "Wat Phnom Pagoda",
+    "osm": "way/175005909",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 15,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -15619,7 +15691,8 @@
     "tekst": "Pnom Pen je glavni i najveći grad Kambodže. Nalazi se na jugozapadu zemlje, na rekama Tonle Sap, Mekong i Basak. Ime je dobio od fraze „Vat fanom daun pen“, koja se odnosila na hram sagrađen 1372. na veštačkom brdu visokom 27 m. U hramu se čuva 5 statua Bude. Jedno od starih imena grada je i „Krong čaktomuk“. To ime potiče od oblika reka koje se ukrštaju kod Pnom Pena.",
     "izvor": "https://sr.wikipedia.org/wiki/Пном_Пен"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Kito": {
   "en": "Quito",
@@ -15627,7 +15700,51 @@
   "kod": "ec",
   "lat": -0.18,
   "lon": -78.47,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Arco de la circasiana",
+    "naziv_en": "Arco de la circasiana",
+    "osm": "node/4422841890",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Monumento a la Independencia",
+    "naziv_en": "Monumento a la Independencia",
+    "osm": "node/4092745994",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Casa de Sucre",
+    "naziv_en": "Sucre House",
+    "osm": "way/31149837",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kito-casa-de-sucre.webp",
+     "autor": "User: (WT-shared) Shoestring at wts wikivoyage",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Museo_Casa_de_Sucre,_Quito,_Ecuador.JPG"
+    }
+   },
+   {
+    "naziv": "Museo Capilla del Hombre",
+    "naziv_en": "Museo Capilla del Hombre",
+    "osm": "way/31152844",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo de la Ciudad",
+    "naziv_en": "City Museum",
+    "osm": "relation/20231454",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo de Arte Precolombino Casa del Alabado",
+    "naziv_en": "Casa del Alabado Pre-Columbian Art Museum",
+    "osm": "relation/20231965",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "kito.webp",
@@ -15649,7 +15766,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Кито"
    }
   },
-  "visina": 2951
+  "visina": 2951,
+  "osm_provera": "2026-12-31"
  },
  "Džakarta": {
   "en": "Jakarta",
@@ -15657,7 +15775,44 @@
   "kod": "id",
   "lat": -6.21,
   "lon": 106.85,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Anjungan Jambi",
+    "naziv_en": "Jambi Pavilion",
+    "osm": "way/197726835",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Anjungan Sumatera Selatan",
+    "naziv_en": "South Sumatra Pavilion",
+    "osm": "way/197726842",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Anjungan Bengkulu",
+    "naziv_en": "Bengkulu Pavilion",
+    "osm": "way/498458536",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Anjungan Kalimantan Timur",
+    "naziv_en": "East Kalimantan Pavilion",
+    "osm": "way/498463005",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Anjungan Nanggroe Aceh Darussalam",
+    "naziv_en": "Nanggroe Aceh Darussalam Pavilion",
+    "osm": "way/197726833",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Anjungan Kepulauan Riau",
+    "naziv_en": "Riau Islands Pavilion",
+    "osm": "way/197726840",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 13,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -15679,7 +15834,8 @@
     "tekst": "Džakarta glavni je i najveći grad Indonezije. Poslovne mogućnosti Džakarte, kao i mogućnosti ponude višeg životnog standarda, privlače migrante sa celog indonežanskog arhipelaga, čineći grad epicentrom mnogih zajednica i kultura. Kopnena površina grada je 664 km², sa vodenim površinama 740.28 km². Grad se nalazi u severozapadnom delu ostrva Java.",
     "izvor": "https://sr.wikipedia.org/wiki/Џакарта"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Džokjakarta": {
   "en": "Yogyakarta",
@@ -21787,7 +21943,38 @@
   "kod": "pl",
   "lat": 52.227,
   "lon": 16.365,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Pomnik Wiosny Ludów",
+    "naziv_en": "Pomnik Wiosny Ludów",
+    "osm": "node/2667507348",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ośrodek Szkoleniowo-Wypoczynkowy w Porażynie",
+    "naziv_en": "Ośrodek Szkoleniowo-Wypoczynkowy w Porażynie",
+    "osm": "node/8437246940",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pomnik Serca Pana Jezusa",
+    "naziv_en": "Pomnik Serca Pana Jezusa",
+    "osm": "node/12812123044",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeum Ziemi Grodziskiej",
+    "naziv_en": "Muzeum Ziemi Grodziskiej",
+    "osm": "way/261092324",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Wielkopolskie Muzeum Pożarnictwa",
+    "naziv_en": "Wielkopolskie Muzeum Pożarnictwa",
+    "osm": "way/264880967",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 81,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -21800,7 +21987,8 @@
     "tekst": "Grođisk Vjelkopolski grad je u Poljskoj u Vojvodstvu velikopoljskom.",
     "izvor": "https://sr.wikipedia.org/wiki/Грођиск_Вјелкополски"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Šćećin": {
   "en": "Szczecin",
@@ -23541,7 +23729,14 @@
   "kod": "ro",
   "lat": 44.891,
   "lon": 21.733,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Cascada Beușnița",
+    "naziv_en": "Beușnița Waterfall",
+    "osm": "node/2295517581",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 379,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -23563,7 +23758,8 @@
     "tekst": "Opština Saska Montana je opština u županiji Karaš-Severin u jugozapadnoj Rumuniji. Sedište opštine je naselje Saska Montana.",
     "izvor": "https://sr.wikipedia.org/wiki/Општина_Саска_Монтана"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Botošani": {
   "en": "Botoșani",
@@ -30511,10 +30707,24 @@
   "kod": "bg",
   "lat": 42.65,
   "lon": 25.07,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Nacionalen muzej \"Hristo Botev\"",
+    "naziv_en": "Nacionalen muzej \"Hristo Botev\"",
+    "osm": "way/172062016",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Etnografski kompleks Damascena",
+    "naziv_en": "Etnografski kompleks Damascena",
+    "osm": "way/247886727",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
-  "visina": 515
+  "visina": 515,
+  "osm_provera": "2026-12-31"
  },
  "Kazanlak": {
   "en": "Kazanlak",
@@ -32987,7 +33197,38 @@
   "kod": "lv",
   "lat": 56.861,
   "lon": 24.35,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Daugavas muzejs",
+    "naziv_en": "Daugavas muzejs",
+    "osm": "node/837991340",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Salaspils memoriālais ansamblis",
+    "naziv_en": "Salaspils Memorial Ensemble",
+    "osm": "way/1391565587",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Daugmales pilskalns",
+    "naziv_en": "Daugmales pilskalns",
+    "osm": "node/5968431066",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mūku kalns",
+    "naziv_en": "Mūku kalns",
+    "osm": "node/6077202894",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ķekavas novadpētniecības muzejs",
+    "naziv_en": "Ķekavas novadpētniecības muzejs",
+    "osm": "node/14153042025",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 13,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -33009,7 +33250,8 @@
     "tekst": "Salaspils je jedan od značajnih gradova u Letoniji. Salaspils je sedište istoimene opštine Salaspils.",
     "izvor": "https://sr.wikipedia.org/wiki/Саласпилс"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Roja": {
   "en": "Roja",
