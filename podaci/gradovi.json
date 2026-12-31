@@ -33380,5 +33380,967 @@
     "izvor": "https://sr.wikipedia.org/wiki/Ајдовшчина"
    }
   }
+ },
+ "Kutjevo": {
+  "en": "Kutjevo",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.425,
+  "lon": 17.882,
+  "znamenitosti": []
+ },
+ "Gospić": {
+  "en": "Gospić",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 44.546,
+  "lon": 15.375,
+  "znamenitosti": [
+   {
+    "naziv": "Memorijalni centar Nikola Tesla, Smiljan",
+    "naziv_en": "Nikola Tesla Memorial Center Smiljan"
+   }
+  ]
+ },
+ "Brtonigla": {
+  "en": "Brtonigla",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.381,
+  "lon": 13.627,
+  "znamenitosti": []
+ },
+ "Tkon": {
+  "en": "Tkon",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 43.921,
+  "lon": 15.42,
+  "znamenitosti": []
+ },
+ "Dugi otok": {
+  "en": "Dugi Otok",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 44.05,
+  "lon": 15.0,
+  "znamenitosti": [
+   {
+    "naziv": "Plaža Sakarun",
+    "naziv_en": "Sakarun Beach"
+   },
+   {
+    "naziv": "Park prirode Telašćica",
+    "naziv_en": "Telašćica Nature Park"
+   }
+  ]
+ },
+ "Feričanci": {
+  "en": "Feričanci",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.531,
+  "lon": 17.976,
+  "znamenitosti": []
+ },
+ "Velika Gorica": {
+  "en": "Velika Gorica",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.713,
+  "lon": 16.075,
+  "znamenitosti": []
+ },
+ "Cres": {
+  "en": "Cres",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 44.96,
+  "lon": 14.408,
+  "znamenitosti": [
+   {
+    "naziv": "Vransko jezero",
+    "naziv_en": "Lake Vrana, Cres"
+   },
+   {
+    "naziv": "Lubenice",
+    "naziv_en": "Lubenice"
+   }
+  ]
+ },
+ "Mljet": {
+  "en": "Mljet",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 42.785,
+  "lon": 17.343,
+  "znamenitosti": [
+   {
+    "naziv": "Nacionalni park Mljet",
+    "naziv_en": "Mljet National Park"
+   },
+   {
+    "naziv": "Odisejeva pećina",
+    "naziv_en": "Odysseus Cave"
+   }
+  ]
+ },
+ "Vis": {
+  "en": "Vis",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 43.061,
+  "lon": 16.183,
+  "znamenitosti": [
+   {
+    "naziv": "Modra špilja",
+    "naziv_en": "Blue Cave"
+   },
+   {
+    "naziv": "Uvala Stiniva",
+    "naziv_en": "Stiniva Beach"
+   },
+   {
+    "naziv": "Tvrđava George",
+    "naziv_en": "Fort George"
+   }
+  ]
+ },
+ "Stara Kapela": {
+  "en": "Stara Kapela",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.27,
+  "lon": 17.67,
+  "znamenitosti": []
+ },
+ "Susak": {
+  "en": "Susak",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 44.513,
+  "lon": 14.307,
+  "znamenitosti": []
+ },
+ "Našice": {
+  "en": "Našice",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.489,
+  "lon": 18.09,
+  "znamenitosti": []
+ },
+ "Risnjak": {
+  "en": "Risnjak",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.43,
+  "lon": 14.62,
+  "znamenitosti": [
+   {
+    "naziv": "Nacionalni park Risnjak",
+    "naziv_en": "Risnjak National Park"
+   }
+  ]
+ },
+ "Strizivojna": {
+  "en": "Strizivojna",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 45.23,
+  "lon": 18.42,
+  "znamenitosti": []
+ },
+ "Nin": {
+  "en": "Nin",
+  "drzava": "Hrvatska",
+  "kod": "hr",
+  "lat": 44.243,
+  "lon": 15.183,
+  "znamenitosti": [
+   {
+    "naziv": "Crkva Svetog Križa",
+    "naziv_en": "Church of the Holy Cross"
+   },
+   {
+    "naziv": "Solana Nin",
+    "naziv_en": "Nin Saltworks"
+   }
+  ]
+ },
+ "Karpač": {
+  "en": "Karpacz",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.776,
+  "lon": 15.756,
+  "znamenitosti": [
+   {
+    "naziv": "Drvena crkva Vang",
+    "naziv_en": "Wang Church"
+   },
+   {
+    "naziv": "Vrh Snješka",
+    "naziv_en": "Śnieżka"
+   }
+  ]
+ },
+ "Dembno": {
+  "en": "Dębno",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 52.739,
+  "lon": 14.698,
+  "znamenitosti": []
+ },
+ "Žešov": {
+  "en": "Rzeszów",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.041,
+  "lon": 21.999,
+  "znamenitosti": [
+   {
+    "naziv": "Podzemna turistička trasa",
+    "naziv_en": "Rzeszów Underground Tourist Route"
+   }
+  ]
+ },
+ "Jelenja Gura": {
+  "en": "Jelenia Góra",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.904,
+  "lon": 15.734,
+  "znamenitosti": []
+ },
+ "Kazimjež Dolni": {
+  "en": "Kazimierz Dolny",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 51.322,
+  "lon": 21.948,
+  "znamenitosti": [
+   {
+    "naziv": "Ruševine zamka",
+    "naziv_en": "Kazimierz Dolny Castle"
+   }
+  ]
+ },
+ "Ščavnjica": {
+  "en": "Szczawnica",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 49.424,
+  "lon": 20.484,
+  "znamenitosti": []
+ },
+ "Valbžih": {
+  "en": "Wałbrzych",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.784,
+  "lon": 16.284,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Kšjonž",
+    "naziv_en": "Książ Castle"
+   }
+  ]
+ },
+ "Kolobžeg": {
+  "en": "Kołobrzeg",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 54.176,
+  "lon": 15.576,
+  "znamenitosti": []
+ },
+ "Mšana Dolna": {
+  "en": "Mszana Dolna",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 49.674,
+  "lon": 20.08,
+  "znamenitosti": []
+ },
+ "Torunj": {
+  "en": "Toruń",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 53.014,
+  "lon": 18.598,
+  "znamenitosti": [
+   {
+    "naziv": "Stari grad u Torunju",
+    "naziv_en": "Toruń Old Town"
+   },
+   {
+    "naziv": "Kuća Nikole Kopernika",
+    "naziv_en": "Nicolaus Copernicus House"
+   }
+  ]
+ },
+ "Elblong": {
+  "en": "Elbląg",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 54.156,
+  "lon": 19.404,
+  "znamenitosti": []
+ },
+ "Cisna": {
+  "en": "Cisna",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 49.212,
+  "lon": 22.328,
+  "znamenitosti": []
+ },
+ "Bidgošč": {
+  "en": "Bydgoszcz",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 53.123,
+  "lon": 18.008,
+  "znamenitosti": [
+   {
+    "naziv": "Mlinsko ostrvo",
+    "naziv_en": "Mill Island"
+   }
+  ]
+ },
+ "Šklarska Poremba": {
+  "en": "Szklarska Poręba",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.827,
+  "lon": 15.522,
+  "znamenitosti": []
+ },
+ "Kjelce": {
+  "en": "Kielce",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.866,
+  "lon": 20.628,
+  "znamenitosti": []
+ },
+ "Londek Zdruj": {
+  "en": "Lądek-Zdrój",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.343,
+  "lon": 16.879,
+  "znamenitosti": []
+ },
+ "Zakopane": {
+  "en": "Zakopane",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 49.299,
+  "lon": 19.949,
+  "znamenitosti": [
+   {
+    "naziv": "Ulica Krupovki",
+    "naziv_en": "Krupówki"
+   },
+   {
+    "naziv": "Morsko oko",
+    "naziv_en": "Morskie Oko"
+   },
+   {
+    "naziv": "Brdo Gubalovka",
+    "naziv_en": "Gubałówka"
+   }
+  ]
+ },
+ "Vigri": {
+  "en": "Wigry",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 54.07,
+  "lon": 23.09,
+  "znamenitosti": []
+ },
+ "Olštin": {
+  "en": "Olsztyn",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 53.778,
+  "lon": 20.48,
+  "znamenitosti": []
+ },
+ "Sandomjež": {
+  "en": "Sandomierz",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.683,
+  "lon": 21.749,
+  "znamenitosti": [
+   {
+    "naziv": "Stari trg",
+    "naziv_en": "Sandomierz Market Square"
+   }
+  ]
+ },
+ "Čenstohova": {
+  "en": "Częstochowa",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.812,
+  "lon": 19.12,
+  "znamenitosti": [
+   {
+    "naziv": "Manastir Jasna Gora",
+    "naziv_en": "Jasna Góra Monastery"
+   }
+  ]
+ },
+ "Opole": {
+  "en": "Opole",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.675,
+  "lon": 17.921,
+  "znamenitosti": []
+ },
+ "Sopot": {
+  "en": "Sopot",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 54.442,
+  "lon": 18.56,
+  "znamenitosti": [
+   {
+    "naziv": "Drveni mol",
+    "naziv_en": "Sopot Pier"
+   }
+  ]
+ },
+ "Tihi": {
+  "en": "Tychy",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.13,
+  "lon": 18.986,
+  "znamenitosti": []
+ },
+ "Novi Targ": {
+  "en": "Nowy Targ",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 49.478,
+  "lon": 20.03,
+  "znamenitosti": []
+ },
+ "Šveradov Zdruj": {
+  "en": "Świeradów-Zdrój",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.909,
+  "lon": 15.343,
+  "znamenitosti": []
+ },
+ "Karlov": {
+  "en": "Karłów",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.476,
+  "lon": 16.337,
+  "znamenitosti": []
+ },
+ "Ribnjik": {
+  "en": "Rybnik",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 50.097,
+  "lon": 18.542,
+  "znamenitosti": []
+ },
+ "Zavoja": {
+  "en": "Zawoja",
+  "drzava": "Poljska",
+  "kod": "pl",
+  "lat": 49.65,
+  "lon": 19.55,
+  "znamenitosti": []
+ },
+ "Desencano del Garda": {
+  "en": "Desenzano del Garda",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.471,
+  "lon": 10.538,
+  "znamenitosti": [
+   {
+    "naziv": "Sirmione, zamak Skaliđero",
+    "naziv_en": "Scaligero Castle Sirmione"
+   }
+  ]
+ },
+ "Finale Ligure": {
+  "en": "Finale Ligure",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 44.17,
+  "lon": 8.343,
+  "znamenitosti": []
+ },
+ "Pozitano": {
+  "en": "Positano",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 40.628,
+  "lon": 14.485,
+  "znamenitosti": [
+   {
+    "naziv": "Staza bogova",
+    "naziv_en": "Path of the Gods"
+   },
+   {
+    "naziv": "Crkva Santa Marija Asunta",
+    "naziv_en": "Church of Santa Maria Assunta"
+   }
+  ]
+ },
+ "Rada in Kjanti": {
+  "en": "Radda in Chianti",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 43.486,
+  "lon": 11.375,
+  "znamenitosti": []
+ },
+ "Vičenca": {
+  "en": "Vicenza",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.547,
+  "lon": 11.546,
+  "znamenitosti": [
+   {
+    "naziv": "Teatro Olimpiko",
+    "naziv_en": "Teatro Olimpico"
+   },
+   {
+    "naziv": "Vila La Rotonda",
+    "naziv_en": "Villa La Rotonda"
+   }
+  ]
+ },
+ "Gubio": {
+  "en": "Gubbio",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 43.352,
+  "lon": 12.577,
+  "znamenitosti": [
+   {
+    "naziv": "Palata Konzula",
+    "naziv_en": "Palazzo dei Consoli"
+   }
+  ]
+ },
+ "Kastiljone d’Orča": {
+  "en": "Castiglione d'Orcia",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 43.005,
+  "lon": 11.616,
+  "znamenitosti": []
+ },
+ "Streza": {
+  "en": "Stresa",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.884,
+  "lon": 8.538,
+  "znamenitosti": [
+   {
+    "naziv": "Boromejska ostrva",
+    "naziv_en": "Borromean Islands"
+   }
+  ]
+ },
+ "Leko": {
+  "en": "Lecco",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.856,
+  "lon": 9.397,
+  "znamenitosti": [
+   {
+    "naziv": "Jezero Komo",
+    "naziv_en": "Lake Como"
+   }
+  ]
+ },
+ "Merkatale Val di Peza": {
+  "en": "Mercatale Val di Pesa",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 43.63,
+  "lon": 11.21,
+  "znamenitosti": []
+ },
+ "Arko": {
+  "en": "Arco",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.918,
+  "lon": 10.886,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Arko",
+    "naziv_en": "Arco Castle"
+   }
+  ]
+ },
+ "Valdobjadene": {
+  "en": "Valdobbiadene",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.901,
+  "lon": 11.995,
+  "znamenitosti": []
+ },
+ "Pincolo": {
+  "en": "Pinzolo",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 46.161,
+  "lon": 10.765,
+  "znamenitosti": []
+ },
+ "Val Gardena": {
+  "en": "Val Gardena",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 46.558,
+  "lon": 11.717,
+  "znamenitosti": [
+   {
+    "naziv": "Seceda",
+    "naziv_en": "Seceda"
+   }
+  ]
+ },
+ "Val di Zoldo": {
+  "en": "Val di Zoldo",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 46.348,
+  "lon": 12.184,
+  "znamenitosti": []
+ },
+ "Brej Červinija": {
+  "en": "Breuil-Cervinia",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.934,
+  "lon": 7.631,
+  "znamenitosti": []
+ },
+ "Primjero": {
+  "en": "Primiero",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 46.177,
+  "lon": 11.829,
+  "znamenitosti": []
+ },
+ "Gresonej": {
+  "en": "Gressoney-Saint-Jean",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.777,
+  "lon": 7.825,
+  "znamenitosti": []
+ },
+ "La Tuil": {
+  "en": "La Thuile",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 45.716,
+  "lon": 6.95,
+  "znamenitosti": []
+ },
+ "Špetar Slovena": {
+  "en": "San Pietro al Natisone",
+  "drzava": "Italija",
+  "kod": "it",
+  "lat": 46.128,
+  "lon": 13.485,
+  "znamenitosti": []
+ },
+ "La Rošel": {
+  "en": "La Rochelle",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 46.16,
+  "lon": -1.151,
+  "znamenitosti": [
+   {
+    "naziv": "Stara luka i kule",
+    "naziv_en": "Old Harbour Towers"
+   },
+   {
+    "naziv": "Akvarijum",
+    "naziv_en": "Aquarium La Rochelle"
+   }
+  ]
+ },
+ "Kale": {
+  "en": "Calais",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 50.951,
+  "lon": 1.859,
+  "znamenitosti": []
+ },
+ "Bijaric": {
+  "en": "Biarritz",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 43.483,
+  "lon": -1.559,
+  "znamenitosti": [
+   {
+    "naziv": "Velika plaža",
+    "naziv_en": "Grande Plage"
+   },
+   {
+    "naziv": "Svetionik",
+    "naziv_en": "Biarritz Lighthouse"
+   }
+  ]
+ },
+ "Fontenblo": {
+  "en": "Fontainebleau",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 48.404,
+  "lon": 2.702,
+  "znamenitosti": [
+   {
+    "naziv": "Dvorac Fontenblo",
+    "naziv_en": "Palace of Fontainebleau"
+   }
+  ]
+ },
+ "Šinon": {
+  "en": "Chinon",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 47.167,
+  "lon": 0.243,
+  "znamenitosti": [
+   {
+    "naziv": "Tvrđava Šinon",
+    "naziv_en": "Royal Fortress of Chinon"
+   }
+  ]
+ },
+ "Ajačo": {
+  "en": "Ajaccio",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 41.919,
+  "lon": 8.739,
+  "znamenitosti": [
+   {
+    "naziv": "Rodna kuća Napoleona",
+    "naziv_en": "Maison Bonaparte"
+   }
+  ]
+ },
+ "Denkerk": {
+  "en": "Dunkirk",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 51.034,
+  "lon": 2.377,
+  "znamenitosti": []
+ },
+ "Orlean": {
+  "en": "Orléans",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 47.903,
+  "lon": 1.909,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala Svetog krsta",
+    "naziv_en": "Orléans Cathedral"
+   },
+   {
+    "naziv": "Kuća Jovanke Orleanke",
+    "naziv_en": "House of Joan of Arc"
+   }
+  ]
+ },
+ "Monpelje": {
+  "en": "Montpellier",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 43.611,
+  "lon": 3.877,
+  "znamenitosti": [
+   {
+    "naziv": "Trg Komedije",
+    "naziv_en": "Place de la Comédie"
+   },
+   {
+    "naziv": "Šetalište Peru",
+    "naziv_en": "Promenade du Peyrou"
+   }
+  ]
+ },
+ "Nim": {
+  "en": "Nîmes",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 43.837,
+  "lon": 4.36,
+  "znamenitosti": [
+   {
+    "naziv": "Arena u Nimu",
+    "naziv_en": "Arena of Nîmes"
+   },
+   {
+    "naziv": "Mezon kare",
+    "naziv_en": "Maison Carrée"
+   }
+  ]
+ },
+ "Kaor": {
+  "en": "Cahors",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 44.448,
+  "lon": 1.441,
+  "znamenitosti": [
+   {
+    "naziv": "Most Valantre",
+    "naziv_en": "Pont Valentré"
+   }
+  ]
+ },
+ "Somir": {
+  "en": "Saumur",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 47.26,
+  "lon": -0.077,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Somir",
+    "naziv_en": "Château de Saumur"
+   }
+  ]
+ },
+ "Okser": {
+  "en": "Auxerre",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 47.798,
+  "lon": 3.567,
+  "znamenitosti": []
+ },
+ "Makon": {
+  "en": "Mâcon",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 46.307,
+  "lon": 4.828,
+  "znamenitosti": []
+ },
+ "Kap d’Agd": {
+  "en": "Cap d'Agde",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 43.28,
+  "lon": 3.515,
+  "znamenitosti": []
+ },
+ "Ren": {
+  "en": "Rennes",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 48.117,
+  "lon": -1.678,
+  "znamenitosti": [
+   {
+    "naziv": "Parlament Bretanje",
+    "naziv_en": "Parliament of Brittany"
+   }
+  ]
+ },
+ "Brest": {
+  "en": "Brest",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 48.39,
+  "lon": -4.486,
+  "znamenitosti": [
+   {
+    "naziv": "Zamak Brest",
+    "naziv_en": "Château de Brest"
+   }
+  ]
+ },
+ "Šartr": {
+  "en": "Chartres",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 48.443,
+  "lon": 1.489,
+  "znamenitosti": [
+   {
+    "naziv": "Katedrala u Šartru",
+    "naziv_en": "Chartres Cathedral"
+   }
+  ]
+ },
+ "Noarmutje": {
+  "en": "Noirmoutier-en-l'Île",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 47.001,
+  "lon": -2.25,
+  "znamenitosti": []
+ },
+ "Berg": {
+  "en": "Bergues",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 50.968,
+  "lon": 2.432,
+  "znamenitosti": []
+ },
+ "Bajon": {
+  "en": "Bayonne",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 43.493,
+  "lon": -1.475,
+  "znamenitosti": []
+ },
+ "Le Sabl d’Olon": {
+  "en": "Les Sables-d'Olonne",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 46.497,
+  "lon": -1.783,
+  "znamenitosti": []
+ },
+ "Bulonj na Moru": {
+  "en": "Boulogne-sur-Mer",
+  "drzava": "Francuska",
+  "kod": "fr",
+  "lat": 50.726,
+  "lon": 1.613,
+  "znamenitosti": []
  }
 }

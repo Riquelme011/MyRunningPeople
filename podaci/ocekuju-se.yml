@@ -38,12 +38,10 @@
 - {naziv: "Jesenji polumaraton u Beogradu", naziv_en: "Belgrade Autumn Half Marathon", grad: Beograd, drzava: rs, mesec: "u novembru 2027.", mesec_en: "in November 2027", do: 2027-11-30}
 # Rumunija, Poljska, Slovačka
 - {naziv: "Polumaraton u Krajovi", naziv_en: "Craiova Half Marathon", grad: Krajova, drzava: ro, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
-- {naziv: "Maraton u Torunju", naziv_en: "Toruń Marathon", grad: Torunj, drzava: pl, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
 - {naziv: "Rajecki maraton", naziv_en: "Rajec Marathon", grad: Rajec, drzava: sk, mesec: "u avgustu 2027.", mesec_en: "in August 2027", do: 2027-08-31}
 # Evropa, prvi krug
 - {naziv: "Maraton u Staroj Zagori", naziv_en: "Stara Zagora Marathon", grad: Stara Zagora, drzava: bg, mesec: "krajem marta 2027.", mesec_en: "in late March 2027", do: 2027-03-31}
 - {naziv: "Maraton Božole", naziv_en: "Beaujolais Marathon", grad: Vilfranš, drzava: fr, mesec: "u novembru 2027.", mesec_en: "in November 2027", do: 2027-11-30}
-- {naziv: "Maraton u La Rošelu", naziv_en: "La Rochelle Marathon", grad: La Rošel, drzava: fr, mesec: "krajem novembra 2027.", mesec_en: "in late November 2027", do: 2027-11-30}
 # Evropa, drugi krug
 - {naziv: "Maraton u Tirani", naziv_en: "Tirana Marathon", grad: Tirana, drzava: al, mesec: "u oktobru 2027.", mesec_en: "in October 2027", do: 2027-10-31}
 - {naziv: "Novomeški polumaraton", naziv_en: "Novo Mesto Half Marathon", grad: Novo Mesto, drzava: si, mesec: "početkom oktobra 2027.", mesec_en: "in early October 2027", do: 2027-10-31}
