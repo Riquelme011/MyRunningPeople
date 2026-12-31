@@ -14656,7 +14656,65 @@
   "kod": "se",
   "lat": 59.33,
   "lon": 18.07,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Vasamuseet",
+    "naziv_en": "Vasa Museum",
+    "osm": "way/27288534",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/stokholm-vasamuseet.webp",
+     "autor": "Ad Meskens",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Stockholm_Vasa_Museum_and_Nordic_Museum_09.jpg"
+    }
+   },
+   {
+    "naziv": "Stockholms slott",
+    "naziv_en": "Royal Palace",
+    "osm": "relation/34394",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Nordiska museet",
+    "naziv_en": "Nordic Museum",
+    "osm": "way/348345482",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/stokholm-nordiska-museet.webp",
+     "autor": "Bengt Nyman from Vaxholm, Sweden",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nordiska_Museet_EM1B1476_(46926819655).jpg"
+    }
+   },
+   {
+    "naziv": "Nobelprismuseet",
+    "naziv_en": "Nobel Museum",
+    "osm": "node/304603727",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/stokholm-nobelprismuseet.webp",
+     "autor": "Ssu",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_Museum,_Stockholm_2024.jpg"
+    }
+   },
+   {
+    "naziv": "Storkyrkan",
+    "naziv_en": "Great Church",
+    "osm": "way/8049504",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Tyska kyrkan",
+    "naziv_en": "German Church",
+    "osm": "way/8049509",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "stokholm.webp",
@@ -14678,7 +14736,8 @@
     "tekst": "Stokholm je glavni i najnaseljeniji grad Švedske, kao i najveća urbana oblast u nordijskim zemljama. Približno 980.000 ljudi živi u opštini, od kojih je 2,1 milion u urbanoj zoni i 2,4 miliona u gradskoj oblasti. Grad se prostire na četrnaest ostrva gde se jezero Melaren uliva u Baltičko more. Izvan grada na istoku, i duž obale, nalazi se lanac ostrva Stokholmskog arhipelaga.",
     "izvor": "https://sr.wikipedia.org/wiki/Стокхолм"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Namče Bazar": {
   "en": "Namche Bazaar",
@@ -14709,7 +14768,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Himalayas,_Ama_Dablam,_Nepal.jpg",
    "w": 1200,
    "h": 800
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Otava": {
   "en": "Ottawa",
@@ -16425,7 +16485,72 @@
   "kod": "no",
   "lat": 59.91,
   "lon": 10.75,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Operahuset i Oslo",
+    "naziv_en": "Oslo Opera House",
+    "osm": "way/810259696",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/oslo-operahuset-i-oslo.webp",
+     "autor": "Pierre Blaché",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_-_2025.jpg"
+    }
+   },
+   {
+    "naziv": "Nobels Fredssenter",
+    "naziv_en": "Nobel Peace Center",
+    "osm": "node/8046314379",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/oslo-nobels-fredssenter.webp",
+     "autor": "JZ",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Oslo_nobel_peace_center.jpg"
+    }
+   },
+   {
+    "naziv": "Vikingskipshuset",
+    "naziv_en": "Viking Ship Museum",
+    "osm": "way/28475470",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Akershus slott",
+    "naziv_en": "Akershus castle",
+    "osm": "relation/13931023",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Norges hjemmefrontmuseum",
+    "naziv_en": "Norway's Resistance Museum",
+    "osm": "node/270315261",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/oslo-norges-hjemmefrontmuseum.webp",
+     "autor": "Mahlum",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Hjemmefrontmuseet_Akershus.jpg"
+    }
+   },
+   {
+    "naziv": "Norsk Maritimt Museum",
+    "naziv_en": "Norwegian Maritime Museum",
+    "osm": "node/973793392",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/oslo-norsk-maritimt-museum.webp",
+     "autor": "Hans-Petter Fjeld",
+     "licenca": "CC BY-SA 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Norwegian_Maritime_Museum_oslo_main-entrance.jpg"
+    }
+   }
+  ],
   "visina": 3,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -16447,7 +16572,8 @@
     "tekst": "Oslo glavni je grad Norveške. Grad je takođe jedini samostalni grad-okrug u državi, a vrši i ulogu upravnog sedišta okruga Akershus, koji okružuje Oslo i obuhvata njegova predgrađa. Oslo je kulturno, naučno i upravno središte Norveške. Grad je takođe važno središte trgovine, bankarstva, industrije i pomorstva Norveške i Evrope.",
     "izvor": "https://sr.wikipedia.org/wiki/Осло"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Antverpen": {
   "en": "Antwerp",
@@ -23267,7 +23393,44 @@
   "kod": "ro",
   "lat": 45.435,
   "lon": 28.008,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Muzeul de Istorie \"Paul Paltanea\"",
+    "naziv_en": "\"Paul Paltanea\" History Museum",
+    "osm": "node/2634652088",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeul Episcopiei Dunării de Jos",
+    "naziv_en": "Museum of the Lower Danube Bishopric",
+    "osm": "node/2634652651",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Castrum Romanum of Tirighina-Bărboși",
+    "naziv_en": "Castrum Romanum of Tirighina-Bărboși",
+    "osm": "way/245345316",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeul Casa Cuza Voda",
+    "naziv_en": "Prince Cuza House Museum",
+    "osm": "way/683716422",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Catedrala Episcopală \"Sf. Nicolae\"",
+    "naziv_en": "Catedrala Episcopală \"Sf. Nicolae\"",
+    "osm": "way/850587438",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grădina Botanică Galați",
+    "naziv_en": "Grădina Botanică Galați",
+    "osm": "way/12503918",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 51,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -23289,7 +23452,8 @@
     "tekst": "Galac grad je u središnjoj Rumuniji u istorijskoj pokrajini Moldavija. Upravno je središte istoimene županije. Galac je najveći rumunski grad i luka na Dunavu. Galac sa gradom Brailom, 15 km udaljenim rumunskim velegradom, čini dvograđe Kantemir. Ova urbana zona je posle \"Velikog Bukurešta\" druga po veličini u državi.",
     "izvor": "https://sr.wikipedia.org/wiki/Галац"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Saska Romana": {
   "en": "Sasca Română",
@@ -24525,7 +24689,14 @@
   "kod": "hu",
   "lat": 47.173,
   "lon": 19.8,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Dobmúzeum",
+    "naziv_en": "Dobmúzeum",
+    "osm": "node/5653330436",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 101,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -24538,7 +24709,8 @@
     "tekst": "Cegled grad je u Mađarskoj. Cegled je drugi po veličini grad u okviru županije Pešta.",
     "izvor": "https://sr.wikipedia.org/wiki/Цеглед"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Balatonsarso": {
   "en": "Balatonszárszó",
@@ -26687,10 +26859,48 @@
   "kod": "at",
   "lat": 47.856,
   "lon": 13.35,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Musikinstrumente-Museum der Völker",
+    "naziv_en": "Musikinstrumente-Museum der Völker",
+    "osm": "node/801770560",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Österreichisches Pfahlbaumuseum und Klostermuseum",
+    "naziv_en": "Österreichisches Pfahlbaumuseum und Klostermuseum",
+    "osm": "node/896378307",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schober",
+    "naziv_en": "Schober",
+    "osm": "node/1456307452",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Burgruine Wildenegg",
+    "naziv_en": "Burgruine Wildenegg",
+    "osm": "node/1814583962",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Burgruine Lichtentann",
+    "naziv_en": "Burgruine Lichtentann",
+    "osm": "node/2419046147",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museum Zinkenbacher Malerkolonie",
+    "naziv_en": "Museum Zinkenbacher Malerkolonie",
+    "osm": "node/12000367249",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
-  "visina": 492
+  "visina": 492,
+  "osm_provera": "2026-12-31"
  },
  "Baden": {
   "en": "Baden bei Wien",
@@ -29368,7 +29578,51 @@
   "kod": "si",
   "lat": 46.339,
   "lon": 14.963,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Muzej premogovništva Slovenije",
+    "naziv_en": "Muzej premogovništva Slovenije",
+    "osm": "node/4930593723",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "grad Pakenštajn",
+    "naziv_en": "grad Pakenštajn",
+    "osm": "node/5042735187",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grad Žovnek",
+    "naziv_en": "Grad Žovnek",
+    "osm": "way/437350684",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/mozirje-grad-zovnek.webp",
+     "autor": "Yerpo",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Zovnek_castle_lake.jpg"
+    }
+   },
+   {
+    "naziv": "Pusti grad",
+    "naziv_en": "Pusti grad",
+    "osm": "way/483232344",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grad Hekenberg",
+    "naziv_en": "Grad Hekenberg",
+    "osm": "way/495854134",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kavčnikova domačija",
+    "naziv_en": "Kavčnikova domačija",
+    "osm": "way/835469094",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 330,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -29390,7 +29644,8 @@
     "tekst": "Mozirje je gradić i upravno središte istoimene opštine Mozirje, koja pripada Savinjskoj regiji u Sloveniji.",
     "izvor": "https://sr.wikipedia.org/wiki/Мозирје"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Radovljica": {
   "en": "Radovljica",
@@ -31999,7 +32254,14 @@
   "kod": "fi",
   "lat": 65.964,
   "lon": 29.189,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kuusamon kotiseutumuseo",
+    "naziv_en": "Kuusamo Museum of Local History and Culture",
+    "osm": "way/1196148545",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 262,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -32021,7 +32283,8 @@
     "tekst": "Kusamo je značajan grad u Finskoj, u severoistočnom delu države. Kusamo je četvrti po veličini i značaju grad okruga Severna Ostrobotnija, gde grad sa okruženjem čini istoimenu opštinu Kusamo Kusamo je jedno od središta zimskih sportova u Finskoj. Veoma poznato turističko odredište, Ruka, nalazi se na 4 km od Kusama.",
     "izvor": "https://sr.wikipedia.org/wiki/Кусамо"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Forsa": {
   "en": "Forssa",
@@ -32594,7 +32857,8 @@
   "znamenitosti": [],
   "visina": 15,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Jelgava": {
   "en": "Jelgava",
@@ -33076,7 +33340,8 @@
     "tekst": "Killybegs is a town in County Donegal, Ireland. It is located on the south coast of the county, north of Donegal Bay, near Donegal Town. Its Irish name, Na Cealla Beaga, means 'little cells', a reference to early monastic settlements. The town is situated at the head of a scenic harbour and at the base of a vast mountainous tract extending northward.",
     "izvor": "https://en.wikipedia.org/wiki/Killybegs"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Voterford": {
   "en": "Waterford",
@@ -35888,7 +36153,32 @@
   "kod": "pl",
   "lat": 54.156,
   "lon": 19.404,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Piekarczyk",
+    "naziv_en": "Piekarczyk",
+    "osm": "node/5063649026",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeum Archeologiczno-Historyczne",
+    "naziv_en": "Muzeum Archeologiczno-Historyczne",
+    "osm": "way/261771182",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Jantar",
+    "naziv_en": "Jantar",
+    "osm": "way/1512193495",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zamek krzyżacki w Elblągu",
+    "naziv_en": "Zamek krzyżacki w Elblągu",
+    "osm": "way/1525236136",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 3,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -35910,7 +36200,8 @@
     "tekst": "Elblag grad je u severnoj Poljskoj na oko 10 kilometara od obale Baltika. Administrativno pripada Varminsko-mazurskom vojvodstvu. Udaljen je 55 kilometara istočno od Gdanjska. Kroz grad protiče istoimena reka koja se uliva u Baltičko more. Oko 890. pominje se prusko naselje na ovom mestu pod imenom Truso. Grad Elbing je osnovan 1237. Osnovali su ga Tevtonski vitezovi koji su tu izgradili utvrđenje.",
     "izvor": "https://sr.wikipedia.org/wiki/Елблаг"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Cisna": {
   "en": "Cisna",
@@ -37113,7 +37404,44 @@
   "kod": "it",
   "lat": 45.901,
   "lon": 11.995,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Villa di Maser",
+    "naziv_en": "Villa di Maser",
+    "osm": "way/145740467",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Monumento Ossario ai Caduti della Battaglia del 8-9 Maggio 1848",
+    "naziv_en": "Monumento Ossario ai Caduti della Battaglia del 8-9 Maggio 1848",
+    "osm": "node/299513964",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Tipoteca italiana Fondazione - Museo della Stampa e del Design Tipografico",
+    "naziv_en": "Tipoteca italiana Fondazione - Museo della Stampa e del Design Tipografico",
+    "osm": "node/611720447",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Monte Crep",
+    "naziv_en": "Monte Crep",
+    "osm": "node/746935115",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Villa dei Cedri",
+    "naziv_en": "Villa dei Cedri",
+    "osm": "node/1422507312",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Oratorio di San Bartolomeo",
+    "naziv_en": "Oratorio di San Bartolomeo",
+    "osm": "way/147923080",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
   "opis": {
@@ -37126,7 +37454,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Валдобијадене"
    }
   },
-  "visina": 232
+  "visina": 232,
+  "osm_provera": "2026-12-31"
  },
  "Pincolo": {
   "en": "Pinzolo",
@@ -39070,7 +39399,20 @@
   "kod": "rs",
   "lat": 43.643,
   "lon": 21.874,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Ripaljka",
+    "naziv_en": "Ripaljka",
+    "osm": "node/7337217303",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Soko Grad",
+    "naziv_en": "Soko Grad",
+    "osm": "way/406162520",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 436,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -39092,7 +39434,8 @@
     "tekst": "Sokobanja je gradsko naselje i sedište istoimene opštine u Zaječarskom okrugu.",
     "izvor": "https://sr.wikipedia.org/wiki/Сокобања"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Vrdnik": {
   "en": "Vrdnik",
@@ -39100,7 +39443,44 @@
   "kod": "rs",
   "lat": 45.122,
   "lon": 19.79,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Orlovo bojište",
+    "naziv_en": "Orlovo bojiste",
+    "osm": "node/2750813362",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Spomen-obeležje Stručica",
+    "naziv_en": "Stručica memorial",
+    "osm": "node/3902836217",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Isposnica Isaije Parivodskog",
+    "naziv_en": "Hermitage of Isaija Parivodski",
+    "osm": "node/4312139799",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Beli Majdan",
+    "naziv_en": "Beli Majdan",
+    "osm": "node/4437404589",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gradina",
+    "naziv_en": "Gradina",
+    "osm": "node/4476288789",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gradac",
+    "naziv_en": "Gradac",
+    "osm": "node/8111091732",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 198,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -39112,7 +39492,8 @@
    "w": 1200,
    "h": 900
   },
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Kopaonik": {
   "en": "Kopaonik",
@@ -39296,7 +39677,14 @@
   "kod": "si",
   "lat": 45.643,
   "lon": 14.863,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kraljica Roga",
+    "naziv_en": "Kraljica Roga",
+    "osm": "node/5032096921",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 466,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -39318,7 +39706,8 @@
     "tekst": "Kočevje je grad i upravno središte istoimene opštine Kočevje, koja pripada Jugoistočnoslovenačkoj regiji u Republici Sloveniji.",
     "izvor": "https://sr.wikipedia.org/wiki/Кочевје"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Železniki": {
   "en": "Železniki",
@@ -39356,7 +39745,72 @@
   "kod": "fr",
   "lat": 48.541,
   "lon": 7.493,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Abbatiale Saint-Cyriaque",
+    "naziv_en": "Abbatiale Saint-Cyriaque",
+    "osm": "way/60966570",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château de Guirbaden",
+    "naziv_en": "Château de Guirbaden",
+    "osm": "way/212061150",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/molsem-chateau-de-guirbaden.webp",
+     "autor": "Jean-Luc SCHMITT",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Guirbaden.jpg"
+    }
+   },
+   {
+    "naziv": "Fort de Mutzig",
+    "naziv_en": "Fort de Mutzig",
+    "osm": "node/473771220",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château de Rathsamhausen",
+    "naziv_en": "Château de Rathsamhausen",
+    "osm": "way/166387337",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/molsem-chateau-de-rathsamhausen.webp",
+     "autor": "Richieman",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Lutzelbourg_-_Vue_d%27ensemble_01.jpg"
+    }
+   },
+   {
+    "naziv": "Château de Lutzelbourg",
+    "naziv_en": "Château de Lutzelbourg",
+    "osm": "relation/15474801",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/molsem-chateau-de-lutzelbourg.webp",
+     "autor": "Richieman",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Lutzelbourg_-_Vue_d%27ensemble_01.jpg"
+    }
+   },
+   {
+    "naziv": "Château de Wasselonne",
+    "naziv_en": "Château de Wasselonne",
+    "osm": "node/1514581807",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/molsem-chateau-de-wasselonne.webp",
+     "autor": "Ctruongngoc",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Wasselonne_la_tour_du_ch%C3%A2teau.jpg"
+    }
+   }
+  ],
   "visina": 177,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -39374,7 +39828,8 @@
     "tekst": "Molsheim is a commune and a subprefecture in the Bas-Rhin department in Grand Est in north-eastern France. It is part of the metropolitan area of Strasbourg.",
     "izvor": "https://en.wikipedia.org/wiki/Molsheim"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Roajan": {
   "en": "Royan",
