@@ -16551,7 +16551,72 @@
   "kod": "kh",
   "lat": 13.36,
   "lon": 103.86,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Angkor Wat",
+    "naziv_en": "Angkor Wat",
+    "osm": "way/1113380295",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sijem-reap-angkor-wat.webp",
+     "autor": "Bjørn Christian Tørrissen",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg"
+    }
+   },
+   {
+    "naziv": "Bayon",
+    "naziv_en": "Bayon",
+    "osm": "relation/6990223",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sijem-reap-bayon.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bayon,_Angkor_Thom,_Camboya,_2013-08-17,_DD_37.JPG"
+    }
+   },
+   {
+    "naziv": "Terrace of the Elephants",
+    "naziv_en": "Terrace of the Elephants",
+    "osm": "relation/10928315",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sijem-reap-terrace-of-the-elephants.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Terraza_de_los_Elefantes,_Angkor_Thom,_Camboya,_2013-08-16,_DD_03.jpg"
+    }
+   },
+   {
+    "naziv": "Phnom Bakheng",
+    "naziv_en": "Phnom Bakheng",
+    "osm": "way/228284686",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sijem-reap-phnom-bakheng.webp",
+     "autor": "Satdeep Gill",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Phnom_Bakheng_temple_at_Angkor,_Cambodia.jpg"
+    }
+   },
+   {
+    "naziv": "East Mebon temple",
+    "naziv_en": "East Mebon temple",
+    "osm": "way/228049177",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Angkor Thom",
+    "naziv_en": "Angkor Thom",
+    "osm": "way/1221842998",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "sijem-reap.webp",
@@ -16573,7 +16638,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Сијем_Реап"
    }
   },
-  "visina": 18
+  "visina": 18,
+  "osm_provera": "2026-12-31"
  },
  "Male": {
   "en": "Malé",
@@ -16603,7 +16669,8 @@
     "tekst": "Male glavni je i najveći grad ostrvske države Maldivi, smeštene u Indijskom okeanu. Nalazi se na južnom obodu atola Kafu, ali predstavlja posebnu administrativnu jedinicu. Gradsko područje obuhvata ostrvo Male, obližnje ostrvo Vilimale, veštačko ostrvo Hulhumale i područje ostrva Hulhule, na kojem se nalazi međunarodni aerodrom.",
     "izvor": "https://sr.wikipedia.org/wiki/Мале"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Turku": {
   "en": "Turku",
@@ -16819,7 +16886,51 @@
   "kod": "no",
   "lat": 58.97,
   "lon": 5.73,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Jernaldergarden på Ullandhaug",
+    "naziv_en": "Jernaldergarden på Ullandhaug",
+    "osm": "node/6632754351",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Norsk Oljemuseum",
+    "naziv_en": "The Norwegian Petroleum Museum",
+    "osm": "way/31722952",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Sverd i fjell",
+    "naziv_en": "Sverd i fjell",
+    "osm": "node/361685563",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Stavanger maritime museum",
+    "naziv_en": "Stavanger Maritime Museum",
+    "osm": "way/87895640",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Stavanger kunstmuseum",
+    "naziv_en": "Stavanger Art Museum",
+    "osm": "way/87989792",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/stavanger-stavanger-kunstmuseum.webp",
+     "autor": "Jarvin Jarle Vines",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Stavanger_Museum.JPG"
+    }
+   },
+   {
+    "naziv": "Arkeologisk museum",
+    "naziv_en": "The Museum of Archaeology",
+    "osm": "way/91521852",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "stavanger.webp",
@@ -16841,7 +16952,8 @@
     "tekst": "Stavanger je po veličini i značaju četvrti grad u Norveškoj. Grad je u okviru pokrajine Zapadne Norveške i sedište okruga Rogaland. Ima status grada od 1125. Stavanger je dobio na značaju u drugoj polovini 20. veka, nakon otkrivanja nafte u Severnom moru i danas predstavlja središte naftne industrije u Norveškoj. 2008. godine grad je bio evropska prestonica kulture.",
     "izvor": "https://sr.wikipedia.org/wiki/Ставангер"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Meksiko Siti": {
   "en": "Mexico City",
@@ -16849,7 +16961,58 @@
   "kod": "mx",
   "lat": 19.43,
   "lon": -99.13,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Basílica de Santa María de Guadalupe",
+    "naziv_en": "Basilica of Our Lady of Guadalupe",
+    "osm": "way/120733641",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/meksiko-siti-basilica-de-santa-maria-de-guadalupe.webp",
+     "autor": "Arne Müseler",
+     "licenca": "CC BY-SA 3.0 de",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mexico_city_Insigne_y_Nacional_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe.JPG"
+    }
+   },
+   {
+    "naziv": "Plaza de la Constitución",
+    "naziv_en": "Constitution Square",
+    "osm": "relation/19430125",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo \"Frida Kahlo\"",
+    "naziv_en": "Frida Kahlo Museum",
+    "osm": "way/176482295",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/meksiko-siti-museo-frida-kahlo.webp",
+     "autor": "No machine-readable author provided. Nachtwächter assumed (b",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Museo_Frida_Kahlo.JPG"
+    }
+   },
+   {
+    "naziv": "Palacio Nacional",
+    "naziv_en": "National Palace",
+    "osm": "relation/6191295",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Barrio Chino",
+    "naziv_en": "Chinatown",
+    "osm": "node/4629093193",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo Vivo del Muralismo",
+    "naziv_en": "Living Museum of Muralism",
+    "osm": "node/13538873814",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 2240,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -16871,7 +17034,8 @@
     "tekst": "Meksiko ili Sijudad Meksiko, glavni je i najveći grad Meksika, a ujedno je i istoimeni Federalni distrikt. Meksiko je politički, privredni, transportni i kulturni centar meksičke države. U njemu se nalaze brojni univerziteti, visoke škole, pozorišta, muzeji i spomenici kulture.",
     "izvor": "https://sr.wikipedia.org/wiki/Мексико_(град)"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Asunsion": {
   "en": "Asunción",
@@ -16879,7 +17043,38 @@
   "kod": "py",
   "lat": -25.26,
   "lon": -57.58,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Casa de la Independencia y Callejon Historico - Solar Martinez Saez",
+    "naziv_en": "Casa de la Independencia y Callejon Historico - Solar Martinez Saez",
+    "osm": "node/4379937704",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Centro Cultural de la República \"El Cabildo\"",
+    "naziv_en": "Centro Cultural de la República \"El Cabildo\"",
+    "osm": "way/164810570",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo Nacional de Bellas Artes",
+    "naziv_en": "Museo Nacional de Bellas Artes",
+    "osm": "way/276233284",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo de las Memorias",
+    "naziv_en": "Museo de las Memorias",
+    "osm": "way/749385123",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Palacio de López",
+    "naziv_en": "Palacio de López",
+    "osm": "way/957263953",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 90,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -16901,7 +17096,8 @@
     "tekst": "Nuestra Senjora Santa Marija de la Asunsion je glavni grad Paragvaja u Južnoj Americi.",
     "izvor": "https://sr.wikipedia.org/wiki/Асунсион"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Pojak": {
   "en": "Pauillac",
@@ -23331,10 +23527,48 @@
   "kod": "cz",
   "lat": 50.791,
   "lon": 15.142,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Neptunova kašna",
+    "naziv_en": "Neptune Fountain",
+    "osm": "node/1153482237",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Technické muzeum Liberec",
+    "naziv_en": "Reichenberg Transport Museum",
+    "osm": "node/3418246132",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "MUZA | Severočeské muzeum v Liberci",
+    "naziv_en": "MUZA | The North Bohemian Museum",
+    "osm": "way/40993982",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "protržená přehrada Bílá Desná",
+    "naziv_en": "protržená přehrada Bílá Desná",
+    "osm": "node/305068314",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Holubník",
+    "naziv_en": "Holubník",
+    "osm": "node/344086953",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Ptačí kupy",
+    "naziv_en": "Ptačí kupy",
+    "osm": "node/344087237",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 726,
   "foto_provera": "2026-12-30",
-  "opis_provera": "2026-12-30"
+  "opis_provera": "2026-12-30",
+  "osm_provera": "2026-12-31"
  },
  "Ostrava": {
   "en": "Ostrava",
@@ -23748,10 +23982,36 @@
   "kod": "sk",
   "lat": 48.858,
   "lon": 19.545,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "2. česko-slovenská paradesantná brigáda",
+    "naziv_en": "2. česko-slovenská paradesantná brigáda",
+    "osm": "node/1975299511",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Horehronské múzeum",
+    "naziv_en": "Horehronské múzeum",
+    "osm": "node/2624921093",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Piaristický kláštor",
+    "naziv_en": "Piaristický kláštor",
+    "osm": "way/58958271",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Čiernohronská železnica",
+    "naziv_en": "Čiernohronská železnica",
+    "osm": "relation/16682751",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 695,
   "foto_provera": "2026-12-30",
-  "opis_provera": "2026-12-30"
+  "opis_provera": "2026-12-30",
+  "osm_provera": "2026-12-31"
  },
  "Oradea": {
   "en": "Oradea",
@@ -26311,7 +26571,32 @@
   "kod": "hu",
   "lat": 47.204,
   "lon": 17.861,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Erzsébet-kilátó",
+    "naziv_en": "Erzsébet-kilátó",
+    "osm": "node/2477774141",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Essegvár",
+    "naziv_en": "Essegvár",
+    "osm": "way/304587231",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Prugly-kúria",
+    "naziv_en": "Prugly-kúria",
+    "osm": "way/939118005",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zirci Arborétum",
+    "naziv_en": "Zirci Arborétum",
+    "osm": "relation/2262232",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 451,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -26320,7 +26605,8 @@
     "tekst": "Lókút is a village in Veszprém county, Hungary in Zirc District.",
     "izvor": "https://en.wikipedia.org/wiki/Lókút"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Nirnberg": {
   "en": "Nuremberg",
@@ -27321,7 +27607,44 @@
   "kod": "de",
   "lat": 54.437,
   "lon": 11.193,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Großsteingrab Albertsdorf",
+    "naziv_en": "Großsteingrab Albertsdorf",
+    "osm": "node/267275648",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mühlenmuseum",
+    "naziv_en": "Mühlenmuseum",
+    "osm": "node/656473524",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Großsteingrab Lütjenbrode 3",
+    "naziv_en": "Großsteingrab Lütjenbrode 3",
+    "osm": "node/3214408053",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Großsteingrab Staberdorf",
+    "naziv_en": "Großsteingrab Staberdorf",
+    "osm": "node/4846379212",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Langbett Großenbrode",
+    "naziv_en": "Langbett Großenbrode",
+    "osm": "node/4846396764",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Urdolmen von Katharinenhof",
+    "naziv_en": "Urdolmen von Katharinenhof",
+    "osm": "node/6167313423",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 5,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -27343,7 +27666,8 @@
     "tekst": "Femarn grad je u njemačkoj saveznoj državi Šlezvig-Holštajn. Jedno je od 36 opštinskih središta okruga Ostholštajn. Posjeduje regionalnu šifru 1055046.",
     "izvor": "https://sr.wikipedia.org/wiki/Фемарн"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Gmund": {
   "en": "Gmund am Tegernsee",
@@ -28384,7 +28708,44 @@
   "kod": "ch",
   "lat": 46.43,
   "lon": 9.763,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Schloss Crap da Sass",
+    "naziv_en": "Schloss Crap da Sass",
+    "osm": "way/229913512",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muottas da Schlarigna",
+    "naziv_en": "Muottas da Schlarigna",
+    "osm": "node/1393797960",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mili Weber",
+    "naziv_en": "Mili Weber",
+    "osm": "node/5532890868",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Chastè",
+    "naziv_en": "Chastè",
+    "osm": "node/5762390804",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Atelier Segantini",
+    "naziv_en": "Atelier Segantini",
+    "osm": "node/9950614999",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Nietzsche-Haus",
+    "naziv_en": "Nietzsche-Haus",
+    "osm": "way/59699972",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "zils.webp",
@@ -28402,7 +28763,8 @@
     "tekst": "Sils im Engadin/Segl is a municipality in the Maloja Region, Upper Engadine in the Swiss canton of the Grisons.",
     "izvor": "https://en.wikipedia.org/wiki/Sils_im_Engadin/Segl"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Zarnen": {
   "en": "Sarnen",
@@ -28775,7 +29137,20 @@
   "kod": "ch",
   "lat": 46.533,
   "lon": 8.348,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Bättelmatthorn / Punta dei Camosci",
+    "naziv_en": "Bättelmatthorn / Punta dei Camosci",
+    "osm": "node/1347923203",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kleinwasserkraftwerk Gletsch",
+    "naziv_en": "Kleinwasserkraftwerk Gletsch",
+    "osm": "node/2692568574",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-30",
   "foto": {
    "fajl": "obervald.webp",
@@ -28793,7 +29168,8 @@
     "izvor": "https://en.wikipedia.org/wiki/Oberwald"
    }
   },
-  "visina": 1436
+  "visina": 1436,
+  "osm_provera": "2026-12-31"
  },
  "Vinterthur": {
   "en": "Winterthur",
@@ -31256,7 +31632,20 @@
   "kod": "si",
   "lat": 46.47,
   "lon": 14.85,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Rudarski muzej",
+    "naziv_en": "Rudarski muzej",
+    "osm": "node/6541855687",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kavčnikova domačija",
+    "naziv_en": "Kavčnikova domačija",
+    "osm": "way/835469094",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "crna-na-koroskem.webp",
@@ -31278,7 +31667,8 @@
     "tekst": "Črna na Koroškem je gradić i upravno središte istoimene opštine Črna na Koroškem, koja pripada Koruškoj regiji u Republici Sloveniji.",
     "izvor": "https://sr.wikipedia.org/wiki/Чрна_на_Корошкем"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Mojstrana": {
   "en": "Mojstrana",
@@ -33816,7 +34206,32 @@
   "kod": "fi",
   "lat": 62.79,
   "lon": 22.84,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tuolta se tulloo",
+    "naziv_en": "Tuolta se tulloo",
+    "osm": "node/2157445467",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Etelä-Pohjanmaan maakuntamuseo",
+    "naziv_en": "Etelä-Pohjanmaan maakuntamuseo",
+    "osm": "node/3385322029",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Nurmon museo",
+    "naziv_en": "Nurmon museo",
+    "osm": "node/9259965243",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Etelä-Pohjanmaan traktorimuseo",
+    "naziv_en": "Etelä-Pohjanmaan traktorimuseo",
+    "osm": "way/1003475335",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 51,
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
@@ -33829,7 +34244,8 @@
     "tekst": "Sejnejoki je grad u Finskoj, u zapadnom delu države.",
     "izvor": "https://sr.wikipedia.org/wiki/Сејнејоки"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Kuopio": {
   "en": "Kuopio",
@@ -34500,7 +34916,44 @@
   "kod": "lt",
   "lat": 54.396,
   "lon": 24.046,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Poteronių piliakalnis",
+    "naziv_en": "Poteronių piliakalnis",
+    "osm": "node/1688321196",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Margaravos piliakalnis",
+    "naziv_en": "Margaravos piliakalnis",
+    "osm": "node/1690573154",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Baltosios rožės tiltas",
+    "naziv_en": "White Rose Bridge",
+    "osm": "way/1447102668",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Alytaus piliakalnis",
+    "naziv_en": "Alytaus piliakalnis",
+    "osm": "node/1678003105",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Aniškio piliakalnis",
+    "naziv_en": "Aniškio piliakalnis",
+    "osm": "node/1678043779",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Bazorų piliakalnis",
+    "naziv_en": "Bazorų piliakalnis",
+    "osm": "node/1678242330",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 95,
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
@@ -34513,7 +34966,8 @@
     "tekst": "Alitus je jedan od većih gradova u Litvaniji. On se nalazi na jugu zemlje, na važnoj magistrali Kaunas-Varšava. Alitus čini samostalnu grad-opštinu u okviru istoimenog okruga Alitus, čije je upravno središte.",
     "izvor": "https://sr.wikipedia.org/wiki/Алитус"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Kernave": {
   "en": "Kernavė",
@@ -34947,7 +35401,20 @@
   "kod": "ie",
   "lat": 53.727,
   "lon": -7.794,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Ardagh Clock Tower",
+    "naziv_en": "Ardagh Clock Tower",
+    "osm": "node/872252847",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Castleforbes",
+    "naziv_en": "Castleforbes",
+    "osm": "node/1709768460",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 60,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -34969,7 +35436,8 @@
     "tekst": "Longford je grad u Republici Irskoj, u središnjem delu države. Grad je u sastavu istoimenog okruga okruga Longford i predstavlja njegovo sedište i najveći grad.",
     "izvor": "https://sr.wikipedia.org/wiki/Лонгфорд"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Balivon": {
   "en": "Ballyvaughan",
@@ -35213,7 +35681,46 @@
   "kod": "gb",
   "lat": 54.853,
   "lon": -5.82,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Ballygally Castle",
+    "naziv_en": "Ballygally Castle",
+    "osm": "way/522690822",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/larn-ballygally-castle.webp",
+     "autor": "Kenneth Allen",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ballygally_Castle.jpg"
+    }
+   },
+   {
+    "naziv": "Olderfleet Castle",
+    "naziv_en": "Olderfleet Castle",
+    "osm": "way/523503187",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kilwaughter Castle",
+    "naziv_en": "Kilwaughter Castle",
+    "osm": "way/670259791",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gobbins Path",
+    "naziv_en": "Gobbins Path",
+    "osm": "relation/21958501",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/larn-gobbins-path.webp",
+     "autor": "EastAntrimMan",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bridge_and_cliff_at_The_Gobbins.JPG"
+    }
+   }
+  ],
   "visina": 2,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -35235,7 +35742,8 @@
     "tekst": "Larn grad je na istočnoj obali okruga Antrim u Severnoj Irskoj. Glavna je luka za kretanje putnika i tereta.",
     "izvor": "https://sr.wikipedia.org/wiki/Ларн"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Portbalintre": {
   "en": "Portballintrae",
