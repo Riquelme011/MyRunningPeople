@@ -24430,7 +24430,44 @@
   "kod": "hu",
   "lat": 47.72,
   "lon": 16.65,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Sopron-Várhely Grave Field",
+    "naziv_en": "Sopron-Várhely Grave Field",
+    "osm": "node/7921668585",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Tűztorony",
+    "naziv_en": "Firewatch Tower",
+    "osm": "way/108549065",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mithrász-szentély",
+    "naziv_en": "Mithrász-szentély",
+    "osm": "way/333209603",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Amfiteátrum",
+    "naziv_en": "Amphitheatre, Sopron",
+    "osm": "node/3470004298",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Püspöki kastély",
+    "naziv_en": "Püspöki kastély",
+    "osm": "way/236205401",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Storno-ház",
+    "naziv_en": "Storno-ház",
+    "osm": "relation/1543223",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 136,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -24448,7 +24485,8 @@
     "tekst": "Fertőrákos is a village in the county of Győr-Moson-Sopron in Hungary. It is located at 47°43′15″N 16°39′0″E, about 10 km from Sopron, near Lake Fertő and the Austrian border. In summer, a border checkpoint for pedestrians and cyclists connects it to the Austrian municipality of Mörbisch am See. The Fertorakos mithraeum is visible near the border.",
     "izvor": "https://en.wikipedia.org/wiki/Fertőrákos"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Tisakečke": {
   "en": "Tiszakécske",
@@ -24990,7 +25028,32 @@
   "kod": "hu",
   "lat": 47.829,
   "lon": 19.967,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Thuróczy Lajos-kilátó",
+    "naziv_en": "Thuróczy Lajos Lookout Tower",
+    "osm": "way/823590421",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Nagy Lipót",
+    "naziv_en": "Nagy Lipót",
+    "osm": "node/1833366738",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mátra Múzeum",
+    "naziv_en": "Mátra Múzeum",
+    "osm": "way/158014668",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kozmáry-kilátó",
+    "naziv_en": "Kozmáry-kilátó",
+    "osm": "way/865987868",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 327,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -24999,7 +25062,8 @@
     "tekst": "Mátrafüred is an other inner area of the town of Gyöngyös in Heves county, Hungary, in the Mátra mountain range. The territory of Mátrafüred have an own postal code: 3232. It is 6.3 km away from the town center.",
     "izvor": "https://en.wikipedia.org/wiki/Mátrafüred"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Badačonjtomaj": {
   "en": "Badacsonytomaj",
@@ -26009,7 +26073,44 @@
   "kod": "de",
   "lat": 50.61,
   "lon": 10.693,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Rondell",
+    "naziv_en": "Rondell",
+    "osm": "node/269687879",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schloss Stolberg",
+    "naziv_en": "Schloss Stolberg",
+    "osm": "node/316252077",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Fahrzeugmuseum Suhl",
+    "naziv_en": "Fahrzeugmuseum Suhl",
+    "osm": "node/361133609",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Hans-Kehr-Stein",
+    "naziv_en": "Hans-Kehr-Stein",
+    "osm": "node/367109346",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schloss Marisfeld",
+    "naziv_en": "Schloss Marisfeld",
+    "osm": "node/678296874",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Waffenmuseum Suhl",
+    "naziv_en": "Waffenmuseum Suhl",
+    "osm": "node/10732305087",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "zul.webp",
@@ -26031,7 +26132,8 @@
     "tekst": "Zul grad je u njemačkoj saveznoj državi Tiringija. Posjeduje regionalnu šifru 16054000.",
     "izvor": "https://sr.wikipedia.org/wiki/Зул"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Fehmarn": {
   "en": "Fehmarn",
@@ -29804,7 +29906,20 @@
   "kod": "bg",
   "lat": 41.528,
   "lon": 25.411,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tatul - Trakijsko svetilišče",
+    "naziv_en": "Tatul Thracian surface tomb",
+    "osm": "way/129127294",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Višegrad",
+    "naziv_en": "Vishegrad",
+    "osm": "way/450175134",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 271,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -29826,7 +29941,8 @@
     "tekst": "Momčilgrad grad je u Republici Bugarskoj, u južnom delu zemlje, sedište istoimene opštine Momčilgrad u okviru Krdžalijske oblasti.",
     "izvor": "https://sr.wikipedia.org/wiki/Момчилград"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Trjavna": {
   "en": "Tryavna",
@@ -32185,7 +32301,14 @@
   "kod": "ee",
   "lat": 59.007,
   "lon": 24.793,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kabala Villaveski-Muuseum",
+    "naziv_en": "Kabala Villaveski-Muuseum",
+    "osm": "node/687056816",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 67,
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
@@ -32194,7 +32317,8 @@
     "tekst": "Rapla je grad u Estoniji. On se nalazi u središnjem delu države. Rapla je najveći grad i upravno središte istoimenog okruga Rapla.",
     "izvor": "https://sr.wikipedia.org/wiki/Рапла"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Rakvere": {
   "en": "Rakvere",
@@ -34087,7 +34211,51 @@
   "kod": "tr",
   "lat": 37.914,
   "lon": 40.231,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Dengbêj Evi",
+    "naziv_en": "Dengbêj Evi",
+    "osm": "node/4890671022",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Arkeoloji Müzesi",
+    "naziv_en": "Diyarbakır Archaeological Museum",
+    "osm": "node/8836322687",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gazi Köşkü",
+    "naziv_en": "Gazi Pavillion",
+    "osm": "node/6898284690",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Cahit Sıtkı Tarancı Müzesi",
+    "naziv_en": "Cahit Sıtkı Tarancı Museum",
+    "osm": "node/8250864317",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/dijarbakir-cahit-stk-taranc-muzesi.webp",
+     "autor": "User:Hedda Gabler (usurped)",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cahit_S%C4%B1tk%C4%B1_Taranc%C4%B1_Museum.jpg"
+    }
+   },
+   {
+    "naziv": "Deliller Hanı",
+    "naziv_en": "Deliller Hanı",
+    "osm": "relation/1749253",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Diyarbakır Ulu Camii",
+    "naziv_en": "Diyarbakır Ulu Camii",
+    "osm": "relation/7840464",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 670,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -34109,7 +34277,8 @@
     "tekst": "Dijarbakir je grad u Turskoj u vilajetu Dijarbakir. Dijarbakir se nalazi na obalama reke Tigar. Ime grada potiče iz arapskog jezika u kome znači „imanje plemena Bekr“.. U toku Prvog svetskog rata pobijena je većina gradskih Jermena i Asiraca na zahtev guvernera Dijarbakira, dr Mehmeda Rešida.",
     "izvor": "https://sr.wikipedia.org/wiki/Дијарбакир"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Foča (Turska)": {
   "en": "Foça",
@@ -34964,7 +35133,8 @@
     "tekst": "Susak je ostrvo u Jadranskom moru, na hrvatskom delu Jadrana, u ostrvnoj grupi Cres-Lošinj. Ostrvo je geološki različit od ostalih jadranskih ostrva, jer je formiran od peska položenog na steni. Na ostrvu postoje dva naselja, Donje Selo ili Spjaža, i starije, Gornje Selo. Udaljenost između tih sela je oko sto metara, a ulica koja ih povezuje je zapravo krivo kameno stepenište koje ide kroz trstiku.",
     "izvor": "https://sr.wikipedia.org/wiki/Сусак"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Našice": {
   "en": "Našice",
@@ -35423,7 +35593,38 @@
   "kod": "pl",
   "lat": 54.176,
   "lon": 15.576,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Latarnia morska Kołobrzeg",
+    "naziv_en": "Latarnia morska Kołobrzeg",
+    "osm": "way/300384923",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pomnik Zaślubin Polski z Morzem",
+    "naziv_en": "Pomnik Zaślubin Polski z Morzem",
+    "osm": "way/445221106",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzeum Oręża Polskiego",
+    "naziv_en": "Muzeum Oręża Polskiego",
+    "osm": "way/124439109",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Baszta Lontowa",
+    "naziv_en": "Baszta Lontowa",
+    "osm": "way/125096676",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Baszta Więzienna",
+    "naziv_en": "Baszta Więzienna",
+    "osm": "way/693626485",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 1,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -35445,7 +35646,8 @@
     "tekst": "Kolobžeg je grad u Poljskoj u Vojvodstvu Zapadno Pomorje u Povjatu kolobžeskom. Za vrijeme ranog srednjeg vijeka, slovenski Pomorani su osnovali naselje na mjestu današnjeg Budzistova. Ditmar od Merseburga je naselje prvi put spomenuo pod imenom Salsa Cholbergiensis. Oko godine 1000. je bilo pod poljskom vlašću i postalo sjedište biskupije Kolobžeg.",
     "izvor": "https://sr.wikipedia.org/wiki/Колобжег"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Mšana Dolna": {
   "en": "Mszana Dolna",
@@ -37561,7 +37763,44 @@
   "kod": "fr",
   "lat": 47.798,
   "lon": 3.567,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Château de Régennes",
+    "naziv_en": "Château de Régennes",
+    "osm": "node/3683995037",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Borne-colonne",
+    "naziv_en": "Borne-colonne",
+    "osm": "node/4514280133",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Dolmen de Bleigny-le-Carreau",
+    "naziv_en": "Dolmen de Bleigny-le-Carreau",
+    "osm": "node/6297504704",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château du Saulce",
+    "naziv_en": "Château du Saulce",
+    "osm": "node/9572701220",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Site Archéologique de la Villa Scoliva",
+    "naziv_en": "Site Archéologique de la Villa Scoliva",
+    "osm": "node/12432067196",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Cathédrale Saint-Étienne",
+    "naziv_en": "Cathédrale Saint-Étienne",
+    "osm": "way/62630233",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 123,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -37583,7 +37822,8 @@
     "tekst": "Oser je naseljeno mesto u Francuskoj u regionu Burgonja, u departmanu Jon.",
     "izvor": "https://sr.wikipedia.org/wiki/Осер"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Makon": {
   "en": "Mâcon",
@@ -37591,7 +37831,51 @@
   "kod": "fr",
   "lat": 46.307,
   "lon": 4.828,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Musée de Préhistoire de Solutré",
+    "naziv_en": "Musée de Préhistoire de Solutré",
+    "osm": "node/1153618944",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Roche de Solutré",
+    "naziv_en": "Roche de Solutré",
+    "osm": "node/2907669630",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/makon-roche-de-solutre.webp",
+     "autor": "LSL36",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Roche_de_Solutr%C3%A9_05.24.jpg"
+    }
+   },
+   {
+    "naziv": "Camp retranché à éperon barré",
+    "naziv_en": "Camp retranché à éperon barré",
+    "osm": "node/3010787362",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gisement Préhistorique",
+    "naziv_en": "Gisement Préhistorique",
+    "osm": "node/3629859644",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château de Thoiriat",
+    "naziv_en": "Château de Thoiriat",
+    "osm": "node/4320036424",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château de Saint-Léger",
+    "naziv_en": "Château de Saint-Léger",
+    "osm": "node/4346557633",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 183,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -37613,7 +37897,8 @@
     "tekst": "Makon je grad u istočnoj Francuskoj. Nalazi se u departmanu Saona i Loara, u regionu Burgonji, oko 60 kilometara severno od Liona. Kroz grad protiče reka Saona.",
     "izvor": "https://sr.wikipedia.org/wiki/Макон"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Kap d’Agd": {
   "en": "Cap d'Agde",
@@ -37889,7 +38174,44 @@
   "kod": "fr",
   "lat": 50.726,
   "lon": 1.613,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Fort de la Crèche",
+    "naziv_en": "Fort de la Crèche",
+    "osm": "node/2575669945",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Colonne de la Grande Armée",
+    "naziv_en": "Colonne de la Grande Armée",
+    "osm": "way/123297767",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château d'Hardelot",
+    "naziv_en": "Château d'Hardelot",
+    "osm": "way/243746368",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château Souverain Moulin",
+    "naziv_en": "Château Souverain Moulin",
+    "osm": "way/244208258",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Fort d'Ambleteuse",
+    "naziv_en": "Fort d'Ambleteuse",
+    "osm": "way/245073511",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Fort d'Alprech",
+    "naziv_en": "Fort d'Alprech",
+    "osm": "way/265986593",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 47,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -37911,7 +38233,8 @@
     "tekst": "Bulonj na Moru grad je u Francuskoj u regionu O de Frans, u departmanu Pa de Kale. U širem gradskom području je 2009. živelo 133.583 ljudi. Bulonj se nalazi na turistički značajnoj Opalnoj obali uz obalu kanala Lamanš. To je najveća ribarska luka Francuske. Posebno je značajan ulov haringe.",
     "izvor": "https://sr.wikipedia.org/wiki/Булоњ_на_Мору"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Širok": {
   "en": "Sirok",
@@ -38490,7 +38813,30 @@
   "kod": "rs",
   "lat": 43.39,
   "lon": 21.42,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "osm_provera": "2026-12-31",
+  "visina": 1047,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "jastrebac.webp",
+   "autor": "CrniBombarder!!!",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Jastrebac_iz_Toplice1.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Jastrebac is a mountain in central Serbia, between cities of Niš, Kruševac and Prokuplje. It consists of two massifs, Great and Small Jastrebac. Its highest peak, Velika Đulica, has an elevation of 1,491 meters above sea level. It is well-forested and presents a popular hiking and mountaineering destination.",
+    "izvor": "https://en.wikipedia.org/wiki/Jastrebac"
+   },
+   "sr": {
+    "tekst": "Jastrebac je planina koja se nalazi u središnjem delu Srbije, na prostoru između Niša, Aleksinca, Kruševca, Blaca i Prokuplja. Pripada rodopskom planinskom sistemu, što znači da je postala rasedanjem. Izgrađena je od paleozojskih škriljaca i magmatskih stena. Masiv Jastrepca odvojen je od Kopaonika Jankovom klisurom na reci Blatašnici. Deli se na Veliki i Mali Jastrebac.",
+    "izvor": "https://sr.wikipedia.org/wiki/Јастребац"
+   }
+  }
  },
  "Sokobanja": {
   "en": "Sokobanja",
@@ -38498,7 +38844,29 @@
   "kod": "rs",
   "lat": 43.643,
   "lon": 21.874,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 436,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sokobanja.webp",
+   "autor": "Wikimedia Commons",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sokobanja_view.JPG",
+   "w": 1200,
+   "h": 898
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sokobanja is a spa town and municipality located in the Zaječar District of the eastern Serbia.",
+    "izvor": "https://en.wikipedia.org/wiki/Sokobanja"
+   },
+   "sr": {
+    "tekst": "Sokobanja je gradsko naselje i sedište istoimene opštine u Zaječarskom okrugu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сокобања"
+   }
+  }
  },
  "Vrdnik": {
   "en": "Vrdnik",
@@ -38506,7 +38874,19 @@
   "kod": "rs",
   "lat": 45.122,
   "lon": 19.79,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 198,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vrdnik.webp",
+   "autor": "Micki",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Vrdnik.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31"
  },
  "Kopaonik": {
   "en": "Kopaonik",
@@ -38514,7 +38894,29 @@
   "kod": "rs",
   "lat": 43.285,
   "lon": 20.81,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1797,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kopaonik.webp",
+   "autor": "Kristina Vuck",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Nacionalni_park_Kopaonik_12.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kopaonik is a mountain located in Serbia and Kosovo. Its highest peak, the Pančić Peak, has an elevation of 2,017 m above sea level. The central part of the Kopaonik plateau, including the national park and the Kopaonik ski resort, is located on the Serbian side of the mountain.",
+    "izvor": "https://en.wikipedia.org/wiki/Kopaonik"
+   },
+   "sr": {
+    "tekst": "Kopaonik je planinski masiv na jugu Srbije, u blizini Kosova i Metohije. Najviša tačka ovog planinskog venca je Pančićev vrh sa nadmorskom visinom od 2.017 m. Središnji deo visoravni proglašen je nacionalnim parkom 1981. godine, koji danas pokriva površinu od 121,06 km2. Na njegovim padinama nalazi se ski-centar Kopaonik, jedno od najvećih skijališta u jugoistočnoj Evropi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Копаоник"
+   }
+  }
  },
  "Rajac": {
   "en": "Rajac",
@@ -38522,7 +38924,10 @@
   "kod": "rs",
   "lat": 44.14,
   "lon": 20.25,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 715,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Vujan": {
   "en": "Vujan",
@@ -38530,7 +38935,29 @@
   "kod": "rs",
   "lat": 43.97,
   "lon": 20.46,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 495,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vujan.webp",
+   "autor": "gm032.net",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:GM_juzna_industrijska_zona.jpg",
+   "w": 900,
+   "h": 600
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Vujan is a mountain in central Serbia, near the town of Gornji Milanovac. Its highest peak Veliki Vujan has an elevation of 856 meters above sea level. It is the site of the Vujan Monastery.",
+    "izvor": "https://en.wikipedia.org/wiki/Vujan"
+   },
+   "sr": {
+    "tekst": "Vujan je planina južno od Gornjeg Milanovca. Najviši vrh je Veliki Vujan. Planina je skoro u celosti pokrivena gustom listopadnom šumom, osim na obroncima prema reci Despotovici koji sa obroncima Ilijaka čine Brđansku klisuru. U centralnom delu planine preovlađuje bukova šuma, kod Rožnja hrastova šuma, a između njih se nalaze naselja.",
+    "izvor": "https://sr.wikipedia.org/wiki/Вујан"
+   }
+  }
  },
  "Zrenjanin": {
   "en": "Zrenjanin",
@@ -38538,7 +38965,29 @@
   "kod": "rs",
   "lat": 45.383,
   "lon": 20.39,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 79,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "zrenjanin.webp",
+   "autor": "Alexzr88",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%C5%BDupanijska_palata_u_Zrenjaninu.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Zrenjanin is a city and the administrative center of the Central Banat District in the autonomous province of Vojvodina, Serbia. Zrenjanin is the ninth largest city in Serbia, the fourth largest city in Vojvodina, and the second largest city in the Serbian portion of the Banat region. In 2021 it became the first Serbian city to be designated a European City of Sport.",
+    "izvor": "https://en.wikipedia.org/wiki/Zrenjanin"
+   },
+   "sr": {
+    "tekst": "Zrenjanin je gradsko naselje i sedište istoimene teritorijalne jedinice u Srbiji. Značajan je industrijski i kulturni centar. Nalazi se na obali reke Begej i centar grada, kao mesto nekadašnje Bečkerečke tvrđave u blizini su četiri veštačka jezera koja su pre bila delovi toka Begeja. Ranije je grad bio sedište Torontalske županije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Зрењанин"
+   }
+  }
  },
  "Tržič": {
   "en": "Tržič",
@@ -38546,7 +38995,74 @@
   "kod": "si",
   "lat": 46.363,
   "lon": 14.31,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Grad Brdo pri Kranju",
+    "naziv_en": "Grad Brdo pri Kranju",
+    "osm": "relation/1551522",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Čebelarski muzej Radovljica",
+    "naziv_en": "Municipal and Beekeeping Museum",
+    "osm": "relation/5235167",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Dovžanova soteska",
+    "naziv_en": "Dovžanova soteska",
+    "osm": "node/4574281680",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/trzic-dovzanova-soteska.webp",
+     "autor": "Smihael",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dovzanova_soteska_5.jpg"
+    }
+   },
+   {
+    "naziv": "Muzej talcev",
+    "naziv_en": "Muzej talcev",
+    "osm": "node/12303836642",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grad Kamen",
+    "naziv_en": "Grad Kamen",
+    "osm": "way/477251528",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Hudi grad",
+    "naziv_en": "Hudi grad",
+    "osm": "way/483232315",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 575,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "trzic.webp",
+   "autor": "Matijap",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Trzic_09_2009.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tržič is a town in northern Slovenia, close to the Austrian border. It is the seat of the Municipality of Tržič.",
+    "izvor": "https://en.wikipedia.org/wiki/Tržič"
+   },
+   "sr": {
+    "tekst": "Tržič je grad i upravno središte istoimene opštine Tržič, koja pripada Gorenjskoj regiji u Sloveniji. Fabrika obuće „Peko”, industrijalca Petra Kozine, bila je najveća u Kraljevini SHS.",
+    "izvor": "https://sr.wikipedia.org/wiki/Тржич"
+   }
+  }
  },
  "Kočevje": {
   "en": "Kočevje",
@@ -38554,7 +39070,29 @@
   "kod": "si",
   "lat": 45.643,
   "lon": 14.863,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 466,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kocevje.webp",
+   "autor": "Sl-Ziga",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Rinza1-Kocevje.JPG",
+   "w": 1155,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kočevje is a town and the seat of Municipality of Kočevje in southern Slovenia.",
+    "izvor": "https://en.wikipedia.org/wiki/Kočevje"
+   },
+   "sr": {
+    "tekst": "Kočevje je grad i upravno središte istoimene opštine Kočevje, koja pripada Jugoistočnoslovenačkoj regiji u Republici Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кочевје"
+   }
+  }
  },
  "Železniki": {
   "en": "Železniki",
@@ -38562,7 +39100,29 @@
   "kod": "si",
   "lat": 46.224,
   "lon": 14.172,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 496,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "zelezniki.webp",
+   "autor": "Sl-Ziga",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Zelezniki2.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Železniki is a small town in Slovenia. It is the seat of the Municipality of Železniki and it is the economic centre and the largest settlement in the Selca Valley. It includes the hamlets and neighborhoods of Jesenovec, Gorenji Konec, Ovčja Vas, Trnje, Racovnik, Škovine, Na Kresu, Češnjica, Log, and Tolar.",
+    "izvor": "https://en.wikipedia.org/wiki/Železniki"
+   },
+   "sr": {
+    "tekst": "Železniki je gradić i upravno središte istoimene opštine Železniki, koja pripada Gorenjskoj regiji u Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Железники"
+   }
+  }
  },
  "Molsem": {
   "en": "Molsheim",
@@ -38570,7 +39130,25 @@
   "kod": "fr",
   "lat": 48.541,
   "lon": 7.493,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 177,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "molsem.webp",
+   "autor": "Lybil BER",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Eglise_des_j%C3%A9suites.jpg",
+   "w": 581,
+   "h": 384
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Molsheim is a commune and a subprefecture in the Bas-Rhin department in Grand Est in north-eastern France. It is part of the metropolitan area of Strasbourg.",
+    "izvor": "https://en.wikipedia.org/wiki/Molsheim"
+   }
+  }
  },
  "Roajan": {
   "en": "Royan",
@@ -38578,7 +39156,29 @@
   "kod": "fr",
   "lat": 45.623,
   "lon": -1.028,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 0,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "roajan.webp",
+   "autor": "Cobber17",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Port_Royan.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Royan is a commune and town in the south-west of France, in the department of Charente-Maritime in the Nouvelle-Aquitaine region. Capital of the Côte de Beauté, Royan is one of the main French Atlantic coastal resort towns, and has five beaches, a marina for over 1,000 boats, and an active fishing port.",
+    "izvor": "https://en.wikipedia.org/wiki/Royan"
+   },
+   "sr": {
+    "tekst": "Roajan grad je u južnoj Francuskoj u regionu Poatu-Šarant, u departmanu Primorski Šarant. Nalazi se 65 kilometara jugoistočno od La Rošela.",
+    "izvor": "https://sr.wikipedia.org/wiki/Роајан"
+   }
+  }
  },
  "Vilar de Lans": {
   "en": "Villard-de-Lans",
@@ -38586,7 +39186,25 @@
   "kod": "fr",
   "lat": 45.07,
   "lon": 5.551,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1042,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vilar-de-lans.webp",
+   "autor": "CORLIN",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Villard_de_Lans.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Villard-de-Lans is a commune in the Isère department of the Auvergne-Rhône-Alpes region in southeastern France. The town is also situated in the Vercors Massif. It was the administrative centre of the eponymous canton until the departmental elections of 2015. After the elections, Villard-de-Lans and the communes of its former canton were all incorporated into the new canton of Fontaine-Vercors.",
+    "izvor": "https://en.wikipedia.org/wiki/Villard-de-Lans"
+   }
+  }
  },
  "Blaj": {
   "en": "Blaye",
@@ -38594,7 +39212,81 @@
   "kod": "fr",
   "lat": 45.127,
   "lon": -0.663,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Boyd cantenac",
+    "naziv_en": "Boyd cantenac",
+    "osm": "node/4876144421",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Villa Gallo-Romaine de Plassac",
+    "naziv_en": "Villa Gallo-Romaine de Plassac",
+    "osm": "node/1538124852",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château Falfas",
+    "naziv_en": "Château Falfas",
+    "osm": "node/3597136474",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château Pichon Baron",
+    "naziv_en": "Château Pichon Baron",
+    "osm": "node/3751440212",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château Batailley",
+    "naziv_en": "Château Batailley",
+    "osm": "node/3760029565",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/blaj-chateau-batailley.webp",
+     "autor": "Murgh",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Batailley_47_detail.JPG"
+    }
+   },
+   {
+    "naziv": "Château Lynch-Moussas",
+    "naziv_en": "Château Lynch-Moussas",
+    "osm": "node/3760033686",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/blaj-chateau-lynch-moussas.webp",
+     "autor": "Geographer",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:A_bottle_of_1981_Chateau_Lynch-Moussas.jpg"
+    }
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 2,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "blaj.webp",
+   "autor": "Cobber17",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Vue_sur_Blaye.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Blaye is a commune and subprefecture in the Gironde department in Nouvelle-Aquitaine in southwestern France. For centuries, Blaye was a particularly convenient crossing point for those who came from the north and went to Bordeaux or further south, to Spain and Portugal.",
+    "izvor": "https://en.wikipedia.org/wiki/Blaye"
+   },
+   "sr": {
+    "tekst": "Ble naselje je i opština u jugozapadnoj Francuskoj u regionu Nova Akvitanija, u departmanu Žironda koja pripada prefekturi Ble. Opština se prostire na površini od 6,42 km². Nalazi se na srednjoj nadmorskoj visini od 7 metara.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бле_(Жиронда)"
+   }
+  }
  },
  "Albi": {
   "en": "Albi",
@@ -38602,7 +39294,74 @@
   "kod": "fr",
   "lat": 43.929,
   "lon": 2.148,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Cathédrale Sainte-Cécile d'Albi",
+    "naziv_en": "Albi Cathedral",
+    "osm": "way/260816263",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Manoir de Lasbordes",
+    "naziv_en": "Manoir de Lasbordes",
+    "osm": "node/3098306260",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Vermicellerie",
+    "naziv_en": "Vermicellerie",
+    "osm": "node/3098324900",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée Lapérouse",
+    "naziv_en": "Musée Lapérouse",
+    "osm": "node/3534127564",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée Toulouse-Lautrec",
+    "naziv_en": "Musée Toulouse-Lautrec",
+    "osm": "way/34627060",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/albi-musee-toulouse-lautrec.webp",
+     "autor": "Didier Descouens",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:(Albi)_Entr%C3%A9e_du_Mus%C3%A9e_Toulouse-Lautrec_sur_la_place_sainte_C%C3%A9cile.jpg"
+    }
+   },
+   {
+    "naziv": "Palais de la Berbie",
+    "naziv_en": "Palais de la Berbie",
+    "osm": "relation/3243408",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 177,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "albi.webp",
+   "autor": "Didier Descouens",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:(Albi)_North_views_of_the_Ste_C%C3%A9cile_Cathedral_and_the_Old_Bridge.jpg",
+   "w": 1200,
+   "h": 570
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Albi is a commune in southern France. It is the prefecture of the Tarn department, on the river Tarn, 85 km northeast of Toulouse. It is the seat of the Archbishop of Albi. The episcopal city, around the Cathedral Sainte-Cécile, was added to the UNESCO list of World Heritage Sites in 2010 for its unique architecture.",
+    "izvor": "https://en.wikipedia.org/wiki/Albi"
+   },
+   "sr": {
+    "tekst": "Albi grad je u Francuskoj u regionu Jug—Pirineji, u departmanu Tarn. Nalazi se na reci Tarn, oko 85 km severoistočno od Tuluza. Stari episkopski grad oko katedrale Sv. Cecilije je 2010. uvršćen na UNESKO listu Svetske baštine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Алби"
+   }
+  }
  },
  "Bur Sen Moris": {
   "en": "Bourg-Saint-Maurice",
@@ -38610,6 +39369,66 @@
   "kod": "fr",
   "lat": 45.618,
   "lon": 6.769,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Cromlech du Petit-Saint-Bernard",
+    "naziv_en": "Cromlech du Petit-Saint-Bernard",
+    "osm": "way/370348566",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mansio Romana",
+    "naziv_en": "Mansio Romana",
+    "osm": "node/1497260999",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Dolmen de Nantfrozin",
+    "naziv_en": "Dolmen de Nantfrozin",
+    "osm": "node/4795278217",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mansio Romana",
+    "naziv_en": "Mansio Romana",
+    "osm": "node/13031547311",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château Montmayeur",
+    "naziv_en": "Château Montmayeur",
+    "osm": "way/141420193",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Fort du Truc",
+    "naziv_en": "Fort du Truc",
+    "osm": "way/141976343",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 821,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "bur-sen-moris.webp",
+   "autor": "Marek Ślusarczyk ( Tupungato ) Photo gallery",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bourg-Saint-Maurice,_Savoie,_France.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Bourg-Saint-Maurice is a commune in the Savoie department in the Auvergne-Rhône-Alpes region in southeastern France. It is in the Tarentaise Valley on the Italian border south of Chamonix-Mont-Blanc. It serves as a transport hub for the Paradiski ski area, with direct rail travel from London, Brussels and Amsterdam during the winter season at Bourg-Saint-Maurice station.",
+    "izvor": "https://en.wikipedia.org/wiki/Bourg-Saint-Maurice"
+   },
+   "sr": {
+    "tekst": "Bur Sen Moris naselje je i opština u istočnoj Francuskoj u regionu Rona-Alpi, u departmanu Savoja koja pripada prefekturi Albervil. Opština se prostire na površini od 179,07 km². Nalazi se na srednjoj nadmorskoj visini od 815 metara.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бур_Сен_Морис"
+   }
+  }
  }
 }
