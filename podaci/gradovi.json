@@ -15345,11 +15345,13 @@
    },
    {
     "naziv": "Stogodišnja hala",
-    "naziv_en": "Centennial Hall"
+    "naziv_en": "Centennial Hall",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Patuljci po gradu",
-    "naziv_en": "Wrocław dwarfs"
+    "naziv_en": "Wrocław dwarfs",
+    "foto_provera": "2026-12-31"
    }
   ],
   "visina": 119,
@@ -21537,11 +21539,13 @@
   "znamenitosti": [
    {
     "naziv": "Zamak pomeranskih vojvoda",
-    "naziv_en": "Pomeranian Dukes’ Castle"
+    "naziv_en": "Pomeranian Dukes’ Castle",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Hrobrijeve terase",
-    "naziv_en": "Chrobry Embankment"
+    "naziv_en": "Chrobry Embankment",
+    "foto_provera": "2026-12-31"
    }
   ],
   "visina": 7,
@@ -22079,7 +22083,8 @@
   "znamenitosti": [
    {
     "naziv": "Batina upravna zgrada, broj 21",
-    "naziv_en": "Baťa’s Skyscraper, Building 21"
+    "naziv_en": "Baťa’s Skyscraper, Building 21",
+    "foto_provera": "2026-12-31"
    }
   ],
   "visina": 260,
@@ -22258,7 +22263,8 @@
   "znamenitosti": [
    {
     "naziv": "Izvor Labe",
-    "naziv_en": "Source of the Elbe"
+    "naziv_en": "Source of the Elbe",
+    "foto_provera": "2026-12-31"
    }
   ],
   "visina": 802,
@@ -23916,7 +23922,8 @@
     "tekst": "Tapolca grad je u Mađarskoj. Tapolca je jedan od važnijih gradova u okviru županije Vesprem.",
     "izvor": "https://sr.wikipedia.org/wiki/Таполца"
    }
-  }
+  },
+  "visina": 120
  },
  "Sob": {
   "en": "Szob",
@@ -23981,7 +23988,8 @@
     "tekst": "Sob grad je u krajnje severnoj Mađarskoj. Sob je grad u okviru županije Pešta.",
     "izvor": "https://sr.wikipedia.org/wiki/Соб"
    }
-  }
+  },
+  "visina": 101
  },
  "Hodmezevašarhelj": {
   "en": "Hódmezővásárhely",
@@ -24061,7 +24069,8 @@
     "tekst": "Tihanj je opština u Mađarskoj koji se nalazi na severnoj obali jezera Balaton u županiju Vesprem. Tihanj je popularna turistička destinacija sa bogatom kulturnom nasleđu. Osnivački diplomu manastira Tihanj sadrži prvi pisani sećanje na mađarskom jeziku. Tihanj nalazi se na poluostrvu Tihanj.",
     "izvor": "https://sr.wikipedia.org/wiki/Тихањ"
    }
-  }
+  },
+  "visina": 100
  },
  "Debrecin": {
   "en": "Debrecen",
@@ -24127,7 +24136,20 @@
   "kod": "hu",
   "lat": 47.161,
   "lon": 18.945,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tűzoltó-torony",
+    "naziv_en": "Tűzoltó-torony",
+    "osm": "node/738654263",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Savoyai-kastély",
+    "naziv_en": "Savoyai-kastély",
+    "osm": "way/170663677",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-30",
   "foto": {
    "fajl": "rackeve.webp",
@@ -24139,7 +24161,8 @@
    "h": 900
   },
   "visina": 97,
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Stoni Beograd": {
   "en": "Székesfehérvár",
@@ -24179,7 +24202,8 @@
     "tekst": "Stoni Beograd je deveti po veličini grad u Mađarskoj, smešten u središnjem delu države. Stoni Beograd je regionalni centar Centralne prekodunavske regije i glavni grad županije Fejer. Grad Stoni Beograd je poznat kao drevna prestonica mađarskih kraljeva. Ovde se nalazi stadion MOL arena Šošto.",
     "izvor": "https://sr.wikipedia.org/wiki/Стони_Београд"
    }
-  }
+  },
+  "visina": 109
  },
  "Đer": {
   "en": "Győr",
@@ -24190,11 +24214,13 @@
   "znamenitosti": [
    {
     "naziv": "Gradska kuća",
-    "naziv_en": "Győr City Hall"
+    "naziv_en": "Győr City Hall",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Trg Sečenji",
-    "naziv_en": "Széchenyi Square"
+    "naziv_en": "Széchenyi Square",
+    "foto_provera": "2026-12-31"
    }
   ],
   "foto_provera": "2026-12-31",
@@ -24206,6 +24232,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Szechenyi_square_new_Pecs.JPG",
    "w": 800,
    "h": 600
+  },
+  "visina": 114,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Győr is the main city of northwest Hungary, the capital of Győr-Moson-Sopron County and Western Transdanubia region, and – halfway between Budapest and Vienna – situated on one of the important roads of Central Europe. It is the sixth largest city in Hungary, and one of its seven main regional centres. The city has county rights.",
+    "izvor": "https://en.wikipedia.org/wiki/Győr"
+   },
+   "sr": {
+    "tekst": "Đer šesti je po veličini grad u Mađarskoj. Đer je središte Zapadne prekodunavske regije i glavni grad županije Đer-Mošon-Šopron. Ovde se nalaze FK Đirmot SE i Stadion Menfeji ut.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ђер"
+   }
   }
  },
  "Seksard": {
@@ -24255,7 +24293,8 @@
    }
   ],
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "visina": 127
  },
  "Segedin": {
   "en": "Szeged",
@@ -24358,7 +24397,8 @@
     "tekst": "Tisakečke je grad u Mađarskoj. Tisakečke je jedan od važnijih gradova u okviru županije Bač-Kiškun.",
     "izvor": "https://sr.wikipedia.org/wiki/Тисакечке"
    }
-  }
+  },
+  "visina": 83
  },
  "Cegled": {
   "en": "Cegléd",
@@ -24429,7 +24469,8 @@
     "tekst": "Tisafired grad je u Mađarskoj. Tisafired je jedan od važnijih gradova u okviru županije Jas-Nađkun-Solnok.",
     "izvor": "https://sr.wikipedia.org/wiki/Тисафиред"
    }
-  }
+  },
+  "visina": 92
  },
  "Balatonboglar": {
   "en": "Balatonboglár",
@@ -24479,7 +24520,8 @@
     "tekst": "Sombathelj grad je u Vaš županiji u mađarskoj oblasti Zapadna prekodunavska regija, u oblasti zapadne Mađarske. Sombathelj je u Mađarskoj poznat kao njen najstariji grad. Ovde postoji FK Šabarija.",
     "izvor": "https://sr.wikipedia.org/wiki/Сомбатхељ"
    }
-  }
+  },
+  "visina": 211
  },
  "Zamardi": {
   "en": "Zamárdi",
@@ -24497,6 +24539,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Church_of_Zam%C3%A1rdi.JPG",
    "w": 1198,
    "h": 900
+  },
+  "visina": 113,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Zamárdi is a town in Somogy County, Hungary. It is known for its beaches at Lake Balaton and for its music festivals during the summer. The settlement is part of the Balatonboglár wine region.",
+    "izvor": "https://en.wikipedia.org/wiki/Zamárdi"
+   },
+   "sr": {
+    "tekst": "Zamardi je grad u Mađarskoj. Zamardi je grad u okviru županije Šomođ.",
+    "izvor": "https://sr.wikipedia.org/wiki/Замарди"
+   }
   }
  },
  "Nađmaroš": {
@@ -24756,7 +24810,8 @@
     "tekst": "Szokolya is a village in Pest county, Hungary. Szokolya is a village of two thousand residents in the largest basin of the Börzsöny Hills. The Morgó Brook runs across the village. The area is a tourist destination, 45–50 minutes from Budapest by car and on the Eurovelo bicycle route. The Nagyhideg-Hegy ski centre is open in the winter.",
     "izvor": "https://en.wikipedia.org/wiki/Szokolya"
    }
-  }
+  },
+  "visina": 186
  },
  "Sentandreja": {
   "en": "Szentendre",
@@ -25142,7 +25197,8 @@
     "tekst": "Ulm grad je u nemačkoj saveznoj državi Baden-Virtemberg. Centar je istoimenog gradskog okruga i okruga Alb-Dunav. Poseduje regionalnu šifru 8421000. Ulm je poznat kao rodno mesto Alberta Ajnštajna, i po svojoj gotičkoj katedrali koja ima najviši toranj u svetu visok 161,53 m. Osnovan oko 850. godine, Ulm je bogat istorijom i tradicijom kao nekadašnji slobodni carski grad.",
     "izvor": "https://sr.wikipedia.org/wiki/Улм"
    }
-  }
+  },
+  "visina": 474
  },
  "Bremen": {
   "en": "Bremen",
@@ -25261,11 +25317,20 @@
   "znamenitosti": [
    {
     "naziv": "Mercedes muzej",
-    "naziv_en": "Mercedes-Benz Museum"
+    "naziv_en": "Mercedes-Benz Museum",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/stutgart-mercedes-muzej.webp",
+     "autor": "Julian Herzog ( Website )",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Museum_201312_08_blue_hour.jpg"
+    }
    },
    {
     "naziv": "Novi dvorac",
-    "naziv_en": "New Palace"
+    "naziv_en": "New Palace",
+    "foto_provera": "2026-12-31"
    }
   ],
   "foto_provera": "2026-12-31",
@@ -25277,6 +25342,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatzspringbrunnen_Schlossplatz_Stuttgart_2015_01.jpg",
    "w": 1200,
    "h": 606
+  },
+  "visina": 310,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Stuttgart is the capital and largest city of the German state of Baden-Württemberg. It is located on the Neckar river in a fertile valley known as the Stuttgarter Kessel and lies an hour from the Swabian Jura and the Black Forest. The city's metropolitan area is consistently ranked among the top 5 European metropolitan areas by GDP.",
+    "izvor": "https://en.wikipedia.org/wiki/Stuttgart"
+   },
+   "sr": {
+    "tekst": "Štutgart glavni je grad njemačke pokrajine Baden-Virtemberg. Ovaj grad je s pokrajinskim parlamentom, sedištem vlade Baden-Virtemberga kao i drugim pokrajinskim institucijama, politički centar te pokrajine. Najbliži veći gradovi su Frankfurt i Minhen. Štutgart je sedište vlade štutgartskog regiona kao i pokrajinske virtenberške evangelističke i rimokatoličke biskupije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Штутгарт"
+   }
   }
  },
  "Vupertal": {
@@ -25288,7 +25365,8 @@
   "znamenitosti": [
    {
     "naziv": "Viseća železnica",
-    "naziv_en": "Wuppertal Suspension Railway"
+    "naziv_en": "Wuppertal Suspension Railway",
+    "foto_provera": "2026-12-31"
    }
   ],
   "foto_provera": "2026-12-31",
@@ -25300,6 +25378,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Wuppertal_ansicht.jpg",
    "w": 1024,
    "h": 768
+  },
+  "visina": 172,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Wuppertal is a city in North Rhine-Westphalia, in western Germany, with a population of 355,000. Wuppertal is the seventh-largest city in North Rhine-Westphalia and 17th-largest in Germany.",
+    "izvor": "https://en.wikipedia.org/wiki/Wuppertal"
+   },
+   "sr": {
+    "tekst": "Vupertal grad je u jugozapadnoj Nemačkoj, njemačkoj saveznoj državi Severna Rajna-Vestfalija. Posjeduje regionalnu šifru 5124000, NUTS i LOCODE kod. To je privredni, industrijski, kulturni i univerzitetski centar svoje regije. Grad leži na reci Vuper.",
+    "izvor": "https://sr.wikipedia.org/wiki/Вупертал"
+   }
   }
  },
  "Oldenburg": {
@@ -25766,6 +25856,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Suhl0030.JPG",
    "w": 1200,
    "h": 900
+  },
+  "visina": 472,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Suhl is a city in Thuringia, Germany, located SW of Erfurt, 110 kilometres NE of Würzburg and 130 kilometres N of Nuremberg. The region around Suhl is marked by up to 1,000-meter-high mountains, including Thuringia's highest peak, the Großer Beerberg, approximately 5 kilometres NE of the city centre.",
+    "izvor": "https://en.wikipedia.org/wiki/Suhl"
+   },
+   "sr": {
+    "tekst": "Zul grad je u njemačkoj saveznoj državi Tiringija. Posjeduje regionalnu šifru 16054000.",
+    "izvor": "https://sr.wikipedia.org/wiki/Зул"
+   }
   }
  },
  "Fehmarn": {
@@ -26089,6 +26191,14 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Velden_Bucht_(Blick_von_S%C3%BCden).jpg",
    "w": 1200,
    "h": 900
+  },
+  "visina": 446,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Velden am Wörther See is a market town in Villach-Land District, in the Austrian state of Carinthia. Situated on the western shore of the Wörthersee lake, it is one of the country's most popular holiday resorts.",
+    "izvor": "https://en.wikipedia.org/wiki/Velden_am_Wörther_See"
+   }
   }
  },
  "Ebenze": {
@@ -26212,6 +26322,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Wels_-_Ansicht_v_Marienwarte_-_2023_11_02-2.jpg",
    "w": 1200,
    "h": 800
+  },
+  "visina": 316,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Wels is a city in Upper Austria, on the Traun River near Linz.",
+    "izvor": "https://en.wikipedia.org/wiki/Wels"
+   },
+   "sr": {
+    "tekst": "Vels je važan grad u Austriji, smešten u severnom delu države. Vels je drugo po veličini i značaju gradsko naselje u pokrajini Gornjoj Austriji, gde čini zaseban gradski okrug.",
+    "izvor": "https://sr.wikipedia.org/wiki/Велс_(Аустрија)"
+   }
   }
  },
  "Bad Radkersburg": {
@@ -26302,7 +26424,44 @@
   "kod": "at",
   "lat": 46.722,
   "lon": 15.586,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Schloss Spielfeld",
+    "naziv_en": "Spielfeld Castle",
+    "osm": "way/211157224",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Plački vrh",
+    "naziv_en": "Plački vrh",
+    "osm": "way/451858077",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schloss Ehrenhausen",
+    "naziv_en": "Ehrenhausen castle",
+    "osm": "relation/1621926",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grad Svečina",
+    "naziv_en": "Grad Svečina",
+    "osm": "way/251039255",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Hallstattzeitliches Museum",
+    "naziv_en": "Hallstattzeitliches Museum",
+    "osm": "node/890453085",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Glockenturm",
+    "naziv_en": "Glockenturm",
+    "osm": "node/1759537020",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 271,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -26320,7 +26479,8 @@
     "tekst": "Ehrenhausen is a former municipality in the district of Leibnitz in Styria, Austria. Since the 2015 Styria municipal structural reform, it is part of the municipality Ehrenhausen an der Weinstraße.",
     "izvor": "https://en.wikipedia.org/wiki/Ehrenhausen"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Štajnc": {
   "en": "Stainz",
@@ -26338,6 +26498,14 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Stainz_-_Ortsansicht.JPG",
    "w": 1200,
    "h": 716
+  },
+  "visina": 335,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Stainz is a municipality in the district of Deutschlandsberg in the Austrian state of Styria. A notable building there is Schloss Stainz, a former monastery complex that belongs to the Counts of Meran and hosts collections from the Universalmuseum Joanneum.",
+    "izvor": "https://en.wikipedia.org/wiki/Stainz"
+   }
   }
  },
  "Bludenc": {
@@ -26431,7 +26599,8 @@
     "tekst": "Walchsee is a municipality in the Austrian state of Tyrol in the Kufstein district. It is located in the lower Inn valley and belongs to the \"Kaiserwinkl\" and the \"Untere Schranne\".",
     "izvor": "https://en.wikipedia.org/wiki/Walchsee"
    }
-  }
+  },
+  "visina": 653
  },
  "Bil": {
   "en": "Biel/Bienne",
@@ -26517,7 +26686,8 @@
     "tekst": "Uster je grad u severnoj Švajcarskoj. Uster je treći po veličini grad kantona Cirih, kao središte njegove istočne trećine.",
     "izvor": "https://sr.wikipedia.org/wiki/Устер"
    }
-  }
+  },
+  "visina": 470
  },
  "Bazel": {
   "en": "Basel",
@@ -26567,6 +26737,14 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Sils-Segl_Maria_and_Sils-Segl_Baselgia.jpg",
    "w": 1200,
    "h": 900
+  },
+  "visina": 1871,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sils im Engadin/Segl is a municipality in the Maloja Region, Upper Engadine in the Swiss canton of the Grisons.",
+    "izvor": "https://en.wikipedia.org/wiki/Sils_im_Engadin/Segl"
+   }
   }
  },
  "Zarnen": {
@@ -26585,6 +26763,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Sarnen-See.jpg",
    "w": 800,
    "h": 533
+  },
+  "visina": 475,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sarnen is a small historic town, a municipality, and the capital of the canton of Obwalden situated on the northern shores of Lake Sarnen in Switzerland. Sarnen is located 20 km south of Lucerne.",
+    "izvor": "https://en.wikipedia.org/wiki/Sarnen"
+   },
+   "sr": {
+    "tekst": "Zarnen je gradić u središnjoj Švajcarskoj. To je glavni grad kantona Obvalden, kao injegovo najveće naselje.",
+    "izvor": "https://sr.wikipedia.org/wiki/Зарнен"
+   }
   }
  },
  "Šliren": {
@@ -26597,32 +26787,66 @@
    {
     "naziv": "FIFA Museum",
     "naziv_en": "FIFA Museum",
-    "osm": "node/3856298289"
+    "osm": "node/3856298289",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sliren-fifa-museum.webp",
+     "autor": "Mister No",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:FIFA_World_Football_Museum_-_panoramio.jpg"
+    }
    },
    {
     "naziv": "Stiftung Sapa",
     "naziv_en": "Sapa Foundation",
-    "osm": "node/4191882104"
+    "osm": "node/4191882104",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Museum Rietberg",
     "naziv_en": "Rietberg Museum",
-    "osm": "node/451722224"
+    "osm": "node/451722224",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sliren-museum-rietberg.webp",
+     "autor": "Ikiwaner",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Zuerich_Villa_Wesendonck.jpg"
+    }
    },
    {
     "naziv": "Haus Konstruktiv",
     "naziv_en": "Haus Konstruktiv",
-    "osm": "node/540307935"
+    "osm": "node/540307935",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sliren-haus-konstruktiv.webp",
+     "autor": "Roland zh",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:B%C3%B6rse_%26_EWZ_Unterwerk_Selnau_(Haus_Konstruktiv)_-_Sihlbr%C3%BCcke_2011-08-13_19-58-22_ShiftN.jpg"
+    }
    },
    {
     "naziv": "Tram-Museum Zürich",
     "naziv_en": "Zürich Tram Museum",
-    "osm": "way/11943734"
+    "osm": "way/11943734",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sliren-tram-museum-zurich.webp",
+     "autor": "Roland zh",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tramdepot_(Tram-Museum)_Burgwies_in_Z%C3%BCrich-Burgwies_2013-06-13_14-02-54.JPG"
+    }
    },
    {
     "naziv": "Museum für Gestaltung",
     "naziv_en": "Museum für Gestaltung",
-    "osm": "node/140392627"
+    "osm": "node/140392627",
+    "foto_provera": "2026-12-31"
    }
   ],
   "osm_provera": "2026-12-30",
@@ -26635,7 +26859,9 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Zuerich_Villa_Wesendonck.jpg",
    "w": 1200,
    "h": 800
-  }
+  },
+  "visina": 426,
+  "opis_provera": "2026-12-31"
  },
  "Arau": {
   "en": "Aarau",
@@ -26808,6 +27034,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Picswiss_LU-20-11.jpg",
    "w": 500,
    "h": 333
+  },
+  "visina": 504,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sursee is a municipality in the district of Sursee in the canton of Lucerne, Switzerland. Sursee is located at the northern end of Lake Sempach, not far from where the Sure stream exits the lake, hence the name \"Sursee\".",
+    "izvor": "https://en.wikipedia.org/wiki/Sursee"
+   },
+   "sr": {
+    "tekst": "Surze je grad u središnjoj Švajcarskoj. Surze je drugi po veličini grad u okviru kantona Lucern.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сурзе"
+   }
   }
  },
  "Benigen": {
@@ -26878,6 +27116,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Blick_auf_die_Winterthurer_Altstadt.jpg",
    "w": 1200,
    "h": 801
+  },
+  "visina": 451,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Winterthur is a city and municipality in the canton of Zurich in northern Switzerland. Located about 20 kilometres northeast of Zurich, Winterthur is a service and high-tech industrial satellite city within Zurich Metropolitan Area. Winterthur is usually abbreviated as Winti in the local dialect. Winterthur is connected to Germany by direct trains and has links to Zurich Airport.",
+    "izvor": "https://en.wikipedia.org/wiki/Winterthur"
+   },
+   "sr": {
+    "tekst": "Vintertur je šesti po veličini grad u Švajcarskoj. Grad pripada kantonu Cirih i po veličini je odmah iza sedišta kantona, grada Ciriha. Po tome je Vintertur najveći grad u državi bez položaja središta kantona. Okrug Vintertur se sastoji od 13 opština. Vintertur je važan industrijski grad ne samo za kanton Ciriha nego i za celu Švajcarsku.",
+    "izvor": "https://sr.wikipedia.org/wiki/Винтертур"
+   }
   }
  },
  "Grengiols": {
@@ -27207,6 +27457,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Venlo_%E2%80%93_Parade_-_panoramio.jpg",
    "w": 1200,
    "h": 900
+  },
+  "visina": 24,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Venlo is a city and municipality in southeastern Netherlands, close to the border with Germany. It is situated in the province of Limburg.",
+    "izvor": "https://en.wikipedia.org/wiki/Venlo"
+   },
+   "sr": {
+    "tekst": "Venlo je grad Holandiji u pokrajini Limburg.",
+    "izvor": "https://sr.wikipedia.org/wiki/Венло"
+   }
   }
  },
  "Breda": {
@@ -27242,7 +27504,44 @@
   "kod": "nl",
   "lat": 53.201,
   "lon": 5.8,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Oldehove",
+    "naziv_en": "Oldehove",
+    "osm": "way/302429449",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pier Pander Museum",
+    "naziv_en": "Pier Pander Museum",
+    "osm": "node/34050828",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Mineralogisch Museum",
+    "naziv_en": "Mineralogisch Museum",
+    "osm": "node/1363066883",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Fries Verzetsmuseum",
+    "naziv_en": "Fries Verzetsmuseum",
+    "osm": "node/1605157556",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museum de Grutterswinkel",
+    "naziv_en": "Museum de Grutterswinkel",
+    "osm": "node/2102849468",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museum Warten",
+    "naziv_en": "Museum Warten",
+    "osm": "node/2954093897",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 1,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -27264,7 +27563,8 @@
     "tekst": "Leuvarden ili Ljauert grad je i opština u holandskoj provinciji Frizland i ujedno njen glavni grad.",
     "izvor": "https://sr.wikipedia.org/wiki/Леуварден"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Utreht": {
   "en": "Utrecht",
@@ -27318,7 +27618,8 @@
     "tekst": "Utreht je glavni grad istoimene holandske provincije. Utreht je četvrti grad po veličini u Holandiji. Univerzitet u Utrehtu, sa oko 26.000 studenata, je najveći u Holandiji.",
     "izvor": "https://sr.wikipedia.org/wiki/Утрехт"
    }
-  }
+  },
+  "visina": 6
  },
  "Teksel": {
   "en": "Texel",
@@ -27334,7 +27635,8 @@
     "tekst": "Texel is a municipality and an island with a population of 13,846 in North Holland, Netherlands. It is the largest and most populated island of the West Frisian Islands in the Wadden Sea. The island is situated north of Den Helder, northeast of Noorderhaaks, and southwest of Vlieland.",
     "izvor": "https://en.wikipedia.org/wiki/Texel"
    }
-  }
+  },
+  "visina": 2
  },
  "Teršeling": {
   "en": "Terschelling",
@@ -27359,7 +27661,8 @@
     "tekst": "Terschelling is a municipality and an island in the northern Netherlands, one of the West Frisian Islands. It is situated between the islands of Vlieland and Ameland. Wadden Islanders are known for their resourcefulness in using anything and everything that washes ashore. With few trees to use for timber, most of the farms and barns are built with masts recovered from shipwrecks.",
     "izvor": "https://en.wikipedia.org/wiki/Terschelling"
    }
-  }
+  },
+  "visina": 0
  },
  "Dordreht": {
   "en": "Dordrecht",
@@ -28008,11 +28311,20 @@
   "znamenitosti": [
    {
     "naziv": "Gradske zidine",
-    "naziv_en": "Chester city walls"
+    "naziv_en": "Chester city walls",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Katedrala u Česteru",
-    "naziv_en": "Chester Cathedral"
+    "naziv_en": "Chester Cathedral",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/cester-katedrala-u-cesteru.webp",
+     "autor": "Stephen Hamilton",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Chester_Cathedral_ext_Hamilton_001.JPG"
+    }
    }
   ],
   "foto_provera": "2026-12-31",
@@ -28024,6 +28336,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Chester_-_Shops_in_city_centre_-_2005-10-09.jpg",
    "w": 1200,
    "h": 900
+  },
+  "visina": 21,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Chester is a cathedral city in Cheshire, England, on the River Dee, close to the England–Wales border. It is the historic county town of Cheshire and the second-largest settlement in Cheshire after Warrington. Chester was founded in the 70s AD as a \"castrum\" or Roman fort with the name Deva Victrix during the reign of Emperor Vespasian.",
+    "izvor": "https://en.wikipedia.org/wiki/Chester"
+   },
+   "sr": {
+    "tekst": "Čester je grad u Ujedinjenom Kraljevstvu, u Engleskoj. Grad leži na reci Di, u blizini granice sa Velsom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Честер"
+   }
   }
  },
  "Konemara": {
@@ -28032,7 +28356,14 @@
   "kod": "ie",
   "lat": 53.49,
   "lon": -9.75,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Connemara Heritage and History Centre",
+    "naziv_en": "Connemara Heritage and History Centre",
+    "osm": "way/1098895579",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 25,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -28041,7 +28372,8 @@
     "tekst": "Connemara is a region on the Atlantic coast of western County Galway, in the west of Ireland. The region has a strong association with traditional Irish culture and containing most of the Connacht Irish-speaking Gaeltacht, a key part of its identity and the largest Gaeltacht in Ireland. Historically, Connemara was part of the territory of Iar Connacht.",
     "izvor": "https://en.wikipedia.org/wiki/Connemara"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Varna": {
   "en": "Varna",
@@ -28090,7 +28422,8 @@
    "w": 1200,
    "h": 900
   },
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "visina": 45
  },
  "Nova Gorica": {
   "en": "Nova Gorica",
@@ -28163,7 +28496,8 @@
     "tekst": "Trbovlje je grad u Sloveniji i najvažnije naselje Zasavske regije. Trbovlje je i upravno središte istoimene opštine Trbovlje.",
     "izvor": "https://sr.wikipedia.org/wiki/Трбовље"
    }
-  }
+  },
+  "visina": 374
  },
  "Sečovlje": {
   "en": "Sečovlje",
@@ -28793,7 +29127,8 @@
   "znamenitosti": [
    {
     "naziv": "Loški zamak",
-    "naziv_en": "Škofja Loka Castle"
+    "naziv_en": "Škofja Loka Castle",
+    "foto_provera": "2026-12-31"
    }
   ],
   "foto_provera": "2026-12-31",
@@ -28805,6 +29140,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Cappuchin_Bridge_(30706076020).jpg",
    "w": 1200,
    "h": 801
+  },
+  "visina": 345,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Škofja Loka is a town in Slovenia. It is the economic, cultural, educational, and administrative center of the Municipality of Škofja Loka in Upper Carniola.",
+    "izvor": "https://en.wikipedia.org/wiki/Škofja_Loka"
+   },
+   "sr": {
+    "tekst": "Škofja Loka je grad i upravno središte istoimene opštine Škofja Loka, koja pripada Gorenjskoj regiji u Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Шкофја_Лока"
+   }
   }
  },
  "Bohinj": {
@@ -28986,7 +29333,8 @@
     "tekst": "Tolmin je gradić i upravno središte istoimene opštine Tolmin, koja pripada Goriškoj regiji u Sloveniji.",
     "izvor": "https://sr.wikipedia.org/wiki/Толмин"
    }
-  }
+  },
+  "visina": 175
  },
  "Podbrdo": {
   "en": "Podbrdo",
@@ -29025,6 +29373,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:CrnaKoroska.JPG",
    "w": 1146,
    "h": 847
+  },
+  "visina": 732,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Črna na Koroškem is a town in northern Slovenia. It is the seat of the Municipality of Črna na Koroškem. It lies in the traditional Slovenian province of Carinthia, close to the border with Austria. Since 2005 it has been part of the larger Carinthia Statistical Region.",
+    "izvor": "https://en.wikipedia.org/wiki/Črna_na_Koroškem"
+   },
+   "sr": {
+    "tekst": "Črna na Koroškem je gradić i upravno središte istoimene opštine Črna na Koroškem, koja pripada Koruškoj regiji u Republici Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Чрна_на_Корошкем"
+   }
   }
  },
  "Mojstrana": {
@@ -29079,6 +29439,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Velika_Planina.jpg",
    "w": 1200,
    "h": 900
+  },
+  "visina": 1372,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Velika Planina is a dispersed high-elevation settlement of mostly herders' dwellings on the karst Big Pasture Plateau in the Kamnik Alps in Upper Carniola region of Slovenia.",
+    "izvor": "https://en.wikipedia.org/wiki/Velika_Planina"
+   },
+   "sr": {
+    "tekst": "Velika Planina je naseljeno mesto u opštini Kamnik, Srednjeslovenska regija, Slovenija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Велика_Планина"
+   }
   }
  },
  "Ribnica": {
@@ -29237,7 +29609,8 @@
     "tekst": "Trjavna grad je u Republici Bugarskoj, u središnjem delu zemlje, sedište istoimene opštine Trjavna u okviru Gabrovske oblasti. Trjavna je poznata po dobro očuvanom starom gradskom jezgru u tradicionalnom balkanskom stilu.",
     "izvor": "https://sr.wikipedia.org/wiki/Трјавна"
    }
-  }
+  },
+  "visina": 489
  },
  "Bansko": {
   "en": "Bansko",
@@ -29283,7 +29656,8 @@
   "lon": 25.07,
   "znamenitosti": [],
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "visina": 515
  },
  "Kazanlak": {
   "en": "Kazanlak",
@@ -29368,7 +29742,8 @@
   "znamenitosti": [
    {
     "naziv": "Vracata",
-    "naziv_en": "Vratsata"
+    "naziv_en": "Vratsata",
+    "foto_provera": "2026-12-31"
    }
   ],
   "foto_provera": "2026-12-31",
@@ -29380,6 +29755,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Vratsa022.jpg",
    "w": 1200,
    "h": 900
+  },
+  "visina": 377,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Vratsa is the largest city in northwestern Bulgaria and the administrative and economic centre of the municipality of Vratsa and Vratsa Province. It is about 112 km north of Sofia, 40 km southeast of Montana. Situated at the foot of the Vrachanski Balkan, the town is near numerous caves, waterfalls, and rock formations.",
+    "izvor": "https://en.wikipedia.org/wiki/Vratsa"
+   },
+   "sr": {
+    "tekst": "Vraca grad je u Republici Bugarskoj, u severozapadnom delu zemlje. Grad je i sedište istoimene Vračanske oblasti.",
+    "izvor": "https://sr.wikipedia.org/wiki/Враца"
+   }
   }
  },
  "Buhovo": {
@@ -29665,6 +30052,14 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Vis%C3%A9,_straatzicht2_foto1_2010-07-11_11.26.JPG",
    "w": 1200,
    "h": 900
+  },
+  "visina": 111,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Visé is a city and municipality of Wallonia, located on the river Meuse in the province of Liège, Belgium. The municipality consists of the following districts: Argenteau, Cheratte, Lanaye, Lixhe, Richelle, and Visé.",
+    "izvor": "https://en.wikipedia.org/wiki/Visé"
+   }
   }
  },
  "Diksmujde": {
@@ -29716,7 +30111,8 @@
     "tekst": "Torhout is a city and municipality located in the Belgian province of West Flanders. The municipality comprises the city of Torhout proper, the villages of Wijnendale and Sint-Henricus, and the hamlet of De Driekoningen.",
     "izvor": "https://en.wikipedia.org/wiki/Torhout"
    }
-  }
+  },
+  "visina": 18
  },
  "Nivport": {
   "en": "Nieuwpoort",
@@ -29944,7 +30340,38 @@
   "kod": "se",
   "lat": 56.171,
   "lon": 14.863,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Karlshamns museum",
+    "naziv_en": "Karlshamn's Museum",
+    "osm": "node/976738318",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Stensättning",
+    "naziv_en": "Stensättning",
+    "osm": "node/13057498230",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Korpabergets fornborg",
+    "naziv_en": "Korpabergets fornborg",
+    "osm": "node/14460953292",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Sjöfartsmuseet Karlshamn",
+    "naziv_en": "Sjöfartsmuseet Karlshamn",
+    "osm": "way/440201882",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Karlshamn-Kastellet",
+    "naziv_en": "Karlshamn-Kastellet",
+    "osm": "relation/6550627",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 10,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -29966,7 +30393,8 @@
     "tekst": "Karlshamn grad je u Švedskoj, u južnom delu države. Grad je u okviru Blekinškog okruga, gde je drugi grad po veličini. Karlshamn je istovremeno i sedište istoimene opštine.",
     "izvor": "https://sr.wikipedia.org/wiki/Карлсхамн"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Jenčeping": {
   "en": "Jönköping",
@@ -30350,7 +30778,15 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Vindzor",
-    "naziv_en": "Windsor Castle"
+    "naziv_en": "Windsor Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/vindzor-zamak-vindzor.webp",
+     "autor": "Diliff",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg"
+    }
    }
   ],
   "foto_provera": "2026-12-31",
@@ -30362,7 +30798,9 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg",
    "w": 1200,
    "h": 800
-  }
+  },
+  "visina": 26,
+  "opis_provera": "2026-12-31"
  },
  "Glazgov": {
   "en": "Glasgow",
@@ -30706,7 +31144,8 @@
     "tekst": "Strazbur je prefektura i najveći grad u regionu Grand Est na istoku Francuske. Nalazi se na granici sa Nemačkom u istorijskom regionu Alzasa. Zvanično je sedište Evropskog parlamenta. U gradu je razvijena trgovina vinom, hmeljom, i duvanom. Strazbur poseduje katedralu u gotičkom stilu, univerzitet, konzervatorijum i akademiju.",
     "izvor": "https://sr.wikipedia.org/wiki/Стразбур"
    }
-  }
+  },
+  "visina": 141
  },
  "Troa": {
   "en": "Troyes",
@@ -30748,7 +31187,8 @@
     "tekst": "Troa grad je u Francuskoj na reci Seni u departmanu Ob i regiji Šampanj-Ardeni.",
     "izvor": "https://sr.wikipedia.org/wiki/Троа"
    }
-  }
+  },
+  "visina": 108
  },
  "Van": {
   "en": "Vannes",
@@ -30768,7 +31208,8 @@
     "tekst": "Van grad je u severozapadnoj Francuskoj. Glavni je grad departmana Morbijan. Van se nalazi na južnoj obali Bretanje na mestu gde se reke Marle i Vinsan ulivaju u zaliv Morbijan. Grad je udaljen 100 kilometara severozapadno od Nanta i 450 kilometara jugozapadno od Pariza.",
     "izvor": "https://sr.wikipedia.org/wiki/Ван_(Француска)"
    }
-  }
+  },
+  "visina": 17
  },
  "Ser": {
   "en": "Serres",
@@ -31146,7 +31587,8 @@
     "tekst": "Tampere je drugi po veličini grad u Finskoj i središte središnjeg dela države. Tampere je takođe sedište okruga Pirkanska Zemlja, gde čini jednu opština. Šire područje Tamperea broji blizu 300 hiljada ljudi.",
     "izvor": "https://sr.wikipedia.org/wiki/Тампере"
    }
-  }
+  },
+  "visina": 78
  },
  "Kitila": {
   "en": "Kittilä",
@@ -31192,7 +31634,8 @@
     "tekst": "Vasa je grad u Finskoj, u zapadnom delu države. Vasa je upravno sedište i najveći grad okruga Ostrobotnija, gde grad sa okruženjem čini istoimenu opštinu Vasa. Vasa je najvažnije središte švedske zajednice na tlu kopnene Finske.",
     "izvor": "https://sr.wikipedia.org/wiki/Васа_(град)"
    }
-  }
+  },
+  "visina": 7
  },
  "Jiveskile": {
   "en": "Jyväskylä",
@@ -31259,7 +31702,8 @@
     "tekst": "Vanta je grad u Finskoj u okrugu Uusimaa. Graniči se sa Helsinkijem i Espom. Najveći aerodrom u Finskoj Helsinki-Vanta aerodrom smešten je u Vanti. Naučni centar Heureka je tu smešten. Gradski muzej se nalazi kraj železničke stanice, a sam je smešten u najstarijoj zgradi železničke stanice u Finskoj, koju je dizajnirao Karl Albert Edelfelt.",
     "izvor": "https://sr.wikipedia.org/wiki/Ванта"
    }
-  }
+  },
+  "visina": 16
  },
  "Vendra": {
   "en": "Vändra",
@@ -31277,6 +31721,15 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:V%C3%A4ndra_kirik_2017.jpg",
    "w": 1200,
    "h": 800
+  },
+  "osm_provera": "2026-12-31",
+  "visina": 40,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Vändra is a borough in Põhja-Pärnumaa Parish in Pärnu County, Estonia.",
+    "izvor": "https://en.wikipedia.org/wiki/Vändra"
+   }
   }
  },
  "Rapla": {
@@ -31338,7 +31791,14 @@
   "kod": "lv",
   "lat": 57.541,
   "lon": 25.428,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Valmieras pils",
+    "naziv_en": "Valmieras pils",
+    "osm": "node/6391887571",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "valmijera.webp",
@@ -31359,7 +31819,9 @@
     "tekst": "Valmijera je osmi po veličini grad u Letoniji, smešten u severnom delu države. Grad čini i samostalnu gradsku opštinu. Valmijera je poznata kao istorijsko središte drevne pokrajine Vidzemije i cele severne Letonije.",
     "izvor": "https://sr.wikipedia.org/wiki/Валмијера"
    }
-  }
+  },
+  "osm_provera": "2026-12-31",
+  "visina": 38
  },
  "Sigulda": {
   "en": "Sigulda",
@@ -31431,6 +31893,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Ventspils_viduslaiku_pils_2.jpg",
    "w": 1200,
    "h": 899
+  },
+  "visina": 6,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Ventspils is a state city in northwestern Latvia in the historical Courland region of Latvia, and is the sixth largest city in the country. It is situated on the Venta River and the Baltic Sea, and has an ice-free port. The city's name literally means \"castle on the Venta\", referring to the Livonian Order's castle built alongside the Venta River.",
+    "izvor": "https://en.wikipedia.org/wiki/Ventspils"
+   },
+   "sr": {
+    "tekst": "Ventspils grad je u Letoniji, smešten u zapadnom delu države. Grad čini i samostalnu gradsku opštinu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Вентспилс"
+   }
   }
  },
  "Salaspils": {
@@ -31748,8 +32222,76 @@
   "kod": "ie",
   "lat": 53.8,
   "lon": -9.518,
-  "znamenitosti": [],
-  "foto_provera": "2026-12-31"
+  "znamenitosti": [
+   {
+    "naziv": "National Famine Memorial",
+    "naziv_en": "National Famine Memorial",
+    "osm": "node/1784603923",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Boheh Stone",
+    "naziv_en": "Boheh Stone",
+    "osm": "node/3022559628",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/vestport-boheh-stone.webp",
+     "autor": "Ridiculopathy",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Jan2026._Boheh_Stone,_County_Mayo,_Ireland_01.jpg"
+    }
+   },
+   {
+    "naziv": "Westport House",
+    "naziv_en": "Westport House",
+    "osm": "way/102849613",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/vestport-westport-house.webp",
+     "autor": "LAS30a",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:East_front_of_Westport_House_-_Richard_Cassels.jpg"
+    }
+   },
+   {
+    "naziv": "Burrishoole Abbey",
+    "naziv_en": "Burrishoole Abbey",
+    "osm": "way/181119549",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/vestport-burrishoole-abbey.webp",
+     "autor": "Andreas F. Borchert",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Burrishoole_Friary_SE_in_front_of_An_Bhinn_Ghorm_2007_08_13.jpg"
+    }
+   },
+   {
+    "naziv": "Clew Bay Heritage Centre",
+    "naziv_en": "Clew Bay Heritage Centre",
+    "osm": "way/258566240",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/vestport-clew-bay-heritage-centre.webp",
+     "autor": "Sheila1988",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Clew_Bay_Heritage_Centre.jpg"
+    }
+   },
+   {
+    "naziv": "Killadangan Megalithic Complex",
+    "naziv_en": "Killadangan Megalithic Complex",
+    "osm": "way/1582831354",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "foto_provera": "2026-12-31",
+  "osm_provera": "2026-12-31",
+  "visina": 48,
+  "opis_provera": "2026-12-31"
  },
  "Inišmor": {
   "en": "Inis Mór",
@@ -31897,10 +32439,30 @@
   "znamenitosti": [
    {
     "naziv": "Redžinaldova kula",
-    "naziv_en": "Reginald's Tower"
+    "naziv_en": "Reginald's Tower",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/voterford-redzinaldova-kula.webp",
+     "autor": "Nmwalsh",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Reginalds_Tower_2.jpg"
+    }
    }
   ],
-  "foto_provera": "2026-12-31"
+  "foto_provera": "2026-12-31",
+  "visina": 11,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Waterford is a city in County Waterford in the south-east of Ireland. It is located within the province of Munster. The city is situated at the head of Waterford Harbour. As of the 2022 census, 60,079 people lived in the city and its suburbs. Historically the site of a Viking settlement, Waterford's medieval defensive walls and fortifications include the 13th or 14th century Reginald's Tower.",
+    "izvor": "https://en.wikipedia.org/wiki/Waterford"
+   },
+   "sr": {
+    "tekst": "Voterford je peti po veličini i značaju grad u Republici Irskoj i najvažniji grad na jugoistoku ostrva. Voterford je istovremeno i samostalni gradski okrug u okviru države, budući da ima zvanje velegrada.",
+    "izvor": "https://sr.wikipedia.org/wiki/Вотерфорд"
+   }
+  }
  },
  "Dingl": {
   "en": "Dingle",
@@ -32103,7 +32665,8 @@
     "tekst": "Trali je značajan grad u Republici Irskoj, u jugozapadnom delu države. Grad je u sastavu okruga okruga Keri i predstavlja njegovo sedište i najveći grad.",
     "izvor": "https://sr.wikipedia.org/wiki/Трали"
    }
-  }
+  },
+  "visina": 9
  },
  "Veksford": {
   "en": "Wexford",
@@ -32180,6 +32743,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Wexford_-_aerial_-_2024-08-31_04.jpg",
    "w": 1200,
    "h": 675
+  },
+  "visina": 26,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Wexford is the county town of County Wexford, Ireland. Wexford lies on the south side of Wexford Harbour, the estuary of the River Slaney near the southeastern corner of the island of Ireland. The town is linked to Dublin by the M11/N11 National Primary Route; and to Rosslare Europort, Cork and Waterford by the N25. The national rail network connects it to Dublin and Rosslare Europort.",
+    "izvor": "https://en.wikipedia.org/wiki/Wexford"
+   },
+   "sr": {
+    "tekst": "Veksford je značajan grad u Republici Irskoj, u jugoistočnom delu države. Grad je sedište istoimenog okruga Veksford.",
+    "izvor": "https://sr.wikipedia.org/wiki/Вексфорд"
+   }
   }
  },
  "Dulin": {
@@ -32465,7 +33040,8 @@
     "tekst": "Trabzon, kroz istoriju poznat i kao Trapezunt, grad je u Turskoj u vilajetu Trabzon. Nalazi se u severoistočnoj Turskoj na obali Crnog mora. Grad je dobio ime po zaravnjenoj planini u blizini grada. Osnovali su ga grčki trgovci iz Mileta, veruje se 756. godine p. n. e. Grad je bio veoma značajan u rimsko doba, kao i posle 1204. kada je ovde nastalo Trapezuntsko carstvo.",
     "izvor": "https://sr.wikipedia.org/wiki/Трабзон"
    }
-  }
+  },
+  "visina": 104
  },
  "Alanja": {
   "en": "Alanya",
@@ -32800,11 +33376,13 @@
   "znamenitosti": [
    {
     "naziv": "Antička Troja",
-    "naziv_en": "Troy Archaeological Site"
+    "naziv_en": "Troy Archaeological Site",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Muzej Troje",
-    "naziv_en": "Troy Museum"
+    "naziv_en": "Troy Museum",
+    "foto_provera": "2026-12-31"
    }
   ],
   "foto_provera": "2026-12-31",
@@ -32816,6 +33394,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Havadan_cnk.jpg",
    "w": 900,
    "h": 602
+  },
+  "visina": 22,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Çanakkale, formerly known in English as Dardanelles, is a city and seaport in Turkey on the southern shore of the Dardanelles at their narrowest point. It is the seat of Çanakkale Province and Çanakkale District. Çanakkale is the nearest major urban centre to the ancient city of Troy, which is also located inside Çanakkale Province.",
+    "izvor": "https://en.wikipedia.org/wiki/Çanakkale"
+   },
+   "sr": {
+    "tekst": "Čanakale je grad u Turskoj u vilajetu Čanakale. Nalazi se na južnoj azijskoj strani Dardanela. Čanakale je najbliži veći grad u okolini stare Troje. Tokom Prvog svetskog rata, nedaleko od njega se vodila Galipoljska operacija.",
+    "izvor": "https://sr.wikipedia.org/wiki/Чанакале"
+   }
   }
  },
  "Konja": {
@@ -32877,6 +33467,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Cesme_Marina.jpg",
    "w": 1200,
    "h": 803
+  },
+  "visina": 7,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Çeşme, officially the Çeşme Municipality, is a municipality and district of İzmir Province, Turkey. It sits at Turkey's westernmost end, on a promontory on the tip of the peninsula that also carries the same name and that extends inland to form a whole with the wider Urla-Karaburun-Çeşme Peninsula. Çeşme is located 85 km west of İzmir, the largest metropolitan center in Turkey's Aegean Region.",
+    "izvor": "https://en.wikipedia.org/wiki/Çeşme"
+   },
+   "sr": {
+    "tekst": "Češme je poznato letovalište u blizini Izmira, na obali Egejskog mora u azijskom delu Turske. Najverovatnije se u Češmeu nalazio starogrčki polis Buteja. U 5. veku pre nove ere, Buteja je bila zavisna od Eritreje i plaćala je danak Atini kao član Delskog saveza. Sve do 16. septembra 1922. Grci su činili većinu Češmea i njegove okoline.",
+    "izvor": "https://sr.wikipedia.org/wiki/Чешме"
+   }
   }
  },
  "Kemer": {
