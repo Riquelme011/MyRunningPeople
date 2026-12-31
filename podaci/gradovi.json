@@ -376,7 +376,8 @@
     "tekst": "Skoplje jeste glavni i najveći grad Republike Severne Makedonije. Grad je političko, kulturno, privredno i akademsko središte zemlje. Grad je bio prestonica Srpskog carstva kao i Vardarske Banovine.",
     "izvor": "https://sr.wikipedia.org/wiki/Скопље"
    }
-  }
+  },
+  "visina": 248
  },
  "Lisabon": {
   "en": "Lisbon",
@@ -24195,7 +24196,17 @@
     "naziv": "Trg Sečenji",
     "naziv_en": "Széchenyi Square"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "djer.webp",
+   "autor": "Jozsef TOTH",
+   "licenca": "CC BY-SA 1.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/1.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Szechenyi_square_new_Pecs.JPG",
+   "w": 800,
+   "h": 600
+  }
  },
  "Seksard": {
   "en": "Szekszárd",
@@ -24336,6 +24347,17 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Tiszak%C3%A9cske_l%C3%A9gifot%C3%B3.jpg",
    "w": 480,
    "h": 338
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tiszakécske is a town in Bács-Kiskun county, Hungary and the administrative centre of the Tiszakécske District. It is also famous of its spa and recreational parks.",
+    "izvor": "https://en.wikipedia.org/wiki/Tiszakécske"
+   },
+   "sr": {
+    "tekst": "Tisakečke je grad u Mađarskoj. Tisakečke je jedan od važnijih gradova u okviru županije Bač-Kiškun.",
+    "izvor": "https://sr.wikipedia.org/wiki/Тисакечке"
+   }
   }
  },
  "Cegled": {
@@ -24396,7 +24418,18 @@
   "lat": 47.62,
   "lon": 20.758,
   "znamenitosti": [],
-  "foto_provera": "2026-12-31"
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tiszafüred is a town in Jász-Nagykun-Szolnok county, in the Northern Great Plain region of central Hungary.",
+    "izvor": "https://en.wikipedia.org/wiki/Tiszafüred"
+   },
+   "sr": {
+    "tekst": "Tisafired grad je u Mađarskoj. Tisafired je jedan od važnijih gradova u okviru županije Jas-Nađkun-Solnok.",
+    "izvor": "https://sr.wikipedia.org/wiki/Тисафиред"
+   }
+  }
  },
  "Balatonboglar": {
   "en": "Balatonboglár",
@@ -24454,7 +24487,17 @@
   "kod": "hu",
   "lat": 46.885,
   "lon": 17.953,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "zamardi.webp",
+   "autor": "Antissimo",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Church_of_Zam%C3%A1rdi.JPG",
+   "w": 1198,
+   "h": 900
+  }
  },
  "Nađmaroš": {
   "en": "Nagymaros",
@@ -24526,7 +24569,51 @@
   "kod": "hu",
   "lat": 47.973,
   "lon": 20.416,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Fátyol-vízesés",
+    "naziv_en": "Fátyol Waterfall",
+    "osm": "node/1158963147",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Egri minaret",
+    "naziv_en": "Eger Minaret",
+    "osm": "way/158194662",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Egri Vár",
+    "naziv_en": "Castle of Eger",
+    "osm": "relation/18318703",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/felsetarkanj-egri-var.webp",
+     "autor": "krokophoto",
+     "licenca": "CC BY-SA 2.5 hu",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5/hu/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Er%C5%91drendszer_romjai_(17237._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k).jpg"
+    }
+   },
+   {
+    "naziv": "Istállós-kői-barlang",
+    "naziv_en": "Istállós-kői-barlang",
+    "osm": "node/1158963223",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Egri Road Beatles Múzeum",
+    "naziv_en": "Beatles Museum",
+    "osm": "node/3714753825",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Érseki Palota",
+    "naziv_en": "Archbishop's Palace",
+    "osm": "way/157867349",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 256,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -24535,7 +24622,8 @@
     "tekst": "Felsőtárkány is a municipality in the Eger District of Heves county, Hungary.",
     "izvor": "https://en.wikipedia.org/wiki/Felsőtárkány"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Gant": {
   "en": "Gánt",
@@ -24543,7 +24631,44 @@
   "kod": "hu",
   "lat": 47.391,
   "lon": 18.388,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Balás Jenő Bauxitbányászati Kiállítás",
+    "naziv_en": "Balás Jenő Collection o Bauxite Mining",
+    "osm": "node/385210612",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gerencsérvár",
+    "naziv_en": "Gerencsérvár",
+    "osm": "node/860583945",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Géza pihenő",
+    "naziv_en": "Géza pihenő",
+    "osm": "node/1471145605",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Csáki vár",
+    "naziv_en": "Csáki vár",
+    "osm": "node/10313505475",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gesztesi vár",
+    "naziv_en": "Gesztesi vár",
+    "osm": "way/187372265",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Esterházy-kastély és történeti kertje",
+    "naziv_en": "Esterházy-kastély és történeti kertje",
+    "osm": "way/220866466",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 255,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -24565,7 +24690,8 @@
     "tekst": "Gant je selo u županiji Fejer, u Mađarskoj je selo u okrugu Fejer u Mađarskoj sa oko 600 stanovnika. Lokacija je poznata po istoriji rudarstva boksita. Selo ima istoriju koja seže do mnogo vekova. Nakon mongolske i osmanske okupacije ovo područje je postalo nenaseljeno, pa je car Josif II preseljavao seljake iz Austrije da rade na agrarnim zemljama.",
     "izvor": "https://sr.wikipedia.org/wiki/Гант_(Фејер)"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Sar": {
   "en": "Szár",
@@ -24573,7 +24699,38 @@
   "kod": "hu",
   "lat": 47.476,
   "lon": 18.515,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Körtvélyesi-kilátó",
+    "naziv_en": "Körtvélyesi-kilátó",
+    "osm": "node/3924254220",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gesztesi vár",
+    "naziv_en": "Gesztesi vár",
+    "osm": "way/187372265",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Esterházy-kastély és történeti kertje",
+    "naziv_en": "Esterházy-kastély és történeti kertje",
+    "osm": "way/220866466",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Batthyány-kastély",
+    "naziv_en": "Batthyány-kastély",
+    "osm": "way/296627992",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Vitányvár",
+    "naziv_en": "Vitányvár",
+    "osm": "way/318951956",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-30",
   "visina": 192,
   "opis_provera": "2026-12-31",
@@ -24582,7 +24739,8 @@
     "tekst": "Szár is a village in Fejér county, Hungary. The village is located in the Bicske district, on the plateau between the Vértes and Gerecse mountains, on 22.63 km2, in a typical village environment.",
     "izvor": "https://en.wikipedia.org/wiki/Szár"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Sokolja": {
   "en": "Szokolya",
@@ -24650,7 +24808,8 @@
     "tekst": "Sentandreja je grad u Mađarskoj. Sentandreja se nalazi oko 20 km severozapadno od Budimpešte, na desnoj obali jednog od rukavaca Dunava. Grad je poznat po muzejima, galerijama i umetnicima. Zbog svoje slikovitosti i dobrih komunikacionih veza sa Budimpeštom, Sentandreja je postala popularna turistička destinacija.",
     "izvor": "https://sr.wikipedia.org/wiki/Сентандреја"
    }
-  }
+  },
+  "visina": 104
  },
  "Matrafired": {
   "en": "Mátrafüred",
@@ -24972,6 +25131,17 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Ulm_Panorama_01.jpg",
    "w": 1200,
    "h": 584
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Ulm is the sixth-largest city of the southwestern German state of Baden-Württemberg, and with around 130,000 inhabitants, it is Germany's 60th-largest city. Ulm is located on the eastern edges of the Swabian Jura mountain range, on the upper course of the River Danube, at the confluence with the small Blau Stream, coming from the Blautopf in the west.",
+    "izvor": "https://en.wikipedia.org/wiki/Ulm"
+   },
+   "sr": {
+    "tekst": "Ulm grad je u nemačkoj saveznoj državi Baden-Virtemberg. Centar je istoimenog gradskog okruga i okruga Alb-Dunav. Poseduje regionalnu šifru 8421000. Ulm je poznat kao rodno mesto Alberta Ajnštajna, i po svojoj gotičkoj katedrali koja ima najviši toranj u svetu visok 161,53 m. Osnovan oko 850. godine, Ulm je bogat istorijom i tradicijom kao nekadašnji slobodni carski grad.",
+    "izvor": "https://sr.wikipedia.org/wiki/Улм"
+   }
   }
  },
  "Bremen": {
@@ -25097,7 +25267,17 @@
     "naziv": "Novi dvorac",
     "naziv_en": "New Palace"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "stutgart.webp",
+   "autor": "Julian Herzog ( Website )",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatzspringbrunnen_Schlossplatz_Stuttgart_2015_01.jpg",
+   "w": 1200,
+   "h": 606
+  }
  },
  "Vupertal": {
   "en": "Wuppertal",
@@ -25110,7 +25290,17 @@
     "naziv": "Viseća železnica",
     "naziv_en": "Wuppertal Suspension Railway"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vupertal.webp",
+   "autor": "JensD",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Wuppertal_ansicht.jpg",
+   "w": 1024,
+   "h": 768
+  }
  },
  "Oldenburg": {
   "en": "Oldenburg",
@@ -25287,7 +25477,51 @@
   "kod": "de",
   "lat": 48.537,
   "lon": 12.152,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Burg Trausnitz",
+    "naziv_en": "Burg Trausnitz",
+    "osm": "way/25206339",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/landshut-burg-trausnitz.webp",
+     "autor": "User:Jhbrady",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Trausnitz001.JPG"
+    }
+   },
+   {
+    "naziv": "Abteikirche Seligenthal",
+    "naziv_en": "Abteikirche Seligenthal",
+    "osm": "node/258849749",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Röcklturm",
+    "naziv_en": "Röcklturm",
+    "osm": "node/709047982",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Keltenschanze",
+    "naziv_en": "Keltenschanze",
+    "osm": "node/2368771346",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kunst- und Wunderkammer",
+    "naziv_en": "Kunst- und Wunderkammer",
+    "osm": "node/2724086490",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Friedenssäule",
+    "naziv_en": "Friedenssäule",
+    "osm": "node/3665714541",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 460,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -25309,7 +25543,8 @@
     "tekst": "Landshut grad je u njemačkoj saveznoj državi Bavarskoj.",
     "izvor": "https://sr.wikipedia.org/wiki/Ландсхут"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Karlsrue": {
   "en": "Karlsruhe",
@@ -25462,7 +25697,44 @@
   "kod": "de",
   "lat": 51.832,
   "lon": 14.146,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Heimatmuseum Dissen",
+    "naziv_en": "Heimatmuseum Dissen",
+    "osm": "node/1642222890",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Neuzaucher Weinberg",
+    "naziv_en": "Neuzaucher Weinberg",
+    "osm": "node/265958972",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "von Houwald-Straupitz",
+    "naziv_en": "von Houwald-Straupitz",
+    "osm": "way/93310357",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Bismarckturm Burg Spreewald",
+    "naziv_en": "Bismarckturm Burg Spreewald",
+    "osm": "way/93595469",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Trafoturm Raddusch",
+    "naziv_en": "Trafoturm Raddusch",
+    "osm": "way/740167740",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Weidenburg - Arena Salix",
+    "naziv_en": "Weidenburg - Arena Salix",
+    "osm": "way/1446614931",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 58,
   "foto_provera": "2026-12-30",
   "opis_provera": "2026-12-30",
@@ -25475,7 +25747,8 @@
     "tekst": "Burg ili Borkove opština je u njemačkoj saveznoj državi Brandenburg. Jedno je od 30 opštinskih središta okruga Špre-Najse. Posjeduje regionalnu šifru 12071032.",
     "izvor": "https://sr.wikipedia.org/wiki/Бург_(Шпревалд)"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Zul": {
   "en": "Suhl",
@@ -25483,7 +25756,17 @@
   "kod": "de",
   "lat": 50.61,
   "lon": 10.693,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "zul.webp",
+   "autor": "Thomas doerfer",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Suhl0030.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Fehmarn": {
   "en": "Fehmarn",
@@ -25551,7 +25834,44 @@
   "kod": "de",
   "lat": 54.583,
   "lon": 13.1,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kloster Hiddensee",
+    "naziv_en": "Kloster Hiddensee",
+    "osm": "node/5822585863",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Blaue Scheune",
+    "naziv_en": "Blaue Scheune",
+    "osm": "way/68980062",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Asta-Nielsen-Haus Karusel",
+    "naziv_en": "Asta-Nielsen-Haus Karusel",
+    "osm": "way/69306009",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gerhart-Hauptmann-Haus Hiddensee",
+    "naziv_en": "Gerhart-Hauptmann-Haus Hiddensee",
+    "osm": "way/70531982",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Heimatmuseum",
+    "naziv_en": "Heimatmuseum",
+    "osm": "way/70531984",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Inselkirche",
+    "naziv_en": "Inselkirche",
+    "osm": "way/70540456",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 0,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -25573,7 +25893,8 @@
     "tekst": "Hidenze opština je u njemačkoj saveznoj državi Meklenburg-Zapadna Pomeranija. Jedno je od 42 opštinska središta okruga Rigen. Posjeduje regionalnu šifru 13061017. Opština je dobila ime po istoimenom ostrvu u Baltičkom moru.",
     "izvor": "https://sr.wikipedia.org/wiki/Хидензе"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Grac": {
   "en": "Graz",
@@ -26007,7 +26328,17 @@
   "kod": "at",
   "lat": 46.894,
   "lon": 15.268,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "stajnc.webp",
+   "autor": "C.Stadler/Bwag",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Stainz_-_Ortsansicht.JPG",
+   "w": 1200,
+   "h": 716
+  }
  },
  "Bludenc": {
   "en": "Bludenz",
@@ -26015,7 +26346,44 @@
   "kod": "at",
   "lat": 47.154,
   "lon": 9.822,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Montafoner Heimatmuseum",
+    "naziv_en": "Montafoner Heimatmuseum",
+    "osm": "node/473699123",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Burgruine Valcastiel",
+    "naziv_en": "Burgruine Valcastiel",
+    "osm": "node/1408732967",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Itonskopf",
+    "naziv_en": "Itonskopf",
+    "osm": "node/1423124471",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Burgruine Blumenegg",
+    "naziv_en": "Burgruine Blumenegg",
+    "osm": "node/2089287172",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Burgruine Sonnenberg",
+    "naziv_en": "Burgruine Sonnenberg",
+    "osm": "node/3456630746",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Puppenmuseum Blons",
+    "naziv_en": "Puppenmuseum Blons",
+    "osm": "node/5512411414",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 569,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -26037,7 +26405,8 @@
     "tekst": "Bludenc grad je u Austriji, smešten u zapadnom delu države. Značajan je grad u pokrajini Forarlberg, kao sedište istoimenog okruga Bludenc.",
     "izvor": "https://sr.wikipedia.org/wiki/Блуденц"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Valhze": {
   "en": "Walchsee",
@@ -26055,6 +26424,13 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Walchsee.jpg",
    "w": 1200,
    "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Walchsee is a municipality in the Austrian state of Tyrol in the Kufstein district. It is located in the lower Inn valley and belongs to the \"Kaiserwinkl\" and the \"Untere Schranne\".",
+    "izvor": "https://en.wikipedia.org/wiki/Walchsee"
+   }
   }
  },
  "Bil": {
@@ -26130,6 +26506,17 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Uster_-_Kirchuster_-_Schloss_Turm_2015-09-20_15-57-44.JPG",
    "w": 1200,
    "h": 675
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Uster is a town and the capital of the Uster District in the Swiss canton of Zürich. The importance of the town of Uster has grown considerably with the construction of the S-Bahn network of the Zürich Transport Network. Along with Wetzikon, it forms one of the two centres of the Zürcher Oberland. Uster is located next to a lake, called Greifensee.",
+    "izvor": "https://en.wikipedia.org/wiki/Uster"
+   },
+   "sr": {
+    "tekst": "Uster je grad u severnoj Švajcarskoj. Uster je treći po veličini grad kantona Cirih, kao središte njegove istočne trećine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Устер"
+   }
   }
  },
  "Bazel": {
@@ -26170,7 +26557,17 @@
   "kod": "ch",
   "lat": 46.43,
   "lon": 9.763,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "zils.webp",
+   "autor": "Capricorn4049",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sils-Segl_Maria_and_Sils-Segl_Baselgia.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Zarnen": {
   "en": "Sarnen",
@@ -26178,7 +26575,17 @@
   "kod": "ch",
   "lat": 46.896,
   "lon": 8.246,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "zarnen.webp",
+   "autor": "This file was provided to Wikimedia Commons by Roland Zumbühl of Picsw",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sarnen-See.jpg",
+   "w": 800,
+   "h": 533
+  }
  },
  "Šliren": {
   "en": "Schlieren",
@@ -26218,7 +26625,17 @@
     "osm": "node/140392627"
    }
   ],
-  "osm_provera": "2026-12-30"
+  "osm_provera": "2026-12-30",
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sliren.webp",
+   "autor": "Ikiwaner",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Zuerich_Villa_Wesendonck.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Arau": {
   "en": "Aarau",
@@ -26381,7 +26798,17 @@
   "kod": "ch",
   "lat": 47.171,
   "lon": 8.111,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "zurze.webp",
+   "autor": "Roland Zumbühl ( Picswiss ), Arlesheim ( Commons:Picswiss project )",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Picswiss_LU-20-11.jpg",
+   "w": 500,
+   "h": 333
+  }
  },
  "Benigen": {
   "en": "Bönigen",
@@ -26766,7 +27193,8 @@
    {
     "naziv": "Keramiekcentrum Tiendschuur Tegelen",
     "naziv_en": "Keramiekcentrum Tiendschuur Tegelen",
-    "osm": "node/2484857520"
+    "osm": "node/2484857520",
+    "foto_provera": "2026-12-31"
    }
   ],
   "osm_provera": "2026-12-31",
@@ -26879,6 +27307,17 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Utrecht_(16295236803).jpg",
    "w": 1200,
    "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Utrecht is the fourth-largest city of the Netherlands, as well as the capital and the most populous city of the province of Utrecht. The municipality of Utrecht is located in the eastern part of the Randstad conurbation, in the very centre of mainland Netherlands, and includes Haarzuilens, Vleuten and De Meern. It has been the religious centre of the Netherlands since the 8th century.",
+    "izvor": "https://en.wikipedia.org/wiki/Utrecht"
+   },
+   "sr": {
+    "tekst": "Utreht je glavni grad istoimene holandske provincije. Utreht je četvrti grad po veličini u Holandiji. Univerzitet u Utrehtu, sa oko 26.000 studenata, je najveći u Holandiji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Утрехт"
+   }
   }
  },
  "Teksel": {
@@ -26990,7 +27429,8 @@
     "tekst": "Sen Trope je mala luka u francuskom departmanu Var. Nalazi se na Azurnoj obali. U mestu živi oko 5.500 ljudi. Tokom godine, Sen Trope poseti oko 5 miliona turista. Ovo ribarsko selo se u 19. veku transformisalo u okupljalište umetnika. Od 1950. ovde su počeli da dolaze bogataši, a mesto je dobilo imidž ekskluzivnosti. Imena koja se vezuju za Sen Trope su Brižit Bardo i glumac Luj de Fines.",
     "izvor": "https://sr.wikipedia.org/wiki/Сен_Тропе"
    }
-  }
+  },
+  "visina": 18
  },
  "Poatje": {
   "en": "Poitiers",
@@ -27574,7 +28014,17 @@
     "naziv": "Katedrala u Česteru",
     "naziv_en": "Chester Cathedral"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "cester.webp",
+   "autor": "No machine-readable author provided. Tagishsimon assumed (based on cop",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Chester_-_Shops_in_city_centre_-_2005-10-09.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Konemara": {
   "en": "Connemara",
@@ -27639,7 +28089,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:VarnaArchMuseum.JPG",
    "w": 1200,
    "h": 900
-  }
+  },
+  "opis_provera": "2026-12-31"
  },
  "Nova Gorica": {
   "en": "Nova Gorica",
@@ -27701,6 +28152,17 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Trbovlje,_Slovenia.jpg",
    "w": 1200,
    "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Trbovlje is Slovenia's eleventh-largest town, located in the traditional province of Styria and acting as the seat of the Municipality of Trbovlje. A historically renowned mining town, Trbovlje is located in the valley of a minor left tributary of the Sava River in the Central Sava Valley in central-eastern Slovenia.",
+    "izvor": "https://en.wikipedia.org/wiki/Trbovlje"
+   },
+   "sr": {
+    "tekst": "Trbovlje je grad u Sloveniji i najvažnije naselje Zasavske regije. Trbovlje je i upravno središte istoimene opštine Trbovlje.",
+    "izvor": "https://sr.wikipedia.org/wiki/Трбовље"
+   }
   }
  },
  "Sečovlje": {
@@ -27768,7 +28230,8 @@
     "tekst": "Sečovlje je naseljeno mesto u opštini Piran, Obalno-kraška regija, Slovenija.",
     "izvor": "https://sr.wikipedia.org/wiki/Сечовље"
    }
-  }
+  },
+  "visina": 0
  },
  "Bovec": {
   "en": "Bovec",
@@ -27870,7 +28333,8 @@
     "tekst": "Sežana je grad i upravno središte istoimene opštine Sežana, koja pripada Obalno-Kraškoj regiji u Sloveniji.",
     "izvor": "https://sr.wikipedia.org/wiki/Сежана"
    }
-  }
+  },
+  "visina": 421
  },
  "Ormož": {
   "en": "Ormož",
@@ -27878,7 +28342,38 @@
   "kod": "si",
   "lat": 46.411,
   "lon": 16.154,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Dvorac Opeka",
+    "naziv_en": "Dvorac Opeka",
+    "osm": "way/240718898",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Bajnski dvori",
+    "naziv_en": "Bajnski dvori",
+    "osm": "way/240351686",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Vardov dvorec",
+    "naziv_en": "Vardov dvorec",
+    "osm": "way/352734972",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grad Ormož",
+    "naziv_en": "Grad Ormož",
+    "osm": "relation/4497066",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grad Velika Nedelja",
+    "naziv_en": "Grad Velika Nedelja",
+    "osm": "relation/4760070",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 195,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -27900,7 +28395,8 @@
     "tekst": "Ormož je grad i upravno središte istoimene opštine Ormož, koja pripada Podravskoj regiji u Sloveniji.",
     "izvor": "https://sr.wikipedia.org/wiki/Ормож"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Izola": {
   "en": "Izola",
@@ -27992,7 +28488,44 @@
   "kod": "si",
   "lat": 46.393,
   "lon": 15.935,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Ptujski grad",
+    "naziv_en": "Ptuj Castle",
+    "osm": "way/173946368",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Dominikanski samostan",
+    "naziv_en": "Dominican Monastery",
+    "osm": "node/3148740532",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grad Borl",
+    "naziv_en": "Grad Borl",
+    "osm": "relation/10769319",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Viktorin Ptujski",
+    "naziv_en": "Viktorin Ptujski",
+    "osm": "node/10860963019",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grad Turnišče",
+    "naziv_en": "Grad Turnišče",
+    "osm": "way/274719216",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Baročni dvorec Dornava",
+    "naziv_en": "Baročni dvorec Dornava",
+    "osm": "way/380437587",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 217,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -28014,7 +28547,8 @@
     "tekst": "Markovci je naselje i upravno središte istoimene opštine Markovci, koja pripada Podravskoj regiji u Sloveniji.",
     "izvor": "https://sr.wikipedia.org/wiki/Марковци_(Словенија)"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Maribor": {
   "en": "Maribor",
@@ -28261,7 +28795,17 @@
     "naziv": "Loški zamak",
     "naziv_en": "Škofja Loka Castle"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "skofja-loka.webp",
+   "autor": "Bernd Thaller from Graz, Austria",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cappuchin_Bridge_(30706076020).jpg",
+   "w": 1200,
+   "h": 801
+  }
  },
  "Bohinj": {
   "en": "Bohinj",
@@ -28307,7 +28851,8 @@
     "tekst": "Slovenske Konjice je grad i upravno središte istoimene opštine Slovenske Konjice, koja pripada Savinjskoj regiji u Republici Sloveniji.",
     "izvor": "https://sr.wikipedia.org/wiki/Словенске_Коњице"
    }
-  }
+  },
+  "visina": 376
  },
  "Portorož": {
   "en": "Portorož",
@@ -28405,7 +28950,8 @@
     "tekst": "Senožeče je naseljeno mesto u opštini Divača, Obalno-Kraška regija, Slovenija.",
     "izvor": "https://sr.wikipedia.org/wiki/Сеножече"
    }
-  }
+  },
+  "visina": 675
  },
  "Tolmin": {
   "en": "Tolmin",
@@ -28429,6 +28975,17 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:View_of_Tolmin_(2).jpg",
    "w": 1200,
    "h": 595
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tolmin is a small town in northwestern Slovenia. It is the administrative centre of the Municipality of Tolmin.",
+    "izvor": "https://en.wikipedia.org/wiki/Tolmin"
+   },
+   "sr": {
+    "tekst": "Tolmin je gradić i upravno središte istoimene opštine Tolmin, koja pripada Goriškoj regiji u Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Толмин"
+   }
   }
  },
  "Podbrdo": {
@@ -28458,7 +29015,17 @@
   "kod": "si",
   "lat": 46.47,
   "lon": 14.85,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "crna-na-koroskem.webp",
+   "autor": "No machine-readable author provided. Žiga assumed (based on copyright ",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:CrnaKoroska.JPG",
+   "w": 1146,
+   "h": 847
+  }
  },
  "Mojstrana": {
   "en": "Mojstrana",
@@ -28610,7 +29177,8 @@
   "znamenitosti": [],
   "visina": 170,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Momčilgrad": {
   "en": "Momchilgrad",
@@ -28658,6 +29226,17 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Tryavna-imagesfrombulgaria.JPG",
    "w": 1200,
    "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "It is famous for its textile industry and typical National Revival architecture, featuring 140 cultural monuments, museums, and expositions. Tryavna is the birthplace of Bulgarian writer Pencho Slaveykov and revolutionary Angel Kanchev. The town is the administrative centre of the eponymous Tryavna Municipality.",
+    "izvor": "https://en.wikipedia.org/wiki/Tryavna"
+   },
+   "sr": {
+    "tekst": "Trjavna grad je u Republici Bugarskoj, u središnjem delu zemlje, sedište istoimene opštine Trjavna u okviru Gabrovske oblasti. Trjavna je poznata po dobro očuvanom starom gradskom jezgru u tradicionalnom balkanskom stilu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Трјавна"
+   }
   }
  },
  "Bansko": {
@@ -28791,7 +29370,17 @@
     "naziv": "Vracata",
     "naziv_en": "Vratsata"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vraca.webp",
+   "autor": "bg:User:Ultra green",
+   "licenca": "CC BY-SA 1.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/1.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Vratsa022.jpg",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Buhovo": {
   "en": "Buhovo",
@@ -28868,10 +29457,18 @@
   "kod": "bg",
   "lat": 43.117,
   "lon": 23.393,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Lakatniški skali",
+    "naziv_en": "Lakatnik Rocks",
+    "osm": "node/6682073698",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 825,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Dragovištica": {
   "en": "Dragovishtitsa",
@@ -29058,7 +29655,17 @@
   "kod": "be",
   "lat": 50.736,
   "lon": 5.698,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vize.webp",
+   "autor": "Michielverbeek",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Vis%C3%A9,_straatzicht2_foto1_2010-07-11_11.26.JPG",
+   "w": 1200,
+   "h": 900
+  }
  },
  "Diksmujde": {
   "en": "Diksmuide",
@@ -29102,6 +29709,13 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Torhout_-_City_hall_1.jpg",
    "w": 1200,
    "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Torhout is a city and municipality located in the Belgian province of West Flanders. The municipality comprises the city of Torhout proper, the villages of Wijnendale and Sint-Henricus, and the hamlet of De Driekoningen.",
+    "izvor": "https://en.wikipedia.org/wiki/Torhout"
+   }
   }
  },
  "Nivport": {
@@ -29434,7 +30048,8 @@
     "tekst": "Sälen is a locality situated in Malung-Sälen Municipality, Dalarna County, Sweden with 652 inhabitants in 2010. Despite its small population, Sälen receives many tourists every winter. Sälen is best known for hosting the start of Vasaloppet, the oldest and largest cross country ski race in the world, with over 15,000 participants in the main race alone.",
     "izvor": "https://en.wikipedia.org/wiki/Sälen"
    }
-  }
+  },
+  "visina": 359
  },
  "Lidinge": {
   "en": "Lidingö",
@@ -29472,10 +30087,24 @@
   "kod": "no",
   "lat": 60.702,
   "lon": 8.946,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Stavkirketomta",
+    "naziv_en": "Site of the old stave church",
+    "osm": "node/11525155008",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Gardnos Crater",
+    "naziv_en": "Gardnos Crater",
+    "osm": "node/741473160",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 222,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2026-12-31"
  },
  "Holmestrand": {
   "en": "Holmestrand",
@@ -29483,7 +30112,51 @@
   "kod": "no",
   "lat": 59.489,
   "lon": 10.316,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Marinemuseet",
+    "naziv_en": "Royal Norwegian Navy Museum",
+    "osm": "node/324349974",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/holmestrand-marinemuseet.webp",
+     "autor": "Svend Aage Madsen",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Marinemuseet_i_Horten_holder_til_i_de_gamle_magasinbygningene_p%C3%A5_Karljohansvern.jpg"
+    }
+   },
+   {
+    "naziv": "Preus Fotomuseum",
+    "naziv_en": "Preus Fotomuseum",
+    "osm": "node/324350286",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Tordenskioldeika",
+    "naziv_en": "Tordenskioldeika",
+    "osm": "node/4886261531",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Aluminiummuseet",
+    "naziv_en": "Aluminiummuseet",
+    "osm": "node/5939045225",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Olav og Emma Duuns hus «Fjellvang»",
+    "naziv_en": "Olav og Emma Duuns hus «Fjellvang»",
+    "osm": "node/6585052999",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Holmestrand museum",
+    "naziv_en": "Holmestrand museum",
+    "osm": "node/6585053006",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 2,
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
@@ -29492,7 +30165,8 @@
     "tekst": "Holmestrand is a town in Holmestrand Municipality in Vestfold county, Norway. The town is the administrative centre of the municipality. It is located along the shore of the Ytre Oslofjord, about 13 kilometres northwest of the town of Horten and about 12 kilometres south of the village of Sande i Vestfold. The large town of Drammen lies about 30 kilometres to the north.",
     "izvor": "https://en.wikipedia.org/wiki/Holmestrand"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Longjirbijen": {
   "en": "Longyearbyen",
@@ -30063,6 +30737,17 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Troyes_centre_ville1.JPG",
    "w": 1200,
    "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Troyes is a commune and the capital of the department of Aube in the Grand Est region of northeastern France. It is located on the Seine river about 140 km south-east of Paris. Troyes is situated within the Champagne wine region and is near the Orient Forest Regional Natural Park. Troyes developed as early as the Roman era, when it was known as Augustobona Tricassium.",
+    "izvor": "https://en.wikipedia.org/wiki/Troyes"
+   },
+   "sr": {
+    "tekst": "Troa grad je u Francuskoj na reci Seni u departmanu Ob i regiji Šampanj-Ardeni.",
+    "izvor": "https://sr.wikipedia.org/wiki/Троа"
+   }
   }
  },
  "Van": {
@@ -30072,7 +30757,18 @@
   "lat": 47.658,
   "lon": -2.76,
   "znamenitosti": [],
-  "foto_provera": "2026-12-31"
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Vannes is a commune in the French department of Morbihan, Brittany, northwestern mainland France. It was founded over 2,000 years ago.",
+    "izvor": "https://en.wikipedia.org/wiki/Vannes"
+   },
+   "sr": {
+    "tekst": "Van grad je u severozapadnoj Francuskoj. Glavni je grad departmana Morbijan. Van se nalazi na južnoj obali Bretanje na mestu gde se reke Marle i Vinsan ulivaju u zaliv Morbijan. Grad je udaljen 100 kilometara severozapadno od Nanta i 450 kilometara jugozapadno od Pariza.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ван_(Француска)"
+   }
+  }
  },
  "Ser": {
   "en": "Serres",
@@ -30128,7 +30824,8 @@
     "tekst": "Ser je grad i sedište istoimene opštine i okruga, na istoku periferije Središnja Makedonija. Grad je udaljen oko 69 km od najbližeg većeg grada Soluna.",
     "izvor": "https://sr.wikipedia.org/wiki/Сер_(град)"
    }
-  }
+  },
+  "visina": 39
  },
  "Rovaniemi": {
   "en": "Rovaniemi",
@@ -30139,13 +30836,51 @@
   "znamenitosti": [
    {
     "naziv": "Selo Deda Mraza",
-    "naziv_en": "Santa Claus Village"
+    "naziv_en": "Santa Claus Village",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/rovaniemi-selo-deda-mraza.webp",
+     "autor": "Floppyjb",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Santa_Claus_Village.jpg"
+    }
    },
    {
     "naziv": "Muzej Arktikum",
-    "naziv_en": "Arktikum"
+    "naziv_en": "Arktikum",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/rovaniemi-muzej-arktikum.webp",
+     "autor": "Francisco M. Marzoa Alonso",
+     "licenca": "CC BY-SA 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:ArtikumOutside_adjusted.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 91,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "rovaniemi.webp",
+   "autor": "Floppyjb",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Santa_Claus_Village.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Rovaniemi is a city in Finland and the regional capital of Lapland. It is located near the Arctic Circle in the northern interior of the country. Rovaniemi is the administrative capital and commercial centre of Finland's northernmost province, Lapland, and its southern part Peräpohjola.",
+    "izvor": "https://en.wikipedia.org/wiki/Rovaniemi"
+   },
+   "sr": {
+    "tekst": "Rovanijemi je grad u Finskoj, u severnom delu države. Rovanijemi je upravno sedište i najveći grad okruga Finska Laponija, gde grad sa okruženjem čini istoimenu opštinu Rovanijemi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Рованијеми"
+   }
+  }
  },
  "Espo": {
   "en": "Espoo",
@@ -30153,7 +30888,29 @@
   "kod": "fi",
   "lat": 60.205,
   "lon": 24.656,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 16,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "espo.webp",
+   "autor": "Drefer",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Piispansilta_Matinkyl%C3%A4_Espoo_Iso_Omena_280719.jpg",
+   "w": 1200,
+   "h": 600
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Espoo is a city in Finland. It is located to the west of the capital, Helsinki, in southern Uusimaa. Espoo is on the northern shore of the Gulf of Finland and borders Helsinki, Vantaa, Kirkkonummi, Vihti and Nurmijärvi. The city includes the enclave of Kauniainen. Espoo covers an area of 528 km2. Espoo is a bilingual municipality with Finnish and Swedish as its official languages.",
+    "izvor": "https://en.wikipedia.org/wiki/Espoo"
+   },
+   "sr": {
+    "tekst": "Espo je grad u Finskoj u okrugu Nova Zemlja. Deo je šireg gradskog područja Helsinkija. Brojne organizacije imaju svoja sedišta ili istraživačke centre u Espou. Sedište Nokije, KONE, Fortuma je u Espou. Tehnološki univerzitet je takođe smešten u Espou.",
+    "izvor": "https://sr.wikipedia.org/wiki/Еспо"
+   }
+  }
  },
  "Kusamo": {
   "en": "Kuusamo",
@@ -30161,7 +30918,29 @@
   "kod": "fi",
   "lat": 65.964,
   "lon": 29.189,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 262,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kusamo.webp",
+   "autor": "photo taken by User:Muu-karhu",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Snow-covered_fir_trees.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kuusamo is a town and municipality in Finland. It is located in Koillismaa, the northeastern part of the Northern Ostrobothnia region. The municipality is unilingually Finnish. Kuusamo is a major center for winter sports and receives approximately a million tourists every year. One of the largest ski resorts in Finland, Ruka, is situated in Kuusamo.",
+    "izvor": "https://en.wikipedia.org/wiki/Kuusamo"
+   },
+   "sr": {
+    "tekst": "Kusamo je značajan grad u Finskoj, u severoistočnom delu države. Kusamo je četvrti po veličini i značaju grad okruga Severna Ostrobotnija, gde grad sa okruženjem čini istoimenu opštinu Kusamo Kusamo je jedno od središta zimskih sportova u Finskoj. Veoma poznato turističko odredište, Ruka, nalazi se na 4 km od Kusama.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кусамо"
+   }
+  }
  },
  "Forsa": {
   "en": "Forssa",
@@ -30169,7 +30948,29 @@
   "kod": "fi",
   "lat": 60.814,
   "lon": 23.622,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 134,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "forsa.webp",
+   "autor": "Heidi Cavén, Forssa, Finland",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Forssa072.jpg",
+   "w": 760,
+   "h": 507
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Forssa is a town and municipality of Finland. It is located almost in the centre of a triangle defined by the three largest major cities in Finland, in the Kanta-Häme region, and which is crossed by Highway 2 between Pori and Helsinki and Highway 10 between Turku and Hämeenlinna.",
+    "izvor": "https://en.wikipedia.org/wiki/Forssa"
+   },
+   "sr": {
+    "tekst": "Forsa je grad u Finskoj, u južnom delu države. Forsa je treći po veličini i značaju grad okruga Uža Tavastija, gde grad sa okruženjem čini istoimenu opštinu Forsa.",
+    "izvor": "https://sr.wikipedia.org/wiki/Форса"
+   }
+  }
  },
  "Oulu": {
   "en": "Oulu",
@@ -30180,9 +30981,39 @@
   "znamenitosti": [
    {
     "naziv": "Oulu tržnica",
-    "naziv_en": "Oulu Market Square"
+    "naziv_en": "Oulu Market Square",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/oulu-oulu-trznica.webp",
+     "autor": "Arto häkkilä",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Oulu_tori_0056-20.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 13,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "oulu.webp",
+   "autor": "Arto häkkilä",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Oulu_tori_0056-20.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Oulu is a major port city in Finland and the regional capital of North Ostrobothnia. It is located on the north-western coast of the country, at the mouth of the River Oulu. Oulu's neighbouring municipalities are: Hailuoto, Ii, Kempele, Liminka, Lumijoki, Muhos, Pudasjärvi, Tyrnävä and Utajärvi.",
+    "izvor": "https://en.wikipedia.org/wiki/Oulu"
+   },
+   "sr": {
+    "tekst": "Oulu je značajan grad u Finskoj, u severnom delu države. Oulu je upravno sedište okruga Severna Ostrobotnija, gde grad sa okruženjem čini istoimenu opštinu Oulu Oulu je najseverniji od velikih finskih gradova, a takođe spada i među najsevernije veće gradove na nivou Sveta.",
+    "izvor": "https://sr.wikipedia.org/wiki/Оулу"
+   }
+  }
  },
  "Ekeslompolo": {
   "en": "Äkäslompolo",
@@ -30190,7 +31021,25 @@
   "kod": "fi",
   "lat": 67.605,
   "lon": 24.153,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 221,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ekeslompolo.webp",
+   "autor": "Heikki Immonen",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%C3%84k%C3%A4slompolo_from_the_top_of_Yll%C3%A4s_Fell.jpg",
+   "w": 1200,
+   "h": 833
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Äkäslompolo is a village in the municipality of Kolari in Finland's Lapland region. It is situated next to a lake of the same name, north-east of the town of Kolari. The Ylläs ski area has a total of 330 km of cross-country ski tracks, and 61 Alpine ski slopes with 29 ski lifts. In summer Äkäslompolo is popular among hikers, anglers, canoeists, and other outdoor enthusiasts.",
+    "izvor": "https://en.wikipedia.org/wiki/Äkäslompolo"
+   }
+  }
  },
  "Pihetunturi": {
   "en": "Pyhätunturi",
@@ -30198,7 +31047,10 @@
   "kod": "fi",
   "lat": 67.02,
   "lon": 27.22,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 239,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Sejnejoki": {
   "en": "Seinäjoki",
@@ -30206,7 +31058,20 @@
   "kod": "fi",
   "lat": 62.79,
   "lon": 22.84,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 51,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Seinäjoki is a city in Finland and the regional capital of South Ostrobothnia. Seinäjoki is located in the western interior of the country and along the River Seinäjoki. Seinäjoki is located 80 kilometres east of Vaasa, 178 kilometres north of Tampere, 193 kilometres west of Jyväskylä and 324 kilometres southwest of Oulu.",
+    "izvor": "https://en.wikipedia.org/wiki/Seinäjoki"
+   },
+   "sr": {
+    "tekst": "Sejnejoki je grad u Finskoj, u zapadnom delu države.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сејнејоки"
+   }
+  }
  },
  "Kuopio": {
   "en": "Kuopio",
@@ -30214,7 +31079,20 @@
   "kod": "fi",
   "lat": 62.892,
   "lon": 27.677,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 86,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kuopio is a city in Finland and the regional capital of North Savo. It is located in the Finnish Lakeland. Kuopio has a total area of 4,326.35 square kilometres, of which 719.85 km2 is water and half is forest. Together with Joensuu, Kuopio is one of the major urban, economic and cultural centres of Eastern Finland.",
+    "izvor": "https://en.wikipedia.org/wiki/Kuopio"
+   },
+   "sr": {
+    "tekst": "Kuopio je grad u Finskoj, u istočnom delu države. Kuopio je upravno sedište okruga Severna Savonija, gde grad sa okruženjem čini istoimenu opštinu Kuopio. Kuopio je središte finskog pravoslavlja, pošto je tu sedište glavnog arhiepiskopa.",
+    "izvor": "https://sr.wikipedia.org/wiki/Куопио"
+   }
+  }
  },
  "Tampere": {
   "en": "Tampere",
@@ -30225,13 +31103,50 @@
   "znamenitosti": [
    {
     "naziv": "Toranj Nesineula",
-    "naziv_en": "Näsinneula"
+    "naziv_en": "Näsinneula",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/tampere-toranj-nesineula.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:N%C3%A4sinneula2.jpg"
+    }
    },
    {
     "naziv": "Muzej Mumijevih",
-    "naziv_en": "Moomin Museum"
+    "naziv_en": "Moomin Museum",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/tampere-muzej-mumijevih.webp",
+     "autor": "Iljanne",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Muumimuseon_sis%C3%A4%C3%A4nk%C3%A4ynti_Tampere-talossa.jpg"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "tampere.webp",
+   "autor": "Iljanne",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Muumimuseon_sis%C3%A4%C3%A4nk%C3%A4ynti_Tampere-talossa.jpg",
+   "w": 1072,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tampere is a city in Finland and the regional capital of Pirkanmaa. It is in the Finnish Lakeland. Tampere is considered the most important urban, economic and cultural centre in the whole of inland Finland.",
+    "izvor": "https://en.wikipedia.org/wiki/Tampere"
+   },
+   "sr": {
+    "tekst": "Tampere je drugi po veličini grad u Finskoj i središte središnjeg dela države. Tampere je takođe sedište okruga Pirkanska Zemlja, gde čini jednu opština. Šire područje Tamperea broji blizu 300 hiljada ljudi.",
+    "izvor": "https://sr.wikipedia.org/wiki/Тампере"
+   }
+  }
  },
  "Kitila": {
   "en": "Kittilä",
@@ -30239,7 +31154,25 @@
   "kod": "fi",
   "lat": 67.654,
   "lon": 24.911,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 179,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kitila.webp",
+   "autor": "Aceman87",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:K%C3%A4tk%C3%A4tunturi_fell_3_2015.jpg",
+   "w": 1200,
+   "h": 677
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kittilä is a municipality of Finland and a popular holiday resort. It is located in northern Finland north of the Arctic Circle within the Lapland region. Kittilä is famous for being the location of the lowest recorded temperature in Finnish history: −51.5 °C, measured in January 1999 in Pokka.",
+    "izvor": "https://en.wikipedia.org/wiki/Kittilä"
+   }
+  }
  },
  "Vasa": {
   "en": "Vaasa",
@@ -30247,7 +31180,19 @@
   "kod": "fi",
   "lat": 63.096,
   "lon": 21.616,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Vaasa, formerly known as Nikolaistad, is a city in Finland and the regional capital of Ostrobothnia, located on the west coast of the country, on the Gulf of Bothnia. The settlement developed from 1606 near Korsholm; King Charles IX of Sweden granted Vaasa its municipal charter in 1611, naming the town after the Swedish royal House of Vasa.",
+    "izvor": "https://en.wikipedia.org/wiki/Vaasa"
+   },
+   "sr": {
+    "tekst": "Vasa je grad u Finskoj, u zapadnom delu države. Vasa je upravno sedište i najveći grad okruga Ostrobotnija, gde grad sa okruženjem čini istoimenu opštinu Vasa. Vasa je najvažnije središte švedske zajednice na tlu kopnene Finske.",
+    "izvor": "https://sr.wikipedia.org/wiki/Васа_(град)"
+   }
+  }
  },
  "Jiveskile": {
   "en": "Jyväskylä",
@@ -30255,7 +31200,20 @@
   "kod": "fi",
   "lat": 62.242,
   "lon": 25.747,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 66,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Jyväskylä is a city in Finland and the regional capital of Central Finland. It is located in the Finnish Lakeland. Jyväskylä is located about 150 km northeast of Tampere, the third largest city in Finland; and about 270 km north of Helsinki, the national capital. The Jyväskylä sub-region includes Jyväskylä, Hankasalmi, Laukaa, Muurame, Petäjävesi, Toivakka, and Uurainen.",
+    "izvor": "https://en.wikipedia.org/wiki/Jyväskylä"
+   },
+   "sr": {
+    "tekst": "Juvaskula je značajan grad u Finskoj, u središnjem delu države. Juvaskula je upravno sedište okruga Središnja Finska, gde grad sa okruženjem čini istoimenu opštinu Juvaskula Juvaskula nazivaju i „Finskom Atinom“, pošto je grad bio glavno središte „finskog narodnog preporoda“ u 19. veku i prvo mesto gde se visoko obrazovanje izvodilo na finskom jeziku.",
+    "izvor": "https://sr.wikipedia.org/wiki/Јуваскула"
+   }
+  }
  },
  "Sariselka": {
   "en": "Saariselkä",
@@ -30263,7 +31221,25 @@
   "kod": "fi",
   "lat": 68.42,
   "lon": 27.41,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 316,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sariselka.webp",
+   "autor": "M.P., User:Argus_fin",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kaunisp%C3%A4%C3%A4.jpg",
+   "w": 1024,
+   "h": 769
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Saariselkä is a fell area in Lapland, northern Finland. It is located in the Inari, Savukoski and Sodankylä municipalities. The highest point is 718 meters high Mt Sokosti. The range is mostly two-billion-year-old granulite. The last ice age ended 9500 years ago in Saariselkä.",
+    "izvor": "https://en.wikipedia.org/wiki/Saariselkä"
+   }
+  }
  },
  "Vanta": {
   "en": "Vantaa",
@@ -30271,7 +31247,19 @@
   "kod": "fi",
   "lat": 60.294,
   "lon": 25.04,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Vantaa is a city in Finland. It is located to the north of the capital, Helsinki, in southern Uusimaa. The administrative centre of Vantaa is located in the Tikkurila district. Vantaa lies in Southern Finland and shares borders with Helsinki, the Finnish capital, to the south, Espoo to the southwest, Nurmijärvi to the northwest, Kerava and Tuusula to the north, and Sipoo to the east.",
+    "izvor": "https://en.wikipedia.org/wiki/Vantaa"
+   },
+   "sr": {
+    "tekst": "Vanta je grad u Finskoj u okrugu Uusimaa. Graniči se sa Helsinkijem i Espom. Najveći aerodrom u Finskoj Helsinki-Vanta aerodrom smešten je u Vanti. Naučni centar Heureka je tu smešten. Gradski muzej se nalazi kraj železničke stanice, a sam je smešten u najstarijoj zgradi železničke stanice u Finskoj, koju je dizajnirao Karl Albert Edelfelt.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ванта"
+   }
+  }
  },
  "Vendra": {
   "en": "Vändra",
@@ -30279,7 +31267,17 @@
   "kod": "ee",
   "lat": 58.648,
   "lon": 25.036,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "vendra.webp",
+   "autor": "VillaK",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:V%C3%A4ndra_kirik_2017.jpg",
+   "w": 1200,
+   "h": 800
+  }
  },
  "Rapla": {
   "en": "Rapla",
@@ -30287,7 +31285,16 @@
   "kod": "ee",
   "lat": 59.007,
   "lon": 24.793,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 67,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "sr": {
+    "tekst": "Rapla je grad u Estoniji. On se nalazi u središnjem delu države. Rapla je najveći grad i upravno središte istoimenog okruga Rapla.",
+    "izvor": "https://sr.wikipedia.org/wiki/Рапла"
+   }
+  }
  },
  "Rakvere": {
   "en": "Rakvere",
@@ -30298,9 +31305,32 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Rakvere",
-    "naziv_en": "Rakvere Castle"
+    "naziv_en": "Rakvere Castle",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 83,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "rakvere.webp",
+   "autor": "Daviidos",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Rakvere_Estonia_View_over_the_city.JPG",
+   "w": 1200,
+   "h": 803
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Rakvere is the administrative center, or county seat, of Lääne-Viru County in northern Estonia, about 100 km southeast of Tallinn and 20 km south of the Gulf of Finland and Baltic Sea. Rakvere received Green Destinations Gold Awards in 2023 and 2026 after having been selected in 2021 as one of the Top 100 Destination Sustainability Stories.",
+    "izvor": "https://en.wikipedia.org/wiki/Rakvere"
+   },
+   "sr": {
+    "tekst": "Rakvere je grad u istočnoj Estoniji, glavni grad okruga Ljaene-Viru, udaljen oko 20 km južno od Finskog zaliva. Poznat po svom istorijskom zamku od kamena, koji se nalazi na brdu Valimagi. Izgrađen je pre 1226. godine, na mesto koje je zauzimala tvrđava od nekadašnjih virionianosa, poznata kao na ruskom jeziku. Rakvere dobija statut grada 12. juna 1302. godine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Раквере"
+   }
+  }
  },
  "Valmijera": {
   "en": "Valmiera",
@@ -30308,7 +31338,28 @@
   "kod": "lv",
   "lat": 57.541,
   "lon": 25.428,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "valmijera.webp",
+   "autor": "Nikolay Yagunov / Николай Ягунов",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:44_%D0%9B%D0%B0_%D0%92%D0%B0%D0%BB%D0%BC%D0%B8%D0%B5%D1%80%D0%B0.jpg",
+   "w": 1117,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Valmiera is the second largest city of the historical Vidzeme region, Latvia, with a total area of 19.35 square kilometres. It is a state city, and is the seat of the Valmiera Municipality. Valmiera is one of the oldest cities in Latvia; it was a member of the Hanseatic League. According to the ethnic composition, Valmiera has the largest proportion of ethnic Latvians among the state cities.",
+    "izvor": "https://en.wikipedia.org/wiki/Valmiera"
+   },
+   "sr": {
+    "tekst": "Valmijera je osmi po veličini grad u Letoniji, smešten u severnom delu države. Grad čini i samostalnu gradsku opštinu. Valmijera je poznata kao istorijsko središte drevne pokrajine Vidzemije i cele severne Letonije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Валмијера"
+   }
+  }
  },
  "Sigulda": {
   "en": "Sigulda",
@@ -30319,13 +31370,44 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Turaida",
-    "naziv_en": "Turaida Castle"
+    "naziv_en": "Turaida Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/sigulda-zamak-turaida.webp",
+     "autor": "Pudelek (Marcin Szala)",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Turaida_Castle.JPG"
+    }
    },
    {
     "naziv": "Pećina Gutmanala",
-    "naziv_en": "Gutmanala Cave"
+    "naziv_en": "Gutmanala Cave",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 101,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "sigulda.webp",
+   "autor": "Pudelek (Marcin Szala)",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Turaida_Castle.JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sigulda is a town and the centre of Sigulda Municipality in the Vidzeme region of Latvia, 53 kilometres from the capital city Riga. It's an important tourist center of Latvia. Its territory also includes the ancient centers of Turaida and Krimulda.",
+    "izvor": "https://en.wikipedia.org/wiki/Sigulda"
+   },
+   "sr": {
+    "tekst": "Sigulda je jedan od značajnih gradova u Letoniji. Sigulda je sedište istoimene opštine Sigulda.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сигулда"
+   }
+  }
  },
  "Ventspils": {
   "en": "Ventspils",
@@ -30336,9 +31418,20 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Livonskog reda",
-    "naziv_en": "Ventspils Livonian Order Castle"
+    "naziv_en": "Ventspils Livonian Order Castle",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ventspils.webp",
+   "autor": "Edgars Šulcs",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ventspils_viduslaiku_pils_2.jpg",
+   "w": 1200,
+   "h": 899
+  }
  },
  "Salaspils": {
   "en": "Salaspils",
@@ -30346,7 +31439,29 @@
   "kod": "lv",
   "lat": 56.861,
   "lon": 24.35,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 13,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "salaspils.webp",
+   "autor": "Håkan Henriksson ( Narking )",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Salaspils-station.jpg",
+   "w": 1200,
+   "h": 852
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Salaspils is a town in the Vidzeme region of Latvia. It is the administrative centre of Salaspils Municipality. The town is situated on the northern bank of the Daugava river, 18 kilometers to the south-east of the city of Riga.",
+    "izvor": "https://en.wikipedia.org/wiki/Salaspils"
+   },
+   "sr": {
+    "tekst": "Salaspils je jedan od značajnih gradova u Letoniji. Salaspils je sedište istoimene opštine Salaspils.",
+    "izvor": "https://sr.wikipedia.org/wiki/Саласпилс"
+   }
+  }
  },
  "Roja": {
   "en": "Roja",
@@ -30354,7 +31469,10 @@
   "kod": "lv",
   "lat": 57.501,
   "lon": 22.81,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 15,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Jelgava": {
   "en": "Jelgava",
@@ -30365,9 +31483,39 @@
   "znamenitosti": [
    {
     "naziv": "Palata Jelgava",
-    "naziv_en": "Jelgava Palace"
+    "naziv_en": "Jelgava Palace",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/jelgava-palata-jelgava.webp",
+     "autor": "Scotch Mist",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Jelgava_16.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 6,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "jelgava.webp",
+   "autor": "Ivarsveilins",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Jelgava_winter.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Jelgava is a state city in central Latvia. It is located about 41 kilometres southwest of Riga. It is the largest town in the Semigallia region of Latvia. Jelgava was the capital of the united Duchy of Courland and Semigallia and was the administrative center of the Courland Governorate.",
+    "izvor": "https://en.wikipedia.org/wiki/Jelgava"
+   },
+   "sr": {
+    "tekst": "Jelgava je četvrti po veličini grad u Letoniji, smešten u južnom delu države. Grad čini i samostalnu gradsku opštinu. Jelgava je poznata kao istorijsko središte drevne pokrajine Kurlandije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Јелгава"
+   }
+  }
  },
  "Kuldiga": {
   "en": "Kuldīga",
@@ -30378,13 +31526,44 @@
   "znamenitosti": [
    {
     "naziv": "Vodopad Ventas Rumba",
-    "naziv_en": "Ventas Rumba"
+    "naziv_en": "Ventas Rumba",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kuldiga-vodopad-ventas-rumba.webp",
+     "autor": "Dāvis Kļaviņš",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ventas_rumba,_13.05.2012.jpg"
+    }
    },
    {
     "naziv": "Stari ciglani most",
-    "naziv_en": "Kuldīga Brick Bridge"
+    "naziv_en": "Kuldīga Brick Bridge",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 30,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kuldiga.webp",
+   "autor": "Inārs Švarcs",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kuld%C4%ABga,_Kurzeme,_Latvija,_Vecpils%C4%93ta.jpg",
+   "w": 1200,
+   "h": 677
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kuldīga is a town in the Courland region of Latvia, in the western part of the country.",
+    "izvor": "https://en.wikipedia.org/wiki/Kuldīga"
+   },
+   "sr": {
+    "tekst": "Kuldiga je jedan od značajnih gradova u Letoniji. Kuldiga je sedište istoimene opštine Kuldiga.",
+    "izvor": "https://sr.wikipedia.org/wiki/Кулдига"
+   }
+  }
  },
  "Ogre": {
   "en": "Ogre",
@@ -30392,7 +31571,19 @@
   "kod": "lv",
   "lat": 56.816,
   "lon": 24.604,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 22,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ogre.webp",
+   "autor": "Giovanni Lanfranco",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Giovanni_Lanfranco_-_Norandino_and_Lucina_Discovered_by_the_Ogre_-_WGA12455.jpg",
+   "w": 1005,
+   "h": 702
+  },
+  "opis_provera": "2026-12-31"
  },
  "Druskininkaj": {
   "en": "Druskininkai",
@@ -30403,9 +31594,32 @@
   "znamenitosti": [
    {
     "naziv": "Park Grutas",
-    "naziv_en": "Grūtas Park"
+    "naziv_en": "Grūtas Park",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 98,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "druskininkaj.webp",
+   "autor": "Quintin Soloviev",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Druskininkai,_Lithuania.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Druskininkai is a spa city on the Nemunas River in southern Lithuania, close to the borders of Belarus and Poland. The city of Druskininkai is known for being a spa resort since the 19th century.",
+    "izvor": "https://en.wikipedia.org/wiki/Druskininkai"
+   },
+   "sr": {
+    "tekst": "Druškininkaj je grad u Litvaniji, u krajnje južnom delu države. Druškininkaj čini samostalnu opštinu u okviru okruga Alitus. Grad Druškininkaj je poznata litvanska banja.",
+    "izvor": "https://sr.wikipedia.org/wiki/Друшкининкај"
+   }
+  }
  },
  "Klajpeda": {
   "en": "Klaipėda",
@@ -30416,13 +31630,37 @@
   "znamenitosti": [
    {
     "naziv": "Stari grad i trg pozorišta",
-    "naziv_en": "Klaipėda Theatre Square"
+    "naziv_en": "Klaipėda Theatre Square",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Kuršska prevlaka",
-    "naziv_en": "Curonian Spit"
+    "naziv_en": "Curonian Spit",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 5,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "klajpeda.webp",
+   "autor": "Mantas Volungevicius",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Quite_summer_evening_in_the_port_city_Klaipeda.jpg",
+   "w": 1200,
+   "h": 785
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Klaipėda is a city in Lithuania on the Baltic Sea coast. It is the third-largest city in Lithuania, the fifth-largest city in the Baltic states, the capital of Klaipėda County, the only major seaport in the country and the busiest port in the Baltic states.",
+    "izvor": "https://en.wikipedia.org/wiki/Klaipėda"
+   },
+   "sr": {
+    "tekst": "Klajpeda je treći grad po veličini u Litvaniji, smešten u njenom zapadnom delu. Grad je upravno središte istoimenog Klajpeda okruga. Klajpeda je i jedina velika luka Litvanije, smeštena na obalama Baltičkog mora. Luka Klajpeda danas povezuje Litvaniju sa Švedskom, Danskom i Nemačkom. Pored grada se nalaze popularna odmarališta Neringa i Palanga.",
+    "izvor": "https://sr.wikipedia.org/wiki/Клајпеда"
+   }
+  }
  },
  "Alitus": {
   "en": "Alytus",
@@ -30430,7 +31668,20 @@
   "kod": "lt",
   "lat": 54.396,
   "lon": 24.046,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 95,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Alytus is a city with municipal rights in southern Lithuania. It is the sixth-largest city in Lithuania and the 14th-largest city in the Baltic states, and also the capital of Alytus County. Being the historical centre of the Dzūkija region, it is connected to several major roads, linking it with the cities of Vilnius; Kaunas; Lazdijai, which is on the border with Poland; and Grodno, Belarus.",
+    "izvor": "https://en.wikipedia.org/wiki/Alytus"
+   },
+   "sr": {
+    "tekst": "Alitus je jedan od većih gradova u Litvaniji. On se nalazi na jugu zemlje, na važnoj magistrali Kaunas-Varšava. Alitus čini samostalnu grad-opštinu u okviru istoimenog okruga Alitus, čije je upravno središte.",
+    "izvor": "https://sr.wikipedia.org/wiki/Алитус"
+   }
+  }
  },
  "Kernave": {
   "en": "Kernavė",
@@ -30441,9 +31692,28 @@
   "znamenitosti": [
    {
     "naziv": "Arheološko nalazište Kernave",
-    "naziv_en": "Kernavė Archaeological Site"
+    "naziv_en": "Kernavė Archaeological Site",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 63,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kernave.webp",
+   "autor": "Mindaur",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kernave_mounds_20200926.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kernavė was a medieval capital of the Grand Duchy of Lithuania and today is a tourist attraction and an archeological site. It is located in the Širvintos district municipality located in southeast Lithuania. A Lithuanian state cultural reserve was established in Kernavė in 1989. In 2004 Kernavė Archaeological Site was included into UNESCO World Heritage list.",
+    "izvor": "https://en.wikipedia.org/wiki/Kernavė"
+   }
+  }
  },
  "Limerik": {
   "en": "Limerick",
@@ -30454,9 +31724,23 @@
   "znamenitosti": [
    {
     "naziv": "Zamak kralja Džona",
-    "naziv_en": "King John's Castle"
+    "naziv_en": "King John's Castle",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 13,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Limerick is a city in County Limerick in Ireland. Located in the west of the country, it is in the province of Munster and is in the Mid-West Region which is part of the Southern Region. It was founded by Scandinavian settlers in 812, during the Viking Age.",
+    "izvor": "https://en.wikipedia.org/wiki/Limerick"
+   },
+   "sr": {
+    "tekst": "Limerik je treći po veličini i značaju grad u Republici Irskoj i drugi je po važnosti grad u okviru irske pokrajine Manster. Limerik je istovremeno i samostalni gradski okrug u okviru države, budući da ima zvanje velegrada.",
+    "izvor": "https://sr.wikipedia.org/wiki/Лимерик"
+   }
+  }
  },
  "Vestport": {
   "en": "Westport",
@@ -30464,7 +31748,8 @@
   "kod": "ie",
   "lat": 53.8,
   "lon": -9.518,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31"
  },
  "Inišmor": {
   "en": "Inis Mór",
@@ -30475,9 +31760,20 @@
   "znamenitosti": [
    {
     "naziv": "Tvrđava Dun Aengus",
-    "naziv_en": "Dún Aonghasa"
+    "naziv_en": "Dún Aonghasa",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/inismor-tvrdjava-dun-aengus.webp",
+     "autor": "Ronan Mac Giollapharaic",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dun_Aonghasa_(cropped).JPG"
+    }
    }
-  ]
+  ],
+  "visina": 38,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31"
  },
  "Kilarni": {
   "en": "Killarney",
@@ -30488,13 +31784,51 @@
   "znamenitosti": [
    {
     "naziv": "Nacionalni park Kilarni",
-    "naziv_en": "Killarney National Park"
+    "naziv_en": "Killarney National Park",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kilarni-nacionalni-park-kilarni.webp",
+     "autor": "Ingo Mehling",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ladies_view.jpg"
+    }
    },
    {
     "naziv": "Zamak Ros",
-    "naziv_en": "Ross Castle"
+    "naziv_en": "Ross Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kilarni-zamak-ros.webp",
+     "autor": "Dumphasizer",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ross_Castle_on_Lough_Leane_(15242590587).jpg"
+    }
    }
-  ]
+  ],
+  "visina": 32,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kilarni.webp",
+   "autor": "Marathon",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Saint_Mary%27s_Cathedral,_Killarney_-_geograph.org.uk_-_7872794.jpg",
+   "w": 1178,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Killarney is a town in County Kerry, Ireland. It is on the northeastern shore of Lough Leane, part of Killarney National Park, and is home to St Mary's Cathedral, Ross Castle, Muckross House and Abbey, the Lakes of Killarney, MacGillycuddy's Reeks, Purple Mountain, Mangerton Mountain, Paps Mountain, the Gap of Dunloe and Torc Waterfall.",
+    "izvor": "https://en.wikipedia.org/wiki/Killarney"
+   },
+   "sr": {
+    "tekst": "Kilarni je grad u Republici Irskoj, u jugozapadnom delu države. Grad je u sastavu okruga okruga Keri i predstavlja drugi po veličini i značaju grad okruga.",
+    "izvor": "https://sr.wikipedia.org/wiki/Киларни"
+   }
+  }
  },
  "Glendaloh": {
   "en": "Glendalough",
@@ -30505,9 +31839,28 @@
   "znamenitosti": [
    {
     "naziv": "Manastirsko naselje",
-    "naziv_en": "Glendalough Monastic Site"
+    "naziv_en": "Glendalough Monastic Site",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 347,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "glendaloh.webp",
+   "autor": "Denzillacey",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:St._Kevin%27s_Kitchen,_Glendalough,_Co._Wicklow_(2023).jpg",
+   "w": 1200,
+   "h": 799
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Glendalough is a glacial valley in County Wicklow, Ireland, renowned for an Early Medieval monastic settlement founded in the 6th century by St Kevin. From 1825 to 1957, the head of the Glendalough Valley was the site of a galena lead mine. Glendalough is also a recreational area for picnics, for walking along networks of maintained trails of varying difficulty, and also for rock climbing.",
+    "izvor": "https://en.wikipedia.org/wiki/Glendalough"
+   }
+  }
  },
  "Killibegs": {
   "en": "Killybegs",
@@ -30515,7 +31868,25 @@
   "kod": "ie",
   "lat": 54.636,
   "lon": -8.448,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 19,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "killibegs.webp",
+   "autor": "Andreas F. Borchert",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Killybegs_St._Mary_of_the_Visitation_Church_2012_09_16.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Killybegs is a town in County Donegal, Ireland. It is located on the south coast of the county, north of Donegal Bay, near Donegal Town. Its Irish name, Na Cealla Beaga, means 'little cells', a reference to early monastic settlements. The town is situated at the head of a scenic harbour and at the base of a vast mountainous tract extending northward.",
+    "izvor": "https://en.wikipedia.org/wiki/Killybegs"
+   }
+  }
  },
  "Voterford": {
   "en": "Waterford",
@@ -30528,7 +31899,8 @@
     "naziv": "Redžinaldova kula",
     "naziv_en": "Reginald's Tower"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31"
  },
  "Dingl": {
   "en": "Dingle",
@@ -30539,9 +31911,28 @@
   "znamenitosti": [
    {
     "naziv": "Poluostrvo Dingl",
-    "naziv_en": "Slea Head Drive"
+    "naziv_en": "Slea Head Drive",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 28,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "dingl.webp",
+   "autor": "JoachimKohler-HB",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Dingle_Strand_Street.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Dingle is a town in County Kerry in the south-west of Ireland. The only town on the Dingle Peninsula, it sits on the Atlantic coast, about 50 kilometres southwest of Tralee and 71 kilometres northwest of Killarney. Principal industries in the town are tourism, fishing and agriculture; Dingle Mart, its livestock market, serves the surrounding countryside.",
+    "izvor": "https://en.wikipedia.org/wiki/Dingle"
+   }
+  }
  },
  "Kilkeni": {
   "en": "Kilkenny",
@@ -30552,9 +31943,39 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Kilkeni",
-    "naziv_en": "Kilkenny Castle"
+    "naziv_en": "Kilkenny Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kilkeni-zamak-kilkeni.webp",
+     "autor": "No machine-readable author provided. Tolivero~commonswiki as",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kilkenny-castle.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 50,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kilkeni.webp",
+   "autor": "Jimmy joe jazz",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kilkenny_castle_2.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kilkenny is a city in County Kilkenny, Ireland. It is located in the South-East Region and in the province of Leinster. It is built on both banks of the River Nore.",
+    "izvor": "https://en.wikipedia.org/wiki/Kilkenny"
+   },
+   "sr": {
+    "tekst": "Kilkeni je značajan grad u Republici Irskoj, u središnjem delu države. Grad je sedište istoimenog okruga Kilkeni. Iako Kilkeni poseduje kraljevsku povelju engleske krune iz 1609. g., kojom su gradu data gradska prava, grad nema upravne povlastice kao drugi velegradovi u državi. Stoga se on danas smatra gradom-opštinom, pa je i gradska uprava tako ustrojena.",
+    "izvor": "https://sr.wikipedia.org/wiki/Килкени"
+   }
+  }
  },
  "Golvej": {
   "en": "Galway",
@@ -30565,9 +31986,39 @@
   "znamenitosti": [
    {
     "naziv": "Španska kapija",
-    "naziv_en": "Spanish Arch"
+    "naziv_en": "Spanish Arch",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/golvej-spanska-kapija.webp",
+     "autor": "Josi",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Spanihs_Arch.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 6,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "golvej.webp",
+   "autor": "Unknown author Unknown author",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Galway_cathedral.jpg",
+   "w": 800,
+   "h": 533
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Galway is a city in County Galway. It lies on the River Corrib between Lough Corrib and Galway Bay. Located near an earlier settlement, Galway grew around a fortification built by the King of Connacht, Tairrdelbach Ua Conchobair in 1124. A municipal charter in 1484 allowed citizens of the by then walled city to form a council and mayoralty.",
+    "izvor": "https://en.wikipedia.org/wiki/Galway"
+   },
+   "sr": {
+    "tekst": "Golvej je četvrti grad po veličini i značaju u Republici Irskoj i istorijsko središte irske pokrajine Konot. Golvej je istovremeno i samostalni gradski okrug u okviru države, budući da ima zvanje velegrada.",
+    "izvor": "https://sr.wikipedia.org/wiki/Голвеј"
+   }
+  }
  },
  "Longford": {
   "en": "Longford",
@@ -30575,7 +32026,29 @@
   "kod": "ie",
   "lat": 53.727,
   "lon": -7.794,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 60,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "longford.webp",
+   "autor": "瑞丽江的河水",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Longford_-_aerial_-_2024-12-27_04.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Longford is the county town of County Longford in Ireland. Longford lies at the meeting of Ireland's N4 and N5 roads, which means that traffic travelling between Dublin and County Mayo, or north County Roscommon passes around the town. Longford railway station, on the Dublin-Sligo line, is used heavily by commuters.",
+    "izvor": "https://en.wikipedia.org/wiki/Longford"
+   },
+   "sr": {
+    "tekst": "Longford je grad u Republici Irskoj, u središnjem delu države. Grad je u sastavu istoimenog okruga okruga Longford i predstavlja njegovo sedište i najveći grad.",
+    "izvor": "https://sr.wikipedia.org/wiki/Лонгфорд"
+   }
+  }
  },
  "Balivon": {
   "en": "Ballyvaughan",
@@ -30583,7 +32056,25 @@
   "kod": "ie",
   "lat": 53.117,
   "lon": -9.149,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 15,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "balivon.webp",
+   "autor": "Velela",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:BalleyVaughanCentre.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Ballyvaughan or Ballyvaghan is a small harbour village in County Clare, Ireland. It is on the N67 road on the south shores of Galway Bay, in the northwest corner of The Burren. This position on the coast road and the close proximity to many of the area's sights has turned the village into a local center of tourism.",
+    "izvor": "https://en.wikipedia.org/wiki/Ballyvaughan"
+   }
+  }
  },
  "Trali": {
   "en": "Tralee",
@@ -30591,7 +32082,28 @@
   "kod": "ie",
   "lat": 52.271,
   "lon": -9.7,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "trali.webp",
+   "autor": "Colin Park",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:The_Rose_Garden_,_Town_Park,_Tralee_-_geograph.org.uk_-_332932.jpg",
+   "w": 640,
+   "h": 480
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tralee is the county town of County Kerry in the south-west of Ireland. The town is on the northern side of the neck of the Dingle Peninsula, and is the largest town in County Kerry. Tralee is known for the Rose of Tralee International Festival, which has been held annually in August since 1959.",
+    "izvor": "https://en.wikipedia.org/wiki/Tralee"
+   },
+   "sr": {
+    "tekst": "Trali je značajan grad u Republici Irskoj, u jugozapadnom delu države. Grad je u sastavu okruga okruga Keri i predstavlja njegovo sedište i najveći grad.",
+    "izvor": "https://sr.wikipedia.org/wiki/Трали"
+   }
+  }
  },
  "Veksford": {
   "en": "Wexford",
@@ -30599,7 +32111,76 @@
   "kod": "ie",
   "lat": 52.337,
   "lon": -6.463,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Rathmacknee Castle",
+    "naziv_en": "Rathmacknee Castle",
+    "osm": "relation/15485849",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/veksford-rathmacknee-castle.webp",
+     "autor": "Mike Searle",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Walshestown_Castle_Geograph-3036259-by-Mike-Searle.jpg"
+    }
+   },
+   {
+    "naziv": "Irish Agricultural Museum",
+    "naziv_en": "Irish Agricultural Museum",
+    "osm": "node/1614996471",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/veksford-irish-agricultural-museum.webp",
+     "autor": "Sheila1988",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Irish_Agricultural_Museum.jpg"
+    }
+   },
+   {
+    "naziv": "Vallotton Monument",
+    "naziv_en": "Vallotton Monument",
+    "osm": "node/6315239870",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Three Rocks 1798 Monument",
+    "naziv_en": "Three Rocks 1798 Monument",
+    "osm": "node/8461028240",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "The Crimean Monument",
+    "naziv_en": "The Crimean Monument",
+    "osm": "way/132785820",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Johnstown Castle",
+    "naziv_en": "Johnstown Castle",
+    "osm": "way/144918019",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/veksford-johnstown-castle.webp",
+     "autor": "chripell",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Johnstown_Castle,_Wexford.jpg"
+    }
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "veksford.webp",
+   "autor": "瑞丽江的河水",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Wexford_-_aerial_-_2024-08-31_04.jpg",
+   "w": 1200,
+   "h": 675
+  }
  },
  "Dulin": {
   "en": "Doolin",
@@ -30610,9 +32191,35 @@
   "znamenitosti": [
    {
     "naziv": "Litice Moher",
-    "naziv_en": "Cliffs of Moher"
+    "naziv_en": "Cliffs of Moher",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/dulin-litice-moher.webp",
+     "autor": "Bjørn Christian Tørrissen",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Cliffs-Of-Moher-OBriens-From-South.JPG"
+    }
    }
-  ]
+  ],
+  "visina": 46,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "dulin.webp",
+   "autor": "Ekki3",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:095_Fisher_Street_in_Doolin.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Doolin is a coastal village in County Clare, Ireland, on the Atlantic coast. It is southwest of the spa town of Lisdoonvarna and 4 miles from the Cliffs of Moher. It is a noted centre of traditional Irish music, which is played nightly in its pubs, making it a popular tourist destination. There are numerous nearby archaeological sites, many dating to the Iron Age and earlier.",
+    "izvor": "https://en.wikipedia.org/wiki/Doolin"
+   }
+  }
  },
  "Larn": {
   "en": "Larne",
@@ -30620,7 +32227,29 @@
   "kod": "gb",
   "lat": 54.853,
   "lon": -5.82,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 2,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "larn.webp",
+   "autor": "C LEITCH",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:LARNE_TOWN.jpg",
+   "w": 1200,
+   "h": 675
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Larne is a town on the east coast of County Antrim, Northern Ireland, with a population of 18,853 at the 2021 census. It is a major passenger and freight roll-on roll-off port. Larne is within the Mid and East Antrim Borough Council area.",
+    "izvor": "https://en.wikipedia.org/wiki/Larne"
+   },
+   "sr": {
+    "tekst": "Larn grad je na istočnoj obali okruga Antrim u Severnoj Irskoj. Glavna je luka za kretanje putnika i tereta.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ларн"
+   }
+  }
  },
  "Portbalintre": {
   "en": "Portballintrae",
@@ -30631,9 +32260,35 @@
   "znamenitosti": [
    {
     "naziv": "Obala divova",
-    "naziv_en": "Giant's Causeway"
+    "naziv_en": "Giant's Causeway",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/portbalintre-obala-divova.webp",
+     "autor": "code poet on flickr.",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Causeway-code_poet-4.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 18,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "portbalintre.webp",
+   "autor": "Des Colhoun",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:The_secluded_Portballintrae._-_geograph.org.uk_-_435097.jpg",
+   "w": 640,
+   "h": 426
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Portballintrae is a small seaside village in County Antrim, Northern Ireland. It is four miles east of Portrush and two miles west of the Giant's Causeway.",
+    "izvor": "https://en.wikipedia.org/wiki/Portballintrae"
+   }
+  }
  },
  "Adana": {
   "en": "Adana",
@@ -30644,13 +32299,44 @@
   "znamenitosti": [
    {
     "naziv": "Kameni most",
-    "naziv_en": "Stone Bridge of Adana"
+    "naziv_en": "Stone Bridge of Adana",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Sabandži džamija",
-    "naziv_en": "Sabancı Central Mosque"
+    "naziv_en": "Sabancı Central Mosque",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/adana-sabandzi-dzamija.webp",
+     "autor": "Cobija",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sabanc%C4%B1_Camii.JPG"
+    }
    }
-  ]
+  ],
+  "visina": 33,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "adana.webp",
+   "autor": "Carole Raddato from FRANKFURT, Germany",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Adana_Roman_Bridge_(Ta%C5%9Fk%C3%B6pr%C3%BC),_Turkey_(36694356272).jpg",
+   "w": 1200,
+   "h": 795
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Adana is a large city in southern Turkey. The city is situated on the Seyhan River, 35 km inland from the northeastern shores of the Mediterranean Sea. Adana lies in the heart of Cilicia, a region of around 6 million people.",
+    "izvor": "https://en.wikipedia.org/wiki/Adana"
+   },
+   "sr": {
+    "tekst": "Adana je grad u Turskoj u vilajetu Adana. Adana je smeštena nedaleko od Sredozemlja u vrlo plodnom nizinskom području. Inostrani investicioni magazin proglasio je Adanu i njenu pokrajinu jednom od 25 evropskih regija budućnosti za 2006/2007.",
+    "izvor": "https://sr.wikipedia.org/wiki/Адана"
+   }
+  }
  },
  "Kaš": {
   "en": "Kaş",
@@ -30661,9 +32347,28 @@
   "znamenitosti": [
    {
     "naziv": "Antičko pozorište Antifelos",
-    "naziv_en": "Antiphellos Ancient Theatre"
+    "naziv_en": "Antiphellos Ancient Theatre",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 14,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kas.webp",
+   "autor": "Luc Coekaerts",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:View_Kas.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kaş is a small fishing, diving, yachting and tourist town, and a municipality and district of Antalya Province, Turkey. It is 168 km west of the city of Antalya. As a tourist resort, it is relatively unspoiled.",
+    "izvor": "https://en.wikipedia.org/wiki/Kaş"
+   }
+  }
  },
  "Iznik": {
   "en": "İznik",
@@ -30674,9 +32379,39 @@
   "znamenitosti": [
    {
     "naziv": "Aja Sofija u Izniku",
-    "naziv_en": "Hagia Sophia, İznik"
+    "naziv_en": "Hagia Sophia, İznik",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/iznik-aja-sofija-u-izniku.webp",
+     "autor": "Elelicht",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Iznik.JPG"
+    }
    }
-  ]
+  ],
+  "visina": 98,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "iznik.webp",
+   "autor": "Acar54",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%C4%B0znik_ve_surlar.JPG",
+   "w": 1200,
+   "h": 711
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "İznik is a municipality and district of Bursa Province, Turkey. The town is at the site of the ancient city of Nicaea, from which the modern name derives. The town lies in a fertile basin at the eastern end of Lake İznik, with ranges of hills to the north and south. As the crow flies, the town is only 90 kilometres southeast of Istanbul but by road it is 200 km around the Gulf of İzmit.",
+    "izvor": "https://en.wikipedia.org/wiki/İznik"
+   },
+   "sr": {
+    "tekst": "Iznik je grad i administrativni okrug u provinciji Bursa, Turska. Istorijski je bio poznat kao Nikeja, odakle potiče i njegovo moderno ime. Grad leži u plodnom bazenu na istočnom kraju jezera Iznik, omeđen nizovima brda na severu i jugu. Grad je daleko samo 90 km jugoistočno od Istanbula, ali putem oko zaliva Izmit udaljen je 200 km. Nalazi se 80 km od Burse.",
+    "izvor": "https://sr.wikipedia.org/wiki/Изник"
+   }
+  }
  },
  "Trabzon": {
   "en": "Trabzon",
@@ -30687,13 +32422,50 @@
   "znamenitosti": [
    {
     "naziv": "Manastir Sumela",
-    "naziv_en": "Sumela Monastery"
+    "naziv_en": "Sumela Monastery",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/trabzon-manastir-sumela.webp",
+     "autor": "Bjørn Christian Tørrissen",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sumela_From_Across_Valley.JPG"
+    }
    },
    {
     "naziv": "Aja Sofija u Trabzonu",
-    "naziv_en": "Hagia Sophia, Trabzon"
+    "naziv_en": "Hagia Sophia, Trabzon",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/trabzon-aja-sofija-u-trabzonu.webp",
+     "autor": "Sasha India",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(Trabzon,_Turkey)_(27813329644).jpg"
+    }
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "trabzon.webp",
+   "autor": "Francesco Bini",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Trebisonda,_ex-chiesa_della_panagia_Chrysokephalos,_oggi_moschea_fatih,_esterno_01.jpg",
+   "w": 1200,
+   "h": 893
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Trabzon is a city on the Black Sea coast of northeastern Turkey and the capital of Trabzon Province. Historically known as Trebizond, the city was founded in 756 BC as Trapezous by Greeks originating from Miletus. It was added into the Achaemenid Empire by Cyrus the Great and was later part of the independent Kingdom of Pontus that challenged Rome until 68 BC.",
+    "izvor": "https://en.wikipedia.org/wiki/Trabzon"
+   },
+   "sr": {
+    "tekst": "Trabzon, kroz istoriju poznat i kao Trapezunt, grad je u Turskoj u vilajetu Trabzon. Nalazi se u severoistočnoj Turskoj na obali Crnog mora. Grad je dobio ime po zaravnjenoj planini u blizini grada. Osnovali su ga grčki trgovci iz Mileta, veruje se 756. godine p. n. e. Grad je bio veoma značajan u rimsko doba, kao i posle 1204. kada je ovde nastalo Trapezuntsko carstvo.",
+    "izvor": "https://sr.wikipedia.org/wiki/Трабзон"
+   }
+  }
  },
  "Alanja": {
   "en": "Alanya",
@@ -30704,13 +32476,44 @@
   "znamenitosti": [
    {
     "naziv": "Tvrđava u Alanji",
-    "naziv_en": "Alanya Castle"
+    "naziv_en": "Alanya Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/alanja-tvrdjava-u-alanji.webp",
+     "autor": "Hydrox",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Alanya_Castle.jpeg"
+    }
    },
    {
     "naziv": "Crvena kula",
-    "naziv_en": "Red Tower"
+    "naziv_en": "Red Tower",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "alanja.webp",
+   "autor": "Ozgurmulazimoglu",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Alanyafromcastle.JPG",
+   "w": 1200,
+   "h": 837
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Alanya, formerly Alaiye, is a beach resort city, a municipality and district of Antalya Province, Turkey. It is on the southern coast of Turkey, in the country's Mediterranean Region, 133 kilometres east of the city of Antalya.",
+    "izvor": "https://en.wikipedia.org/wiki/Alanya"
+   },
+   "sr": {
+    "tekst": "Alanja, ranije Alije, je turistički grad koji se nalazi Turskoj u vilajetu Antalija u Sredozemnom regionu Turske, udaljen 166 km or Antalije.",
+    "izvor": "https://sr.wikipedia.org/wiki/Алања"
+   }
+  }
  },
  "Selčuk (Efes)": {
   "en": "Selçuk (Ephesus)",
@@ -30721,13 +32524,34 @@
   "znamenitosti": [
    {
     "naziv": "Antički Efes",
-    "naziv_en": "Ephesus Ancient City"
+    "naziv_en": "Ephesus Ancient City",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Bazilika Svetog Jovana",
-    "naziv_en": "Basilica of St. John"
+    "naziv_en": "Basilica of St. John",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/selcuk-efes-bazilika-svetog-jovana.webp",
+     "autor": "José Luiz",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Saint-John_in_Ephesus_(6).JPG"
+    }
    }
-  ]
+  ],
+  "visina": 20,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "selcuk-efes.webp",
+   "autor": "José Luiz",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Saint-John_in_Ephesus_(6).JPG",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31"
  },
  "Izmir": {
   "en": "İzmir",
@@ -30738,13 +32562,44 @@
   "znamenitosti": [
    {
     "naziv": "Sahat-kula",
-    "naziv_en": "İzmir Clock Tower"
+    "naziv_en": "İzmir Clock Tower",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/izmir-sahat-kula.webp",
+     "autor": "User:Sailko",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Izmir_square_clock_tower.jpg"
+    }
    },
    {
     "naziv": "Pazar Kemeralti",
-    "naziv_en": "Kemeraltı Bazaar"
+    "naziv_en": "Kemeraltı Bazaar",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 21,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "izmir.webp",
+   "autor": "Michael ksk",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cumhuriyet_Square.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "İzmir is the third most populous city in Turkey, after Istanbul and Ankara, and the largest metropolitan area on the Aegean Sea. It is on the Aegean coast of Anatolia, and is the capital of İzmir Province.",
+    "izvor": "https://en.wikipedia.org/wiki/İzmir"
+   },
+   "sr": {
+    "tekst": "Izmir je grad u Turskoj u vilajetu Izmir. Naziv grada je zvanično postao nakon završetka grčko-turskog rata 1923. godine. Smirna je bila drevna eolska, pa jonska kolonija. Lidijski kralj Alijat II razorio ju je 575. p. n. e. Grad je obnovljen po zamisli Aleksandra Velikog. Od 4. stoljeća bio je u sklopu Vizantije, a od 1424. do 1919. Osmanskog carstva.",
+    "izvor": "https://sr.wikipedia.org/wiki/Измир"
+   }
+  }
  },
  "Pamukale": {
   "en": "Pamukkale",
@@ -30755,13 +32610,44 @@
   "znamenitosti": [
    {
     "naziv": "Krečnjačke terase",
-    "naziv_en": "Pamukkale Travertines"
+    "naziv_en": "Pamukkale Travertines",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Antički Hijerapolis",
-    "naziv_en": "Hierapolis"
+    "naziv_en": "Hierapolis",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/pamukale-anticki-hijerapolis.webp",
+     "autor": "Bernard Gagnon",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Hierapolis_01.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 277,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "pamukale.webp",
+   "autor": "Biologg",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pamukkale,_Denizli_2026_68.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Pamukkale, meaning \"cotton castle\" in Turkish, is a natural site in Denizli Province in southwestern Turkey. The area is famous for a carbonate mineral left by the flowing of thermal spring water. It is located in Turkey's Inner Aegean region, in the River Menderes valley, which has a temperate climate for most of the year.",
+    "izvor": "https://en.wikipedia.org/wiki/Pamukkale"
+   },
+   "sr": {
+    "tekst": "Pamukale je kompleks jedinstvenih mineralnih izvora u jugozapadnoj Turskoj, u blizini grada Denizlija. Lokalitet je čuven po jedinstvenim geološkim formacijama, nastalim prilikom aktivnosti podzemnih vulkana, pre oko 15 000 godina.",
+    "izvor": "https://sr.wikipedia.org/wiki/Памукале"
+   }
+  }
  },
  "Fetije": {
   "en": "Fethiye",
@@ -30772,13 +32658,40 @@
   "znamenitosti": [
    {
     "naziv": "Laguna Oludeniz",
-    "naziv_en": "Ölüdeniz Blue Lagoon"
+    "naziv_en": "Ölüdeniz Blue Lagoon",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Likijske grobnice",
-    "naziv_en": "Tomb of Amyntas"
+    "naziv_en": "Tomb of Amyntas",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/fetije-likijske-grobnice.webp",
+     "autor": "Alexey Komarov",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tomb_of_Amyntas_2020-03-15-2.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 9,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "fetije.webp",
+   "autor": "Alexander Annenkov from Moscow, Russia",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Fethiye_Town_in_Daylight_(cropped).jpg",
+   "w": 1200,
+   "h": 803
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Fethiye is a municipality and district of Muğla Province, Turkey. It is one of the prominent tourist destinations in the Turkish Riviera. It was formerly known as Makri, and Meğri.",
+    "izvor": "https://en.wikipedia.org/wiki/Fethiye"
+   }
+  }
  },
  "Marmaris": {
   "en": "Marmaris",
@@ -30789,9 +32702,39 @@
   "znamenitosti": [
    {
     "naziv": "Tvrđava u Marmarisu",
-    "naziv_en": "Marmaris Castle"
+    "naziv_en": "Marmaris Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/marmaris-tvrdjava-u-marmarisu.webp",
+     "autor": "Dave.Dunford at English Wikipedia",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Marmaris_Castle.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 7,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "marmaris.webp",
+   "autor": "Dave.Dunford at English Wikipedia",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Marmaris_Castle.jpg",
+   "w": 640,
+   "h": 480
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Marmaris is a municipality and district of Muğla Province, Turkey. It is a port city and tourist resort on the Mediterranean coast, along the shoreline of the Turkish Riviera. Although Marmaris is known for its honey, its main source of income is international tourism.",
+    "izvor": "https://en.wikipedia.org/wiki/Marmaris"
+   },
+   "sr": {
+    "tekst": "Marmaris je grad u Turskoj u vilajetu Mugla. Marmaris je poznato letovalište.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мармарис"
+   }
+  }
  },
  "Bodrum": {
   "en": "Bodrum",
@@ -30802,13 +32745,51 @@
   "znamenitosti": [
    {
     "naziv": "Zamak Svetog Petra",
-    "naziv_en": "Bodrum Castle"
+    "naziv_en": "Bodrum Castle",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/bodrum-zamak-svetog-petra.webp",
+     "autor": "User: (WT-shared) Johnycanal at wts wikivoyage",
+     "licenca": "CC BY-SA 1.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/1.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:BodrumCastlesoutheast.jpg"
+    }
    },
    {
     "naziv": "Mauzolej u Halikarnasu",
-    "naziv_en": "Mausoleum at Halicarnassus"
+    "naziv_en": "Mausoleum at Halicarnassus",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/bodrum-mauzolej-u-halikarnasu.webp",
+     "autor": "Jona Lendering",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mausoleum_at_Halicarnassus_at_the_Bodrum_Museum_of_Underwater_Archaeology.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 0,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "bodrum.webp",
+   "autor": "The 3B's",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Sunset_over_Bodrum_I.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Bodrum is a town and district of Muğla Province in Turkey. It is a port town at the entrance to the Gulf of Gökova. Known in ancient times as Halicarnassus, the town was once home to the Mausoleum at Halicarnassus, also known as the tomb of Mausolus, one of the Seven Wonders of the Ancient World. The town was founded by Dorian Greeks.",
+    "izvor": "https://en.wikipedia.org/wiki/Bodrum"
+   },
+   "sr": {
+    "tekst": "Bodrum je popularno tursko letovalište na obali Egejskog mora i luka u provinciji Mugla. U antičkoj Grčkoj je bio poznat kao Halikarnas, a u srednjem veku kao Petronium. Nalazi se na poluostrvu Bodrum, u blizini severozapadnog ulaza u zaliv Gekova, nasuprot grčkog ostrva Kos. Danas je poznati turistički i jahting centar. Nekadašnji Halikarnas je bio poznat po mauzoleju kralja Mauzola.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бодрум"
+   }
+  }
  },
  "Čanakale": {
   "en": "Çanakkale",
@@ -30825,7 +32806,17 @@
     "naziv": "Muzej Troje",
     "naziv_en": "Troy Museum"
    }
-  ]
+  ],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "canakale.webp",
+   "autor": "Myamya",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Havadan_cnk.jpg",
+   "w": 900,
+   "h": 602
+  }
  },
  "Konja": {
   "en": "Konya",
@@ -30836,9 +32827,39 @@
   "znamenitosti": [
    {
     "naziv": "Mevlanin muzej",
-    "naziv_en": "Mevlana Museum"
+    "naziv_en": "Mevlana Museum",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/konja-mevlanin-muzej.webp",
+     "autor": "Emad Nemati",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 1029,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "konja.webp",
+   "autor": "Konya Karatay Belediyesi",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Konyaaltincarsi.jpg",
+   "w": 1080,
+   "h": 574
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Konya is a major city in central Turkey, on the southwestern edge of the Central Anatolian Plateau, and is the capital of Konya Province. During ancient history and into Seljuk times it was known as Iconium. In 19th-century accounts of the city in English its name is usually spelt Konia or Koniah.",
+    "izvor": "https://en.wikipedia.org/wiki/Konya"
+   },
+   "sr": {
+    "tekst": "Konija, takođe Ikonion je grad u Turskoj u vilajetu Konija. Grad se nalazi oko 200 km južno od Ankare, u centralnoj Anadoliji. Konja je na visoravni visine 1.200 m nadmorske visine. Sa visoravni reke ne teku ka moru, već se ulivaju u kontinentalna jezera. Prvobitno ime Ikonion grad je dobio u 4. veku p. n. e. Staro latinsko ime za grad je Iconium, koji je, prema Novom zavetu, posetio Sveti Pavle.",
+    "izvor": "https://sr.wikipedia.org/wiki/Конија"
+   }
+  }
  },
  "Češme": {
   "en": "Çeşme",
@@ -30846,7 +32867,17 @@
   "kod": "tr",
   "lat": 38.323,
   "lon": 26.303,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "cesme.webp",
+   "autor": "Irfan Parlar",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Cesme_Marina.jpg",
+   "w": 1200,
+   "h": 803
+  }
  },
  "Kemer": {
   "en": "Kemer",
@@ -30854,7 +32885,25 @@
   "kod": "tr",
   "lat": 36.598,
   "lon": 30.56,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 13,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "kemer.webp",
+   "autor": "Gryadkinn",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kemer_from_a_height_of_310_meters_(cropped).jpg",
+   "w": 1200,
+   "h": 705
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Kemer is a seaside resort, municipality and district of Antalya Province, Turkey. It is on the Mediterranean coast, 43 km west of the city of Antalya, on the Turkish Riviera. Kemer is on the Gulf of Antalya, 53 km of sea coast with the skirts of the western Taurus Mountains behind. The coast has the typical Mediterranean hot, dry weather and warm sea.",
+    "izvor": "https://en.wikipedia.org/wiki/Kemer"
+   }
+  }
  },
  "Ankara": {
   "en": "Ankara",
@@ -30865,13 +32914,44 @@
   "znamenitosti": [
    {
     "naziv": "Anitkabir",
-    "naziv_en": "Anıtkabir"
+    "naziv_en": "Anıtkabir",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/ankara-anitkabir.webp",
+     "autor": "William Neuheisel from DC, US",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ataturk%27s_Mausoleum_(6225341313).jpg"
+    }
    },
    {
     "naziv": "Muzej anadolskih civilizacija",
-    "naziv_en": "Museum of Anatolian Civilizations"
+    "naziv_en": "Museum of Anatolian Civilizations",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 873,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ankara.webp",
+   "autor": "Boubacar Amadou Cisse",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ankara_from_bus_station.jpg",
+   "w": 1200,
+   "h": 775
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Ankara is the capital city of Turkey. Ankara was historically known as Ancyra and Angora. Serving as the capital of the ancient Celtic state of Galatia, and later of the Roman province with the same name, Ankara has various Hattian, Hittite, Lydian, Phrygian, Galatian, Greek, Persian, Roman, Byzantine, and Ottoman archaeological sites.",
+    "izvor": "https://en.wikipedia.org/wiki/Ankara"
+   },
+   "sr": {
+    "tekst": "Ankara je glavni grad Turske i istoimenog vilajeta. U vizantijskom periodu je bila poznata kao Ankira. Ime Angora je korišćeno do 1930. godine. Nakon proglašenja Republike Turske 1923. Ankara postaje glavni grad umesto Istanbula.",
+    "izvor": "https://sr.wikipedia.org/wiki/Анкара"
+   }
+  }
  },
  "Girešun": {
   "en": "Giresun",
@@ -30879,7 +32959,29 @@
   "kod": "tr",
   "lat": 40.913,
   "lon": 38.39,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 75,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "giresun.webp",
+   "autor": "Mkadioglu2020",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Giresun_Kalesinden_Giresun-Do%C4%9Fu_Taraf%C4%B1.jpg",
+   "w": 1200,
+   "h": 583
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Giresun is a city in the Black Sea Region of northeastern Turkey, about 175 km west of the city of Trabzon. It is the seat of Giresun Province and Giresun District.",
+    "izvor": "https://en.wikipedia.org/wiki/Giresun"
+   },
+   "sr": {
+    "tekst": "Giresun je grad u Turskoj u vilajetu Giresun.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гиресун"
+   }
+  }
  },
  "Dijarbakir": {
   "en": "Diyarbakır",
@@ -30887,7 +32989,29 @@
   "kod": "tr",
   "lat": 37.914,
   "lon": 40.231,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 670,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "dijarbakir.webp",
+   "autor": "Cemallamec",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Goletli_Park,_Diyarbakir.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Diyarbakır is the largest Kurdish-majority city in Turkey. It is the administrative center of Diyarbakır Province. It is considered one of the oldest continually inhabited cities in the world, having been continually inhabited since c. 8,000 BCE.",
+    "izvor": "https://en.wikipedia.org/wiki/Diyarbakır"
+   },
+   "sr": {
+    "tekst": "Dijarbakir je grad u Turskoj u vilajetu Dijarbakir. Dijarbakir se nalazi na obalama reke Tigar. Ime grada potiče iz arapskog jezika u kome znači „imanje plemena Bekr“.. U toku Prvog svetskog rata pobijena je većina gradskih Jermena i Asiraca na zahtev guvernera Dijarbakira, dr Mehmeda Rešida.",
+    "izvor": "https://sr.wikipedia.org/wiki/Дијарбакир"
+   }
+  }
  },
  "Foča (Turska)": {
   "en": "Foça",
@@ -30895,7 +33019,25 @@
   "kod": "tr",
   "lat": 38.67,
   "lon": 26.758,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 25,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "foca-turska.webp",
+   "autor": "No machine-readable author provided. Foçalı assumed (based on copyrigh",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Fo%C3%A7a_pictures_6.jpg",
+   "w": 867,
+   "h": 648
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Foça is a municipality and district of İzmir Province, Turkey. The town of Foça is situated at about 69 km northwest of İzmir's city center on the Aegean coast. The district has a settlement and former municipality named Yenifoça, also along the Aegean Sea shore and at a distance of 20 km from Foça proper. For this reason, Foça itself is locally often called as Eskifoça in daily parlance.",
+    "izvor": "https://en.wikipedia.org/wiki/Foça"
+   }
+  }
  },
  "Bursa": {
   "en": "Bursa",
@@ -30906,13 +33048,51 @@
   "znamenitosti": [
    {
     "naziv": "Velika džamija",
-    "naziv_en": "Grand Mosque of Bursa"
+    "naziv_en": "Grand Mosque of Bursa",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/bursa-velika-dzamija.webp",
+     "autor": "Beñat Irasuegi",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:71_Bursa_la_Grande_Moschea_(Edited).jpg"
+    }
    },
    {
     "naziv": "Planina Uludag",
-    "naziv_en": "Uludağ"
+    "naziv_en": "Uludağ",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/bursa-planina-uludag.webp",
+     "autor": "Kartal Arikan",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Uluda%C4%9F_-_Olympos_Misios.jpg"
+    }
    }
-  ]
+  ],
+  "visina": 259,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "bursa.webp",
+   "autor": "Metuboy",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bursa_image.jpg",
+   "w": 1200,
+   "h": 606
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Bursa is a city in northwestern Turkey and the administrative center of Bursa Province. Bursa is one of the centers of Turkey's automotive production, becoming an industrial center of the country. The city provides various places of interest to visitors. Historically, Bursa was known as Prusa or Prousa, or Prusa near Olympus or Prusa under Olympus.",
+    "izvor": "https://en.wikipedia.org/wiki/Bursa"
+   },
+   "sr": {
+    "tekst": "Nalazi se na severozapadnim padinama planine Uludag, kraj Nikejskog jezera. Bursa je četvrti najveći grad Turske, kao i jedan od njenih najznačajnijih industrijskih i kulturnih centara.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бурса"
+   }
+  }
  },
  "Edirne": {
   "en": "Edirne",
@@ -30923,9 +33103,32 @@
   "znamenitosti": [
    {
     "naziv": "Selimija džamija",
-    "naziv_en": "Selimiye Mosque"
+    "naziv_en": "Selimiye Mosque",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 46,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "edirne.webp",
+   "autor": "Tevfik Teker",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Selimiye_Mosque_and_The_Statue_of_Architect_Sinan_-_panoramio.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Edirne, historically known as Orestias, Orestiada, Adrianople, or Adriana, is a city in Turkey, in the northwestern part of the province of Edirne in Eastern Thrace. Situated 7 km from the Greek and 20 km from the Bulgarian borders, Edirne was the second capital city of the Ottoman Empire from the 1360s to 1453, before Constantinople became its capital.",
+    "izvor": "https://en.wikipedia.org/wiki/Edirne"
+   },
+   "sr": {
+    "tekst": "Jedrene, još i Edirne, Adrijanopolj ili Hadrijanopolj, grad je u Turskoj u vilajetu Jedrene. Jedrene je grad u plodnoj Trakijskoj ravnici, na mestu gde se reka Tundža uliva u reku Maricu. Jedrene se nalaze 220 km zapadno od Istanbula, blizu tromeđe Turske, Bugarske i Grčke. Jedan od najznačajnijih spomenika u Jedrenu je džamija Selimija iz 1575. Arhitekta ove 70,9 m visoke džamije je Mimar Sinan.",
+    "izvor": "https://sr.wikipedia.org/wiki/Једрене"
+   }
+  }
  },
  "Rize": {
   "en": "Rize",
@@ -30933,7 +33136,29 @@
   "kod": "tr",
   "lat": 41.02,
   "lon": 40.523,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 165,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "rize.webp",
+   "autor": "Gaga.vaa",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Georgian_Laz_people_monument_in_Rize_(Modern_Day_Turkey).jpg",
+   "w": 1200,
+   "h": 865
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Rize is a coastal city in the eastern part of the Black Sea Region of Turkey. It is the seat of Rize Province and Rize District. Rize is a typical Turkish provincial capital with little in the way of nightlife or entertainment. Since the border with Georgia was opened in the early 1990s, the Black Sea coast road has been widened and the town is much wealthier than it used to be.",
+    "izvor": "https://en.wikipedia.org/wiki/Rize"
+   },
+   "sr": {
+    "tekst": "Rize grad je u Turskoj, u vilajetu Rize.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ризе"
+   }
+  }
  },
  "Ajvalik": {
   "en": "Ayvalık",
@@ -30941,7 +33166,29 @@
   "kod": "tr",
   "lat": 39.319,
   "lon": 26.695,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 39,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "ajvalik.webp",
+   "autor": "Esther Lee",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Ayval%C4%B1k,_Turkey.jpg",
+   "w": 1200,
+   "h": 578
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Ayvalık is a municipality and district of Balıkesir Province, Turkey. It is a seaside town on the Aegean coast in the northwest of Turkey. The town centre is connected to Cunda Island by a causeway and is surrounded by the archipelago of Ayvalık Islands, which face the nearby Greek island of Lesbos.",
+    "izvor": "https://en.wikipedia.org/wiki/Ayvalık"
+   },
+   "sr": {
+    "tekst": "Ajvalik je grad na zapadu Turske. Nalazi se na obali Egejskog mora, a sa suprotne strane je grčko ostrvo Lezbos. Ajvalik se nalazi u zalivu a oko njega se nalazi veći broj ostrva. Ajvalik je spojen sa nekoliko obližnjih ostrva putem i mostovima.Tako da se deo Ajvalika nalazi na ostrvu-poluostrvu Džunda.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ајвалик"
+   }
+  }
  },
  "Irgip": {
   "en": "Ürgüp (Cappadocia)",
@@ -30952,13 +33199,34 @@
   "znamenitosti": [
    {
     "naziv": "Dolina vilinskih dimnjaka",
-    "naziv_en": "Three Beauties Fairy Chimneys"
+    "naziv_en": "Three Beauties Fairy Chimneys",
+    "foto_provera": "2026-12-31"
    },
    {
     "naziv": "Muzej na otvorenom Goreme",
-    "naziv_en": "Göreme Open Air Museum"
+    "naziv_en": "Göreme Open Air Museum",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/irgip-muzej-na-otvorenom-goreme.webp",
+     "autor": "MusikAnimal",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_town_and_valley_2015.JPG"
+    }
    }
-  ]
+  ],
+  "visina": 1073,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "irgip.webp",
+   "autor": "MusikAnimal",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_town_and_valley_2015.JPG",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2026-12-31"
  },
  "Gazijantep": {
   "en": "Gaziantep",
@@ -30969,9 +33237,32 @@
   "znamenitosti": [
    {
     "naziv": "Muzej mozaika Zeugma",
-    "naziv_en": "Zeugma Mosaic Museum"
+    "naziv_en": "Zeugma Mosaic Museum",
+    "foto_provera": "2026-12-31"
    }
-  ]
+  ],
+  "visina": 841,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "gazijantep.webp",
+   "autor": "Klaus-Peter Simon",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:AntepKale2_(cropped).jpg",
+   "w": 1200,
+   "h": 513
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Gaziantep, historically Aintab and still informally called Antep, is a major city in south-central Turkey. It is the capital of the Gaziantep Province, in the westernmost part of Turkey's Southeastern Anatolia Region and partially in the Mediterranean Region. It is located approximately 185 km east of Adana and 97 km north of Aleppo, Syria and situated on the Sajur River.",
+    "izvor": "https://en.wikipedia.org/wiki/Gaziantep"
+   },
+   "sr": {
+    "tekst": "Gazijantep je grad u Turskoj u vilajetu Gazijantep. Ovaj grad je verovatna lokacija drevnog helenističkog grada Antiohija u Taurusu. Gradska istorija seže do davne epohe Hetita i još dalje do neolita. Ovde su vladali Rimljani, Vizantinci, Arapi, krstaši, Turci Seldžuci i mameluci.",
+    "izvor": "https://sr.wikipedia.org/wiki/Газијантеп"
+   }
+  }
  },
  "Didim": {
   "en": "Didim",
@@ -30979,7 +33270,50 @@
   "kod": "tr",
   "lat": 37.376,
   "lon": 27.268,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Didyma",
+    "naziv_en": "Didyma",
+    "osm": "way/175355595",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/didim-didyma.webp",
+     "autor": "AlexanderVanLoon",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Didymaion_front_AvL.JPG"
+    }
+   },
+   {
+    "naziv": "Kutsal Yol",
+    "naziv_en": "Sacred Way",
+    "osm": "way/550467398",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "osm_provera": "2026-12-31",
+  "visina": 33,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "didim.webp",
+   "autor": "Bernard Gagnon",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Temple_of_Apollo,_Didyma_01.jpg",
+   "w": 1200,
+   "h": 844
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Didim is a municipality and district of Aydın Province, Turkey. It is a popular seaside holiday resort on the Aegean coast of western Turkey, 123 km from the provincial capital city of Aydın. Didim is the site of the antique city of Didyma with its ruined Temple of Apollo.",
+    "izvor": "https://en.wikipedia.org/wiki/Didim"
+   },
+   "sr": {
+    "tekst": "Didim turski je grad i okrug u vilajetu Ajdin. U njemu se nalazi antički grad Didma i ruševine Apolonovog hrama.",
+    "izvor": "https://sr.wikipedia.org/wiki/Дидим"
+   }
+  }
  },
  "Ajdovščina": {
   "en": "Ajdovščina",
@@ -30987,7 +33321,64 @@
   "kod": "si",
   "lat": 45.888,
   "lon": 13.905,
-  "znamenitosti": [],
-  "foto_provera": "2026-12-31"
+  "znamenitosti": [
+   {
+    "naziv": "Grad Rihemberk",
+    "naziv_en": "Branik Castle",
+    "osm": "way/374419103",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/ajdovscina-grad-rihemberk.webp",
+     "autor": "Alessandro Sgambati",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Branik02.jpg"
+    }
+   },
+   {
+    "naziv": "Grad Lože",
+    "naziv_en": "Grad Lože",
+    "osm": "way/483232526",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Brusove klavže",
+    "naziv_en": "Brus`s Water Barrier",
+    "osm": "way/734754271",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Putrihove klavže",
+    "naziv_en": "Putrih’s Water Barrier",
+    "osm": "way/1100920250",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Javor",
+    "naziv_en": "Javor",
+    "osm": "node/12120252099",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Favettijeva hiša",
+    "naziv_en": "The Favetti house",
+    "osm": "way/1248869300",
+    "foto_provera": "2026-12-31"
+   }
+  ],
+  "foto_provera": "2026-12-31",
+  "osm_provera": "2026-12-31",
+  "visina": 116,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Ajdovščina is a town in the Vipava Valley, Slovenia. It is the administrative seat of the Municipality of Ajdovščina.",
+    "izvor": "https://en.wikipedia.org/wiki/Ajdovščina"
+   },
+   "sr": {
+    "tekst": "Ajdovščina je grad i upravno središte istoimene opštine Ajdovščina, koja pripada Goriškoj regiji u Sloveniji.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ајдовшчина"
+   }
+  }
  }
 }
