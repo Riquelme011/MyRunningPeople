@@ -24266,7 +24266,20 @@
   "kod": "hu",
   "lat": 46.35,
   "lon": 18.706,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Petrits Mézeskalács Múzeum",
+    "naziv_en": "Petrits Mézeskalács Múzeum",
+    "osm": "node/2974381985",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Wosinsky Mór Múzeum",
+    "naziv_en": "Wosinsky Mór Múzeum",
+    "osm": "node/2923512765",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-30",
   "visina": 90,
   "opis_provera": "2026-12-31",
@@ -24279,7 +24292,8 @@
     "tekst": "Seksard grad je i sedište županije Tolna u mađarskoj oblasti Južna prekodunavska regija, na jugu Mađarske. Seksard je najmanje županijsko središte u Mađarskoj.",
     "izvor": "https://sr.wikipedia.org/wiki/Сексард"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Tata": {
   "en": "Tata",
@@ -25521,7 +25535,51 @@
   "kod": "de",
   "lat": 51.434,
   "lon": 6.762,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Dvorac Broich",
+    "naziv_en": "Broich Castle",
+    "osm": "node/8455202620",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kloster Saarn",
+    "naziv_en": "Saarn Abbey",
+    "osm": "way/159587680",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Krefeld-Uerdinger Brücke",
+    "naziv_en": "Krefeld-Uerdinger Brücke",
+    "osm": "node/2440331382",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Bismarckturm Mülheim an der Ruhr",
+    "naziv_en": "Bismarckturm Mülheim an der Ruhr",
+    "osm": "way/28706526",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schloss Styrum",
+    "naziv_en": "Schloss Styrum",
+    "osm": "way/102734767",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schloss Heltorf",
+    "naziv_en": "Schloss Heltorf",
+    "osm": "way/575149878",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/duizburg-schloss-heltorf.webp",
+     "autor": "Beckstet",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Heltorf_Vorburg.JPG"
+    }
+   }
+  ],
   "visina": 36,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -25543,7 +25601,8 @@
     "tekst": "Duizburg grad je u nemačkoj saveznoj državi Severna Rajna-Vestfalija u zapadnom delu Rurske oblasti. Ima najveću kontinentalnu luku u Evropi. Grad je poznat po čeličanama. Oko 34,4% čelika u Nemačkoj proizvodi se u Duizburgu.",
     "izvor": "https://sr.wikipedia.org/wiki/Дуизбург"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Kil": {
   "en": "Kiel",
@@ -27038,7 +27097,44 @@
   "kod": "ch",
   "lat": 47.171,
   "lon": 8.111,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Schweizerische Vogelwarte Sempach",
+    "naziv_en": "Swiss Ornithological Institute Sempach",
+    "osm": "way/64472311",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schlossmuseum Beromünster",
+    "naziv_en": "Schlossmuseum Beromünster",
+    "osm": "node/393399723",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Stattägertli",
+    "naziv_en": "Stattägertli",
+    "osm": "node/599616890",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Schweizerisches Agrarmuseum Burgrain",
+    "naziv_en": "Schweizerisches Agrarmuseum Burgrain",
+    "osm": "node/735101277",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "St. Urbanhof",
+    "naziv_en": "St. Urbanhof",
+    "osm": "node/1511936765",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Spanschachtelmuseum",
+    "naziv_en": "Spanschachtelmuseum",
+    "osm": "node/2129346087",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "zurze.webp",
@@ -27060,7 +27156,8 @@
     "tekst": "Surze je grad u središnjoj Švajcarskoj. Surze je drugi po veličini grad u okviru kantona Lucern.",
     "izvor": "https://sr.wikipedia.org/wiki/Сурзе"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Benigen": {
   "en": "Bönigen",
@@ -28101,7 +28198,51 @@
   "kod": "gb",
   "lat": 52.486,
   "lon": -1.89,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Hall of Memory",
+    "naziv_en": "Hall of Memory",
+    "osm": "way/22814079",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Soho House Museum",
+    "naziv_en": "Soho House Museum",
+    "osm": "way/40089365",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Lord Nelson",
+    "naziv_en": "Lord Nelson",
+    "osm": "node/90046258",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Chamberlain Clock",
+    "naziv_en": "Chamberlain Clock",
+    "osm": "node/187104810",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/birmingem-chamberlain-clock.webp",
+     "autor": "Oosoom",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Chamberlain_Clock_Jewellery_Quarter.jpg"
+    }
+   },
+   {
+    "naziv": "Centre of the Earth",
+    "naziv_en": "Centre of the Earth",
+    "osm": "node/304821910",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Cadbury World",
+    "naziv_en": "Cadbury World",
+    "osm": "node/311132443",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 110,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -28123,7 +28264,8 @@
     "tekst": "Birmingem je grad u grofoviji Zapadni Midlends, u Engleskoj, u Ujedinjenom Kraljevstvu. Drugi je najveći grad Ujedinjenog Kraljevstva, posle Londona. Smatra se kolevkom industrijske revolucije u Britaniji, zbog čega je dobio nadimke „radionica sveta” i „grad s hiljadu zanata”. Birmingem se često naziva „drugim gradom” Ujedinjenog Kraljevstva. Veoma je raznolik etnički i kulturno.",
     "izvor": "https://sr.wikipedia.org/wiki/Бирмингем"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Bristol": {
   "en": "Bristol",
@@ -30056,7 +30198,44 @@
   "kod": "be",
   "lat": 50.736,
   "lon": 5.698,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Musée du Silex",
+    "naziv_en": "Flint Museum",
+    "osm": "node/10043423989",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Passerelle de Caster",
+    "naziv_en": "Passerelle de Caster",
+    "osm": "way/1426273902",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Prehistorische vuursteenmijnen en Grand Atelier",
+    "naziv_en": "Flintmines of Rijckholt-St. Geertruid",
+    "osm": "node/809948690",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Grotten van Kanne",
+    "naziv_en": "Grotten van Kanne",
+    "osm": "node/306138165",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Uitkijktoren Mescherheide",
+    "naziv_en": "Lookout Tower Mescherheide",
+    "osm": "node/3707668696",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Kasteel De Commanderie",
+    "naziv_en": "Kasteel De Commanderie",
+    "osm": "way/128177408",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "vize.webp",
@@ -30074,7 +30253,8 @@
     "tekst": "Visé is a city and municipality of Wallonia, located on the river Meuse in the province of Liège, Belgium. The municipality consists of the following districts: Argenteau, Cheratte, Lanaye, Lixhe, Richelle, and Visé.",
     "izvor": "https://en.wikipedia.org/wiki/Visé"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Diksmujde": {
   "en": "Diksmuide",
@@ -30082,7 +30262,58 @@
   "kod": "be",
   "lat": 51.033,
   "lon": 2.864,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Ijzertoren",
+    "naziv_en": "Yser Tower",
+    "osm": "way/89482810",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/diksmujde-ijzertoren.webp",
+     "autor": "Bertvg",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ijzertoren_diksmuide.jpg"
+    }
+   },
+   {
+    "naziv": "Dodengang",
+    "naziv_en": "Trench of Death",
+    "osm": "way/298214152",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/diksmujde-dodengang.webp",
+     "autor": "ViennaUK",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dodengang_33.JPG"
+    }
+   },
+   {
+    "naziv": "Vredesmolen",
+    "naziv_en": "Peace Mill",
+    "osm": "node/981802908",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Fort de Cnocke",
+    "naziv_en": "Fort de Cnocke",
+    "osm": "way/981775029",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Blankaart",
+    "naziv_en": "Blankaart",
+    "osm": "way/40587449",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Sint-Pietersbandenkerk",
+    "naziv_en": "Sint-Pietersbandenkerk",
+    "osm": "way/175844113",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 6,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -30100,7 +30331,8 @@
     "tekst": "Diksmuide is a Belgian city and municipality in the Flemish province of West Flanders. The municipality comprises the city of Diksmuide proper and the former communes of Beerst, Esen, Kaaskerke, Keiem, Lampernisse, Leke, Nieuwkapelle, Oostkerke, Oudekapelle, Pervijze, Sint-Jacobs-Kapelle, Stuivekenskerke, Vladslo and Woumen.",
     "izvor": "https://en.wikipedia.org/wiki/Diksmuide"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Torhaut": {
   "en": "Torhout",
@@ -30759,7 +30991,65 @@
   "kod": "gb",
   "lat": 52.041,
   "lon": -0.759,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Bletchley Park",
+    "naziv_en": "Bletchley Park",
+    "osm": "way/235892598",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/milton-kins-bletchley-park.webp",
+     "autor": "DeFacto",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bletchley_Park_Mansion.jpg"
+    }
+   },
+   {
+    "naziv": "Milton Keynes Theatre",
+    "naziv_en": "Milton Keynes Theatre",
+    "osm": "node/576813376",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Bancroft Roman Villa",
+    "naziv_en": "Bancroft Roman Villa",
+    "osm": "node/652692046",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/milton-kins-bancroft-roman-villa.webp",
+     "autor": "Stuart and Fiona Jackson",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bancroft_Villa,_Milton_Keynes_-_geograph.org.uk_-_29755.jpg"
+    }
+   },
+   {
+    "naziv": "Site of Castlethorpe Castle",
+    "naziv_en": "Site of Castlethorpe Castle",
+    "osm": "node/2276764261",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Magiovinum Roman Settlement",
+    "naziv_en": "Magiovinum Roman Settlement",
+    "osm": "node/3122352241",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Hut 6",
+    "naziv_en": "Hut 6",
+    "osm": "way/36706280",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/milton-kins-hut-6.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Hut6.jpg"
+    }
+   }
+  ],
   "visina": 102,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -30781,7 +31071,8 @@
     "tekst": "Milton Kins, poznat i po skraćenici MK, naseljeno je mesto u engleskoj grofoviji Bakingamšir.",
     "izvor": "https://sr.wikipedia.org/wiki/Милтон_Кинс"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Vindzor": {
   "en": "Windsor",
@@ -34256,7 +34547,45 @@
   "kod": "hr",
   "lat": 45.713,
   "lon": 16.075,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Muzej suvremene umjetnosti",
+    "naziv_en": "Museum of Contemporary Art",
+    "osm": "way/30453995",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "crkva svete Barbare",
+    "naziv_en": "crkva svete Barbare",
+    "osm": "way/64567156",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Muzej Turopolja",
+    "naziv_en": "Muzej Turopolja",
+    "osm": "way/113041575",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Dvorac Lukavec",
+    "naziv_en": "Dvorac Lukavec",
+    "osm": "relation/2086542",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Andautonia",
+    "naziv_en": "Andautonia",
+    "osm": "relation/5335382",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/velika-gorica-andautonia.webp",
+     "autor": "RaphaelCanossaArt",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:202village_of_%C5%A0%C4%87itarjevo,_Andautonia_ancient_Roman_settlement_Foundation.jpg"
+    }
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "velika-gorica.webp",
@@ -34277,7 +34606,9 @@
     "tekst": "Velika Gorica je grad u Hrvatskoj, u Zagrebačkoj županiji. Velika Gorica se nalazi u Turopolju, u široj okolini Zagreba.",
     "izvor": "https://sr.wikipedia.org/wiki/Велика_Горица"
    }
-  }
+  },
+  "osm_provera": "2026-12-31",
+  "visina": 106
  },
  "Cres": {
   "en": "Cres",
@@ -34399,7 +34730,8 @@
    }
   ],
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "visina": 190
  },
  "Stara Kapela": {
   "en": "Stara Kapela",
@@ -34625,7 +34957,8 @@
     "tekst": "Dembno je gradić u Poljskoj, u Vojvodstvu Zapadno Pomorje, u Povjatu mislibožskom.",
     "izvor": "https://sr.wikipedia.org/wiki/Дембно"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Žešov": {
   "en": "Rzeszów",
@@ -34649,6 +34982,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:PL_Rzesz%C3%B3w,_ratusz_2021-05-04--11-00-20_(cropped).jpg",
    "w": 1200,
    "h": 799
+  },
+  "visina": 204,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Rzeszów is the largest city in southeastern Poland, situated on both banks of the Wisłok River in the Sandomierz Basin. It is the capital of the Subcarpathian Voivodeship and the region's principal administrative, academic and economic centre.",
+    "izvor": "https://en.wikipedia.org/wiki/Rzeszów"
+   },
+   "sr": {
+    "tekst": "Žešov je najveći grad na jugoistoku Poljske. Položen je na obe strane rijeke Vislok u centru Sandomjež doline. Žešov je glavni grad podkarpatskog vojvodstva od 1999, i sjedište Žešovskog okruga. Istorija Žešova počinje 1354, kada je dobio prava grada i privilegije od kralja Kazimira Trećeg.",
+    "izvor": "https://sr.wikipedia.org/wiki/Жешов"
+   }
   }
  },
  "Jelenja Gura": {
@@ -34657,7 +35002,44 @@
   "kod": "pl",
   "lat": 50.904,
   "lon": 15.734,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Zamek Chojnik",
+    "naziv_en": "Chojnik Castle",
+    "osm": "way/371942849",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pałac Dębowy",
+    "naziv_en": "Pałac Dębowy",
+    "osm": "node/1373197215",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Stawy Podgórzyńskie",
+    "naziv_en": "Stawy Podgórzyńskie",
+    "osm": "way/46827878",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Wieża Książęca w Siedlęcinie",
+    "naziv_en": "Wieża Książęca w Siedlęcinie",
+    "osm": "way/129531536",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zamek w Bobrowie",
+    "naziv_en": "Zamek w Bobrowie",
+    "osm": "way/160091671",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Pałac w Łomnicy",
+    "naziv_en": "Pałac w Łomnicy",
+    "osm": "way/219418663",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 350,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -34679,7 +35061,8 @@
     "tekst": "Jelenja Gora grad je u Poljskoj u Vojvodstvu donjošleskom.",
     "izvor": "https://sr.wikipedia.org/wiki/Јелења_Гора"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Kazimjež Dolni": {
   "en": "Kazimierz Dolny",
@@ -34740,6 +35123,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Szczawnica,_wyci%C4%85g_krzes%C5%82kowy_na_Palenic%C4%99_(HB4).jpg",
    "w": 1184,
    "h": 900
+  },
+  "visina": 485,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Szczawnica is a spa town in Nowy Targ County, Lesser Poland Voivodeship, in southern Poland. Szczawnica developed as a spa resort during the 19th century, particularly under the management of Józef Szalay. The town is known for its naturally carbonated mineral springs, which have historically been used in spa treatments.",
+    "izvor": "https://en.wikipedia.org/wiki/Szczawnica"
+   },
+   "sr": {
+    "tekst": "Ščavnjica je grad u Poljskoj u Vojvodstvu Malopoljskom u Povjatu novotarskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Шчавњица"
+   }
   }
  },
  "Valbžih": {
@@ -34782,7 +35177,8 @@
     "tekst": "Valbžih grad je u Poljskoj u Vojvodstvu donjošleskom.",
     "izvor": "https://sr.wikipedia.org/wiki/Валбжих"
    }
-  }
+  },
+  "visina": 418
  },
  "Kolobžeg": {
   "en": "Kołobrzeg",
@@ -34889,7 +35285,8 @@
     "tekst": "Torunj je grad u Vojvodstvu Kujavsko-Pomorje, u Poljskoj. Nalazi se na reci Visli oko 180 km severozapadno od poljske prestonice Varšave. Torunj je poznat po svom starom gradu izgrađenom u gotičkom stilu. Ovaj arhitektonski ansambl se nalazi na UNESKO-voj listi Svetske baštine. Najpoznatiji nekadašnji žitelj Torunja je Nikola Kopernik, astronom iz 15. veka.",
     "izvor": "https://sr.wikipedia.org/wiki/Торуњ"
    }
-  }
+  },
+  "visina": 52
  },
  "Elblong": {
   "en": "Elbląg",
@@ -34999,6 +35396,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:PL,_Szklarska_Por%C4%99ba_DSC_0175-001.JPG",
    "w": 1200,
    "h": 801
+  },
+  "visina": 665,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Szklarska Poręba is a border town in Karkonosze County, Lower Silesian Voivodeship, in south-western Poland. It is a popular ski resort. Szklarska Poręba is an important regional and national centre for mountain hiking, cycling and skiing. The ski resorts in this area are growing in popularity as a budget alternative to the Alps, thanks to wide range of both Alpine and Nordic skiing facilities.",
+    "izvor": "https://en.wikipedia.org/wiki/Szklarska_Poręba"
+   },
+   "sr": {
+    "tekst": "Šklarska Poremba grad je u Poljskoj u Vojvodstvu donjošleskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Шкларска_Поремба"
+   }
   }
  },
  "Kjelce": {
@@ -35118,7 +35527,8 @@
     "tekst": "Zakopane je grad u Poljskoj u Vojvodstvu Malopoljskom, u Povjatu tatranskom. Ovo zimovalište je nezvanična „zimska prestonica“ Poljske. Kraj oko Zakopana se zove Podhale. Zakopane se prvi put pominje u 17. veku kao selo. Godine 1824. prodato je porodici Homola. U 19. veku Zakopane je bilo najveći centar metalurgije u Galiciji. Železnička pruga do Zakopana je počela sa radom 1. oktobra 1899.",
     "izvor": "https://sr.wikipedia.org/wiki/Закопане"
    }
-  }
+  },
+  "visina": 837
  },
  "Vigri": {
   "en": "Wigry",
@@ -35147,7 +35557,8 @@
     "tekst": "Jezero Vigri je jezero u severoistočnoj Poljskoj. Nalazi se u Suvalskom pojezerju na terenu Vigjerskog nacionalnog parka. Zbog oblika obale jezero je nosilo naziv Vingri koji potiče od reči \"wingris\". Godine 1418. pod tim imenom jezero spominje poljski hroničar Jan Dlugoš. Na jezeru se nalazi 19 manjih i većih ostrvaca.",
     "izvor": "https://sr.wikipedia.org/wiki/Језеро_Вигри"
    }
-  }
+  },
+  "visina": 127
  },
  "Olštin": {
   "en": "Olsztyn",
@@ -35155,7 +35566,26 @@
   "kod": "pl",
   "lat": 53.778,
   "lon": 20.48,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Muzeum Warmii i Mazur",
+    "naziv_en": "Museum of Warmia and Masuria",
+    "osm": "node/9392097803",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Zamek Kapituły Warmińskiej",
+    "naziv_en": "Zamek Kapituły Warmińskiej",
+    "osm": "way/104285296",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Obserwatorium Astronomiczne w Olsztynie",
+    "naziv_en": "Obserwatorium Astronomiczne w Olsztynie",
+    "osm": "way/143269067",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 130,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -35177,7 +35607,8 @@
     "tekst": "Olštin grad je u severoistočnoj Poljskoj. Glavni je grad Varminsko-mazurskog vojvodstva. U gradu je 2008. živelo 175.843 ljudi. Grad se nalazi na pruzi Varšava-Kalinjingrad. U okolini grada postoji petnaestak jezera, što je značajna turistička atrakcija.",
     "izvor": "https://sr.wikipedia.org/wiki/Олштин"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Sandomjež": {
   "en": "Sandomierz",
@@ -35244,6 +35675,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Cz%C4%99stochowa_klasztor_Jasna_G%C3%B3ra-2162.jpg",
    "w": 1200,
    "h": 795
+  },
+  "visina": 248,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Częstochowa is a city in southern Poland on the Warta with 214,342 inhabitants, making it the thirteenth-largest city in Poland. It is situated in the Silesian Voivodeship. However, Częstochowa is historically part of Lesser Poland, not Silesia, and before the 1795 Partition of Poland, it belonged to the Kraków Voivodeship. Częstochowa is located in the Kraków-Częstochowa Upland.",
+    "izvor": "https://en.wikipedia.org/wiki/Częstochowa"
+   },
+   "sr": {
+    "tekst": "Čenstohova grad je u Poljskoj u Vojvodstvu Šleskom sa statusom povjata. Nalazi se 200 km jugozapadno od Varšave i 100 km severozapadno od Krakova. Kroz Čenstohovu protiče reka Varta. Grad je poznat kao čuveno rimokatoličko hodočasničko mesto. Najvažnija građevina u Čenstohovi je snažno utvrđen manastir na Jasnoj Gori osnovan 1382. Manastir se nalazi na brdu na zapadu grada.",
+    "izvor": "https://sr.wikipedia.org/wiki/Ченстохова"
+   }
   }
  },
  "Opole": {
@@ -35403,6 +35846,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:%C5%9Awierad%C3%B3w-Zdr%C3%B3j_-_deptak_-_17.05.2024_07-18-50.jpg",
    "w": 1200,
    "h": 798
+  },
+  "visina": 500,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Świeradów-Zdrój is a spa town in Lubań County, Lower Silesian Voivodeship, in south-western Poland near the border with the Czech Republic. The town is located in the Kwisa valley of the Jizera Mountains, a part of the Sudetes range.",
+    "izvor": "https://en.wikipedia.org/wiki/Świeradów-Zdrój"
+   },
+   "sr": {
+    "tekst": "Svjeradov-Zdroj grad je u Poljskoj u Vojvodstvu donjošleskom.",
+    "izvor": "https://sr.wikipedia.org/wiki/Свјерадов-Здрој"
+   }
   }
  },
  "Karlov": {
@@ -35468,7 +35923,15 @@
   "lat": 49.65,
   "lon": 19.55,
   "znamenitosti": [],
-  "foto_provera": "2026-12-31"
+  "foto_provera": "2026-12-31",
+  "visina": 671,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Zawoja is a village in southern Poland located close to Maków Podhalański. It is situated in Sucha County. With neighbouring village of Skawica it constitutes a rural Zawoja Commune. It is also considered the longest one as it stretches for about 19 kilometres in a picturesque mountain valley. It is situated close to a mountain massif of Babia Góra.",
+    "izvor": "https://en.wikipedia.org/wiki/Zawoja"
+   }
+  }
  },
  "Desencano del Garda": {
   "en": "Desenzano del Garda",
@@ -35625,7 +36088,44 @@
   "kod": "it",
   "lat": 43.486,
   "lon": 11.375,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Museo della Civiltà Contadina di Gaville",
+    "naziv_en": "House of the rural culture",
+    "osm": "node/5817463911",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo archeologico del Chianti Senese",
+    "naziv_en": "Archeology Museum of Chianti",
+    "osm": "node/1117201793",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo d'arte sacra di San Francesco",
+    "naziv_en": "Museo d'arte sacra di San Francesco",
+    "osm": "node/1088111695",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo del Vino",
+    "naziv_en": "Museo del Vino",
+    "osm": "node/1217168415",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo d'arte sacra del Chianti",
+    "naziv_en": "Museo d'arte sacra del Chianti",
+    "osm": "node/3413495250",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Castello di Brolio - Collezione Ricasoli",
+    "naziv_en": "Castello di Brolio - Collezione Ricasoli",
+    "osm": "node/7319010028",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 442,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -35647,7 +36147,8 @@
     "tekst": "Rada in Kjanti je naselje u Italiji u okrugu Sijena, regionu Toskana. Naselje se nalazi na nadmorskoj visini od 498 m.",
     "izvor": "https://sr.wikipedia.org/wiki/Рада_ин_Кјанти"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Vičenca": {
   "en": "Vicenza",
@@ -35701,7 +36202,8 @@
     "tekst": "Vičenca grad je u severnoj Italiji. Vičenca je četvrti najveći grad u pokrajini Veneto i upravno središte istoimenog okruga. Vičenca ima veoma dobro očuvano staro gradsko jezgro sa nizom crkava i palata, koje je stoga pod zaštitom UNESKO-a, ali na turističkom polju ostala u senci obližnjih većih i važnijih gradskih središta.",
     "izvor": "https://sr.wikipedia.org/wiki/Виченца"
    }
-  }
+  },
+  "visina": 34
  },
  "Gubio": {
   "en": "Gubbio",
@@ -35752,7 +36254,51 @@
   "kod": "it",
   "lat": 43.005,
   "lon": 11.616,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Abbazia di Sant'Antimo",
+    "naziv_en": "Abbey of Sant'Antimo",
+    "osm": "way/157841605",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kastiljone-dorca-abbazia-di-sant-antimo.webp",
+     "autor": "dalem",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Montalcino_-_Sant%27Antimo2.jpg"
+    }
+   },
+   {
+    "naziv": "Quercia delle Checche",
+    "naziv_en": "Oak of the magpies",
+    "osm": "node/4778349536",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Il Giardino di Daniel Spoerri",
+    "naziv_en": "Il Giardino di Daniel Spoerri",
+    "osm": "relation/21234838",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo del Brunello",
+    "naziv_en": "Museo del Brunello",
+    "osm": "node/2501844595",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Tepotratos - Scene del Teatro Popolare Tradizionale Toscano",
+    "naziv_en": "Tepotratos - Scene del Teatro Popolare Tradizionale Toscano",
+    "osm": "node/7319010018",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Museo del Palazzo Piccolomini",
+    "naziv_en": "Museo del Palazzo Piccolomini",
+    "osm": "node/7319010020",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 459,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -35774,7 +36320,8 @@
     "tekst": "Kastiljone d'Orča je naselje u Italiji u okrugu Sijena, regionu Toskana. Naselje se nalazi na nadmorskoj visini od 534 m.",
     "izvor": "https://sr.wikipedia.org/wiki/Кастиљоне_д'Орча"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Streza": {
   "en": "Stresa",
@@ -35906,7 +36453,8 @@
     "tekst": "Valdobijadene je naselje u Italiji u okrugu Trevizo, regionu Veneto. Naselje se nalazi na nadmorskoj visini od 223 m.",
     "izvor": "https://sr.wikipedia.org/wiki/Валдобијадене"
    }
-  }
+  },
+  "visina": 232
  },
  "Pincolo": {
   "en": "Pinzolo",
@@ -35971,7 +36519,8 @@
     "tekst": "Val Gardena je dolina u severnoj Italiji, na planinskom vencu u istočnim Alpima - Dolomitima, u oblasti južni Tirol. Poznata je po skijanju, planinarenju i obradi drveta - drvodeljstvu.",
     "izvor": "https://sr.wikipedia.org/wiki/Вал_Гардена"
    }
-  }
+  },
+  "visina": 1547
  },
  "Val di Zoldo": {
   "en": "Val di Zoldo",
@@ -35996,7 +36545,8 @@
     "tekst": "Val di Zoldo is a comune in the Province of Belluno in the Italian region Veneto. It was established on 23 February 2016 by the merger of the municipalities of Forno di Zoldo and Zoldo Alto.",
     "izvor": "https://en.wikipedia.org/wiki/Val_di_Zoldo"
    }
-  }
+  },
+  "visina": 863
  },
  "Brej Červinija": {
   "en": "Breuil-Cervinia",
@@ -36130,7 +36680,19 @@
    }
   ],
   "osm_provera": "2026-12-31",
-  "foto_provera": "2026-12-31"
+  "foto_provera": "2026-12-31",
+  "visina": 167,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "San Pietro al Natisone is a comune in the Regional decentralization entity of Udine in the Italian region of Friuli-Venezia Giulia, located about 60 kilometres northwest of Trieste and about 20 kilometres northeast of Udine, and borders the following municipalities: Cividale del Friuli, San Leonardo, Savogna, Prepotto, Pulfero, and Torreano.",
+    "izvor": "https://en.wikipedia.org/wiki/San_Pietro_al_Natisone"
+   },
+   "sr": {
+    "tekst": "San Pjetro al Natizone je naselje u Italiji u okrugu Udine, regionu Furlanija-Julijska krajina. Naselje se nalazi na nadmorskoj visini od 158 m.",
+    "izvor": "https://sr.wikipedia.org/wiki/Сан_Пјетро_ал_Натизоне"
+   }
+  }
  },
  "La Rošel": {
   "en": "La Rochelle",
@@ -36179,7 +36741,46 @@
   "kod": "fr",
   "lat": 50.951,
   "lon": 1.859,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Cap Blanc-Nez",
+    "naziv_en": "Cap Blanc-Nez",
+    "osm": "node/1278102494",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kale-cap-blanc-nez.webp",
+     "autor": "Jean-Pol GRANDMONT",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:1999-06_Cap_Blanc-Nez.jpg"
+    }
+   },
+   {
+    "naziv": "Citadelle de Calais",
+    "naziv_en": "Citadelle de Calais",
+    "osm": "node/1984318312",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Fort Risban",
+    "naziv_en": "Fort Risban",
+    "osm": "way/187719034",
+    "foto_provera": "2026-12-31",
+    "foto": {
+     "fajl": "znam/kale-fort-risban.webp",
+     "autor": "Romainberth",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Fort_risban_phare_calais.jpg"
+    }
+   },
+   {
+    "naziv": "MKB Oldenburg Batterie",
+    "naziv_en": "MKB Oldenburg Batterie",
+    "osm": "relation/13090948",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 6,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -36201,7 +36802,8 @@
     "tekst": "Kale je grad i morska luka u severnoj Francuskoj. Nalazi se u departmanu Pa de Kale i regionu Sever-Pa d Kale.",
     "izvor": "https://sr.wikipedia.org/wiki/Кале"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Bijaric": {
   "en": "Biarritz",
@@ -36309,6 +36911,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Chinon_-_View_from_the_castle_-_07.jpg",
    "w": 1200,
    "h": 900
+  },
+  "visina": 34,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Chinon is a commune in the Indre-et-Loire department, Centre-Val de Loire, France. The traditional province around Chinon, Touraine, became a favorite resort of French kings and their nobles beginning in the late 15th and early 16th centuries.",
+    "izvor": "https://en.wikipedia.org/wiki/Chinon"
+   },
+   "sr": {
+    "tekst": "Šinon naselje je i opština u centralnoj Francuskoj u regionu Centar, u departmanu Endr i Loara koja pripada prefekturi Šenon. Opština se prostire na površini od 39,02 km². Nalazi se na srednjoj nadmorskoj visini od 37 metara.",
+    "izvor": "https://sr.wikipedia.org/wiki/Шинон"
+   }
   }
  },
  "Ajačo": {
@@ -36360,7 +36974,44 @@
   "kod": "fr",
   "lat": 51.034,
   "lon": 2.377,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Château de Socx",
+    "naziv_en": "Château de Socx",
+    "osm": "node/4746984242",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "La Guilde",
+    "naziv_en": "La Guilde",
+    "osm": "node/5061557042",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "L'Entreprenant",
+    "naziv_en": "L'Entreprenant",
+    "osm": "node/13051006544",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Musée du Mont-de-Piété",
+    "naziv_en": "Musée du Mont-de-Piété",
+    "osm": "way/34518055",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Beffroi de Dunkerque",
+    "naziv_en": "Beffroi de Dunkerque",
+    "osm": "way/72578053",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "LAAC, Lieu d'art et d'action contemporaine",
+    "naziv_en": "LAAC, Lieu d'art et d'action contemporaine",
+    "osm": "way/76432154",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 5,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -36382,7 +37033,8 @@
     "tekst": "Denkerk grad je u severnoj Francuskoj u regionu Sever Pa de Kale i departmanu Sever. Nalazi se na obali Severnog mora, na 10 kilometara od belgijske granice. U širem području grada živi više od 250.000 ljudi. Denkerk pripada istorijskoj regiji Flandrija. Do sredine 20. veka u gradu se više govorio flamanski dijalekt, dok danas dominira francuski jezik.",
     "izvor": "https://sr.wikipedia.org/wiki/Денкерк"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Orlean": {
   "en": "Orléans",
@@ -36803,6 +37455,18 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Chartres_DJI_0352a.jpg",
    "w": 1200,
    "h": 800
+  },
+  "visina": 130,
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Chartres is the prefecture of the Eure-et-Loir department in the Centre-Val de Loire region in France. It is located about 90 km southwest of Paris. Chartres is famous worldwide for the Chartres Cathedral. Mostly constructed between 1193 and 1250, this Gothic cathedral is in an exceptional state of preservation.",
+    "izvor": "https://en.wikipedia.org/wiki/Chartres"
+   },
+   "sr": {
+    "tekst": "Šartr naselje je i opština u centralnoj Francuskoj u regionu Centar, u departmanu Er i Loar koja pripada prefekturi Šartr. Grad se nalazi u širokoj ravnici reke Er, na 96 kilometara jugozapadno od Pariza. U Šartru se nalazi čuvena gotička katedrala Notr-dam. Opština se prostire na površini od 16,85 km². Nalazi se na srednjoj nadmorskoj visini od 142 m.",
+    "izvor": "https://sr.wikipedia.org/wiki/Шартр"
+   }
   }
  },
  "Noarmutje": {
@@ -36811,7 +37475,26 @@
   "kod": "fr",
   "lat": 47.001,
   "lon": -2.25,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Dolmen La Table",
+    "naziv_en": "Dolmen La Table",
+    "osm": "node/4884219551",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Le Passage du Gois",
+    "naziv_en": "Le Passage du Gois",
+    "osm": "way/24369838",
+    "foto_provera": "2026-12-31"
+   },
+   {
+    "naziv": "Château de Noirmoutier",
+    "naziv_en": "Château de Noirmoutier",
+    "osm": "way/33680862",
+    "foto_provera": "2026-12-31"
+   }
+  ],
   "visina": 1,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -36829,7 +37512,8 @@
     "tekst": "Noirmoutier-en-l'Île, commonly referred to as Noirmoutier, is a commune located in the northern part of the island of Noirmoutier, just off the coast of the Vendée department in the Pays de la Loire region in western France.",
     "izvor": "https://en.wikipedia.org/wiki/Noirmoutier-en-l'Île"
    }
-  }
+  },
+  "osm_provera": "2026-12-31"
  },
  "Berg": {
   "en": "Bergues",
@@ -36953,7 +37637,16 @@
   "kod": "hu",
   "lat": 47.931,
   "lon": 20.196,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 231,
+  "foto_provera": "2026-12-31",
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Sirok is a village in Heves County, Hungary, in the Mátra mountain range, beside of the Tarna River. Kőkút is located 5.2 km southwest of the center of the village, which is an other inner area of 185 people with its own railway stop. Next to the road leading there is Sirok's own railway stop, 3.5 km from the center.",
+    "izvor": "https://en.wikipedia.org/wiki/Sirok"
+   }
+  }
  },
  "Tivat": {
   "en": "Tivat",
@@ -36961,6 +37654,28 @@
   "kod": "me",
   "lat": 42.434,
   "lon": 18.696,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 14,
+  "foto_provera": "2026-12-31",
+  "foto": {
+   "fajl": "tivat.webp",
+   "autor": "Dreizung",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Tivat_Sv._Marko_Gospa_od_Milosti.jpg",
+   "w": 1200,
+   "h": 801
+  },
+  "opis_provera": "2026-12-31",
+  "opis": {
+   "en": {
+    "tekst": "Tivat is a town in the coastal region of Montenegro, located in the Bay of Kotor. Tivat is the centre of Tivat Municipality, which is the smallest municipality by area in Montenegro.",
+    "izvor": "https://en.wikipedia.org/wiki/Tivat"
+   },
+   "sr": {
+    "tekst": "Tivat je grad i sjedište istoimene opštine u Crnoj Gori, u Boki kotorskoj.",
+    "izvor": "https://sr.wikipedia.org/wiki/Тиват"
+   }
+  }
  }
 }
