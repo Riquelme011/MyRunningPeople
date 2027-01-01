@@ -16856,7 +16856,86 @@
   "kod": "in",
   "lat": 17.39,
   "lon": 78.49,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Charminar",
+    "naziv_en": "Charminar",
+    "osm": "way/238186115",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/hajderabad-charminar.webp",
+     "autor": "DidierTais",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Charminar_Hyderabad_1.jpg"
+    }
+   },
+   {
+    "naziv": "Salar Jung Museum",
+    "naziv_en": "Salar Jung Museum",
+    "osm": "way/238284090",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/hajderabad-salar-jung-museum.webp",
+     "autor": "Omer123hussain",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Salar_Jung_Museum,_Hyderabad,_India.jpg"
+    }
+   },
+   {
+    "naziv": "Golconda Fort",
+    "naziv_en": "Golconda Fort",
+    "osm": "relation/9128913",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/hajderabad-golconda-fort.webp",
+     "autor": "Bernard Gagnon",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Golconda_Fort_005.jpg"
+    }
+   },
+   {
+    "naziv": "Chowmahalla Palace",
+    "naziv_en": "Chowmahalla Palace",
+    "osm": "way/116031164",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/hajderabad-chowmahalla-palace.webp",
+     "autor": "Bernard Gagnon",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Chowmahalla_Palace_01.jpg"
+    }
+   },
+   {
+    "naziv": "Hussain Sagar",
+    "naziv_en": "Hussain Sagar",
+    "osm": "relation/2833155",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/hajderabad-hussain-sagar.webp",
+     "autor": "iMahesh",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Hussain_Sagar_from_Bansalipet.jpg"
+    }
+   },
+   {
+    "naziv": "Kasu Brahmananda Reddy National Park",
+    "naziv_en": "Kasu Brahmananda Reddy National Park",
+    "osm": "way/28268610",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/hajderabad-kasu-brahmananda-reddy-national-park.webp",
+     "autor": "Karumudi",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kbr_park.jpg"
+    }
+   }
+  ],
   "visina": 495,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -16878,7 +16957,8 @@
     "tekst": "Hajderabad je glavni grad indijske države Andra Pradeš i nalazi se u oblasti Telangana. Hajderabad je poznat po svojoj bogatoj istoriji, autentičnoj kulturi i arhitekturi zbog svog položaja između arijevskog severa i dravidskog juga. Hajderabad je jedno od retkih gradova gde hindusi i muslimani žive u miru vekovima.",
     "izvor": "https://sr.wikipedia.org/wiki/Хајдерабад_(Индија)"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Stavanger": {
   "en": "Stavanger",
@@ -17105,7 +17185,72 @@
   "kod": "fr",
   "lat": 45.2,
   "lon": -0.75,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Château Mouton-Rothschild",
+    "naziv_en": "Château Mouton-Rothschild",
+    "osm": "node/728873854",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/pojak-chateau-mouton-rothschild.webp",
+     "autor": "Jack ma",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Jardin_de_Ch%C3%A2teau_de_Mouton-Rothschild,_Pauillac._2012.jpg"
+    }
+   },
+   {
+    "naziv": "Château Cos d'Estournel",
+    "naziv_en": "Château Cos d'Estournel",
+    "osm": "node/2406405996",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/pojak-chateau-cos-d-estournel.webp",
+     "autor": "ThomasPusch",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Vinbieno_Ch%C3%A2teau_Cos_d%27Estournel_07.jpg"
+    }
+   },
+   {
+    "naziv": "Château Cos Labory",
+    "naziv_en": "Château Cos Labory",
+    "osm": "node/2406405997",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Château Lafon Rochet",
+    "naziv_en": "Château Lafon Rochet",
+    "osm": "node/2406405998",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/pojak-chateau-lafon-rochet.webp",
+     "autor": "Geographer",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Lafon-Rochet_2014.jpg"
+    }
+   },
+   {
+    "naziv": "Château Pichon Baron",
+    "naziv_en": "Château Pichon Baron",
+    "osm": "node/3751440212",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Château Batailley",
+    "naziv_en": "Château Batailley",
+    "osm": "node/3760029565",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/pojak-chateau-batailley.webp",
+     "autor": "Murgh",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Batailley_47_detail.JPG"
+    }
+   }
+  ],
   "visina": 6,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -17123,7 +17268,8 @@
     "tekst": "Pauillac is a municipality in the Gironde department in Nouvelle-Aquitaine in southwestern France. The city is mid-way between Bordeaux and the Pointe de Grave, along the Gironde, the largest estuary in western Europe.",
     "izvor": "https://en.wikipedia.org/wiki/Pauillac"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Medeljin": {
   "en": "Medellín",
@@ -17161,7 +17307,79 @@
   "kod": "in",
   "lat": 34.15,
   "lon": 77.58,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Leh Palace",
+    "naziv_en": "Leh Palace",
+    "osm": "way/167572743",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/leh-leh-palace.webp",
+     "autor": "KennyOMG",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Leh_Palace_2011.jpg"
+    }
+   },
+   {
+    "naziv": "Namgyal Tsemo",
+    "naziv_en": "Tsemo Castle",
+    "osm": "way/168001905",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/leh-namgyal-tsemo.webp",
+     "autor": "Vyacheslav Argenberg",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Leh,_Tsemo_Monastery,_Tsemo_Castle,_Ladakh,_India.jpg"
+    }
+   },
+   {
+    "naziv": "Namgyal Tsemo",
+    "naziv_en": "Namgyal Tsemo Monastery",
+    "osm": "relation/20087504",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/leh-namgyal-tsemo.webp",
+     "autor": "Karunakar Rayker from India",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Leh_Palace,_Leh,_Ladakh.jpg"
+    }
+   },
+   {
+    "naziv": "Shey Palace",
+    "naziv_en": "Shey Palace",
+    "osm": "node/484215321",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/leh-shey-palace.webp",
+     "autor": "Kmohankar",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Shey_Monastery-_Shey-_Leh_District-_Jammu_and_Kashmir-_IMG_20190508_184021751.jpg"
+    }
+   },
+   {
+    "naziv": "Samkar Gompa",
+    "naziv_en": "Samkar Gompa",
+    "osm": "way/167863573",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Spituk Gompa",
+    "naziv_en": "Spituk Gompa",
+    "osm": "way/168002443",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/leh-spituk-gompa.webp",
+     "autor": "Redtigerxyz",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Spituk.jpg"
+    }
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "leh.webp",
@@ -17183,7 +17401,8 @@
     "tekst": "Leh je glavni i najveći grad na teritoriji unije Ladak u Indiji. Leh, koji se nalazi u okrugu Leh, takođe je bio istorijska prestonica himalajske Kraljevine Ladak, čije je sedište bilo u palati Leh, nekadašnjoj rezidenciji kraljevske porodice Ladak, izgrađenoj u istom stilu i otprilike u isto vreme kao Potala palata u Tibetu.",
     "izvor": "https://sr.wikipedia.org/wiki/Лех_(Индија)"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Talin": {
   "en": "Tallinn",
@@ -17273,7 +17492,51 @@
   "kod": "de",
   "lat": 51.96,
   "lon": 7.63,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "St.-Paulus-Dom",
+    "naziv_en": "St.-Paulus-Dom",
+    "osm": "way/40967526",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Historisches Rathaus",
+    "naziv_en": "Historisches Rathaus",
+    "osm": "way/103454007",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "St. Lamberti",
+    "naziv_en": "St. Lamberti",
+    "osm": "way/97542159",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "LWL-Museum für Kunst und Kultur",
+    "naziv_en": "Westphalian State Museum of Art and Cultural History",
+    "osm": "relation/3961153",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/minster-lwl-museum-fur-kunst-und-kultur.webp",
+     "autor": "Raimond Spekking",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:LWL-Museum_f%C3%BCr_Kunst_und_Kultur_M%C3%BCnster,_Neubau-1030.jpg"
+    }
+   },
+   {
+    "naziv": "Hiltruper Museum",
+    "naziv_en": "Hiltruper Museum",
+    "osm": "node/274749354",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Archäologisches Museum",
+    "naziv_en": "Archäologisches Museum",
+    "osm": "node/506582780",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 61,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -17295,7 +17558,8 @@
     "tekst": "Minster grad je u njemačkoj saveznoj državi Severna Rajna-Vestfalija.",
     "izvor": "https://sr.wikipedia.org/wiki/Минстер_(град)"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Vilnjus": {
   "en": "Vilnius",
@@ -17429,7 +17693,51 @@
   "kod": "gb",
   "lat": 54.98,
   "lon": -1.61,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Hadrian's Wall",
+    "naziv_en": "Hadrian's Wall",
+    "osm": "relation/5538074",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Segedunum Roman Fort",
+    "naziv_en": "Segedunum Roman Fort",
+    "osm": "way/51939834",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/njukasl-segedunum-roman-fort.webp",
+     "autor": "Christine Westerback",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Segedunum_Roman_Fort_and_Baths_-_geograph.org.uk_-_37360.jpg"
+    }
+   },
+   {
+    "naziv": "Arbeia Roman Fort and Museum",
+    "naziv_en": "Arbeia Roman Fort and Museum",
+    "osm": "way/400296957",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Benwell Vallum Crossing",
+    "naziv_en": "Benwell Vallum Crossing",
+    "osm": "way/551477631",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Armstrong Memorial",
+    "naziv_en": "Armstrong Memorial",
+    "osm": "node/157586147",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "South Shields Museum & Art Gallery",
+    "naziv_en": "South Shields Museum & Art Gallery",
+    "osm": "node/305986439",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 47,
   "opis_provera": "2026-12-27",
   "foto_clanci": [
@@ -17446,7 +17754,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Tyne_Bridge.jpg",
    "w": 1200,
    "h": 900
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Oslo": {
   "en": "Oslo",
@@ -24671,7 +24980,14 @@
   "kod": "ro",
   "lat": 45.414,
   "lon": 22.219,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Sinagoga Beit El",
+    "naziv_en": "Sinagoga Beit El",
+    "osm": "way/274090742",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 207,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -24693,7 +25009,8 @@
     "tekst": "Karansebeš grad je i lokalna samouprava u Rumuniji. On se nalazi u zapadnom delu zemlje, u istorijskoj pokrajini Banat. Karansebeš je drugi po važnosti grad županije Karaš-Severin, obuhvata i naselje Župa. U Karansebešu se decenijama nalazi sedište Eparhije karansebeške, eparhije Rumunske pravoslavne crkve za ovaj deo Rumunije, pa je grad važno duhovno središte zapadnog dela države.",
     "izvor": "https://sr.wikipedia.org/wiki/Карансебеш"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Sigišoara": {
   "en": "Sighișoara",
@@ -25996,7 +26313,44 @@
   "kod": "hu",
   "lat": 47.231,
   "lon": 16.622,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Savaria Múzeum",
+    "naziv_en": "Savaria Museum",
+    "osm": "way/166611877",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Colonia Claudia Savaria",
+    "naziv_en": "Colonia Claudia Savaria",
+    "osm": "node/5372541482",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Premontrei Rendi Szent Norbert Gimnázium",
+    "naziv_en": "Premontrei Rendi Szent Norbert Gimnázium",
+    "osm": "way/230370022",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Schmidt Múzeum",
+    "naziv_en": "Schmidt Múzeum",
+    "osm": "way/230533579",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Járdányi Paulovics István Romkert",
+    "naziv_en": "Járdányi Paulovics István Romkert",
+    "osm": "relation/8969994",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Felszabadulási Emlékmű",
+    "naziv_en": "Felszabadulási Emlékmű",
+    "osm": "node/1944112508",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
   "opis": {
@@ -26009,7 +26363,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Сомбатхељ"
    }
   },
-  "visina": 211
+  "visina": 211,
+  "osm_provera": "2027-01-01"
  },
  "Zamardi": {
   "en": "Zamárdi",
@@ -27230,7 +27585,44 @@
   "kod": "de",
   "lat": 54.323,
   "lon": 10.123,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "U-Boot-Ehrenmal Möltenort",
+    "naziv_en": "U-Boat Memorial Möltenort",
+    "osm": "way/336066140",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Zoologisches Museum",
+    "naziv_en": "Zoologisches Museum",
+    "osm": "node/295094141",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Medizinhistorisches Museum",
+    "naziv_en": "Medizinhistorisches Museum",
+    "osm": "node/295094573",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Festung Friedrichsort",
+    "naziv_en": "Festung Friedrichsort",
+    "osm": "node/301012602",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Großsteingrab Probsteierhagen",
+    "naziv_en": "Großsteingrab Probsteierhagen",
+    "osm": "node/405150947",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Urdolmen von Dobersdorf",
+    "naziv_en": "Urdolmen von Dobersdorf",
+    "osm": "node/405150952",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 14,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -27252,7 +27644,8 @@
     "tekst": "Kil je glavni grad njemačke savezne države Šlezvig-Holštajn. Kil je velika luka na Baltičkom moru, povezana na zapadu sa Severnim morem Kilskim kanalom. Posjeduje regionalnu šifru 1002000, NUTS i LOCODE kod. Nalazi se na istočnoj strani osnove poluostrva Jiland, u zalivu Kil, na jugoistoku Baltičkog mora. Kil je između 1233. i 1242. osnovao grof Adolf IV od Holštajna.",
     "izvor": "https://sr.wikipedia.org/wiki/Кил"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Landshut": {
   "en": "Landshut",
@@ -28424,7 +28817,44 @@
   "kod": "at",
   "lat": 46.894,
   "lon": 15.268,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Technisches Eisenbahnmuseum Lieboch",
+    "naziv_en": "Technisches Eisenbahnmuseum Lieboch",
+    "osm": "node/2481348950",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Bauernhausmuseum Herk",
+    "naziv_en": "Bauernhausmuseum Herk",
+    "osm": "node/3240930971",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Museen in Schloss Stainz",
+    "naziv_en": "Museen in Schloss Stainz",
+    "osm": "node/7401992303",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Hügelgräbergruppe Neuröllwald",
+    "naziv_en": "Hügelgräbergruppe Neuröllwald",
+    "osm": "node/8013728111",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Hügelgräberfeld Wetzelsdorfberg",
+    "naziv_en": "Hügelgräberfeld Wetzelsdorfberg",
+    "osm": "node/8013728112",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Hügelgräbergruppe Pleterer",
+    "naziv_en": "Hügelgräbergruppe Pleterer",
+    "osm": "node/8013728113",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "stajnc.webp",
@@ -28442,7 +28872,8 @@
     "tekst": "Stainz is a municipality in the district of Deutschlandsberg in the Austrian state of Styria. A notable building there is Schloss Stainz, a former monastery complex that belongs to the Counts of Meran and hosts collections from the Universalmuseum Joanneum.",
     "izvor": "https://en.wikipedia.org/wiki/Stainz"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Bludenc": {
   "en": "Bludenz",
@@ -31797,7 +32228,8 @@
   "znamenitosti": [],
   "visina": 493,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2027-01-01"
  },
  "Majšperk": {
   "en": "Majšperk",
@@ -32425,10 +32857,18 @@
   "kod": "mk",
   "lat": 42.013,
   "lon": 20.883,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Šarena Džamija",
+    "naziv_en": "Pasha's Mosque/Colorful Mosque",
+    "osm": "way/241085465",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 1735,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2027-01-01"
  },
  "Gent": {
   "en": "Ghent",
@@ -33024,7 +33464,45 @@
   "kod": "se",
   "lat": 57.782,
   "lon": 14.162,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Jönköpings läns museum",
+    "naziv_en": "Jönköpings läns museum",
+    "osm": "node/3190715784",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Tändsticksmuseet",
+    "naziv_en": "Tändsticksmuseet",
+    "osm": "way/133411909",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/jenceping-tandsticksmuseet.webp",
+     "autor": "Lidingo",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:J%C3%B6nk%C3%B6ping_T%C3%A4ndsticksmuseum.jpg"
+    }
+   },
+   {
+    "naziv": "Fågelmuseet",
+    "naziv_en": "Fågelmuseet",
+    "osm": "way/158684627",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Husqvarna Fabriksmuseum",
+    "naziv_en": "Husqvarna Fabriksmuseum",
+    "osm": "way/201243055",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Rumlaborg",
+    "naziv_en": "Rumlaborg",
+    "osm": "way/410055260",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 102,
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
@@ -33037,7 +33515,8 @@
     "tekst": "Jenćeping je jedan od velikih gradova u Švedskoj, u južnom delu države. Grad je u okviru Jenćepinškog okruga i njegovo je upravno sedište i najveći grad. Jenćeping je istovremeno i sedište istoimene opštine. Jenćeping je danas poznat kao grad u kome je nastalo veliko preduzeće \"Huskvarna\".",
     "izvor": "https://sr.wikipedia.org/wiki/Јенћепинг"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Helsingborg": {
   "en": "Helsingborg",
@@ -34253,7 +34732,58 @@
   "kod": "fi",
   "lat": 62.892,
   "lon": 27.677,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kuopion kaupungintalo",
+    "naziv_en": "Kuopio City Hall",
+    "osm": "way/51993377",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/kuopio-kuopion-kaupungintalo.webp",
+     "autor": "kallerna",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kuopio_Town_Hall_2.jpg"
+    }
+   },
+   {
+    "naziv": "Neulamäen näkötorni",
+    "naziv_en": "Neulamäki observation tower",
+    "osm": "node/1352498942",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Kuopion tori",
+    "naziv_en": "Kuopio Market Square",
+    "osm": "relation/12883873",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/kuopio-kuopion-tori.webp",
+     "autor": "Paju~commonswiki",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Muailman_napa_-_Kuopion_tori_ja_kaupungintalo_-_Multim%C3%A4ki_-_Kuopio.jpg"
+    }
+   },
+   {
+    "naziv": "Kuopion museo",
+    "naziv_en": "Kuopio museum",
+    "osm": "way/87295792",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Kuopion taidemuseo",
+    "naziv_en": "Kuopion taidemuseo",
+    "osm": "node/2162921391",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "J.V. Snellmanin kotimuseo",
+    "naziv_en": "J.V. Snellmanin kotimuseo",
+    "osm": "node/2292386324",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 86,
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
@@ -34266,7 +34796,8 @@
     "tekst": "Kuopio je grad u Finskoj, u istočnom delu države. Kuopio je upravno sedište okruga Severna Savonija, gde grad sa okruženjem čini istoimenu opštinu Kuopio. Kuopio je središte finskog pravoslavlja, pošto je tu sedište glavnog arhiepiskopa.",
     "izvor": "https://sr.wikipedia.org/wiki/Куопио"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Tampere": {
   "en": "Tampere",
@@ -34347,7 +34878,8 @@
     "tekst": "Kittilä is a municipality of Finland and a popular holiday resort. It is located in northern Finland north of the Arctic Circle within the Lapland region. Kittilä is famous for being the location of the lowest recorded temperature in Finnish history: −51.5 °C, measured in January 1999 in Pokka.",
     "izvor": "https://en.wikipedia.org/wiki/Kittilä"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Vasa": {
   "en": "Vaasa",
@@ -34355,7 +34887,38 @@
   "kod": "fi",
   "lat": 63.096,
   "lon": 21.616,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kuntsin modernin taiteen museo",
+    "naziv_en": "Kuntsi Museum of Modern Art",
+    "osm": "way/88206747",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Suomen Vapaudenpatsas",
+    "naziv_en": "Statue of Liberty",
+    "osm": "way/1270384253",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Pohjanmaan museo",
+    "naziv_en": "Ostrobothnian museum",
+    "osm": "way/717765186",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Vaasan Jaakkoo",
+    "naziv_en": "Vaasan Jaakkoo",
+    "osm": "node/4523030558",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Veera",
+    "naziv_en": "Veera",
+    "osm": "way/612279688",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
   "opis": {
@@ -34368,7 +34931,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Васа_(град)"
    }
   },
-  "visina": 7
+  "visina": 7,
+  "osm_provera": "2027-01-01"
  },
  "Jiveskile": {
   "en": "Jyväskylä",
@@ -37575,7 +38139,8 @@
     "tekst": "Strizivojna je naseljeno mesto i sedište opštine u središnjoj Slavoniji, Osječko-baranjska županija, Republika Hrvatska.",
     "izvor": "https://sr.wikipedia.org/wiki/Стризивојна"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Nin": {
   "en": "Nin",

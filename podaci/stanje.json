@@ -1,11 +1,10 @@
 {
- "osvezeno": "2026-12-31",
+ "osvezeno": "2027-01-01",
  "izvori": {
   "RunTrace": 12,
-  "Utrka.com": 26
+  "Utrka.com": 25
  },
  "upozorenja": [
-  "Broj prijavljenih trka koje čekaju tvoje odobrenje: 1. Otvori https://myrunningpeople.com/upravljanje/.",
   "Datum još nije potvrđen, a trka je blizu: Masfut trejl",
   "Datum još nije potvrđen, a trka je blizu: Maraton u Majamiju",
   "Datum još nije potvrđen, a trka je blizu: Maraton u Ostinu",
@@ -16,6 +15,7 @@
   "Datum još nije potvrđen, a trka je blizu: Polumaraton Magaluf, Majorka",
   "Datum još nije potvrđen, a trka je blizu: Polumaraton u Kateriniju",
   "Datum još nije potvrđen, a trka je blizu: Gubio trail",
+  "Datum još nije potvrđen, a trka je blizu: Motarone trail",
   "Datum još nije potvrđen, a trka je blizu: Polumaraton La Rošel",
   "Datum još nije potvrđen, a trka je blizu: Monpelje Run Festival",
   "Datum još nije potvrđen, a trka je blizu: Maraton u Albiju"

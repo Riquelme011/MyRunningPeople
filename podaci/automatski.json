@@ -190,6 +190,22 @@
   ]
  },
  {
+  "naziv": "LOVERUN",
+  "datum": "2027-02-21",
+  "vreme": "12:00",
+  "grad": "Beograd",
+  "drzava": "rs",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:bb53168a-91cf-4bd9-8e3a-7efed38e65bc",
+  "link": "https://runtrace.net/loverun2027/reg",
+  "distance": [
+   "5 km",
+   "10 km"
+  ],
+  "vrsta": "ulica",
+  "start": "Park prijateljstva Ušće ,večna vatra."
+ },
+ {
   "naziv": "Love Run Beograd 2027",
   "datum": "2027-02-21",
   "vreme": "12:00",
