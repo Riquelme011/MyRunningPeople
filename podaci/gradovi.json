@@ -17715,7 +17715,14 @@
   "kod": "kz",
   "lat": 42.34,
   "lon": 69.6,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Independence Monument",
+    "naziv_en": "Independence Monument",
+    "osm": "way/166874818",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "simkent.webp",
@@ -17737,7 +17744,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Шимкент"
    }
   },
-  "visina": 554
+  "visina": 554,
+  "osm_provera": "2027-01-01"
  },
  "Njukasl": {
   "en": "Newcastle",
@@ -17911,7 +17919,79 @@
   "kod": "be",
   "lat": 51.22,
   "lon": 4.4,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Plantin-Moretusmuseum",
+    "naziv_en": "Plantin-Moretus House-Workshops-Museum Complex",
+    "osm": "relation/3428464",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/antverpen-plantin-moretusmuseum.webp",
+     "autor": "Klaus Graf",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Plantin_antwerp_07.jpg"
+    }
+   },
+   {
+    "naziv": "Panamarenkohuis",
+    "naziv_en": "Panamarenko House",
+    "osm": "way/507365210",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Middelheimmuseum",
+    "naziv_en": "Middelheim Museum",
+    "osm": "way/960763124",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/antverpen-middelheimmuseum.webp",
+     "autor": "Jules Grandgagnage",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Middelheimpark.jpg"
+    }
+   },
+   {
+    "naziv": "Rubenshuis",
+    "naziv_en": "Rubenshuis",
+    "osm": "way/1411265135",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/antverpen-rubenshuis.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Rubenshaus.JPG"
+    }
+   },
+   {
+    "naziv": "Fort van Merksem",
+    "naziv_en": "Fort of Merksem",
+    "osm": "way/956146301",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/antverpen-fort-van-merksem.webp",
+     "autor": "Ziyalistix",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Fort_van_Merksem.jpg"
+    }
+   },
+   {
+    "naziv": "MoMu",
+    "naziv_en": "MoMu",
+    "osm": "node/1782364853",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/antverpen-momu.webp",
+     "autor": "Romaine",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:At_building_of_MoMu_Fashion_edit-a-thon_location.jpg"
+    }
+   }
+  ],
   "visina": 9,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -17933,7 +18013,8 @@
     "tekst": "Antverpen ili Anvers je opština u Belgiji u regionu Flandrija u pokrajini Antverpen. Nalazi se na obali reke Šelda,88 kilometara pre ušća u Severno more. Antverpen je glavni grad istoimene pokrajine.",
     "izvor": "https://sr.wikipedia.org/wiki/Антверпен"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Buenos Ajres": {
   "en": "Buenos Aires",
@@ -17941,7 +18022,58 @@
   "kod": "ar",
   "lat": -34.6,
   "lon": -58.38,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Congreso de la Nación Argentina",
+    "naziv_en": "National Congress of Argentina",
+    "osm": "relation/2468981",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Instituto Sanmartiniano",
+    "naziv_en": "San Martín National Institute",
+    "osm": "way/147938686",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Edificio Kavanagh",
+    "naziv_en": "Kavanagh Building",
+    "osm": "way/102440659",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/buenos-ajres-edificio-kavanagh.webp",
+     "autor": "Jrivell",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Edificio_Kavanagh_Buenos_Aires.JPG"
+    }
+   },
+   {
+    "naziv": "Biblioteca Nacional Mariano Moreno",
+    "naziv_en": "National Library Mariano Moreno",
+    "osm": "way/18514760",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Teatro Colón",
+    "naziv_en": "Teatro Colón",
+    "osm": "way/23633911",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/buenos-ajres-teatro-colon.webp",
+     "autor": "EEJCC",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires,_Argentina.jpg"
+    }
+   },
+   {
+    "naziv": "Museo Histórico Nacional",
+    "naziv_en": "National Historical Museum",
+    "osm": "way/122969767",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 37,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -17963,7 +18095,8 @@
     "tekst": "Buenos Ajres je glavni i najveći grad Argentine. Glavni je politički, ekonomski i kulturni centar zemlje. Druga najveća metropolitanska zona u Južnoj Americi nakon Sao Paula, smešten na južnoj obali La Plate, na jugozapadu kontinenta, grad Buenos Ajres nije deo, niti je glavni grad Provincije Buenos Ajres, već autonomni federalni distrikt.",
     "izvor": "https://sr.wikipedia.org/wiki/Буенос_Ајрес"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Porto": {
   "en": "Porto",
@@ -17971,7 +18104,58 @@
   "kod": "pt",
   "lat": 41.15,
   "lon": -8.61,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Livraria Lello & Irmão",
+    "naziv_en": "Lello & Irmao Bookstore",
+    "osm": "node/12514092225",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Sé do Porto",
+    "naziv_en": "Porto Cathedral",
+    "osm": "way/210461448",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/porto-se-do-porto.webp",
+     "autor": "Diego Delso",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Catedral_de_Oporto,_Portugal,_2012-05-09,_DD_13.JPG"
+    }
+   },
+   {
+    "naziv": "Torre dos Clérigos",
+    "naziv_en": "Clérigos Tower",
+    "osm": "way/247168260",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Palácio da Bolsa",
+    "naziv_en": "Palácio da Bolsa",
+    "osm": "node/2478836067",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/porto-palacio-da-bolsa.webp",
+     "autor": "Kent Wang",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Exterior_of_Pal%C3%A1cio_da_Bolsa_no_Porto_22.jpg"
+    }
+   },
+   {
+    "naziv": "Museu Futebol Clube do Porto",
+    "naziv_en": "FC Porto Museum",
+    "osm": "node/3145554676",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Centro Português de Fotografia",
+    "naziv_en": "Portuguese Photography Centre",
+    "osm": "node/4586091689",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 93,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -17993,7 +18177,8 @@
     "tekst": "Porto je drugi po veličini i značaju grad u Portugaliji, smešten u njenom severnom delu. Porto je takođe četvrto po veličini i značaju središte Iberijskog poluostrva, posle Madrida, Barselone i Lisabona. Grad je sedište istoimenog okruga Porto, gde čini jednu od opština. Porto predstavlja središte severozapadnog dela Iberijskog poluostrva. Grad je poznat i po vinu, koje nosi ime ovoga grada.",
     "izvor": "https://sr.wikipedia.org/wiki/Порто"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Udine": {
   "en": "Udine",
@@ -18001,7 +18186,44 @@
   "kod": "it",
   "lat": 46.06,
   "lon": 13.24,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Arco Bollani",
+    "naziv_en": "Bollani Arch",
+    "osm": "node/546613003",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Castello di Udine",
+    "naziv_en": "Castello di Udine",
+    "osm": "way/36132365",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Castello di Buttrio",
+    "naziv_en": "Castello di Buttrio",
+    "osm": "way/36194414",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Museo Diocesano e Gallerie del Tiepolo",
+    "naziv_en": "Museo Diocesano e Gallerie del Tiepolo",
+    "osm": "node/702463884",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Museo d'Arte Sacra del Duomo",
+    "naziv_en": "Museo d'Arte Sacra del Duomo",
+    "osm": "node/702463949",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Castello di Villalta",
+    "naziv_en": "Castello di Villalta",
+    "osm": "node/1027159580",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 106,
   "opis_provera": "2026-12-27",
   "opis": {
@@ -18028,7 +18250,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:UdineCastelloparteanteriore.jpg",
    "w": 1200,
    "h": 899
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Bangalor": {
   "en": "Bengaluru",
@@ -18622,7 +18845,65 @@
   "kod": "ie",
   "lat": 53.35,
   "lon": -6.26,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Dublin Castle",
+    "naziv_en": "Dublin Castle",
+    "osm": "way/350242806",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/dablin-dublin-castle.webp",
+     "autor": "J.-H. Janßen",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:The_Dubhlinn_Gardens_Dublin_Castle_01.JPG"
+    }
+   },
+   {
+    "naziv": "Ashtown Castle",
+    "naziv_en": "Ashtown Castle",
+    "osm": "way/48806678",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/dablin-ashtown-castle.webp",
+     "autor": "https://www.flickr.com/people/fwiffo/",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ashtown_Castle.jpg"
+    }
+   },
+   {
+    "naziv": "Book of Kells",
+    "naziv_en": "Book of Kells",
+    "osm": "node/429638456",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Christ Church Cathedral",
+    "naziv_en": "Christ Church Cathedral",
+    "osm": "way/27291101",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Saint Patrick's Cathedral",
+    "naziv_en": "Saint Patrick's Cathedral",
+    "osm": "way/43981182",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Spire of Dublin",
+    "naziv_en": "Spire of Dublin",
+    "osm": "way/96578181",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/dablin-spire-of-dublin.webp",
+     "autor": "User:Vmenkov",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:E4324-Spire-of-Dublin.jpg"
+    }
+   }
+  ],
   "visina": 10,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -18644,7 +18925,8 @@
     "tekst": "Dablin je glavni i najveći grad Republike Irske i najveći grad ostrva Irske. Dablin je istovremeno i samostalni gradski okrug u okviru države, ali je nekada bio u okviru istoimenog okruga Dablin. Dablin je privredno, kulturno i saobraćajno središte Republike Irske, a spada i u red gradova od svetskog značaja.",
     "izvor": "https://sr.wikipedia.org/wiki/Даблин"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Lozana": {
   "en": "Lausanne",
@@ -25208,7 +25490,14 @@
   "kod": "ro",
   "lat": 45.269,
   "lon": 27.957,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Orologiu",
+    "naziv_en": "Orologiu",
+    "osm": "way/209192293",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 16,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -25230,7 +25519,8 @@
     "tekst": "Braila grad je u Rumuniji. Ona se nalazi na istoku zemlje, u istorijskoj pokrajini Vlaška. Braila je upravno središte istoimenog okruga Braila. Galac i Braila, kao dva bliska rumunska velegrada, udaljena svega 15ak km, čine dvograđe, poznato kao Kantemir. Ova urbana zona je druga po veličini u državi, posle \"Velikog Bukurešta\".",
     "izvor": "https://sr.wikipedia.org/wiki/Браила"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Vladimiresku": {
   "en": "Vladimirescu",
@@ -28217,7 +28507,44 @@
   "kod": "de",
   "lat": 47.75,
   "lon": 11.738,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Rottachfall",
+    "naziv_en": "Rottachfall",
+    "osm": "node/408450468",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Burgruine Hohenwaldeck",
+    "naziv_en": "Burgruine Hohenwaldeck",
+    "osm": "node/602996723",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Museum Tegernseer Tal",
+    "naziv_en": "Museum Tegernseer Tal",
+    "osm": "node/768709828",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Leitnernase",
+    "naziv_en": "Leitnernase",
+    "osm": "node/1792103336",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Schloss Reichersbeuern",
+    "naziv_en": "Schloss Reichersbeuern",
+    "osm": "node/2126029007",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Heimatmuseum Schliersee",
+    "naziv_en": "Heimatmuseum Schliersee",
+    "osm": "node/2371617106",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 775,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -28239,7 +28566,8 @@
     "tekst": "Gmund am Tegernze opština je u njemačkoj saveznoj državi Bavarska. Jedno je od 17 opštinskih središta okruga Misbah. Posjeduje regionalnu šifru 9182116.",
     "izvor": "https://sr.wikipedia.org/wiki/Гмунд_ам_Тегернзе"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Hidenze": {
   "en": "Hiddensee",
@@ -34551,7 +34879,44 @@
   "kod": "fr",
   "lat": 47.658,
   "lon": -2.76,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "La Cohue",
+    "naziv_en": "La Cohue",
+    "osm": "node/3017195576",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Allée couverte dite de Coguer Neguinan (Palastre)",
+    "naziv_en": "Allée couverte dite de Coguer Neguinan (Palastre)",
+    "osm": "node/4905293398",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Manoir de Kérat",
+    "naziv_en": "Manoir de Kérat",
+    "osm": "node/4929463724",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Château-Gaillard",
+    "naziv_en": "Château-Gaillard",
+    "osm": "way/145189774",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Lavoirs de la Garenne",
+    "naziv_en": "Lavoirs de la Garenne",
+    "osm": "way/79937035",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Château de Rulliac",
+    "naziv_en": "Château de Rulliac",
+    "osm": "way/171624723",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
   "opis": {
@@ -34564,7 +34929,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Ван_(Француска)"
    }
   },
-  "visina": 17
+  "visina": 17,
+  "osm_provera": "2027-01-01"
  },
  "Ser": {
   "en": "Serres",
@@ -34684,7 +35050,51 @@
   "kod": "fi",
   "lat": 60.205,
   "lon": 24.656,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Gallen-Kallelan Museo",
+    "naziv_en": "Gallen-Kallela Museum",
+    "osm": "way/29421642",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Opiskelijakulttuurimuseo",
+    "naziv_en": "Museum of Student Life",
+    "osm": "node/25038585",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Malminkartanonhuippu",
+    "naziv_en": "Malminkartano Hill",
+    "osm": "node/245111465",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Espoon automuseo",
+    "naziv_en": "Espoo Car Museum",
+    "osm": "node/937522657",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Suomen kello- ja korumuseo Kruunu",
+    "naziv_en": "The Finnish Museum of Horology and Jewellery Kruunu",
+    "osm": "node/5688658544",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Alvar Aallon Ateljee",
+    "naziv_en": "Studio Aalto",
+    "osm": "way/27705480",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/espo-alvar-aallon-ateljee.webp",
+     "autor": "TTKK",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Aalto_studio.JPG"
+    }
+   }
+  ],
   "visina": 16,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -34706,7 +35116,8 @@
     "tekst": "Espo je grad u Finskoj u okrugu Nova Zemlja. Deo je šireg gradskog područja Helsinkija. Brojne organizacije imaju svoja sedišta ili istraživačke centre u Espou. Sedište Nokije, KONE, Fortuma je u Espou. Tehnološki univerzitet je takođe smešten u Espou.",
     "izvor": "https://sr.wikipedia.org/wiki/Еспо"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Kusamo": {
   "en": "Kuusamo",
@@ -35127,7 +35538,65 @@
   "kod": "fi",
   "lat": 62.242,
   "lon": 25.747,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Alvar Aalto -museo",
+    "naziv_en": "Alvar Aalto Museum",
+    "osm": "way/122120627",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/jiveskile-alvar-aalto-museo.webp",
+     "autor": "Alexignat",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Alvar_Aalto_museum_Jyv%C3%A4skyl%C3%A4.jpg"
+    }
+   },
+   {
+    "naziv": "Keski-Suomen museo",
+    "naziv_en": "Museum of Central Finland",
+    "osm": "way/153166503",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/jiveskile-keski-suomen-museo.webp",
+     "autor": "Tiia Monto",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Keski-Suomen_Museo.jpg"
+    }
+   },
+   {
+    "naziv": "Säynätsalon Kunnantalo",
+    "naziv_en": "Säynätsalo Town Hall",
+    "osm": "way/165019314",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/jiveskile-saynatsalon-kunnantalo.webp",
+     "autor": "Zache , edited by MenkinAlRire",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:SaynatsaloTownHall4-edit.jpg"
+    }
+   },
+   {
+    "naziv": "Keski-Suomen luontomuseo",
+    "naziv_en": "Keski-Suomen luontomuseo",
+    "osm": "node/2394285532",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Äijälänsalmen vanha silta",
+    "naziv_en": "Äijälänsalmen vanha silta",
+    "osm": "node/4809475726",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Taavettilan riihi",
+    "naziv_en": "Taavettilan riihi",
+    "osm": "way/126120871",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 66,
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
@@ -35140,7 +35609,8 @@
     "tekst": "Juvaskula je značajan grad u Finskoj, u središnjem delu države. Juvaskula je upravno sedište okruga Središnja Finska, gde grad sa okruženjem čini istoimenu opštinu Juvaskula Juvaskula nazivaju i „Finskom Atinom“, pošto je grad bio glavno središte „finskog narodnog preporoda“ u 19. veku i prvo mesto gde se visoko obrazovanje izvodilo na finskom jeziku.",
     "izvor": "https://sr.wikipedia.org/wiki/Јуваскула"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Sariselka": {
   "en": "Saariselkä",
@@ -39556,7 +40026,51 @@
   "kod": "pl",
   "lat": 50.13,
   "lon": 18.986,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Giszowiec",
+    "naziv_en": "Giszowiec",
+    "osm": "node/29574067",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/tihi-giszowiec.webp",
+     "autor": "Marek Mróz ; Christophorus ex Silesia ; Durski ; Klaumich49",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Giszowiec_collage.jpg"
+    }
+   },
+   {
+    "naziv": "Pałac myśliwski w Promnicach",
+    "naziv_en": "Pałac myśliwski w Promnicach",
+    "osm": "way/237695856",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Hałda Murcki",
+    "naziv_en": "Hałda Murcki",
+    "osm": "node/392270642",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Muzeum Tyskich Browarów Książęcych",
+    "naziv_en": "Muzeum Tyskich Browarów Książęcych",
+    "osm": "node/1571522102",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Pomnik Walki i Pracy (\"Żyrafa\")",
+    "naziv_en": "Pomnik Walki i Pracy (\"Żyrafa\")",
+    "osm": "node/1738722704",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Izba Śląska",
+    "naziv_en": "Izba Śląska",
+    "osm": "node/2119007467",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 257,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -39578,7 +40092,8 @@
     "tekst": "Tihi je grad u Poljskoj u Vojvodstvu Šleskom u Povjatu Tychy.",
     "izvor": "https://sr.wikipedia.org/wiki/Тихи"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Novi Targ": {
   "en": "Nowy Targ",
@@ -42562,7 +43077,58 @@
   "kod": "fr",
   "lat": 48.079,
   "lon": 7.358,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "La petite Venise",
+    "naziv_en": "Petite Venice",
+    "osm": "node/4322163862",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Statue de la Liberté",
+    "naziv_en": "Statue of Liberty",
+    "osm": "node/470199589",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Musée Unterlinden",
+    "naziv_en": "Unterlinden Museum",
+    "osm": "node/1265125753",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/kolmar-musee-unterlinden.webp",
+     "autor": "– Wladyslaw [Disk.] . Taxiarchos228",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27Unterlinden_Colmar.jpg"
+    }
+   },
+   {
+    "naziv": "Musée du Jouet",
+    "naziv_en": "Museum of toys",
+    "osm": "way/47584584",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Château du Hohlandsbourg",
+    "naziv_en": "Château du Hohlandsbourg",
+    "osm": "node/255456996",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/kolmar-chateau-du-hohlandsbourg.webp",
+     "autor": "Original uploader was Dsch67 at fr.wikipedia",
+     "licenca": "CC BY-SA 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Hohlandsbourg-2.jpg"
+    }
+   },
+   {
+    "naziv": "Table des Druides",
+    "naziv_en": "Table des Druides",
+    "osm": "node/3676144773",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 188,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -42584,7 +43150,8 @@
     "tekst": "Kolmar grad je u severoistočnoj Francuskoj u regionu Alzas, u departmanu Gornja Rajna. Kolmar se nalazi u relativno ravnom području gde se rečica Lauh uliva u reku Il, oko 20 kilometara zapadno od Rajne, na istočnim padinama Vogeza. To je približno sredokraća puta od Bazela do Strazbura. Grad je poznat po sunčanoj i sušnoj mikroklimi.",
     "izvor": "https://sr.wikipedia.org/wiki/Колмар"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Sen Žil Kroa de Vi": {
   "en": "Saint-Gilles-Croix-de-Vie",
@@ -43565,5 +44132,133 @@
   "visina": 503,
   "foto_provera": "2027-01-01",
   "opis_provera": "2027-01-01"
+ },
+ "Chiang Rai": {
+  "en": "Chiang Rai Province",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 19.759,
+  "lon": 99.6735,
+  "znamenitosti": [
+   {
+    "naziv": "Wat Rong Khun - White Temple",
+    "naziv_en": "Wat Rong Khun - White Temple",
+    "osm": "way/204897611",
+    "foto_provera": "2027-01-01"
+   }
+  ],
+  "osm_provera": "2027-01-01",
+  "visina": 447,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Chiang Rai is one of Thailand's seventy-six provinces that lies in upper northern Thailand and is Thailand's northernmost province. It is bordered by the Shan State of Myanmar to the north, Bokeo province of Laos to the east, Phayao to the south, Lampang to the southwest, and Chiang Mai to the west.",
+    "izvor": "https://en.wikipedia.org/wiki/Chiang_Rai_province"
+   }
+  }
+ },
+ "Mueang Phrae, Phrae": {
+  "en": "Phrae",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 18.1418,
+  "lon": 100.1426,
+  "znamenitosti": [
+   {
+    "naziv": "Phae Muang Phi Forest Park",
+    "naziv_en": "Phae Muang Phi Forest Park",
+    "osm": "relation/9637289",
+    "foto_provera": "2027-01-01"
+   }
+  ],
+  "osm_provera": "2027-01-01",
+  "visina": 161,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "mueang-phrae-phrae.webp",
+   "autor": "Anurak Sankhuean",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:3.%E0%B8%88%E0%B8%A7%E0%B8%99%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%81%E0%B8%9E%E0%B8%A3%E0%B9%88.JPG",
+   "w": 1200,
+   "h": 797
+  },
+  "opis_provera": "2027-01-01"
+ },
+ "Mueang Kamphaeng Phet": {
+  "en": "Nai Mueang Subdistrict",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 16.4717,
+  "lon": 99.5399,
+  "znamenitosti": [
+   {
+    "naziv": "Kamphaeng Phet National Museum",
+    "naziv_en": "Kamphaeng Phet National Museum",
+    "osm": "way/688176784",
+    "foto_provera": "2027-01-01"
+   }
+  ],
+  "osm_provera": "2027-01-01",
+  "visina": 76,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01"
+ },
+ "Kazablanka": {
+  "en": "Casablanca",
+  "drzava": "Maroko",
+  "kod": "ma",
+  "lat": 33.5945,
+  "lon": -7.62,
+  "znamenitosti": [],
+  "visina": 27,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "kazablanka.webp",
+   "autor": "Chah.salah",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Casa_finance_city_6_(cropped).jpg",
+   "w": 1200,
+   "h": 558
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Casablanca is the largest city in Morocco and the country's economic and business centre. The Port of Casablanca is one of the largest artificial ports in Africa, and the third-largest port in North Africa, after Tanger-Med and Port Said. Casablanca also hosts the primary naval base for the Royal Moroccan Navy.",
+    "izvor": "https://en.wikipedia.org/wiki/Casablanca"
+   },
+   "sr": {
+    "tekst": "Kazablanka je najveći grad u Maroku, koji se nalazi na obali Atlantskog okeana. To je najveći grad u regionu Magreba i osmi po veličini u arapskom svetu. Kazablanka je glavna luka Maroka i jedan od najvećih finansijskih centara u Africi. Kazablanka se smatra ekonomskim i poslovnim centrom Maroka, iako je nacionalna politička prestonica Rabat.",
+    "izvor": "https://sr.wikipedia.org/wiki/Казабланка"
+   }
+  }
+ },
+ "Mueang Nan, Nan": {
+  "en": "Mueang Nan District",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 18.865,
+  "lon": 100.6596,
+  "znamenitosti": [],
+  "visina": 283,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "mueang-nan-nan.webp",
+   "autor": "LannaPhoto",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Phumin_Temple13.jpg",
+   "w": 1200,
+   "h": 799
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Mueang Nan is the capital district of Nan province, northern Thailand.",
+    "izvor": "https://en.wikipedia.org/wiki/Mueang_Nan_district"
+   }
+  }
  }
 }

@@ -135,6 +135,24 @@
   ]
  },
  {
+  "naziv": "Amazing Chiang Rai Marathon 2027",
+  "datum": "2027-01-31",
+  "vreme": "03:30",
+  "grad": "Chiang Rai",
+  "drzava": "th",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:7a17bd1b-f439-44c6-9efc-94739c231d03",
+  "link": "https://www.regis.run/event/chiangraimarathon2027",
+  "distance": [
+   "5 km",
+   "10 km",
+   "21,1 km",
+   "42,2 km"
+  ],
+  "vrsta": "ulica",
+  "start": "Old Chiang Rai City Hall"
+ },
+ {
   "naziv": "Zagreb Winter Classic 5K & 10K",
   "datum": "2027-01-31",
   "izvor": "Utrka.com",
@@ -456,6 +474,24 @@
   "distance": []
  },
  {
+  "naziv": "Amazing Phrae Marathon 2027",
+  "datum": "2027-05-30",
+  "vreme": "03:00",
+  "grad": "Mueang Phrae, Phrae",
+  "drzava": "th",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:8ebcbf12-3840-4f8d-8ff2-71243a9195d1",
+  "link": "https://www.regis.run/event/phrae2027",
+  "distance": [
+   "5 km",
+   "10 km",
+   "21,1 km",
+   "42,2 km"
+  ],
+  "vrsta": "ulica",
+  "start": "Sam Wai Market"
+ },
+ {
   "naziv": "Kajbumščak trail 2027",
   "datum": "2027-06-05",
   "izvor": "Utrka.com",
@@ -520,6 +556,24 @@
   "grad": "Duga Resa",
   "vreme": "",
   "distance": []
+ },
+ {
+  "naziv": "Amazing Kamphaeng Phet Marathon 2027",
+  "datum": "2027-06-20",
+  "vreme": "03:30",
+  "grad": "Mueang Kamphaeng Phet",
+  "drzava": "th",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:5e8aaa34-9e77-45d4-8d9a-30dd9cfaa092",
+  "link": "https://www.regis.run/race/kpp2027/",
+  "distance": [
+   "5 km",
+   "10 km",
+   "21,1 km",
+   "42,2 km"
+  ],
+  "vrsta": "ulica",
+  "start": "Mueang Kamphaeng Phet District Office (Old Building)"
  },
  {
   "naziv": "ČK10 - Čakovečki noćni cener 2027",
@@ -622,6 +676,24 @@
   "distance": [
    "10 km"
   ]
+ },
+ {
+  "naziv": "Amazing Nan Marathon 2027",
+  "datum": "2027-12-05",
+  "vreme": "03:00",
+  "grad": "Mueang Nan, Nan",
+  "drzava": "th",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:7de77b38-f68f-4e4b-b756-856bdc8c6370",
+  "link": "https://www.regis.run/event/nanmarathon2027",
+  "distance": [
+   "5 km",
+   "10 km",
+   "21,1 km",
+   "42,2 km"
+  ],
+  "vrsta": "ulica",
+  "start": "Khuang Mueang Nan (Wat Phumin)"
  },
  {
   "naziv": "500 THAILAND THIRD EDITION",
