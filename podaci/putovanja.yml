@@ -5,9 +5,9 @@
 agencije:
 - agencija: Run Away Travels
   sajt: https://runawaytravels.rs/putovanja/
-  procitano: 2026-12-26
+  procitano: 2027-01-01
   putovanja:
-  - {trka: Alicante Half Marathon, grad: Alikante, od: 2027-02-20, do: 2027-02-23, dan_trke: 2027-02-21, distance: [10 km, "21,1 km"], paketi: {avion: 399, bez_prevoza: 239}, link: "https://runawaytravels.rs/trip/alicante-half-marathon/"}
+  - {trka: Alicante Half Marathon, grad: Alikante, od: 2027-02-20, do: 2027-02-23, dan_trke: 2027-02-21, distance: [10 km, "21,1 km"], paketi: {avion: 449, bez_prevoza: 239}, link: "https://runawaytravels.rs/trip/alicante-half-marathon/"}
   - {trka: Malta Marathon, grad: Malta, od: 2027-02-26, do: 2027-03-01, dan_trke: 2027-02-28, distance: [5 km, "21,1 km", "42,2 km"], paketi: {avion: 379, bez_prevoza: 199}, link: "https://runawaytravels.rs/trip/malta-maraton/"}
   - {trka: Lisbon Half Marathon, grad: Lisabon, od: 2027-03-04, do: 2027-03-09, dan_trke: 2027-03-07, distance: ["21,1 km"], paketi: {avion: 645, bez_prevoza: 349}, link: "https://runawaytravels.rs/trip/edp-lisbon-half-marathon/", rasprodato: true}
   - {trka: Warsaw Half Marathon, grad: Varšava, od: 2027-03-12, do: 2027-03-15, dan_trke: 2027-03-14, distance: ["21,1 km"], paketi: {avion: 549, bez_prevoza: 249}, link: "https://runawaytravels.rs/trip/varsava-polumaraton/"}
@@ -18,7 +18,7 @@ agencije:
   - {trka: Maratona do Rio, grad: Rio de Žaneiro, od: 2027-05-24, do: 2027-06-04, dan_trke: 2027-05-28, distance: [10 km, "21,1 km", "42,2 km"], paketi: {osnovni: 1740}, link: "https://runawaytravels.rs/trip/rio-maraton-2027/"}
 - agencija: Active Traveling
   sajt: https://marathon-travels.com/putovanja/programi/
-  procitano: 2026-12-26
+  procitano: 2027-01-01
   # Lisabon (5-8. mart) nije upisan jer na tu trku vodi i Run Away Travels.
   putovanja:
   - {trka: Berlin Half Marathon, grad: Berlin, od: 2027-04-02, do: 2027-04-05, dan_trke: 2027-04-04, distance: ["21,1 km"], paketi: {od: 430}, link: "https://marathon-travels.com/berlin21/", rasprodato: true}

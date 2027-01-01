@@ -37,3 +37,10 @@
 - {naziv: Maraton preko mosta Kazungula, trazi: Kazungula Bridge Marathon, grad: Kazungula, drzava: bw, datum: 2027-02-27}
 - {naziv: Maraton na Mauricijusu, trazi: Mauritius Marathon, grad: "", drzava: mu, datum: 2027-07-04}
 - {naziv: Ruvenzori maraton, trazi: Rwenzori Marathon Kasese, grad: Kasese, drzava: ug, datum: 2027-09-04}
+# Srbija i region, 1.1.2027: datum samo iz jednog kalendara
+- {naziv: "3. Donatorska trail trka Krug oko šume", grad: Pančevo, drzava: rs, datum: 2027-02-06, vrsta: trail}
+- {naziv: LoveRun Podgorica, grad: Podgorica, drzava: me, datum: 2027-02-07}
+- {naziv: Spile Mini Vertical, grad: Herceg Novi, drzava: me, datum: 2027-01-10, vrsta: trail}
+- {naziv: Krusi, grad: Podgorica, drzava: me, datum: 2027-01-24, vrsta: trail}
+- {naziv: Fundina, grad: Podgorica, drzava: me, datum: 2027-02-28, vrsta: trail}
+- {naziv: Titov Vrv Skyrace, grad: Popova Šapka, drzava: mk, datum: 2027-06-20, vrsta: trail}

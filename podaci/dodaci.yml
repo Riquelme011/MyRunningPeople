@@ -11,7 +11,7 @@
 stramilano-polumaraton-u-milanu-2027:
   cene: {valuta: "€", izvor: "https://www.stramilano.it/runs/stramilano-half-marathon-21-km/regulations/?lang=en", provereno: 2026-12-27, periodi: [{do: 2027-01-31, "21,1 km": 45}, {do: 2027-03-12, "21,1 km": 50}, {do: 2027-03-18, "21,1 km": 55}]}
 polumaraton-u-varsavi-2027:
-  cene: {valuta: "€", izvor: "https://polmaratonwarszawski.com/en/info-half-marathon/", provereno: 2026-12-27, periodi: [{do: 2026-12-31, "21,1 km": 68}, {do: 2027-01-31, "21,1 km": 80}, {do: 2027-03-13, "21,1 km": 105}]}
+  cene: {valuta: "€", izvor: "https://polmaratonwarszawski.com/en/info-half-marathon/", provereno: 2027-01-01, periodi: [{do: 2026-12-31, "21,1 km": 68}, {do: 2027-01-31, "21,1 km": 80}, {do: 2027-03-13, "21,1 km": 105}]}
   start: "Most Poniatowski, Varšava"
   vreme: "11:00"
 maraton-u-rigi-2027:
@@ -32,7 +32,7 @@ maraton-u-becu-2027:
   napomena: "Prijave za maraton i polumaraton zatvorene su u septembru 2026, jer su mesta popunjena. Trke na 5 i 10 km su u oktobru još bile otvorene."
   napomena_en: "Entry for the marathon and half marathon closed in September 2026 because they were full. The 5 km and 10 km were still open in October."
 maraton-u-bratislavi-2027:
-  cene: {valuta: "€", izvor: "https://bratislavamarathon.sk/en/event/bratislava-marathon/regulations", provereno: 2026-12-29, periodi: [
+  cene: {valuta: "€", izvor: "https://bratislavamarathon.sk/en/event/bratislava-marathon/regulations", provereno: 2027-01-01, periodi: [
     {do: 2026-12-31, "10 km": 20, "21,1 km": 50, "42,2 km": 55}, {do: 2027-02-28, "10 km": 24, "21,1 km": 55, "42,2 km": 60}, {do: 2027-04-02, "10 km": 28, "21,1 km": 60, "42,2 km": 65}]}
   napomena: "Trka na 10 km je u subotu 10. aprila u 16:00, a maraton i polumaraton u nedelju 11. aprila u 9:00. Cena zavisi od dana uplate, a ne od dana prijave."
   napomena_en: "The 10 km is on Saturday 10 April at 16:00. The marathon and half marathon are on Sunday 11 April at 9:00. The fee depends on the day you pay, not the day you register."
@@ -116,3 +116,11 @@ maraton-u-mancesteru-2027:
   rasprodato: ["42,2 km"]
   napomena: "Redovna mesta su popunjena. Ostao je mali broj mesta preko humanitarnih partnera."
   napomena_en: "Public places are full. A limited number of charity places remain."
+12-krusevacki-polumaraton-2027:
+  cene: {valuta: "RSD", izvor: "https://krusevackipolumaraton.rs/", provereno: 2027-01-01, periodi: [{do: 2027-01-31, "5 km": 3500, "10 km": 3500, "21,1 km": 3500}, {do: 2027-03-09, "5 km": 3900, "10 km": 3900, "21,1 km": 3900}]}
+34-novosadski-polumaraton-2027:
+  cene: {valuta: "RSD", izvor: "https://www.marathon.org.rs/polumaraton", provereno: 2027-01-01, periodi: [{do: 2027-01-20, "5 km": 3000, "10,5 km": 3000, "21,1 km": 3000}, {do: 2027-02-10, "5 km": 3500, "10,5 km": 3500, "21,1 km": 3500}, {do: 2027-02-28, "5 km": 4000, "10,5 km": 4000, "21,1 km": 4000}, {do: 2027-03-06, "5 km": 4500, "10,5 km": 4500, "21,1 km": 4500}]}
+  napomena: "Prijave i uplate traju do 6. marta 2027."
+  napomena_en: "Entry and payment close on 6 March 2027."
+polumaraton-u-bukurestu-2027:
+  cene: {valuta: "RON", izvor: "https://www.bucuresti21km.ro/en/taxe-inscriere/", provereno: 2027-01-01, periodi: [{do: 2027-02-28, "2,5 km": 90, "10 km": 175, "21,1 km": 200}, {do: 2027-05-02, "2,5 km": 110, "10 km": 250, "21,1 km": 300}]}

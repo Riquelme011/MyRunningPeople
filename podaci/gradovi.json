@@ -44260,5 +44260,149 @@
     "izvor": "https://en.wikipedia.org/wiki/Mueang_Nan_district"
    }
   }
+ },
+ "Bodgaja": {
+  "en": "Bodh Gaya",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 24.7,
+  "lon": 84.99,
+  "znamenitosti": []
+ },
+ "Durgapur": {
+  "en": "Durgapur",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 23.55,
+  "lon": 87.29,
+  "znamenitosti": []
+ },
+ "Kaosjung": {
+  "en": "Kaohsiung",
+  "drzava": "Tajvan",
+  "kod": "tw",
+  "lat": 22.62,
+  "lon": 120.31,
+  "znamenitosti": []
+ },
+ "Kinmen": {
+  "en": "Kinmen",
+  "drzava": "Tajvan",
+  "kod": "tw",
+  "lat": 24.43,
+  "lon": 118.32,
+  "znamenitosti": []
+ },
+ "Kitakjušu": {
+  "en": "Kitakyushu",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 33.88,
+  "lon": 130.88,
+  "znamenitosti": []
+ },
+ "Koks Bazar": {
+  "en": "Cox's Bazar",
+  "drzava": "Bangladeš",
+  "kod": "bd",
+  "lat": 21.44,
+  "lon": 91.98,
+  "znamenitosti": []
+ },
+ "Lumbini": {
+  "en": "Lumbini",
+  "drzava": "Nepal",
+  "kod": "np",
+  "lat": 27.48,
+  "lon": 83.28,
+  "znamenitosti": []
+ },
+ "Macujama": {
+  "en": "Matsuyama",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 33.84,
+  "lon": 132.77,
+  "znamenitosti": []
+ },
+ "Marugame": {
+  "en": "Marugame",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 34.29,
+  "lon": 133.8,
+  "znamenitosti": []
+ },
+ "Maui": {
+  "en": "Maui",
+  "drzava": "SAD",
+  "kod": "us",
+  "lat": 20.72,
+  "lon": -156.45,
+  "znamenitosti": []
+ },
+ "Nong Kaj": {
+  "en": "Nong Khai",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 17.88,
+  "lon": 102.74,
+  "znamenitosti": []
+ },
+ "Oita": {
+  "en": "Oita",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 33.24,
+  "lon": 131.61,
+  "znamenitosti": []
+ },
+ "Pokara": {
+  "en": "Pokhara",
+  "drzava": "Nepal",
+  "kod": "np",
+  "lat": 28.21,
+  "lon": 83.99,
+  "znamenitosti": []
+ },
+ "Tajnan": {
+  "en": "Tainan",
+  "drzava": "Tajvan",
+  "kod": "tw",
+  "lat": 22.99,
+  "lon": 120.21,
+  "znamenitosti": []
+ },
+ "Tokušima": {
+  "en": "Tokushima",
+  "drzava": "Japan",
+  "kod": "jp",
+  "lat": 34.07,
+  "lon": 134.55,
+  "znamenitosti": []
+ },
+ "Toreon": {
+  "en": "Torreón",
+  "drzava": "Meksiko",
+  "kod": "mx",
+  "lat": 25.54,
+  "lon": -103.42,
+  "znamenitosti": []
+ },
+ "Vadodara": {
+  "en": "Vadodara",
+  "drzava": "Indija",
+  "kod": "in",
+  "lat": 22.31,
+  "lon": 73.18,
+  "znamenitosti": []
+ },
+ "Čom Bung": {
+  "en": "Chom Bueng",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 13.62,
+  "lon": 99.59,
+  "znamenitosti": []
  }
 }
