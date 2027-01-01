@@ -353,3 +353,9 @@ def test_prijave_trka():
 def test_cist_naziv():
     c = osvezi.cist_naziv
     assert c("Trail 2027 (8–10 Jan; entries closed)") == "Trail 2027" and c("Trka (Novi Sad)") == "Trka (Novi Sad)"
+
+def test_wings_for_life():
+    s = sajt.napravi(date(2027, 1, 2))[1]
+    i = s["ideje/wings-for-life/"]
+    assert i.index("World Run Beograd") < i.index("World Run Zadar") and "Trči odakle hoćeš" in i and "Run from anywhere" in s["en/ideas/wings-for-life/"]
+    assert 'href="/ideje/wings-for-life/"' in s["trka/wings-for-life-world-run-beograd-2027/"]

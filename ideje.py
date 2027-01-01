@@ -25,6 +25,11 @@ IDEJE = [
   "Dođi u petak, a kući idi u ponedeljak. Grad obiđi posle trke, a dan pre toga čuvaj noge.",
   "Arrive on Friday and go home on Monday. See the city after the race, and save your legs the day before.",
   lambda t: ulica(t) and "polu" in t["duz"] and evropa(t)),
+ ("wings-for-life", "wings-for-life", "Wings for Life World Run: ceo svet kreće u isto vreme", "Wings for Life World Run: the whole world starts together",
+  "Nedelja, 9. maj 2027, u 13 h po našem vremenu. Nema cilja: pola sata posle starta kreće auto, i kad te stigne, tvoja trka je gotova. Ceo iznos prijava ide za istraživanje povreda kičmene moždine.",
+  "Sunday 9 May 2027, at 11:00 UTC. There is no finish line: a car sets off half an hour after the start, and when it catches you, your race is over. All entry fees go to spinal cord injury research.",
+  "Dobra je i za prvu trku. Ako prosečno trčiš 7:12 po kilometru, auto te stiže tek oko desetog kilometra, a za 15 km ti treba oko 6:07.",
+  "It works as a first race too. At an average of 7:12 per km the car catches you at around 10 km, and for 15 km you need about 6:07.", lambda t: t["slug"].startswith("wings-for-life")),
  ("prva-trka", "first-race", "Prva trka: 5 ili 10 km blizu kuće", "Your first race: 5 or 10 km close to home",
   "Za prvu trku ti ne treba avion. Ovo su kraće ulične trke u regionu, do 300 km od Beograda.",
   "You do not need a plane for your first race. These are shorter road races in the region, within 300 km of Belgrade.",
@@ -66,6 +71,15 @@ IDEJE = [
   "Do startnine se stiže žrebom, normom, humanitarnom prijavom ili preko agencije. Preko agencije obično platiš ceo put, ali startninu dobijaš uz njega.",
   "You get in by ballot, qualifying time, charity entry or through an agency. With an agency you usually pay for the whole trip, but the entry comes with it.", lambda t: t["grad"] in MAJORI and "maraton" in t["duz"]),
 ]
+WFL = "https://www.wingsforlifeworldrun.com/en/locations"
+# ideja -> delovi na kraju strane: (naslov, naslov na engleskom, tekst, tekst na engleskom); tekst je HTML koji pišemo samo mi
+DODATAK = {"wings-for-life": [
+ ("Nema je u tvom gradu? Trči odakle hoćeš", "Not in your city? Run from anywhere",
+  f'<p>Možeš iz svog kraja, sa mora ili sa službenog puta. Prijaviš se, skineš zvaničnu aplikaciju i kreneš u 13 h, kad i svi ostali. Auto je tada virtuelan: aplikacija ti govori koliko je daleko i kad te je stigao.</p><p><a class="dugme" href="{WFL}/app" target="_blank" rel="noopener">Prijavi se za trčanje preko aplikacije</a></p>',
+  f'<p>Run in your neighbourhood, by the sea or on a work trip. Sign up, install the official app and start at 11:00 UTC, together with everyone else. The car is then virtual: the app tells you how far away it is and when it has caught you.</p><p><a class="dugme" href="{WFL}/app" target="_blank" rel="noopener">Sign up for the App Run</a></p>'),
+ ("Gde još u regionu", "Elsewhere in the region",
+  f'<p>U manjim mestima ljudi trče zajedno, uz aplikaciju. Za 2027. su već objavljeni <a href="{WFL}/prelog" target="_blank" rel="noopener">Prelog</a> i <a href="{WFL}/krapina" target="_blank" rel="noopener">Krapina</a> u Hrvatskoj. Nova mesta se stalno dodaju, pa pogledaj <a href="{WFL}" target="_blank" rel="noopener">zvaničnu mapu</a>.</p>',
+  f'<p>In smaller places people run together with the app. For 2027, <a href="{WFL}/prelog" target="_blank" rel="noopener">Prelog</a> and <a href="{WFL}/krapina" target="_blank" rel="noopener">Krapina</a> in Croatia are already announced. More are added all the time, so check the <a href="{WFL}" target="_blank" rel="noopener">official map</a>.</p>')]}
 DVE = ("dve-trke-jedan-put", "two-races-one-trip", "Dve trke, jedan put", "Two races, one trip",
   "Uzmeš nedelju odmora i spojiš dva vikenda: istrčiš jednu trku, pređeš u drugi grad i istrčiš još jednu. Sajt sam traži parove koji se uklapaju.",
   "Take a week off and join two weekends: run one race, move to another city and run one more. The site finds the pairs that fit.",
@@ -90,10 +104,11 @@ def napravi(trke, danas, en=False, najvise=12):
     out = []; dalje = [t for t in trke if t["datum"] > danas + timedelta(3)]
     for s, se, n, ne, u, ue, sav, save, uslov in IDEJE:
         l = [t for t in dalje if uslov(t)]
+        if s == "wings-for-life": l.sort(key=lambda t: (t["km"] is None, t["km"] or 0))      # svi su istog dana, pa redom od najbližeg
         if len(l) < (2 if s == "svetski-majori" else 3): continue
-        out.append(dict(put=f"ideje/{s}/", put_en=f"en/ideas/{se}/", naslov=ne if en else n, uvod=ue if en else u, savet=save if en else sav, trke=l[:najvise], ukupno=len(l), parovi=None))
+        out.append(dict(put=f"ideje/{s}/", put_en=f"en/ideas/{se}/", naslov=ne if en else n, uvod=ue if en else u, savet=save if en else sav, trke=l[:najvise], ukupno=len(l), parovi=None, dodatak=[(y if en else x, v if en else z) for x, y, z, v in DODATAK.get(s, [])]))
     p = parovi(dalje, danas); s, se, n, ne, u, ue, sav, save = DVE
-    if len(p) >= 2: out.insert(2, dict(put=f"ideje/{s}/", put_en=f"en/ideas/{se}/", naslov=ne if en else n, uvod=ue if en else u, savet=save if en else sav, trke=[x["a"] for x in p], ukupno=len(p), parovi=p))
+    if len(p) >= 2: out.insert(2, dict(put=f"ideje/{s}/", put_en=f"en/ideas/{se}/", naslov=ne if en else n, uvod=ue if en else u, savet=save if en else sav, trke=[x["a"] for x in p], ukupno=len(p), parovi=p, dodatak=[]))
     zauzeto = set()
     for i in out:                                     # svaka ideja dobija drugu fotografiju
         t = next((t for t in i["trke"] if t["foto"] and t["grad"] not in zauzeto), None) or next((t for t in i["trke"] if t["foto"]), None)
