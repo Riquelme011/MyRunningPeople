@@ -44267,7 +44267,25 @@
   "kod": "in",
   "lat": 24.7,
   "lon": 84.99,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 123,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "bodgaja.webp",
+   "autor": "Amitabha Gupta",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Mahabodhi_temple_at_Bodhgaya_in_Bihar_21.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Bodh Gayā is a religious town and global heritage site of pilgrimage associated with the Mahabodhi Temple complex, situated in Gaya in the Indian state of Bihar. It is famous for being the place where Gautama Buddha is said to have attained enlightenment under what became known as the Bodhi Tree. Since antiquity, Bodh Gayā has remained the object of pilgrimage and veneration for Buddhists.",
+    "izvor": "https://en.wikipedia.org/wiki/Bodh_Gaya"
+   }
+  }
  },
  "Durgapur": {
   "en": "Durgapur",
@@ -44275,7 +44293,30 @@
   "kod": "in",
   "lat": 23.55,
   "lon": 87.29,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "osm_provera": "2027-01-01",
+  "visina": 95,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "durgapur.webp",
+   "autor": "PPriyanshu28",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:NIT_Durgapur_front_.jpg",
+   "w": 1080,
+   "h": 738
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Durgapur, is a major industrial hub and a planned urban agglomeration in the Indian state of West Bengal. It stands on the northern bank of the Damodar river and is located in Paschim Bardhaman district. Durgapur is a major centre for producing steel and manufacturing train wheels in India. Over the past few years, this city has also been developed as a hub for the IT industry in India.",
+    "izvor": "https://en.wikipedia.org/wiki/Durgapur"
+   },
+   "sr": {
+    "tekst": "Durgapur je grad u Indiji u državi Zapadni Bengal.",
+    "izvor": "https://sr.wikipedia.org/wiki/Дургапур"
+   }
+  }
  },
  "Kaosjung": {
   "en": "Kaohsiung",
@@ -44283,7 +44324,81 @@
   "kod": "tw",
   "lat": 22.62,
   "lon": 120.31,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Gushan",
+    "naziv_en": "Gushan",
+    "osm": "node/8057987302",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Kaohsiung Museum of History",
+    "naziv_en": "Kaohsiung Museum of History",
+    "osm": "way/203122000",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/kaosjung-kaohsiung-museum-of-history.webp",
+     "autor": "高偉格(othree)",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Museum_of_History_face_20101031.jpg"
+    }
+   },
+   {
+    "naziv": "Kaohsiung Lighthouse",
+    "naziv_en": "Kaohsiung Lighthouse",
+    "osm": "node/3250130923",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/kaosjung-kaohsiung-lighthouse.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%E6%97%97%E5%BE%8C%E7%87%88%E5%A1%94.JPG"
+    }
+   },
+   {
+    "naziv": "Liouhe Tourist Night Market",
+    "naziv_en": "Liouhe Tourist Night Market",
+    "osm": "way/93584687",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Cijin Beach",
+    "naziv_en": "Cijin Beach",
+    "osm": "way/145773967",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Neiwei Arts Center",
+    "naziv_en": "Neiwei Arts Center",
+    "osm": "way/1111577600",
+    "foto_provera": "2027-01-01"
+   }
+  ],
+  "osm_provera": "2027-01-01",
+  "visina": 11,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "kaosjung.webp",
+   "autor": "高偉格(othree)",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Museum_of_History_face_20101031.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Kaohsiung, officially Kaohsiung City, is a special municipality located in southern Taiwan. After merging with Kaohsiung County in 2010, the city extends from the coastal urban center across inland rural areas, and stretches into the mountainous Yushan Range, making it the largest city in Taiwan by area at 2,952 km2.",
+    "izvor": "https://en.wikipedia.org/wiki/Kaohsiung"
+   },
+   "sr": {
+    "tekst": "Gaosjung je grad i posebna opština na zapadnoj obali južnog Tajvana. Treći je najnaseljeniji grad na Tajvanu posle Sinbeja i Tajdžunga.",
+    "izvor": "https://sr.wikipedia.org/wiki/Гаосјунг"
+   }
+  }
  },
  "Kinmen": {
   "en": "Kinmen",
@@ -44291,7 +44406,98 @@
   "kod": "tw",
   "lat": 24.43,
   "lon": 118.32,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Guningtou Battle Museum",
+    "naziv_en": "Guningtou Battle Museum",
+    "osm": "way/151074070",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/kinmen-guningtou-battle-museum.webp",
+     "autor": "rheins",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E5%AE%81%E5%A4%B4%E6%88%98%E5%8F%B2%E9%A6%86_-_Guningtou_War_Museum_-_2014.05_-_panoramio.jpg"
+    }
+   },
+   {
+    "naziv": "Chiang Ching-kuo Memorial Hall",
+    "naziv_en": "Chiang Ching-kuo Memorial Hall",
+    "osm": "way/226981886",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/kinmen-chiang-ching-kuo-memorial-hall.webp",
+     "autor": "Devan Hsu",
+     "licenca": "CC BY-SA 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%E8%94%A3%E7%B6%93%E5%9C%8B%E5%85%88%E7%94%9F%E8%87%98%E5%83%8F.jpg"
+    }
+   },
+   {
+    "naziv": "Hujingtou Battle",
+    "naziv_en": "Hujingtou Battle",
+    "osm": "way/490460654",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Deyue Tower",
+    "naziv_en": "Deyue Tower",
+    "osm": "node/2357167458",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/kinmen-deyue-tower.webp",
+     "autor": "張雅倫",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%E5%89%8D%E6%B0%B4%E9%A0%AD%E9%BB%83%E8%BC%9D%E7%85%8C%E6%B4%8B%E6%A8%93%E5%8F%8A%E5%BE%97%E6%9C%88%E6%A8%93.jpg"
+    }
+   },
+   {
+    "naziv": "Wentai Pagoda",
+    "naziv_en": "Wentai Pagoda",
+    "osm": "node/2357167467",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/kinmen-wentai-pagoda.webp",
+     "autor": "寺人孟子",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%E6%96%87%E8%87%BA%E5%AF%B6%E5%A1%94(2).jpg"
+    }
+   },
+   {
+    "naziv": "Jhaishan Tunnel",
+    "naziv_en": "Jhaishan Tunnel",
+    "osm": "node/3055203895",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/kinmen-jhaishan-tunnel.webp",
+     "autor": "User: (WT-shared) Shoestring at wts wikivoyage",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Jhaishan_Tunnel,_Kinmen,_Taiwan.JPG"
+    }
+   }
+  ],
+  "osm_provera": "2027-01-01",
+  "visina": 11,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "kinmen.webp",
+   "autor": "rheins",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E5%AE%81%E5%A4%B4%E6%88%98%E5%8F%B2%E9%A6%86_-_Guningtou_War_Museum_-_2014.05_-_panoramio.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Kinmen, alternatively known as Quemoy, is a group of islands and a county of the Republic of China, only 10 km east from the city of Xiamen in Fujian, located at the southeastern coast of the People's Republic of China, from which they are separated by Xiamen Bay. Kinmen is also 187 km west from the closest shoreline of the island of Taiwan across the Taiwan Strait.",
+    "izvor": "https://en.wikipedia.org/wiki/Kinmen"
+   }
+  }
  },
  "Kitakjušu": {
   "en": "Kitakyushu",
@@ -44299,7 +44505,20 @@
   "kod": "jp",
   "lat": 33.88,
   "lon": 130.88,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 7,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Kitakyushu is a city in Fukuoka Prefecture, Japan. It is one of Japan's 20 designated cities, one of three on Kyushu, and is divided into seven wards. Sited at the northern tip of Kyushu, Kitakyushu was formed in 1963 from a merger of municipalities centered on the historic city of Kokura; its name means \"North Kyushu\".",
+    "izvor": "https://en.wikipedia.org/wiki/Kitakyushu"
+   },
+   "sr": {
+    "tekst": "Kitakjušu grad je u Japanu u prefekturi Fukuoka na severu ostrva Kjušu.",
+    "izvor": "https://sr.wikipedia.org/wiki/Китакјушу"
+   }
+  }
  },
  "Koks Bazar": {
   "en": "Cox's Bazar",
@@ -44307,7 +44526,26 @@
   "kod": "bd",
   "lat": 21.44,
   "lon": 91.98,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "osm_provera": "2027-01-01",
+  "visina": 14,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "koks-bazar.webp",
+   "autor": "Syedhasibulhasan",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:A_dusk_at_Cox%27s_Bazar_sea_beach.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Cox's Bazar is a city, fishing port, tourism centre, and the headquarters of the Cox's Bazar District and Cox's Bazar Sadar Upazila in south-eastern Bangladesh. Cox's Bazar Beach is a major tourist attraction.",
+    "izvor": "https://en.wikipedia.org/wiki/Cox's_Bazar"
+   }
+  }
  },
  "Lumbini": {
   "en": "Lumbini",
@@ -44315,7 +44553,19 @@
   "kod": "np",
   "lat": 27.48,
   "lon": 83.28,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 97,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "lumbini.webp",
+   "autor": "Bibek Raj Pandeya",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:BRP_Lumbini_Mayadevi_temple.jpg",
+   "w": 1200,
+   "h": 628
+  },
+  "opis_provera": "2027-01-01"
  },
  "Macujama": {
   "en": "Matsuyama",
@@ -44323,7 +44573,74 @@
   "kod": "jp",
   "lat": 33.84,
   "lon": 132.77,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Matsuyama Castle",
+    "naziv_en": "Matsuyama Castle",
+    "osm": "node/611661255",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Clouds Above the Hill Museum",
+    "naziv_en": "Clouds Above the Hill Museum",
+    "osm": "way/216404934",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Shiki Memorial Museum",
+    "naziv_en": "Shiki Memorial Museum",
+    "osm": "node/1423739411",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Yuzuji-jo Museum",
+    "naziv_en": "Yuzuji-jo Museum",
+    "osm": "node/1423740447",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Yuzuki  Castle",
+    "naziv_en": "Yuzuki  Castle",
+    "osm": "node/2460130038",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/macujama-yuzuki-castle.webp",
+     "autor": "Reggaeman",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Yuzukijo_11.JPG"
+    }
+   },
+   {
+    "naziv": "Museum of Art, Ehime",
+    "naziv_en": "Museum of Art, Ehime",
+    "osm": "way/204405280",
+    "foto_provera": "2027-01-01"
+   }
+  ],
+  "osm_provera": "2027-01-01",
+  "visina": 34,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "macujama.webp",
+   "autor": "Jyo81 (ja:User)",
+   "licenca": "CC BY 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Shiki_Memorial_Museum(Matsuyama_City).JPG",
+   "w": 1200,
+   "h": 900
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Matsuyama is the capital city of Ehime Prefecture, on the island of Shikoku, in Japan and is also Shikoku's largest city. The total area of the city is 429.35 square kilometres.",
+    "izvor": "https://en.wikipedia.org/wiki/Matsuyama"
+   },
+   "sr": {
+    "tekst": "Macujama grad je u Japanu u prefekturi Ehime.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мацујама"
+   }
+  }
  },
  "Marugame": {
   "en": "Marugame",
@@ -44331,7 +44648,29 @@
   "kod": "jp",
   "lat": 34.29,
   "lon": 133.8,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 8,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "marugame.webp",
+   "autor": "Suicasmo",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:View_from_Marugame_Castle_20170121-2.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Marugame is a city located in Kagawa Prefecture, Japan. The total area of the city is 111.79 square kilometres.",
+    "izvor": "https://en.wikipedia.org/wiki/Marugame"
+   },
+   "sr": {
+    "tekst": "Marugame grad je u Japanu u prefekturi Kagava.",
+    "izvor": "https://sr.wikipedia.org/wiki/Маругаме"
+   }
+  }
  },
  "Maui": {
   "en": "Maui",
@@ -44339,7 +44678,30 @@
   "kod": "us",
   "lat": 20.72,
   "lon": -156.45,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "osm_provera": "2027-01-01",
+  "visina": 0,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "maui.webp",
+   "autor": "Wikimedia Commons",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Maui_Landsat_Photo.jpg",
+   "w": 741,
+   "h": 584
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Maui is the second-largest island in the Hawaiian archipelago, at 727.2 square miles. It is the 17th-largest in the United States. Maui is one of Maui County's four sizable islands, along with Molokaʻi, Lānaʻi, and Kahoʻolawe. It is Maui's commercial and financial hub.",
+    "izvor": "https://en.wikipedia.org/wiki/Maui"
+   },
+   "sr": {
+    "tekst": "Maui je drugo najveće havajsko ostrvo sa površinom od 1.883 km² i 17. najveće ostrvo SAD. Maui je deo američke države Havaji i najveće od četiri ostrva u okrugu Maui, veće od Molokaja i Lanaja i nenaseljenog Kaholavea.",
+    "izvor": "https://sr.wikipedia.org/wiki/Мауи"
+   }
+  }
  },
  "Nong Kaj": {
   "en": "Nong Khai",
@@ -44347,7 +44709,25 @@
   "kod": "th",
   "lat": 17.88,
   "lon": 102.74,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 167,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "nong-kaj.webp",
+   "autor": "No machine-readable author provided. Oatz assumed (based on copyright ",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Nong_Khai_Old_City_Hall.jpg",
+   "w": 640,
+   "h": 480
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Nong Khai is a city in northeast Thailand. It is the capital of Nong Khai province. Nong Khai city is located in Mueang Nong Khai district. Nong Khai lies on the Mekong River, near the site of the First Thai–Lao Friendship Bridge, spanning the river to Laos. The bridge, a major tourist attraction, was largely funded as a gift to the Lao government from the Australian government.",
+    "izvor": "https://en.wikipedia.org/wiki/Nong_Khai"
+   }
+  }
  },
  "Oita": {
   "en": "Oita",
@@ -44355,7 +44735,10 @@
   "kod": "jp",
   "lat": 33.24,
   "lon": 131.61,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 8,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01"
  },
  "Pokara": {
   "en": "Pokhara",
@@ -44363,7 +44746,25 @@
   "kod": "np",
   "lat": 28.21,
   "lon": 83.99,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 840,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "pokara.webp",
+   "autor": "Utsab Raj Giri",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Pokhara_Valley.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Pokhara is a metropolitan city located in central Nepal, which serves as the capital of Gandaki Province. Pokhara is located 200 kilometres west of the capital, Kathmandu, on the shore of Phewa Lake, and sits at an average elevation of approximately 822 m above sea level.",
+    "izvor": "https://en.wikipedia.org/wiki/Pokhara"
+   }
+  }
  },
  "Tajnan": {
   "en": "Tainan",
@@ -44371,7 +44772,77 @@
   "kod": "tw",
   "lat": 22.99,
   "lon": 120.21,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "National Museum of Taiwan History",
+    "naziv_en": "National Museum of Taiwan History",
+    "osm": "way/306827116",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/tajnan-national-museum-of-taiwan-history.webp",
+     "autor": "Pbdragonwang",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8F%B2%E5%8D%9A%E6%B9%96%E7%95%94%E5%9C%96%E6%9B%B8%E9%A4%A8.jpg"
+    }
+   },
+   {
+    "naziv": "Fort Zeelandia",
+    "naziv_en": "Fort Zeelandia",
+    "osm": "way/1248733360",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "National Museum of Taiwan Literature",
+    "naziv_en": "National Museum of Taiwan Literature",
+    "osm": "way/161025892",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/tajnan-national-museum-of-taiwan-literature.webp",
+     "autor": "S5A-0043",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:(TWN-Tainan_City)_National_Museum_of_Taiwan_Literature_2026-12-05.jpg"
+    }
+   },
+   {
+    "naziv": "National Museum of Modern Art Tainan",
+    "naziv_en": "National Museum of Modern Art Tainan",
+    "osm": "relation/9272690",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Linmoniang Park",
+    "naziv_en": "Linmoniang Park",
+    "osm": "relation/6384299",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Fort Zeelandia Museum",
+    "naziv_en": "Fort Zeelandia Museum",
+    "osm": "way/302596155",
+    "foto_provera": "2027-01-01"
+   }
+  ],
+  "osm_provera": "2027-01-01",
+  "visina": 24,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "tajnan.webp",
+   "autor": "Mersh",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Downtown_Tainan(2012)_(cropped).jpg",
+   "w": 1024,
+   "h": 682
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Tainan, officially Tainan City, is a special municipality in southern Taiwan, facing the Taiwan Strait on its western coast.",
+    "izvor": "https://en.wikipedia.org/wiki/Tainan"
+   }
+  }
  },
  "Tokušima": {
   "en": "Tokushima",
@@ -44379,7 +44850,29 @@
   "kod": "jp",
   "lat": 34.07,
   "lon": 134.55,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 5,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "tokusima.webp",
+   "autor": "Suicasmo",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Naruto_whirlpools_20170609-2.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Tokushima Prefecture is a prefecture of Japan located on the island of Shikoku. Tokushima Prefecture borders Kagawa Prefecture to the north, Ehime Prefecture to the west, and Kōchi Prefecture to the southwest. Tokushima is the capital and largest city of Tokushima Prefecture, with other major cities including Anan, Naruto, and Yoshinogawa.",
+    "izvor": "https://en.wikipedia.org/wiki/Tokushima_Prefecture"
+   },
+   "sr": {
+    "tekst": "Tokušima je prefektura u Japanu koja se nalazi na ostrvu Šikoku. Glavni grad je Tokušima.",
+    "izvor": "https://sr.wikipedia.org/wiki/Префектура_Токушима"
+   }
+  }
  },
  "Toreon": {
   "en": "Torreón",
@@ -44387,7 +44880,20 @@
   "kod": "mx",
   "lat": 25.54,
   "lon": -103.42,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 1124,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Torreón is a city and seat of Torreón Municipality in the Mexican state of Coahuila. Torreón is part of the Comarca Lagunera metropolitan area. It borders the cites of Gómez Palacio and Lerdo to the west. The area was originally a center for ranching. With irrigation, the city became an important center for farming and the processing of cotton.",
+    "izvor": "https://en.wikipedia.org/wiki/Torreón"
+   },
+   "sr": {
+    "tekst": "Toreon je grad u Meksiku u saveznoj državi Koavila.",
+    "izvor": "https://sr.wikipedia.org/wiki/Тореон"
+   }
+  }
  },
  "Vadodara": {
   "en": "Vadodara",
@@ -44395,7 +44901,29 @@
   "kod": "in",
   "lat": 22.31,
   "lon": 73.18,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 37,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "vadodara.webp",
+   "autor": "Sharadsy",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:LakshmiVilas_Palace.jpg",
+   "w": 1200,
+   "h": 587
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Vadodara, also known as Baroda, is a city on the banks of the Vishwamitri River in the Indian state of Gujarat. It serves as the administrative headquarters of the Vadodara district. The city is named for its abundance of banyan trees. Vadodara is also locally referred to as the Sanskrutik Nagari and Kala Nagari of India.",
+    "izvor": "https://en.wikipedia.org/wiki/Vadodara"
+   },
+   "sr": {
+    "tekst": "Vadodara ili Baroda je grad u indijskoj državi Gudžarat.",
+    "izvor": "https://sr.wikipedia.org/wiki/Вадодара"
+   }
+  }
  },
  "Čom Bung": {
   "en": "Chom Bueng",
@@ -44403,6 +44931,109 @@
   "kod": "th",
   "lat": 13.62,
   "lon": 99.59,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Khao Bin Cave",
+    "naziv_en": "Khao Bin Cave",
+    "osm": "node/2619511120",
+    "foto_provera": "2027-01-01"
+   }
+  ],
+  "osm_provera": "2027-01-01",
+  "visina": 84,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01"
+ },
+ "Blagaj": {
+  "en": "Blagaj",
+  "drzava": "Bosna i Hercegovina",
+  "kod": "ba",
+  "lat": 44.0353,
+  "lon": 17.1587,
+  "znamenitosti": [],
+  "visina": 1128,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01"
+ },
+ "Lukavac": {
+  "en": "Lukavac",
+  "drzava": "Bosna i Hercegovina",
+  "kod": "ba",
+  "lat": 44.5344,
+  "lon": 18.5325,
+  "znamenitosti": [],
+  "visina": 188,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "lukavac.webp",
+   "autor": "Ademmir",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Trg_Bremena._-_panoramio.jpg",
+   "w": 1200,
+   "h": 676
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Lukavac is a city located in the Tuzla Canton of the Federation of Bosnia and Herzegovina, an entity of Bosnia and Herzegovina.",
+    "izvor": "https://en.wikipedia.org/wiki/Lukavac"
+   },
+   "sr": {
+    "tekst": "Lukavac je gradsko naselje i sjedište istoimene opštine u srednjem toku rijeke Spreče.",
+    "izvor": "https://sr.wikipedia.org/wiki/Лукавац"
+   }
+  }
+ },
+ "Bugojno": {
+  "en": "Bugojno",
+  "drzava": "Bosna i Hercegovina",
+  "kod": "ba",
+  "lat": 44.0559,
+  "lon": 17.4509,
+  "znamenitosti": [],
+  "visina": 564,
+  "foto_provera": "2027-01-01",
+  "foto": {
+   "fajl": "bugojno.webp",
+   "autor": "United States Air Force Combat Camera Imagery by Senior Airman Justin ",
+   "licenca": "Public domain",
+   "licenca_url": "",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Bugojno-panorama-grada_(1996).jpg",
+   "w": 1128,
+   "h": 900
+  },
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Bugojno is a town and municipality in the Central Bosnia Canton of the Federation of Bosnia and Herzegovina, an entity of Bosnia and Herzegovina. It is situated on the river Vrbas, 130 km to the northwest of Sarajevo. To the west towards Kupres is a region called Koprivnica. This enormous forest was once one of President Tito's favorite hunting spots.",
+    "izvor": "https://en.wikipedia.org/wiki/Bugojno"
+   },
+   "sr": {
+    "tekst": "Bugojno je gradsko naselje i sjedište istoimene opštine u središnjem dijelu Federacije Bosne i Hercegovine, BiH, na putu sa sjeveroistoka ka jugozapadu i Jadranskom moru.",
+    "izvor": "https://sr.wikipedia.org/wiki/Бугојно"
+   }
+  }
+ },
+ "Hadžići": {
+  "en": "Hadžići",
+  "drzava": "Bosna i Hercegovina",
+  "kod": "ba",
+  "lat": 43.8223,
+  "lon": 18.2031,
+  "znamenitosti": [],
+  "visina": 565,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01",
+  "opis": {
+   "en": {
+    "tekst": "Hadžići is a town and municipality located in Sarajevo Canton of the Federation of Bosnia and Herzegovina, an entity of Bosnia and Herzegovina. It is located south west of the city of Sarajevo, on the small Zujevina mountain river under the Bjelašnica mountain.",
+    "izvor": "https://en.wikipedia.org/wiki/Hadžići"
+   },
+   "sr": {
+    "tekst": "Hadžići su gradsko naselje i sjedište istoimene opštine u kantonu Sarajevo.",
+    "izvor": "https://sr.wikipedia.org/wiki/Хаџићи"
+   }
+  }
  }
 }
