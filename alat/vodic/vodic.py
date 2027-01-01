@@ -12,7 +12,8 @@ import json
 G=json.load(open(R+'podaci/gradovi.json')); KRED=[]
 def grad(f):
     fo=next((x['foto'] for x in G.values() if (x.get('foto') or {}).get('fajl')==f),{}); a='korisnik Sunrise, Vikipedija' if 'krusevac' in f else fo.get('autor',''); KRED.append((next(t[1] for t in T if t[0]==f),a,'javno vlasništvo' if 'krusevac' in f else fo.get('licenca',''),fo.get('izvor','')))
-    return sl(R+'podaci/slike/'+f)
+    if f=='kopaonik-leto.webp': KRED[-1]=('Kopaonik','DjordjeMarkovic','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Brda_Kopaonika.jpg')
+    return sl(R+('alat/vodic/' if f=='kopaonik-leto.webp' else 'podaci/slike/')+f)
 S='https://myrunningpeople.com/'
 T=[
 ('malta.webp','Malta','28. februar','bio','Trčao 2023.','5, 21 i 42 km',
@@ -55,6 +56,11 @@ T=[
   'Kad sam već na severu, nedelju dana ranije trčim i u Helsinkiju. Moj veliki cilj je trka u svakoj evropskoj zemlji, a ovde su dve odjednom.'],
  'Sever nije jeftin. Smeštaj uzmi čim se prijaviš, i to onaj koji može da se otkaže.',
  'Helsinki 11 do 18 °C, Tromse 7 do 14 °C','Tromse: Arktička katedrala, žičara Fjellheisen. Helsinki: tvrđava Suomenlina','startnine i dužine proveri na sajtovima trka','trka/midnight-sun-maraton-2027/'),
+('kopaonik-leto.webp','Kopaonik','31. jul','bio','Trčao 2019. i 2026.','7, 16 i 24 km, trail',
+ ['Prvi put sam ga trčao 2019, kad smo se nas par iz firme organizovali da obiđemo što više zanimljivih trka. Bio mi je među najgotivnijima te godine, pa sam se 2026. vratio.',
+  'Krajem jula je u gradu pakao, a ovde je dvadesetak stepeni. Trči se kroz šumu i preko planine, a start je u Dolini sportova.'],
+ 'Za prvi trail uzmi 7 km, a 16 km ako ovde dolaziš drugi put. I obavezno produži vikend, da istražiš planinu. Na dan trke nema prijave.',
+ '8 do 21 °C','Semeteško jezero, vodopad Jelovarnik, Metođe','startninu proveri na sajtu trke','trka/trail-trka-kopaonik-2027/'),
 ('kopenhagen.webp','Kopenhagen','19. septembar','bio','Trčao 2024, za SuperHalf','21 km',
  ['Prvi put sam trebao da ga trčim 2023. Mesec dana sam ubeđivao drugare da idu sa mnom. Onda me je zvao brat: zakazao je svadbu. Isti dan.',
   'Moje prvo pitanje je bilo može li to da se pomeri. Nije moglo. Drugari su već sve platili i otišli bez mene, a Kopenhagen me je sačekao za neki drugi septembar.'],
@@ -103,8 +109,10 @@ st('txt','''<h2>Kako ja biram trku</h2><ol class="prav">
 <li><b>Ne juri vreme.</b> Ako hoćeš rekord, trči kući. Ovde gledaj gde si.</li></ol>''')
 red=''.join(f'<tr><td>{d}</td><td><b>{n}</b></td><td><i class="{k}">{"bio sam" if k=="bio" else "idem 2027"}</i></td></tr>' for f,n,d,k,*_ in T)
 st('txt',f'<h2>Moja godina na jednoj strani</h2><table class="god">{red}</table><p class="sit">Datumi, cene i ponude agencija provereni su krajem decembra 2026. Pre nego što platiš, pogledaj sajt trke. Sve na jednom mestu: <a href="{S}">myrunningpeople.com</a></p>')
+ISTI={'Kruševac':'Varšava','Varšava':'Kruševac'}      # isti vikend, dva izbora: dele broj
 for i,(f,n,d,k,o,du,tx,sav,vr,ob,ce,l) in enumerate(T,1):
-    st('trka',f'''<div class="fs" style="background-image:url({grad(f)})"><span class="br">{i}</span><i class="{k}">{o}</i></div><div class="tt"><p class="dat">{d}</p><h2>{n}</h2>{"".join(f"<p>{x}</p>" for x in tx)}<div class="sav"><b>Moj savet</b>{sav}</div><dl><div><dt>Dužine</dt><dd>{du}</dd></div><div><dt>Vreme</dt><dd>{vr}</dd></div><div><dt>Obiđi</dt><dd>{ob}</dd></div><div><dt>Koliko košta</dt><dd>{ce}</dd></div></dl><p class="lnk"><a href="{S}{l}">Prijava, put i smeštaj na sajtu</a></p></div>''')
+    i-=i>2
+    st('trka',f'''<div class="fs" style="background-image:url({grad(f)})"><span class="br">{i}</span><i class="{k}">{o}</i></div><div class="tt"><p class="dat">{d}{", isti vikend kao "+ISTI[n] if n in ISTI else ""}</p><h2>{n}</h2>{"".join(f"<p>{x}</p>" for x in tx)}<div class="sav"><b>Moj savet</b>{sav}</div><dl><div><dt>Dužine</dt><dd>{du}</dd></div><div><dt>Vreme</dt><dd>{vr}</dd></div><div><dt>Obiđi</dt><dd>{ob}</dd></div><div><dt>Koliko košta</dt><dd>{ce}</dd></div></dl><p class="lnk"><a href="{S}{l}">Prijava, put i smeštaj na sajtu</a></p></div>''')
 st('txt sf','<div class="fg n" style="background-image:url('+sl(W+'lez.jpg',(0,780,1932,1537),1300)+')"></div>'+'''<h2>Greške koje sam već napravio, da ne moraš ti</h2><ul class="gr">
 <li><b>Nisam proverio porodični kalendar.</b> Trka i bratova svadba istog dana.</li>
 <li><b>Merio sam kofere dan pred put.</b> Oba su bila veća od dozvoljenog, pa smo sve prepakovali u torbu i ranac.</li>
@@ -122,7 +130,7 @@ st('txt zut sf','<div class="fg n" style="background-image:url('+sl(W+'lug.jpg',
 <p class="kon"><a href="https://www.instagram.com/myrunningpeople">Instagram: @myrunningpeople</a><br><a href="https://www.tiktok.com/@ristamajpipl">TikTok: @ristamajpipl</a><br><a href="https://www.strava.com/clubs/myrunningpeople">Strava klub My Running People</a></p>
 <p>Sve trke su na <a href="https://myrunningpeople.com">myrunningpeople.com</a>, a priču o 40 trka u jednoj godini čitaj na <a href="https://myrunningpeople.com/40-za-40/">myrunningpeople.com/40-za-40</a>.</p><p class="potpis">Vidimo se na startu. Rista</p>''')
 kr=''.join(f'<li>{a}: {b}, {c}</li>' for a,b,c,_ in KRED)
-st('txt','<h2>O ovom vodiču</h2><p>Tekst: Rista MajPipl. Izdaje: My Running People, prvo izdanje, decembar 2026. Vodič je besplatan. Slobodno ga pošalji drugaru.</p><p>Temperature su proseci za taj deo godine u poslednjih deset godina (NASA POWER), osim za Maltu. Cene agencija su ponude Run Away Travels.</p><h3>Fotografije gradova</h3><ul class="kred">'+kr+'</ul><p class="sit">Fotografije su sa Wikimedia Commons i isečene su za ovaj format. Fotografije na kojima je Rista su iz njegove arhive.</p>')
+st('txt','<h2>O ovom vodiču</h2><p>Tekst: Rista MajPipl. Izdaje: My Running People, prvo izdanje, januar 2027. Vodič je besplatan. Slobodno ga pošalji drugaru.</p><p>Ako ti je pomogao, časti me kafom: <a href="https://ko-fi.com/myrunningpeople">ko-fi.com/myrunningpeople</a></p><p>Temperature su proseci za taj deo godine u poslednjih deset godina (NASA POWER), osim za Maltu. Cene agencija su ponude Run Away Travels.</p><h3>Fotografije gradova</h3><ul class="kred">'+kr+'</ul><p class="sit">Fotografije su sa Wikimedia Commons i isečene su za ovaj format. Fotografije na kojima je Rista su iz njegove arhive.</p>')
 C=css+'''@page{size:148mm 210mm;margin:0}*{box-sizing:border-box;margin:0}body{font:400 12.4pt/1.5 Barlow;color:#221512}a{color:inherit}
 .s{width:148mm;height:210mm;page-break-after:always;position:relative;overflow:hidden;background:#fff}h1,h2,h3{font-family:"Barlow Condensed";font-weight:700;line-height:1.04}h2{font-size:29pt;margin-bottom:5mm}h3{font-size:17pt;margin:6mm 0 3mm}
 .txt{padding:16mm 14mm}.txt p{margin-bottom:3.4mm}.v{font:700 17pt/1.2 "Barlow Condensed"}.potpis{font:700 19pt "Barlow Condensed";margin-top:6mm}.sit{font-size:10pt;color:#6b5c56}
