@@ -108,3 +108,11 @@ akha-trail-2027:
   naziv: "500 Thailand Third Edition"
   napomena: "Traje od 12. do 19. decembra. Prijave se otvaraju 27. januara."
   napomena_en: "Runs from 12 to 19 December. Entries open on 27 January."
+maraton-u-majamiju-2027:
+  rasprodato: ["21,1 km", "42,2 km"]
+  napomena: "Redovne prijave su popunjene."
+  napomena_en: "General entry is sold out."
+maraton-u-mancesteru-2027:
+  rasprodato: ["42,2 km"]
+  napomena: "Redovna mesta su popunjena. Ostao je mali broj mesta preko humanitarnih partnera."
+  napomena_en: "Public places are full. A limited number of charity places remain."

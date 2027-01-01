@@ -32,3 +32,8 @@
 - {naziv: Generali Night Run, grad: Budimpešta, drzava: hu, datum: 2027-08-28}
 - {naziv: Maraton u Pečuju, grad: Pečuj, drzava: hu, datum: 2027-05-08}
 - {naziv: Parenzana maraton, grad: Portorož, drzava: si, datum: 2027-03-14}
+# Afrika, 1.1.2027: datum samo iz jednog pregleda trka
+- {naziv: Senegal maraton, trazi: Senegal Marathon Saly, grad: Sali, drzava: sn, datum: 2027-01-24}
+- {naziv: Maraton preko mosta Kazungula, trazi: Kazungula Bridge Marathon, grad: Kazungula, drzava: bw, datum: 2027-02-27}
+- {naziv: Maraton na Mauricijusu, trazi: Mauritius Marathon, grad: "", drzava: mu, datum: 2027-07-04}
+- {naziv: Ruvenzori maraton, trazi: Rwenzori Marathon Kasese, grad: Kasese, drzava: ug, datum: 2027-09-04}
