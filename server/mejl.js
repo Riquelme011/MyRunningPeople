@@ -75,6 +75,7 @@ export async function posalji(env, sada = new Date()) {
 // Četvrtkom u 18 h po Beogradu, i leti i zimi: Cloudflare zna samo za UTC, pa se javlja u oba moguća sata. Ostalim danima samo usklađuje spisak.
 export async function raspored(env, kad) {
   if (!env.RESEND_KLJUC || !env.LJUDI) return;
+  if (new Date(kad).getUTCHours() === 11) return javiTrke(env);      // u podne: organizatorima čije su trke jutros izašle
   const d = new Date(kad), cet = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Belgrade', weekday: 'short' }).format(d) === 'Thu';
   if (cet && d.getUTCHours() >= 16) return +beograd(d).hour === 18 ? posalji(env, d) : undefined;
   try { await uskladi(env); } catch (e) { console.error('resend usklađivanje', e.message); }
@@ -111,4 +112,28 @@ export async function javiAutoru(env, p, sada = new Date()) {
   const dugme = (h, t) => `<p><a href="${h}" style="display:inline-block;padding:13px 20px;background:#ffd91a;color:#221512;font-weight:bold;text-decoration:none;border-radius:6px">${t}</a></p>`;
   const html = `<div style="font:17px/1.5 Arial,sans-serif;color:#221512;max-width:560px"><p>Zdravo,</p><p>tvoja priča „${e(p.naslov)}“ je na sajtu. Hvala ti, nekome će baš ona pomoći da se odluči za trku.</p>${dugme(l, 'Otvori svoju priču')}<p>Podeli je sa ekipom, ili stavi na Story sliku koju smo napravili za tebe:</p>${dugme(`https://myrunningpeople.com/slike/story/prica-${s}.jpg`, 'Slika za Story')}<p>Ako nas označiš, @myrunningpeople, delimo i mi tvoj Story.</p><p>Ako želiš nešto da izmeniš ili da priču skinemo, samo odgovori na ovaj mejl.</p><p>Rista, My Running People</p></div>`;
   try { await resend(env, 'POST', '/emails', { from: OD, reply_to: ODGOVOR, to: [p.mejl], subject: 'Tvoja priča je na sajtu', html, scheduled_at: kad.toISOString() }); return true; } catch (x) { console.error('mejl autoru', x.message); return false; }
+}
+
+// Onome ko je prijavio trku, jednom. Adresa čeka najviše 7 dana: poruka ide tek kad se trka pojavi u prijave-trka.json, dakle kad njena strana stvarno postoji.
+export async function zakaziTrku(env, t) {
+  if (!env.RESEND_KLJUC) return false;
+  await env.LJUDI.put('jt:' + t.id, JSON.stringify(t), { expirationTtl: 7 * 86400 }); return true;
+}
+export function mejlTrka(t, slug) {
+  const en = t.jezik === 'en', e = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`), n = e(t.naziv), l = `${SAJT}/${en ? 'en/race' : 'trka'}/${slug}/`;
+  const dugme = (h, x) => `<p><a href="${h}" style="display:inline-block;padding:13px 20px;background:#ffd91a;color:#221512;font-weight:bold;text-decoration:none;border-radius:6px">${x}</a></p>`;
+  const telo = en
+    ? `<p>Hi,</p><p>${n} is now in our calendar. Thank you for sending it.</p>${dugme(l, 'Open the race page')}<p>Feel free to share the page with your runners. It has everything for the trip: entry, places to stay, transport and things to see.</p><p>If something needs fixing, such as the date, distances or link, just reply to this email.</p>`
+    : `<p>Zdravo,</p><p>trka „${n}“ je u našem kalendaru. Hvala na prijavi.</p>${dugme(l, 'Otvori stranu trke')}<p>Slobodno je podeli sa trkačima. Na njoj je sve za put: prijava, smeštaj, prevoz i šta da se obiđe. Napravili smo i sliku za Story:</p>${dugme(`${SAJT}/slike/story/${slug}.jpg`, 'Slika za Story')}<p>Ako nas označiš, @myrunningpeople, delimo i mi tvoj Story.</p><p>Ako treba nešto da se ispravi, datum, dužine ili link, samo odgovori na ovaj mejl.</p>`;
+  return { subject: en ? 'Your race is on My Running People' : 'Tvoja trka je na sajtu', html: `<div style="font:17px/1.5 Arial,sans-serif;color:#221512;max-width:560px">${telo}<p>Rista, My Running People</p></div>` };
+}
+export async function javiTrke(env) {
+  const k = (await env.LJUDI.list({ prefix: 'jt:' })).keys.slice(0, NAJVISE); if (!k.length) return 0;
+  const r = await env.ASSETS.fetch(new Request(SAJT + '/prijave-trka.json')); if (!r.ok) return 0;
+  const strane = await r.json(); let n = 0;
+  for (const { name } of k) {
+    const t = await env.LJUDI.get(name, 'json'), slug = t && strane[t.id]; if (!slug) continue;
+    try { await resend(env, 'POST', '/emails', { from: OD, reply_to: ODGOVOR, to: [t.mejl], ...mejlTrka(t, slug) }); await env.LJUDI.delete(name); n++; } catch (x) { console.error('mejl organizatoru', x.message); }
+  }
+  return n;
 }

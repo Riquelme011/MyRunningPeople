@@ -344,3 +344,8 @@ def test_destinacije():
     for p, pocetna, dugme in (("destinacije/", "", "/destinacije/"), ("en/destinations/", "en/", "/en/destinations/")):
         assert s[p].count('class="kartica"') > 300 and f'href="{dugme}"' in s[pocetna]
     assert "Koloseum" in s["destinacije/"] and "Colosseum" in s["en/destinations/"]
+
+def test_prijave_trka():
+    a = [t for t in sajt.js("podaci/automatski.json") if t["izvor"] == "Prijava organizatora" and t["datum"] >= "2027-01-02"]
+    t = [i for x in sajt.ucitaj_trke(date(2027, 1, 2)) for i in x.get("prijave", [])]
+    assert all(x["id"] in t for x in a)              # svaka prijavljena trka zna svoju stranu, pa organizator dobija ispravan link

@@ -1,5 +1,6 @@
 // Trke koje prijave organizatori. Čekaju u KV skladištu dok ih vlasnik ne odobri na /upravljanje/.
 import { J, isti, telo, previse, sredi, brana } from './prijava.js';
+import { zakaziTrku } from './mejl.js';
 export const DRZAVE = ('rs hr si ba me mk al at bg ch cz de es fr gb gr hu it pl pt ro sk tr ' +      // isti spisak kao u sajt.py i drzave.py
   'us ca mx pa cr jm cw aw ky cu br ar cl pe co ec py ve au nz za ma tn eg et ke tz rw bw zw mg ng jp kr cn hk tw th vn kh la my id sg ph in np lk bd mv ae qa sa om jo lb kw mo il kz uz tj dk no se fi is ie nl be ee lv lt mt am cy md ru fo').split(' ');
 const NAJVISE = 200, DAN = 864e5;
@@ -47,7 +48,7 @@ export async function novaTrka(request, env) {
   const o = procitajTrku(x); if (o.greska) return J(o, 400);
   const mejl = sredi(x.mejl).slice(0, 160); if (mejl && !/^\S+@\S+\.\S+$/.test(mejl)) return J({ greska: 'mejl' }, 400);
   if ((await env.LJUDI.list({ prefix: 't:', limit: NAJVISE })).keys.length >= NAJVISE) return J({ greska: 'puno' }, 503);
-  await env.LJUDI.put('t:' + crypto.randomUUID(), JSON.stringify({ ...o, mejl }), { metadata: { s: 'ceka' }, ...istice(o.datum) });
+  await env.LJUDI.put('t:' + crypto.randomUUID(), JSON.stringify({ ...o, mejl, jezik: x.jezik === 'en' ? 'en' : 'sr' }), { metadata: { s: 'ceka' }, ...istice(o.datum) });
   return J({ ok: true });
 }
 
@@ -55,7 +56,7 @@ export async function novaTrka(request, env) {
 export async function odobrene(env) {
   if (!env.LJUDI) return J({ greska: 'nije-podeseno' }, 503);
   const { trke, ceka } = await sve(env, 'da');
-  return J({ trke: trke.map(({ mejl, odobreno, ...t }) => t), ceka });
+  return J({ trke: trke.map(({ mejl, jezik, odobreno, ...t }) => t), ceka });
 }
 
 export async function trkeUprava(request, env) {
@@ -67,12 +68,13 @@ export async function trkeUprava(request, env) {
     await env.LJUDI.put('t:' + id, JSON.stringify(o), { metadata: { s: 'da' }, ...istice(o.datum) }); return J({ ok: true, trka: { ...o, id, odobreno: true } });
   }
   if (!/^[0-9a-f-]{36}$/.test(x.id)) return J({ greska: 'telo' }, 400);
-  if (request.method === 'DELETE') { await env.LJUDI.delete('t:' + x.id); return J({ ok: true }); }
+  if (request.method === 'DELETE') { await env.LJUDI.delete('t:' + x.id); await env.LJUDI.delete('jt:' + x.id); return J({ ok: true }); }
   if (request.method === 'POST') {
     const pre = await env.LJUDI.get('t:' + x.id, 'json'); if (!pre) return J({ greska: 'nema' }, 404);
     const o = procitajTrku({ ...x, za: pre.za }, Date.now(), !!pre.licno); if (o.greska) return J(o, 400);
     await env.LJUDI.put('t:' + x.id, JSON.stringify(o), { metadata: { s: 'da' }, ...istice(o.datum) });     // mejl se ovde briše
-    return J({ ok: true, trka: o });
+    const javljeno = x.javi === true && !pre.licno && !!pre.mejl && await zakaziTrku(env, { id: x.id, naziv: o.naziv, mejl: pre.mejl, jezik: pre.jezik });      // vlasnikove trke nemaju kome da jave
+    return J({ ok: true, trka: o, javljeno });
   }
   return J({ greska: 'metod' }, 405);
 }

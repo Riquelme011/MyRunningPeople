@@ -67,10 +67,11 @@ def ucitaj_trke(danas, prosle=None):
     for a in [a for a in auto if a.get("za")]:      # vlasnik je na /upravljanje/ upisao datum za trku koja ga čeka
         r = next((t for t in trke if t["naziv"] == a["za"] and t.get("potvrdjeno") is False and abs((t["datum"] - a["datum"]).days) < 200), None)
         o = next((o for o in yml("podaci/ocekuju-se.yml") if o["naziv"] == a["za"]), {})
-        if r: r.update({k: a[k] for k in ("vreme", "start", "distance", "link") if a.get(k)}, datum=a["datum"], kraj=a["datum"] + (d(r.get("kraj", r["datum"])) - r["datum"]), potvrdjeno=True); auto.remove(a)
+        if r: r.update({k: a[k] for k in ("vreme", "start", "distance", "link") if a.get(k)}, datum=a["datum"], kraj=a["datum"] + (d(r.get("kraj", r["datum"])) - r["datum"]), potvrdjeno=True); r.setdefault("prijave", []).append(a.get("id") or ""); auto.remove(a)
         elif o.get("naziv_en") and a["naziv"] == o["naziv"]: a["naziv_en"] = o["naziv_en"]
     for a in sorted(auto, key=lambda a: a["izvor"] == "Prijava organizatora"):      # prijavljena trka ustupa mesto istoj iz drugog izvora
         r = next((t for t in trke if (t.get("id") is None or a["izvor"] == "Prijava organizatora") and ista(t, a)), None)
+        (r or a).setdefault("prijave", []).append(a.get("id") or "")
         if r: r.setdefault("vreme", a.get("vreme")); r.setdefault("izvor", a["izvor"]); continue
         trke.append(a)
     gradovi, zauzeto, out, dopune = js("podaci/gradovi.json"), set(), [], js("podaci/dopune.json"); dodaci = yml("podaci/dodaci.yml") or {}
@@ -689,6 +690,8 @@ def napravi(danas=None, pregled=None):
             kartice.napravi(t, dist / "slike" / ("race" if en else "trka") / f"{t['slug']}.jpg")
             if not en: kartice.napravi(t, dist / "slike/story" / f"{t['slug']}.jpg", True)
     (dist / "sve-trke.json").write_text(json.dumps([dict(slug=t["slug"], ime=t["naziv"], mesto=t["grad"], datum=str(t["datum"]), duzine=" / ".join(x.replace(" km", "") for x in t["distance"]), vreme=t.get("vreme") or "", start=t.get("start") or "", link=t.get("link") or "") for t in sve_trke], ensure_ascii=False), "utf-8")
+    # koja prijava sa sajta je koja strana: server/mejl.js tek tada javlja organizatoru da je trka objavljena
+    (dist / "prijave-trka.json").write_text(json.dumps({i[8:]: t["slug"] for t in sve_trke for i in t.get("prijave", []) if i.startswith("prijava:")}), "utf-8")
     (dist / "cekamo.json").write_text(json.dumps(cekamo_json(sve_trke, danas, jos), ensure_ascii=False), "utf-8")
     (dist / "price-trke.json").write_text(json.dumps([dict(k=k, n=r["naziv"], e=r.get("naziv_en") or "", g=r["grad"], h=gradovi.get(r["grad"], {}).get("en") or r["grad"], d=r.get("datum") or "") for k, r in reg.items()], ensure_ascii=False, separators=(",", ":")), "utf-8")      # za obrazac „Napiši priču“
     (dist / "kalendar.ics").write_text(ics(sve_trke, cfg["adresa"]), "utf-8", newline="")

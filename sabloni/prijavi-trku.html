@@ -8,5 +8,5 @@
 <label class="ceo">{{ _('Link za prijavu ili sajt trke') }}<input name="link" type="url" required maxlength="300" placeholder="https://"></label>
 <label>{{ _('Mesto starta, ako se zna') }}<input name="start" maxlength="100"></label><label>{{ _('Tvoj mejl, ako želiš') }}<input name="mejl" type="email" autocomplete="email" maxlength="160"></label>
 <label class="medeno" aria-hidden="true">Website<input name="sajt" tabindex="-1" autocomplete="off"></label>
-<p class="tiho ceo">{{ _('Mejl vidi samo vlasnik sajta, ako treba nešto da te pita. Brišemo ga kad obradimo prijavu.') }} <a href="{{ u('privatnost/') }}">{{ _('Kako čuvamo podatke') }}</a></p>
+<p class="tiho ceo">{{ _('Mejl vidi samo vlasnik sajta. Javimo ti jednom kad je trka na sajtu, ili ako treba nešto da te pitamo, pa ga brišemo.') }} <a href="{{ u('privatnost/') }}">{{ _('Kako čuvamo podatke') }}</a></p>
 <button class="dugme">{{ _('Pošalji trku') }}</button><p class="poruka" role="status"></p></form><p class="tiho">{{ _('Svaku trku pregledamo pre objave. Kad je odobrimo, u kalendaru je sledećeg jutra.') }}</p></section><script src="/alati.js" defer></script>{% endblock %}

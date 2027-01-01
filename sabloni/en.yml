@@ -293,7 +293,7 @@ Fotografije gradova su sa Wikimedia Commons, smanjene za prikaz. Ilustracije su 
 "Link za prijavu ili sajt trke": "Entry link or race website"
 "Mesto starta, ako se zna": "Start venue, if known"
 "Tvoj mejl, ako želiš": "Your email, if you like"
-"Mejl vidi samo vlasnik sajta, ako treba nešto da te pita. Brišemo ga kad obradimo prijavu.": "Only the site owner sees your email, in case we have a question. We delete it once the submission is handled."
+"Mejl vidi samo vlasnik sajta. Javimo ti jednom kad je trka na sajtu, ili ako treba nešto da te pitamo, pa ga brišemo.": "Only the site owner sees your email. We write once when the race is on the site, or if we have a question, and then delete it."
 "Pošalji trku": "Send race"
 "Svaku trku pregledamo pre objave. Kad je odobrimo, u kalendaru je sledećeg jutra.": "We check every race before publishing. Once approved, it is in the calendar the next morning."
 "Kojim tempom do ciljnog vremena, i gde treba da budeš na svakih 5 km.": "The pace for your goal time, and where you should be every 5 km."
@@ -303,7 +303,7 @@ Fotografije gradova su sa Wikimedia Commons, smanjene za prikaz. Ilustracije su 
 "Izračunaj za %s": "Work it out for %s"
 "Novu trku prijavi ovde.": "Submit a new race here."
 "Prijava trke": "Submitting a race"
-"Podatke o trci objavljujemo u kalendaru. Mejl nije obavezan, vidi ga samo vlasnik sajta i briše se kad obradimo prijavu, a najkasnije tri dana posle trke.": "Race details are published in the calendar. Email is optional, only the site owner sees it, and it is deleted once we handle the submission, at the latest three days after the race."
+"Podatke o trci objavljujemo u kalendaru. Mejl nije obavezan i vidi ga samo vlasnik sajta. Na njega ti jednom javimo da je trka objavljena, preko servisa Resend, pa ga brišemo. Ako trku ne objavimo, brišemo ga najkasnije tri dana posle njenog datuma.": "Race details are published in the calendar. Email is optional and only the site owner sees it. We use it once, through the Resend service, to tell you the race is published, and then delete it. If we do not publish the race, we delete it at the latest three days after its date."
 "Donosimo i lična iskustva i trudimo se da prenesemo što više informacija, da ti izbor trke bude lakši.": "We also share personal experiences and try to pass on as much information as we can, so choosing a race is easier for you."
 "Alati": "Tools"
 "Napiši priču": "Write a story"
@@ -742,3 +742,4 @@ Autor svake fotografije piše na strani tog grada.: The author of each photo is 
 "A možda ipak istrčiš nešto?": "Or maybe run something after all?"
 "Svako od ovih mesta ima bar jednu trku. Vodi društvo: jedni trče, drugi obilaze grad.": "Every one of these places has at least one race. Bring company: some run, others explore the city."
 Otvori kalendar: Open the calendar
+"Mejl vidi samo vlasnik sajta, ako treba nešto da te pita. Brišemo ga kad obradimo prijavu.": "Only the site owner sees your email, in case we have a question. We delete it once the submission is handled."

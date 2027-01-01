@@ -136,7 +136,7 @@ Na strani svake trke postoji obrazac „Dopuni podatke“. Ono što ljudi pošal
 
 ## Prijavljene trke
 
-Organizatori šalju trke na `/prijavi-trku/`. Čekaju te na `/upravljanje/`, ispod iste lozinke kao spisak za mejl. Tu ispraviš šta treba i klikneš **Odobri** ili **Obriši**. Odobrena trka ulazi u kalendar sledeće noći, a kad je obrišeš, sledeće noći i nestaje. Kad neka trka čeka, stiže poruka „Sajt traži pažnju“.
+Organizatori šalju trke na `/prijavi-trku/`. Čekaju te na `/upravljanje/`, ispod iste lozinke kao spisak za mejl. Tu ispraviš šta treba i klikneš **Odobri** ili **Obriši**. Ako je trku poslao neko drugi i ostavio mejl, uz nju stoji kvačica „Javi na mejl“: poruka sa linkom i slikom za Story ide u podne, tek kad strana trke izađe. Trke koje sam dodaš nemaju tu kvačicu. Odobrena trka ulazi u kalendar sledeće noći, a kad je obrišeš, sledeće noći i nestaje. Kad neka trka čeka, stiže poruka „Sajt traži pažnju“.
 
 ## Putovanja (Run Away Travels i Active Traveling)
 
