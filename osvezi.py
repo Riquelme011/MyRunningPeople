@@ -152,11 +152,15 @@ def osvezi_izvor(naziv, fn, trke, danas):
 DRZAVE = {"rs": "Srbija", "hr": "Hrvatska", "si": "Slovenija", "ba": "Bosna i Hercegovina", "me": "Crna Gora", "mk": "Severna Makedonija"}
 STRANE = {"al": "Albanija", "at": "Austrija", "bg": "Bugarska", "ch": "Švajcarska", "cz": "Češka", "de": "Nemačka", "es": "Španija", "fr": "Francuska", "gb": "Velika Britanija", "gr": "Grčka",
     "hu": "Mađarska", "it": "Italija", "pl": "Poljska", "pt": "Portugal", "ro": "Rumunija", "sk": "Slovačka", "tr": "Turska"} | drzave.IMENA
+def cist_naziv(s):
+    """Iz naziva skida zagradu sa datumom ili stanjem prijava: „X 2027 (8–10 Jan; entries closed)“ postaje „X 2027“."""
+    n = re.sub(r"\s*\((?=[^)]*(?:\d|entr|regist|prijav|closed|open))[^)]*\)", "", s, flags=re.I).strip()
+    return n if len(n) >= 4 else s
 def prijavljene(x, gradovi):
     """Trke koje su prijavili organizatori, a vlasnik ih je odobrio na /upravljanje/."""
     f = lambda k: f"{k:g} km".replace(".", ","); po = {goli(g): g for g in gradovi}; out = []
     for t in x["trke"]:
-        out.append(dict(naziv=t["naziv"], datum=str(date.fromisoformat(t["datum"])), vreme=t.get("vreme") or "", grad=po.get(goli(t["grad"]), t["grad"]), drzava=t["drzava"], izvor="Prijava organizatora",
+        out.append(dict(naziv=cist_naziv(t["naziv"]), datum=str(date.fromisoformat(t["datum"])), vreme=t.get("vreme") or "", grad=po.get(goli(t["grad"]), t["grad"]), drzava=t["drzava"], izvor="Prijava organizatora",
                         id="prijava:" + t["id"], link=t["link"] if re.match(r"https?://", t["link"]) else "", distance=[f(k) for k in t["duzine"]], vrsta=t["vrsta"], start=t.get("start") or "", **({"za": t["za"]} if t.get("za") else {})))
     return out
 goli = lambda s: unicodedata.normalize("NFKD", s.lower().replace("đ", "dj")).encode("ascii", "ignore").decode().strip()

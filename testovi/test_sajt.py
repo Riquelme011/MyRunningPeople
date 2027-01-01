@@ -349,3 +349,7 @@ def test_prijave_trka():
     a = [t for t in sajt.js("podaci/automatski.json") if t["izvor"] == "Prijava organizatora" and t["datum"] >= "2027-01-02"]
     t = [i for x in sajt.ucitaj_trke(date(2027, 1, 2)) for i in x.get("prijave", [])]
     assert all(x["id"] in t for x in a)              # svaka prijavljena trka zna svoju stranu, pa organizator dobija ispravan link
+
+def test_cist_naziv():
+    c = osvezi.cist_naziv
+    assert c("Trail 2027 (8–10 Jan; entries closed)") == "Trail 2027" and c("Trka (Novi Sad)") == "Trka (Novi Sad)"
