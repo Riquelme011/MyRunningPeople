@@ -1,6 +1,30 @@
 {
  "vesti": [
   {
+   "naslov": "There From Here: An Essay by Ben Dhiman",
+   "link": "https://www.irunfar.com/there-from-here-an-essay-by-ben-dhiman",
+   "datum": "2027-01-01",
+   "izvor": "iRunFar",
+   "tema": "price",
+   "opis": ""
+  },
+  {
+   "naslov": "Does High-Carb Fueling Work for Women?",
+   "link": "https://marathonhandbook.com/does-high-carb-fueling-work-for-women/",
+   "datum": "2027-01-01",
+   "izvor": "Marathon Handbook",
+   "tema": "ishrana",
+   "opis": "How much carbohydrate should you aim to consume during a marathon? For years, 60–90 grams per hour has been the familiar answer. Now, 120 grams per…"
+  },
+  {
+   "naslov": "Hetherington and Purves win as HogmanHOWAY 5km almost doubles in size",
+   "link": "https://athleticsweekly.com/news/hetherington-and-purves-win-as-hogmanhoway-5km-almost-doubles-in-size-1040014744/",
+   "datum": "2027-01-01",
+   "izvor": "Athletics Weekly",
+   "tema": "price",
+   "opis": "More than 2500 runners see out 2026 in Newcastle as the route takes in Northumberland Street. Ellis Hetherington and Rhian"
+  },
+  {
    "naslov": "Dom Layfield''s In-Depth adidas Terrex Agravic Speed Ultra EVO Review with 7  Comparisons",
    "link": "https://www.roadtrailrun.com/2026/12/dom-layfields-in-depth-adidas-terrex.html",
    "datum": "2026-12-31",
@@ -137,14 +161,6 @@
    "opis": "Marta Alemayo, 18, is two seconds off Beatrice Chebet's women-only record of 14:13, and world champion Likina Amebaw defends her title in Barcelona…"
   },
   {
-   "naslov": "Half-Marathon Times Count Toward the 2028 Olympic Marathon Trials From Jan. 1",
-   "link": "https://marathonhandbook.com/olympic-marathon-trials-half-marathon-qualifying-times/",
-   "datum": "2026-12-30",
-   "izvor": "Marathon Handbook",
-   "tema": "price",
-   "opis": "Men need 1:03:00 and women 1:12:00, the route Fiona O'Keeffe took before winning the 2024 Trials, and 21 Americans in the Houston Half on Jan. 17 are…"
-  },
-  {
    "naslov": "Jenny Meadows and Trevor Painter lead athletics names in New Year Honours",
    "link": "https://athleticsweekly.com/news/jenny-meadows-and-trevor-painter-lead-athletics-names-in-new-year-honours-1040014729/",
    "datum": "2026-12-30",
@@ -191,22 +207,6 @@
    "izvor": "iRunFar",
    "tema": "odeca",
    "opis": ""
-  },
-  {
-   "naslov": "Quotes of the year 2026",
-   "link": "https://athleticsweekly.com/news/quotes-of-the-year-2026-1040014727/",
-   "datum": "2026-12-29",
-   "izvor": "Athletics Weekly",
-   "tema": "price",
-   "opis": "From kitchens full of chefs to an exploding foot, here is what the stars of track, field and road had"
-  },
-  {
-   "naslov": "2026 review: the best of the jumps",
-   "link": "https://athleticsweekly.com/news/2026-review-the-best-of-the-jumps-1040014549/",
-   "datum": "2026-12-29",
-   "izvor": "Athletics Weekly",
-   "tema": "price",
-   "opis": "Mondo Duplantis raised the bar again, Gianmarco Tamberi turned back the clock and Jazmin Sawyers completed a remarkable comeback in"
   },
   {
    "naslov": "Here's what makes the Saucony Guide 20 a top pick for walkers",
@@ -262,14 +262,6 @@
    "datum": "2026-12-25",
    "izvor": "RoadTrailRun",
    "tema": "patike",
-   "opis": ""
-  },
-  {
-   "naslov": "‘Pleasurable Void:’ A Film About Presence and Calm",
-   "link": "https://www.irunfar.com/pleasurable-void-film-review",
-   "datum": "2026-12-25",
-   "izvor": "iRunFar",
-   "tema": "price",
    "opis": ""
   },
   {

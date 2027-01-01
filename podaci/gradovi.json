@@ -17277,7 +17277,58 @@
   "kod": "co",
   "lat": 6.24,
   "lon": -75.58,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Parque de las Esculturas",
+    "naziv_en": "Nutibara Sculpture Park",
+    "osm": "node/5095969290",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Museo de Arte Moderno de Medellín",
+    "naziv_en": "Medellín Museum of Modern Art",
+    "osm": "way/191782365",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/medeljin-museo-de-arte-moderno-de-medellin.webp",
+     "autor": "ALONSOZAR",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:AFUERAS_DEL_MUSEO_DE_ARTE_MODERNO_MEDELLIN_2016.jpg"
+    }
+   },
+   {
+    "naziv": "Museo de Geociencias",
+    "naziv_en": "Museo de Geociencias",
+    "osm": "node/5054260195",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Casa Patrimonial Golondrinas",
+    "naziv_en": "Casa Patrimonial Golondrinas",
+    "osm": "node/12083998470",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Museo de Antioquia",
+    "naziv_en": "Museo de Antioquia",
+    "osm": "way/28770080",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/medeljin-museo-de-antioquia.webp",
+     "autor": "Steffen Schmitz ( more photos )",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Medell%C3%ADn,_Museo_de_Antioquia,_2023-07_CN-01.jpg"
+    }
+   },
+   {
+    "naziv": "Museo Interactivo EPM",
+    "naziv_en": "Museo Interactivo EPM",
+    "osm": "way/32474139",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 1483,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -17299,7 +17350,8 @@
     "tekst": "Medeljin grad je u Kolumbiji, glavni grad Departmana Antiokija na severozapadu zemlje. Grad leži u dolini Abura na obalama reke Medeljin, u centralnom regionu Anda u Južnoj Americi. Grad je osnovan 2. marta 1616, pod imenom San Lorenco de Abura, a osnovao ga je Španac Francisko Herera Kampusano koji je u to vreme podigao jedno malo selo, smešteno u današnjoj komuni El Poblado.",
     "izvor": "https://sr.wikipedia.org/wiki/Медељин"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Leh": {
   "en": "Leh",
@@ -19860,7 +19912,65 @@
   "kod": "rs",
   "lat": 43.3209,
   "lon": 21.8958,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Niška tvrđava",
+    "naziv_en": "Niš Fortress",
+    "osm": "node/2306977248",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Izdanak loze Stare trte",
+    "naziv_en": "Burgeon of the Oldest Vine",
+    "osm": "node/14104162035",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Ćele-kula",
+    "naziv_en": "Skull Tower",
+    "osm": "way/292209433",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/nis-cele-kula.webp",
+     "autor": "martijnmunneke",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Skull_Tower_detail.jpg"
+    }
+   },
+   {
+    "naziv": "Narodni muzej",
+    "naziv_en": "Archaeological Hall",
+    "osm": "way/474585794",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Spomen-park Bubanj",
+    "naziv_en": "Bubanj Memorial Park",
+    "osm": "node/6788181966",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/nis-spomen-park-bubanj.webp",
+     "autor": "Mikica Andrejic",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Spomen_park_Bubanj.JPG"
+    }
+   },
+   {
+    "naziv": "Medijana",
+    "naziv_en": "Mediana",
+    "osm": "way/296184228",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/nis-medijana.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Medijana_mozaik.jpg"
+    }
+   }
+  ],
   "visina": 195,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -19882,7 +19992,8 @@
     "tekst": "Niš je gradsko naselje i sedište istoimene teritorijalne jedinice u Srbiji. Administrativni je centar Nišavskog upravnog okruga i najveći grad južne Srbije. Nalazi se na reci Nišavi, nedaleko od njenog ušća u Južnu Moravu. Grad Niš zauzima površinu od oko 596,73 km2, uključujući Nišku Banju i 68 prigradskih naselja.",
     "izvor": "https://sr.wikipedia.org/wiki/Ниш"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Bergamo": {
   "en": "Bergamo",
@@ -23938,7 +24049,44 @@
   "kod": "cz",
   "lat": 49.396,
   "lon": 15.591,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Jihlavské podzemí",
+    "naziv_en": "Jihlavské podzemí",
+    "osm": "node/295452039",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Muzeum Vysočiny",
+    "naziv_en": "Muzeum Vysočiny",
+    "osm": "node/448166712",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Dům Gustava Mahlera",
+    "naziv_en": "Dům Gustava Mahlera",
+    "osm": "node/670504535",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Zámek Štoky",
+    "naziv_en": "Zámek Štoky",
+    "osm": "node/7120111214",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Expozice Městyse Dolní Cerekve",
+    "naziv_en": "Expozice Městyse Dolní Cerekve",
+    "osm": "node/12862505312",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Zámek Luka nad Jihlavou",
+    "naziv_en": "Zámek Luka nad Jihlavou",
+    "osm": "way/39475847",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 501,
   "foto_provera": "2026-12-30",
   "foto": {
@@ -23960,7 +24108,8 @@
     "tekst": "Jihlava grad je u središnjem dijelu Češke, administrativno sjedište Kraja Visočina i okruga Jihlava. Nalazi se na istoimenoj rijeci, na granici istorijskih pokrajina Bohemije i Moravske. Jihlava je jedan od najstarijih i najznačajnijih rudarskih gradova u Češkoj. Razvila se tokom 13. vijeka zahvaljujući nalazištima srebra, a vremenom je postala važno trgovačko, zanatsko i upravno središte.",
     "izvor": "https://sr.wikipedia.org/wiki/Јихлава"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Usti na Labi": {
   "en": "Ústí nad Labem",
@@ -29203,7 +29352,44 @@
   "kod": "ch",
   "lat": 46.896,
   "lon": 8.246,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Esel",
+    "naziv_en": "Esel",
+    "osm": "node/436629041",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Mittelpunkt der Schweiz",
+    "naziv_en": "Mittelpunkt der Schweiz",
+    "osm": "node/516200692",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Salzmagazin",
+    "naziv_en": "Salzmagazin",
+    "osm": "node/1110476990",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Historisches Museum Obwalden",
+    "naziv_en": "Historisches Museum Obwalden",
+    "osm": "node/4336741356",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Museum Bruder Klaus",
+    "naziv_en": "Museum Bruder Klaus",
+    "osm": "node/4600870435",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Burg Rotzberg",
+    "naziv_en": "Burg Rotzberg",
+    "osm": "way/34663257",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "zarnen.webp",
@@ -29225,7 +29411,8 @@
     "tekst": "Zarnen je gradić u središnjoj Švajcarskoj. To je glavni grad kantona Obvalden, kao injegovo najveće naselje.",
     "izvor": "https://sr.wikipedia.org/wiki/Зарнен"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Šliren": {
   "en": "Schlieren",
@@ -37323,7 +37510,20 @@
   "kod": "tr",
   "lat": 41.02,
   "lon": 40.523,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Rize Kalesi",
+    "naziv_en": "Rize castle",
+    "osm": "way/247789320",
+    "foto_provera": "2027-01-01"
+   },
+   {
+    "naziv": "Rize Atatürk Evi Müzesi",
+    "naziv_en": "Rize Atatürk Evi Müzesi",
+    "osm": "way/1223946040",
+    "foto_provera": "2027-01-01"
+   }
+  ],
   "visina": 165,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -37345,7 +37545,8 @@
     "tekst": "Rize grad je u Turskoj, u vilajetu Rize.",
     "izvor": "https://sr.wikipedia.org/wiki/Ризе"
    }
-  }
+  },
+  "osm_provera": "2027-01-01"
  },
  "Ajvalik": {
   "en": "Ayvalık",
@@ -43297,5 +43498,72 @@
     "izvor": "https://sr.wikipedia.org/wiki/Бур_Сен_Морис"
    }
   }
+ },
+ "Muang Khong, Chiang Dao, Chiang Mai": {
+  "en": "Ban Muang Khong School",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 19.3846,
+  "lon": 98.7172,
+  "znamenitosti": [],
+  "osm_provera": "2027-01-01",
+  "visina": 616,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01"
+ },
+ "Pua, Nan": {
+  "en": "Pua",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 19.1778,
+  "lon": 100.9152,
+  "znamenitosti": [],
+  "osm_provera": "2027-01-01",
+  "visina": 292,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01"
+ },
+ "Ban Pha Hee, Mae Sai, Chiang Rai": {
+  "en": "Pha Hi village",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 20.3526,
+  "lon": 99.8253,
+  "znamenitosti": [
+   {
+    "naziv": "Doi Tung Royal Villa",
+    "naziv_en": "Doi Tung Royal Villa",
+    "osm": "way/222739926",
+    "foto_provera": "2027-01-01",
+    "foto": {
+     "fajl": "znam/ban-pha-hee-mae-sai-chiang-rai-doi-tung-royal-villa.webp",
+     "autor": "Ahoerstemeier",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Doi_Tung_royal_villa.jpg"
+    }
+   },
+   {
+    "naziv": "Wat Than Pla",
+    "naziv_en": "Wat Than Pla",
+    "osm": "relation/6666702",
+    "foto_provera": "2027-01-01"
+   }
+  ],
+  "osm_provera": "2027-01-01",
+  "visina": 1063,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01"
+ },
+ "Pai, Mae Hong Son": {
+  "en": "Pai",
+  "drzava": "Tajland",
+  "kod": "th",
+  "lat": 19.3581,
+  "lon": 98.4406,
+  "znamenitosti": [],
+  "visina": 503,
+  "foto_provera": "2027-01-01",
+  "opis_provera": "2027-01-01"
  }
 }

@@ -71,6 +71,25 @@
   "za": "57. Novogodišnja atletska trka Mrsać"
  },
  {
+  "naziv": "Ultra Trail Chiang Mai 2027 (8–10 Jan; entries closed)",
+  "datum": "2027-01-08",
+  "vreme": "",
+  "grad": "Muang Khong, Chiang Dao, Chiang Mai",
+  "drzava": "th",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:c90b5dfd-43a0-4b78-82b8-721e72e29f0b",
+  "link": "https://www.regis.run/routemap/utcm2027",
+  "distance": [
+   "16 km",
+   "40 km",
+   "75 km",
+   "100 km",
+   "200 km"
+  ],
+  "vrsta": "trail",
+  "start": "Muang Khong Subdistrict Administrative Organization"
+ },
+ {
   "naziv": "BBKT 2027",
   "datum": "2027-01-10",
   "vreme": "12:00",
@@ -396,8 +415,25 @@
   "grad": "Zlatibor",
   "izvor": "RunTrace",
   "id": "runtrace:zlatibor2027",
-  "link": "https://runtrace.net/zlatibor2027",
+  "link": "https://runtrace.net/zlatibor2027/reg",
   "distance": []
+ },
+ {
+  "naziv": "RAMA 8 BY AVIS 2027",
+  "datum": "2027-05-16",
+  "vreme": "03:45",
+  "grad": "Bangkok",
+  "drzava": "th",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:d2ea3aeb-f932-4289-9df9-8dc9c4be6b7c",
+  "link": "https://www.regis.run/event/2027rama8",
+  "distance": [
+   "5 km",
+   "10 km",
+   "21,1 km"
+  ],
+  "vrsta": "ulica",
+  "start": "Rama VIII Bridge, Rama VIII Park side"
  },
  {
   "naziv": "B2Run Rijeka",
@@ -458,6 +494,24 @@
   ]
  },
  {
+  "naziv": "PUA Amazing Cross Country 2027",
+  "datum": "2027-06-13",
+  "vreme": "06:00",
+  "grad": "Pua, Nan",
+  "drzava": "th",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:346a288b-c29b-401e-81b1-67593d2e61f0",
+  "link": "https://www.regis.run/race/pua2027/",
+  "distance": [
+   "5 km",
+   "10 km",
+   "21 km",
+   "40 km"
+  ],
+  "vrsta": "trail",
+  "start": "Woranakorn School"
+ },
+ {
   "naziv": "Duga Resa GRIN Run 2027",
   "datum": "2027-06-18",
   "izvor": "Utrka.com",
@@ -488,6 +542,25 @@
   "id": "runtrace:jadovnik2027",
   "link": "https://runtrace.net/jadovnik2027",
   "distance": []
+ },
+ {
+  "naziv": "AKHA Trail 2027 (31 Jul–1 Aug)",
+  "datum": "2027-07-31",
+  "vreme": "",
+  "grad": "Ban Pha Hee, Mae Sai, Chiang Rai",
+  "drzava": "th",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:904c05b0-76d9-4213-9905-bb3a3150910c",
+  "link": "https://www.regis.run/race/akhatrail2027/",
+  "distance": [
+   "10 km",
+   "25 km",
+   "50 km",
+   "75 km",
+   "100 km"
+  ],
+  "vrsta": "trail",
+  "start": "Ban Pha Hee School"
  },
  {
   "naziv": "19. Modrožanska utrka - 24. Memorijal Marijan Lukina 2027",
@@ -549,5 +622,23 @@
   "distance": [
    "10 km"
   ]
+ },
+ {
+  "naziv": "500 THAILAND THIRD EDITION (12–19 Dec 2027; registration opens 27 Jan)",
+  "datum": "2027-12-12",
+  "vreme": "",
+  "grad": "Pai, Mae Hong Son",
+  "drzava": "th",
+  "izvor": "Prijava organizatora",
+  "id": "prijava:fcd81440-21c5-4c02-9293-9ceec1bc79cc",
+  "link": "https://www.regis.run/race/500thailand/",
+  "distance": [
+   "100 km",
+   "200 km",
+   "300 km",
+   "500 km"
+  ],
+  "vrsta": "trail",
+  "start": "Pai District Office"
  }
 ]
