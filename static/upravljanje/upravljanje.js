@@ -21,6 +21,14 @@ const recima=i=>{const m=el('small',{className:'recima'}),f=()=>{const d=i.value
 // ono što je odobreno stoji sklopljeno u padajućem meniju, pa na spisku ostaje samo što čeka
 function odobreno(m,ime){const bilo=m.querySelector('.odobreno')?.open,kut=el('div'),n=el('span'),d=el('details',{className:'odobreno',open:!!bilo},el('summary',{},ime+' ',n),kut);
  return{dodaj(t,opis,f){if(!t.odobreno){m.append(el('div',{className:'prijavljena'},f));return}kut.append(el('details',{},el('summary',{},el('strong',{},t.naziv||t.naslov),opis?` ${opis}`:''),el('div',{className:'prijavljena'},f)));n.textContent=`(${kut.children.length})`},kraj(){if(kut.children.length)m.append(d)}}}
+const PROV={datum:'✓ Link radi i na strani piše isti datum.','bez-datuma':'Link radi, ali taj datum nije nađen na strani. Otvori link i pogledaj: nekad piše samo na slici.','ne-radi':'Link se ne otvara. Proveri ga pre odobrenja.','ne-da':'Taj sajt ne dozvoljava automatsku proveru. Otvori link i pogledaj.','ne-cita':'Link vodi na sliku ili dokument. Otvori ga i pogledaj.'};
+let red=Promise.resolve();
+// pomoć pre odobrenja: server otvori link i potraži datum; jedna po jedna, da ne opteretimo ničiji sajt
+function provera(t,P){const p=el('p',{className:'ceo provera'}),b=el('button',{type:'button',className:'dugme obris'},'Proveri link');p.setAttribute('role','status');
+ const radi=async()=>{const x={link:P.link.value,datum:P.datum.value,naziv:P.naziv.value};if(!x.link){p.textContent='Nema linka, pa nemamo gde da proverimo datum.';p.dataset.s='';return}
+  p.textContent='Proveravam link…';try{const o=await zovi('POST',x,'/api/trka-provera');t.prov={...o,za:x};pokazi(o)}catch{p.textContent='Provera sada nije uspela. Otvori link i pogledaj.'}},
+ pokazi=o=>{p.dataset.s=o.stanje;p.textContent=PROV[o.stanje]+(o.naziv===false?' Ni naziv trke nije nađen.':'')};
+ b.onclick=radi;if(t.prov)pokazi(t.prov);else red=red.then(()=>t.prov?pokazi(t.prov):t.odobreno?0:radi());return[p,b]}
 function crtajTrke(){const c=trke.filter(t=>!t.odobreno).length,m=$('#trke');$('#trke-broj').textContent=trke.length?`Čeka odobrenje: ${c}. Odobreno: ${trke.length-c}.`:'Još nema prijavljenih trka.';const od=odobreno(m,'Odobrene trke');m.replaceChildren();
  for(const t of[...trke].sort((a,b)=>a.odobreno-b.odobreno||(a.datum<b.datum?-1:1))){const f=el('form',{className:'obrazac',noValidate:true}),P={};
   const polje=(k,ime,o)=>{P[k]=el('input',{value:t[k]??'',...o});f.append(el('label',{},ime,P[k]));if(o?.type==='date')P[k].after(recima(P[k]))};
@@ -31,7 +39,7 @@ function crtajTrke(){const c=trke.filter(t=>!t.odobreno).length,m=$('#trke');$('
   const javi=el('input',{type:'checkbox',checked:true}),moze=!t.odobreno&&!t.licno&&!!t.mejl;f.append(el('p',{className:'ceo'},t.licno?'Dodao si ti.':t.mejl?'Stiglo preko sajta. Poslao: '+t.mejl:t.odobreno?'Stiglo preko sajta.':'Stiglo preko sajta, bez mejla, pa nemamo kome da javimo.'));
   if(moze)f.append(el('label',{className:'kvak ceo'},javi,el('span',{},'Javi na mejl kad trka izađe na sajtu, u podne, sa linkom i slikom za Story')));
   const da=el('button',{className:'dugme'},t.odobreno?'Sačuvaj izmene':'Odobri'),ne=el('button',{type:'button',className:'dugme obris'},'Obriši'),st=el('p',{className:'poruka'});st.setAttribute('role','status');
-  const l=/^https?:\/\//i.test(t.link)?el('a',{href:t.link,target:'_blank',rel:'noopener noreferrer'},'Otvori link'):'';f.append(el('div',{className:'red-dugmadi'},da,ne,l,t.odobreno?'Odobreno':''),st);
+  const l=/^https?:\/\//i.test(t.link)?el('a',{href:t.link,target:'_blank',rel:'noopener noreferrer'},'Otvori link'):'';const[pv,pb]=t.odobreno?['','']:provera(t,P);f.append(pv,el('div',{className:'red-dugmadi'},da,ne,l,pb,t.odobreno?'Odobreno':''),st);
   f.onsubmit=async e=>{e.preventDefault();da.disabled=true;try{const x={id:t.id};for(const k in P)x[k]=P[k].value;x.javi=moze&&javi.checked;const o=await zovi('POST',x,TR);Object.assign(t,o.trka,{odobreno:true,mejl:''});por.textContent=`Odobreno: ${t.naziv}. U kalendaru je sledećeg jutra.${o.javljeno?' Organizatoru stiže mejl kad strana izađe, u podne.':''}`;crtajTrke()}catch(x){st.textContent=x.message;da.disabled=false}};
   ne.onclick=async()=>{if(!confirm(`Obrisati trku ${t.naziv}?`))return;try{await zovi('DELETE',{id:t.id},TR);trke=trke.filter(x=>x!==t);por.textContent='Obrisano.';crtajTrke();crtajNovu()}catch(x){st.textContent=x.message}};
   od.dodaj(t,[t.grad,bezDatuma(t.datum)].filter(Boolean).join(', '),f)}od.kraj()}

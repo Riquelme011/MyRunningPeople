@@ -5,6 +5,7 @@ import { novaSlika, novaPrica, odobrenePrice, slikaPrice, priceUprava } from './
 import { novaTrka, odobrene, trkeUprava } from './trke.js';
 import { novaEkipa, odobreneEkipe, ekipeUprava } from './ekipe.js';
 import { novaDopuna, odobreneDopune, dopuneUprava } from './dopune.js';
+import { proveraTrke } from './provera.js';
 import { izvestaj } from './statistika.js';
 import { tim, timUprava } from './tim.js';
 import { raspored, mejlUprava, mejlStanje } from './mejl.js';
@@ -61,6 +62,7 @@ export default {
       if (p === '/api/tim-uprava') return await timUprava(request, env);
       if (p === '/api/mejl-uprava') return await mejlUprava(request, env);
       if (p === '/api/mejl-stanje' && m === 'GET') return await mejlStanje(env);
+      if (p === '/api/trka-provera' && m === 'POST') return await proveraTrke(request, env);
       if (p === '/api/trke-uprava') return await trkeUprava(request, env);
     } catch (e) { console.error(p, e?.message); return new Response('{"greska":"server"}', { status: 500, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } }); }
     if (p.endsWith('.mp4') && (m === 'GET' || m === 'HEAD')) return snimak(request, env);
