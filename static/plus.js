@@ -94,8 +94,8 @@ if(mapa&&lista){const NS='http://www.w3.org/2000/svg',plat=jedan('.platno',mapa)
    new ResizeObserver(()=>{if(v&&!mapa.hidden&&plat.clientWidth){v=uklopi(v);crtaj()}}).observe(plat)}
   if(!izabran)naredne();const zona=mapa.parentElement.dataset.deo||'svet';v&&zona===prosla?crtaj():pogled(prosla=zona)};
  mapa.addEventListener('click',e=>{const b=e.target.closest('button');if(!svg||!b)return;if(b.dataset.pogled)pogled(b.dataset.pogled);if(b.dataset.zum)zum(+b.dataset.zum)});
- for(const b of dug)b.addEventListener('click',()=>{const m=b.dataset.prikaz==='mapa';mapa.hidden=!m;lista.hidden=m;for(const d of dug)d.setAttribute('aria-pressed',d===b);if(m)otvoriMapu()});
- document.querySelector('.filteri').parentElement.addEventListener('filtrirano',()=>{izabran='';naredne();const zona=mapa.parentElement.dataset.deo||'svet';if(svg&&!mapa.hidden&&zona!==prosla)pogled(prosla=zona);else crtaj()})}
+ const kp='prikaz:'+location.pathname;for(const b of dug)b.addEventListener('click',()=>{const m=b.dataset.prikaz==='mapa';mapa.hidden=!m;lista.hidden=m;for(const d of dug)d.setAttribute('aria-pressed',d===b);window.zapamti?.(kp,m);if(m)otvoriMapu()});
+ document.querySelector('.filteri').parentElement.addEventListener('filtrirano',()=>{izabran='';naredne();const zona=mapa.parentElement.dataset.deo||'svet';if(svg&&!mapa.hidden&&zona!==prosla)pogled(prosla=zona);else crtaj()});if(window.seti?.(kp))dug.find(b=>b.dataset.prikaz==='mapa')?.click()}
 
 // ---------- prijava i odjava za nedeljni mejl
 const PG=EN?{ime:'Please enter your name.',mejl:'That email address does not look right.',saglasnost:'Please tick the box to agree.',previse:'Too many attempts. Please wait a minute.',x:'It did not work this time. Please try again.'}:{ime:'Upiši ime i prezime.',mejl:'Mejl adresa nije ispravna.',saglasnost:'Štikliraj polje da pristaješ.',previse:'Previše pokušaja. Sačekaj minut.',x:'Nije uspelo. Pokušaj ponovo.'};
