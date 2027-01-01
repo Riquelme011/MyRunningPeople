@@ -126,5 +126,8 @@ $('#mejl-proba').onsubmit=async e=>{e.preventDefault();const b=e.target.querySel
 $('#mejl-ukljuci').onclick=async()=>{if(!mj.ukljuceno&&!confirm('Uključiti slanje? Od sledećeg četvrtka u 18 h mejl ide svima sa spiska.'))return;try{await zovi('POST',{radnja:mj.ukljuceno?'iskljuci':'ukljuci'},MR);await crtajMejl();mp(mj.ukljuceno?'Slanje je uključeno.':'Slanje je isključeno.')}catch(x){mp(x.message,1)}};
 
 // ---------- ko čeka knjigu
-async function crtajKnjigu(){const l=(await zovi('GET',null,'/api/knjiga')).knjiga,b=$('#knjiga-kopiraj');$('#knjiga-broj').textContent=`Čekaju da im javiš kad izađe: ${l.length}. Ovi ljudi nisu na nedeljnom mejlu i dobijaju samo jednu poruku.`;b.hidden=!l.length;b.onclick=async()=>{await navigator.clipboard.writeText(l.map(x=>x.mejl).join('\n'));b.textContent='Kopirano'}}
+async function crtajKnjigu(){const l=(await zovi('GET',null,'/api/knjiga')).knjiga,b=$('#knjiga-kopiraj');$('#knjiga-broj').textContent=`Čekaju da im javiš kad izađe: ${l.length}. Ovi ljudi nisu na nedeljnom mejlu i dobijaju samo jednu poruku.`;b.hidden=!l.length;b.onclick=async()=>{await navigator.clipboard.writeText(l.map(x=>x.mejl).join('\n'));b.textContent='Kopirano'};
+ const r=(await zovi('GET',null,'/api/rezervacija')).rezervacije;$('#rez').hidden=!r.length;if(!r.length)return;const po=(p,v)=>r.filter(x=>x[p]===v),J={sr:'srpski',en:'engleski',ru:'ruski'};
+ $('#rez-broj').textContent=`Čekaju knjigu: ${r.length}. `+Object.keys(J).map(k=>`${J[k]}: ${po('knjiga',k).length}`).join(', ')+'.';
+ $('#rez-kopiraj').replaceChildren(...Object.keys(J).filter(k=>po('knjiga',k).length).map(k=>{const d=document.createElement('button');d.type='button';d.className='dugme obris';d.textContent=`Kopiraj mejlove, ${J[k]}`;d.onclick=async()=>{await navigator.clipboard.writeText(po('knjiga',k).map(x=>x.mejl).join('\n'));d.textContent='Kopirano'};return d}))}
 }

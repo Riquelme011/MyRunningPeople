@@ -43,7 +43,7 @@ export async function odjava(request, env, ctx) {
   if (await previse(env, request, 'odjava')) return J({ greska: 'previse' }, 429);
   const x = await telo(request), m = sredi(x?.mejl).toLowerCase();
   if (!MEJL.test(m)) return J({ greska: 'mejl' }, 400);
-  await env.LJUDI.delete(kljuc(m)); await env.LJUDI.delete('knj:' + m); ctx.waitUntil(skiniKontakt(env, m)); return J({ ok: true });
+  await env.LJUDI.delete(kljuc(m)); await env.LJUDI.delete('knj:' + m); await env.LJUDI.delete('rez:' + m); ctx.waitUntil(skiniKontakt(env, m)); return J({ ok: true });
 }
 
 // „Javi mi kad izađe knjiga“: poseban spisak, samo mejl i jezik. Nije prijava na nedeljni mejl, a briše se sam posle dve godine.
@@ -62,6 +62,27 @@ export async function knjiga(request, env) {
   if (x.sajt) return J({ ok: true });
   const m = sredi(x.mejl).toLowerCase(); if (m.length > 160 || !MEJL.test(m)) return J({ greska: 'mejl' }, 400);
   await env.LJUDI.put('knj:' + m, '1', { expirationTtl: 730 * 86400, metadata: { datum: new Date().toISOString().slice(0, 10), jezik: x.jezik === 'en' ? 'en' : 'sr' } });
+  return J({ ok: true });
+}
+
+// Rezervacije za „Lagano, a jako“: poseban spisak od „40 za 40“. Čuva se i jezik knjige, da se vidi koji prevod ima smisla raditi.
+const KNJIGA_JEZICI = ['sr', 'en', 'ru'];
+export async function rezervacija(request, env) {
+  if (request.method === 'GET') {
+    const ne = await brana(request, env); if (ne) return ne;
+    const out = []; let cursor;
+    do { const l = await env.LJUDI.list({ prefix: 'rez:', cursor }); for (const k of l.keys) out.push({ mejl: k.name.slice(4), ...k.metadata }); cursor = l.list_complete ? null : l.cursor; } while (cursor);
+    return J({ rezervacije: out });
+  }
+  if (request.method !== 'POST') return J({ greska: 'metod' }, 405);
+  if (!env.LJUDI) return J({ greska: 'nije-podeseno' }, 503);
+  if (!isti(request)) return J({ greska: 'zabranjeno' }, 403);
+  if (await previse(env, request, 'rezervacija')) return J({ greska: 'previse' }, 429);
+  const x = await telo(request); if (!x) return J({ greska: 'telo' }, 400);
+  if (x.sajt) return J({ ok: true });
+  const m = sredi(x.mejl).toLowerCase(); if (m.length > 160 || !MEJL.test(m)) return J({ greska: 'mejl' }, 400);
+  if (!KNJIGA_JEZICI.includes(x.knjiga)) return J({ greska: 'knjiga' }, 400);
+  await env.LJUDI.put('rez:' + m, '1', { expirationTtl: 730 * 86400, metadata: { datum: new Date().toISOString().slice(0, 10), knjiga: x.knjiga } });
   return J({ ok: true });
 }
 

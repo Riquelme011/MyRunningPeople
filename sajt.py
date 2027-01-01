@@ -20,7 +20,7 @@ DAYS = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
 DRZAVE_EN = {"Srbija": "Serbia", "Hrvatska": "Croatia", "Slovenija": "Slovenia", "Bosna i Hercegovina": "Bosnia and Herzegovina", "Crna Gora": "Montenegro", "Severna Makedonija": "North Macedonia",
     "Portugal": "Portugal", "Italija": "Italy", "Češka": "Czechia", "Nemačka": "Germany", "Austrija": "Austria", "Velika Britanija": "United Kingdom", "Španija": "Spain", "Danska": "Denmark", "Norveška": "Norway",
     "Švajcarska": "Switzerland", "Mađarska": "Hungary", "Turska": "Turkey", "Grčka": "Greece", "Rumunija": "Romania", "Bugarska": "Bulgaria", "Slovačka": "Slovakia", "Francuska": "France", "Japan": "Japan", "Malta": "Malta", "Poljska": "Poland", "Letonija": "Latvia", "Brazil": "Brazil", "SAD": "USA", "Albanija": "Albania", "Australija": "Australia", "Južna Afrika": "South Africa"} | drzave.ENGLESKI
-PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "destinacije": "destinations", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy", "kalkulator": "pace-calculator", "prijavi-trku": "submit-race", "napisi-pricu": "write-a-story", "ideje": "ideas", "ekipe": "run-crews", "prijavi-ekipu": "submit-a-crew", "prosle-trke": "past-races", "40-za-40": "40-for-40", "gde-sam-trcao": "where-i-have-run", "podeli": "share", "moja-prica": "my-story", "dodaj-na-telefon": "add-to-phone"}
+PUT_EN = {"trka": "race", "blog": "blog", "podkast": "podcast", "oprema": "gear", "o-sajtu": "about", "putovanja": "trips", "gde-trcati": "where-to-run", "trke": "races", "grad": "city", "destinacije": "destinations", "moja-sezona": "my-season", "prijava": "newsletter", "odjava": "unsubscribe", "privatnost": "privacy", "kalkulator": "pace-calculator", "prijavi-trku": "submit-race", "napisi-pricu": "write-a-story", "ideje": "ideas", "ekipe": "run-crews", "prijavi-ekipu": "submit-a-crew", "prosle-trke": "past-races", "40-za-40": "40-for-40", "gde-sam-trcao": "where-i-have-run", "podeli": "share", "moja-prica": "my-story", "dodaj-na-telefon": "add-to-phone", "lagano-a-jako": "light-but-strong"}
 DRZAVE_PRIJAVA = dict(rs="Srbija", hr="Hrvatska", si="Slovenija", ba="Bosna i Hercegovina", me="Crna Gora", mk="Severna Makedonija", al="Albanija", at="Austrija", bg="Bugarska", ch="Švajcarska", cz="Češka", de="Nemačka",
     es="Španija", fr="Francuska", gb="Velika Britanija", gr="Grčka", hu="Mađarska", it="Italija", pl="Poljska", pt="Portugal", ro="Rumunija", sk="Slovačka", tr="Turska") | drzave.IMENA
 PUT_CEO = {}      # srpski put -> engleski put, za strane koje sajt sam pravi
@@ -554,7 +554,7 @@ def napravi(danas=None, pregled=None):
         env.globals.update(crtez_staze=crtez_staze, imena_agencija=(" and " if en else " i ").join(a["agencija"] for a in put["agencije"]), _=_, en=en, jez=jez, u=lambda p="": adr(p, en), ub=ub, osvezeno=datum_tekst(d(stanje["osvezeno"]), d(stanje["osvezeno"]), en) + ("" if not en else "."),
                            kratko=lambda x: x if len(x) < 10 else datum_tekst(d(x), d(x), en))
         def dodaj(p, sablon, naslov, opis, **k):
-            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku", "napisi-pricu", "ideje", "ekipe", "prijavi-ekipu", "shop", "prosle-trke", "40-za-40", "gde-sam-trcao", "podeli", "moja-prica", "dodaj-na-telefon", "destinacije") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
+            ima = p.split("/")[0] in ("", "podkast", "blog", "oprema", "o-sajtu", "putovanja", "gde-trcati", "trke", "moja-sezona", "prijava", "odjava", "privatnost", "kalkulator", "prijavi-trku", "napisi-pricu", "ideje", "ekipe", "prijavi-ekipu", "shop", "prosle-trke", "40-za-40", "gde-sam-trcao", "podeli", "moja-prica", "dodaj-na-telefon", "destinacije", "lagano-a-jako") and p.count("/") < 2 or p in kljucevi["sr" if en else "en"]
             drugi = p if ima else "" if p == "404" else p.split("/")[0] + "/"
             put = adresa_puta(p, en)
             strane[put] = env.get_template(sablon).render(put=put, naslov=naslov, opis=opis, drugi=adr(drugi, not en), par=(adresa_puta(p, False), adresa_puta(p, True)) if ima else None, **{"b": None, "ld": None, "slika_deljenja": None if pregled else f"/slike/deljenje{'-en' if en else ''}.jpg", "statistika_ovde": sablon != "odjava.html", **k})
@@ -635,8 +635,10 @@ def napravi(danas=None, pregled=None):
             dodaj("ekipe/", "ekipe.html", f"{_('Ekipe za trčanje')} | {naz}", _("Klubovi i ekipe u Srbiji i regionu kojima možeš da se priključiš."), grupe=ekipe_na_jeziku(ekipe_sve, en))
             dodaj("prijavi-ekipu/", "prijavi-ekipu.html", f"{_('Prijavi ekipu')} | {naz}", _("Trčite zajedno i ima mesta za nove ljude? Upišite se, besplatno je."), drzave=[(k, DRZAVE_EN.get(n, n) if en else n) for k, n in EKIPE_DRZAVE.items()])
             ima_vodic = danas >= d(cfg["vodic_od"])
-            dodaj("shop/", "shop.html", f"{_('MRP shop: vodič, pozadine i stikeri') if ima_vodic else _('MRP shop: besplatne pozadine i stikeri')} | {naz}", _("Vodič „Trči i putuj 2027“, pozadine za telefon i laptop, i stikeri. Sve besplatno.") if ima_vodic else _("Ponesi My Running People sa sobom. Za početak besplatno: pozadine za telefon i laptop, i stikeri."), ima_vodic=ima_vodic,
+            dodaj("shop/", "shop.html", f"{_('MRP shop: vodič, pozadine i stikeri') if ima_vodic else _('MRP shop: besplatne pozadine i stikeri')} | {naz}", _("Vodič „Trči i putuj 2027“, pozadine za telefon i laptop, i stikeri. Sve besplatno.") if ima_vodic else _("Ponesi My Running People sa sobom. Za početak besplatno: pozadine za telefon i laptop, i stikeri."), ima_vodic=ima_vodic, ima_knjigu=knjiga_spremna(cfg, danas),
                   stikeri=[("broj", "MRP"), ("broj-crni", "MRP"), ("21", "21,1"), ("42", "42,2"), ("umirem", "800 metara i umirem."), ("ponovi", "Trči. Putuj. Ponovi."), ("jos-malo", "Još malo. Lažu te."), ("druzenje", "Trka je izgovor za druženje")])
+            if knjiga_spremna(cfg, danas):                # knjiga o ishrani: uzorak i rezervacije
+                dodaj("lagano-a-jako/", "knjiga.html", f"{_('Lagano, a jako: besplatan uzorak')} | {naz}", _("Proteinska ishrana za ljude koji trče. Preuzmi besplatan uzorak sa jelovnikom za prvu nedelju."), slika_deljenja=f"/knjiga/deljenje-{jez}.jpg")
             dodaj("napisi-pricu/", "napisi-pricu.html", f"{_('Napiši priču')} | {naz}", _("Podeli svoju trkačku priču i slike. Tvoje ime i Instagram stoje uz tekst."),
                   drzave=sorted([(k, DRZAVE_EN.get(v, v) if en else v) for k, v in DRZAVE_PRIJAVA.items()], key=lambda x: (x[0] != "rs", slug(x[1]))), meseci=MONTHS if en else [m.capitalize() for m in MESECI], godine=range(danas.year, danas.year - 11, -1), kategorije=iskustva.KATEGORIJE)
             dodaj("prijavi-trku/", "prijavi-trku.html", f"{_('Prijavi trku')} | {naz}", _("Organizuješ trku? Upiši je u kalendar, besplatno je."),
@@ -644,7 +646,7 @@ def napravi(danas=None, pregled=None):
             if cfg.get("prijava"):
                 dodaj("prijava/", "prijava.html", f"{_('Trke na mejl')} | {naz}", _("Jednom nedeljno: šta se trči ovog i sledećeg vikenda, za koje trke je vreme da se prijaviš, i po jedna priča ili ideja za put."))
                 dodaj("odjava/", "odjava.html", f"{_('Odjava')} | {naz}", _("Upiši adresu i brišemo je sa spiska, zajedno sa imenom."))
-                dodaj("privatnost/", "privatnost.html", f"{_('Privatnost')} | {naz}", _("Koje podatke čuvamo, zašto i kako da ih obrišeš."))
+                dodaj("privatnost/", "privatnost.html", f"{_('Privatnost')} | {naz}", _("Koje podatke čuvamo, zašto i kako da ih obrišeš."), ima_knjigu=knjiga_spremna(cfg, danas))
             dodaj("trke/", "teme.html", f"{_('Trke po temama')} | {naz}", _("Trke po zemlji, mesecu i dužini. Spiskovi se osvežavaju svake noći."), trke=trke)
             po = {t["slug"]: t for t in trke}
             for x in teme:
@@ -670,6 +672,7 @@ def napravi(danas=None, pregled=None):
     shutil.copytree(K / "static", dist)
     if (K / "sadrzaj/slike").exists(): shutil.copytree(K / "sadrzaj/slike", dist / "slike")
     if danas >= d(cfg["vodic_od"]): shutil.copytree(K / "sadrzaj/vodici", dist / "vodici")
+    if knjiga_spremna(cfg, danas): shutil.copytree(K / "sadrzaj/knjiga", dist / "knjiga")
     if (K / "podaci/slike").exists(): shutil.copytree(K / "podaci/slike", dist / "gradovi")
     napravi_male(male, dist)
     (dist / "velicine.json").write_text(json.dumps({"/" + f.relative_to(dist).as_posix(): f.stat().st_size for f in sorted(dist.rglob("*.mp4"))}), "utf-8")
@@ -740,6 +743,10 @@ def sredi_vesti(v):
         v[k] = [dict(dict(opis="", tema="price", datum=""), **x) for x in v.get(k) or []]
     for x in v["vesti"]: x["tema"] = x["tema"] if x["tema"] in TEME else "price"
     v["teme"] = [(k, n) for k, n in TEME.items() if any(x["tema"] == k for x in v["vesti"])]
+
+def knjiga_spremna(cfg, danas):
+    """Strana „Lagano, a jako“ postoji tek od datuma knjiga_od u podesavanja.yml. Prazno = nema je nigde na sajtu."""
+    return bool(cfg.get("knjiga_od")) and danas >= d(cfg["knjiga_od"])
 
 def destinacije(trke, vodici, en):
     """Gradovi sa bar jednom znamenitošću, za ljude koji ne trče: prvo oni sa najviše fotografija onoga što se obilazi."""

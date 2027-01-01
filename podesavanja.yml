@@ -35,6 +35,8 @@ buffer_organizacija: 6b2fa30d2a13677efdcfb5f2
 objave: true
 prijava: true                              # prijava na nedeljni mejl; spisak je na /upravljanje/
 vodic_od: 2027-01-04                       # od kog dana je vodič „Trči i putuj 2027“ u Shopu
+knjiga_od: 2027-02-16                      # od kog dana je knjiga „Lagano, a jako“ na sajtu, dan posle „40 za 40“. Prazno = nema je
+prilog_link:                               # dobrovoljni prilog (Ko-fi): upisati https://ko-fi.com/myrunningpeople kad Rista kaže „objavi Tips“. Prazno = nema ga nigde
 putovanja: true                            # sekcija Putovanja (podaci/putovanja.yml)
 
 izvori:
