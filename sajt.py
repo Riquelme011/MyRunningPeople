@@ -492,6 +492,7 @@ def spoji_objave(lista):
 
 def napravi(danas=None, pregled=None):
     danas = danas or date.today(); cfg = yml("podesavanja.yml"); cfg["adresa"] = cfg["adresa"].rstrip("/")
+    if cfg.get("prilog_od") and danas < d(cfg["prilog_od"]): cfg["prilog_link"] = None      # prilog se uključuje sam, od datuma iz podešavanja
     prosle = []; sve_trke = ucitaj_trke(danas, prosle); stanje = js("podaci/stanje.json"); vesti = js("podaci/oprema.json"); sredi_vesti(vesti); recnik = yml("sabloni/en.yml")
     tekstovi = {v: ucitaj_tekstove(v, skice=bool(pregled), danas=danas) for v in ("blog", "podkast", "oprema", "gde-trcati")}
     if not pregled: tekstovi["blog"] = sorted(tekstovi["blog"] + [prica_u_tekst(p) for p in price_trkaca(cfg)], key=lambda b: b["datum"], reverse=True)
