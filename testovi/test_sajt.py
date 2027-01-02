@@ -1,3 +1,4 @@
+import pytest
 import sys, re, json
 from datetime import date
 from pathlib import Path
@@ -285,11 +286,24 @@ def test_vodic_u_shopu():
     for p in ("shop/", "en/shop/"): assert "data-vodic" in b[p] and "/vodici/trci-i-putuj-2027.pdf" in b[p]
     assert "data-vodic" not in b["prijava/"]
 
-def test_gde_sam_trcao():
-    """Zbirovi su isti kao u Ristinom spisku, a svaka trka „na redu“ ima svoju stranu u kalendaru."""
-    _, s = sajt.napravi(date(2026, 12, 28)); a = s["gde-sam-trcao/"]
-    assert "<dd>24</dd>" in a and "<dd>35</dd>" in a and "<dd>7</dd>" in a and a.count('class="idem') == 9
-    assert s["en/where-i-have-run/"].count("/en/race/") >= 7 and "polumaraton u" not in s["en/where-i-have-run/"].lower()
+def test_trka_u_svakoj_zemlji():
+    """Brojač, mapa i spiskovi se slažu sa podaci/zemlje.json, a svaka trka „na redu“ ima svoju stranu u kalendaru."""
+    _, s = sajt.napravi(date(2027, 1, 2)); a, e = s["gde-sam-trcao/"], s["en/where-i-have-run/"]; Z = sajt.js("podaci/zemlje.json")["zemlje"]; n = lambda x: sum(z["status"] == x for z in Z)
+    assert len(Z) == len({z["kod"] for z in Z}) == 50 and "XK" not in {z["kod"] for z in Z}
+    assert f"<b>{n('istrcano')}<i> / 50</i></b>" in a and f"Još {n('ostaje')}</h2>" in a and f"{n('ostaje')} to go</h2>" in e
+    for z in Z: assert f'class="z {z["status"]}" data-kod="{z["kod"]}"' in a or f'class="z mala {z["status"]}" data-kod="{z["kod"]}"' in a
+    assert e.count("/en/race/") >= 8 and "strava.com/activities" not in a and "Nema svoju trku. Još uvek." in a and "Marakeš" in a
+    assert f">{n('istrcano')}<i>/50</i>" in s[""] and 'href="/gde-sam-trcao/">50 zemalja' in s[""] and 'href="/trka/polumaraton-u-varsavi-2027/"' in a
+
+def test_dodaj_trku_u_evropi():
+    """Posle trke: planirana zemlja prelazi u istrčane, ista trka ne ulazi dvaput, a nova trka u staroj zemlji ne menja broj."""
+    import copy, sys; sys.path.insert(0, str(sajt.K / "alat")); import evropa_trka as E
+    j = sajt.zemlje_evrope(); pre = sum(z["status"] == "istrcano" for z in j["zemlje"]); x = copy.deepcopy(j)
+    assert E.dodaj(x, "PL", "Varšava", "Warsaw", "2027-03-14", "Warsaw Half Marathon", 21.2) == f"Poljska dodata, {pre + 1}/50"
+    z = next(z for z in x["zemlje"] if z["kod"] == "PL"); assert z["status"] == "istrcano" and z["prvi_grad_sr"] == "Varšava" and "datum" not in z and len(z["trke"]) == 1
+    assert E.dodaj(x, "PL", "Varšava", "Warsaw", "2027-03-14", "Warsaw Half Marathon", 21.2) is None
+    assert E.dodaj(x, "IT", "Milano", "Milan", "2027-03-21", "Stramilano", 21.1).endswith(f"ostaje {pre + 1}/50") and not x["ponovo"]
+    with pytest.raises(SystemExit): E.dodaj(x, "XK", "a", "a", "2027-03-21", "a", 5)
 
 def test_podeli_sajt():
     """Dugme za deljenje je u vrhu svake strane, a link vodi na početnu na istom jeziku."""

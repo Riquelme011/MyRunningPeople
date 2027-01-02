@@ -334,7 +334,6 @@ def ics(trke, adresa):
               f"LOCATION:{e(t['grad'])}", f"URL:{adresa}/{t['url']}", "END:VEVENT"]
     return "\r\n".join(r + ["END:VCALENDAR", ""])
 
-MAPA_EV = (-12.5, 29.5, 37, 71.3)                          # zapad, jug, istok, sever; isto u alat/mapa_evrope.py
 def crtez_staze(slug_price, en):
     """Crtež staze iz podaci/staze/<slug>.json (pravi ga alat/staza.py): linija, 5-ti kilometri, mesta i profil visine, sve u jednom SVG-u."""
     f = K / "podaci/staze" / f"{slug_price}.json"
@@ -364,22 +363,42 @@ def ristin_pecat(t, x, sledece, price, en):
     x = x or {}; km = lambda k: k.replace(",", ".") if en else k
     return dict(ide=ide, kada=[(g, km(k), s) for g, k, s in x.get("kada", [])], rec=(x.get("rec_en") if en else x.get("rec")) or "", prica=price.get(x.get("prica")))
 
-def moje_trke(trke, en, _):
-    """Podaci za stranu „Gde sam trčao“: zemlje, tačke na mapi (u procentima) i trke koje su na redu."""
-    from math import log, tan, pi
-    m = yml("podaci/moje-trke.yml"); g = js("podaci/gradovi.json"); imena = drzave.IMENA | DRZAVE_PRIJAVA; z, j, i, s = MAPA_EV
-    Y = lambda a: -log(tan(pi / 4 + a * pi / 360)); mesto = lambda n: m["m"].get(n) or g[n]; ime = lambda n: mesto(n).get("en") or n if en else n
-    drz = lambda k: DRZAVE_EN.get(imena[k], imena[k]) if en else imena[k]
-    def tacka(n, vrsta): return dict(ime=ime(n), vrsta=vrsta, natpis=n in NATPISI or vrsta == "idem", levo=n in ("Beč", "Istanbul", "Limasol"), x=round((mesto(n)["lon"] - z) / (i - z) * 100, 2), y=round((Y(mesto(n)["lat"]) - Y(s)) / (Y(j) - Y(s)) * 100, 2))
-    def sta(x):
-        if not x["polu"]: return _("maraton") if x["km"] == "42,2" else (x["km"].replace(",", ".") if en else x["km"]) + " km"
-        n = x["polu"]; return f"{n} half marathon{'s' * (n > 1)}" if en else f"{n} polumaraton{'' if n == 1 else 'a'}"
-    zemlje = [dict(x, drz=drz(x["kod"]), imena=[(ime(n), m["strava"].get(n)) for n in x["mesta"]], sta=sta(x)) for x in m["zemlje"]]
-    sled = [dict(x, drz=drz(x["kod"]), ime=ime(x["grad"]), kad=datum_tekst(d(x["datum"]), d(x["datum"]), en), url=next((t["url"] for t in trke if t["grad"] == x["grad"] and t["datum"] <= d(x["datum"]) <= t["kraj"]), None)) for x in m["sledece"]]
-    polu = sum(x["polu"] for x in m["zemlje"] + m["van_evrope"])
-    return dict(marakes=m["strava"]["Marakeš"], zemlje=zemlje, sledece=sled, brojke=[(len(zemlje), _("zemlje Evrope")), (polu, _("polumaratona")), (1, _("maraton")), (sum(not x.get("vec") for x in sled), _("novih zemalja 2027."))],
-                visina=round(1375 * (Y(j) - Y(s)) / ((i - z) / 180 * pi)), tacke=[tacka(n, "bio") for x in m["zemlje"] + m["van_evrope"] for n in x["mesta"]] + [tacka(x["grad"], "idem") for x in m["sledece"]])
-NATPISI = {"Madrid", "Lisabon", "Kardif", "Pariz", "Amsterdam", "Berlin", "Kopenhagen", "Stokholm", "Atina", "Istanbul", "Limasol", "Marakeš", "Malta", "Bukurešt", "Barselona"}
+def zemlje_evrope(): return js("podaci/zemlje.json")          # jedini izvor za brojeve, boje na mapi i Ristin plan
+def broj_istrcanih(): return sum(z["status"] == "istrcano" for z in zemlje_evrope()["zemlje"])
+def ristin_plan():
+    """Trke na koje Rista ide: nove zemlje i one u kojima je već trčao (vec)."""
+    j = zemlje_evrope()
+    return sorted([dict(z, grad=z["grad_sr"], vec=v) for v, l in ((False, [z for z in j["zemlje"] if z["status"] == "planirano"]), (True, j.get("ponovo", []))) for z in l], key=lambda z: z["datum"])
+
+def duzina_trke(km, en):
+    """Dužina bez GPS greške: 21,3 sa sata je polumaraton."""
+    for lo, hi, n in ((9.7, 10.6, "10"), (20.5, 21.9, "21,1"), (41.8, 43, "42,2")):
+        if lo <= km <= hi: break
+    else: n = f"{km:g}".replace(".", ",")
+    return (n.replace(",", ".") if en else n) + " km"
+
+def evropa(trke, sve, blog, danas, en, _):
+    """Podaci za stranu „Trka u svakoj zemlji Evrope“: sve se računa iz podaci/zemlje.json, a crtež mape je u podaci/mapa-evrope.json."""
+    j = zemlje_evrope(); mapa = js("podaci/mapa-evrope.json"); g = js("podaci/gradovi.json"); i40 = {x["br"]: x["drzava"] for x in yml("podaci/izazov-40.yml")}; x = "en" if en else "sr"
+    kad = lambda s: datum_tekst(d(s), d(s), en); price = {}
+    for b in sorted(blog, key=lambda b: str(b["datum"]), reverse=True):
+        if b["autor"] != "Rista MajPipl": continue
+        k = i40.get(b.get("izazov")) or g.get(b.get("grad"), {}).get("kod")
+        if k: price.setdefault(k.upper(), []).append(b)
+    u_kal = {}
+    for t in sorted(trke, key=lambda t: t["datum"]):
+        if t["datum"] > danas: u_kal.setdefault((t["g"].get("kod") or "").upper(), []).append(t)
+    strana = lambda z: next((t["url"] for t in sve if t["grad"] == z["grad_sr"] and t["datum"] <= d(z["datum"]) <= t["kraj"]), None)
+    Z = []
+    for z in j["zemlje"]:
+        r = dict(kod=z["kod"], status=z["status"], ime=z[f"naziv_{x}"], napomena=z.get(f"napomena_{x}"), price=price.get(z["kod"], [])[:3], kalendar=u_kal.get(z["kod"], [])[:1])
+        if z["status"] == "istrcano": r.update(grad=z[f"prvi_grad_{x}"], kad=kad(z["prvi_datum"]), red=z["prvi_datum"], broj=z.get("broj_trka") or len(z["trke"]), trke=[dict(ime=t["naziv"], kad=kad(t["datum"]), km=duzina_trke(t["km"], en)) for t in z.get("trke", [])])
+        if z["status"] == "planirano": r.update(grad=z[f"grad_{x}"], kad=kad(z["datum"]), red=z["datum"], url=strana(z))
+        Z.append(r)
+    deo = lambda s: [z for z in Z if z["status"] == s]; po = {z["kod"]: z for z in Z}; plan = ristin_plan()
+    return dict(mapa=mapa, po=po, istrcano=sorted(deo("istrcano"), key=lambda z: z["red"]), planirano=deo("planirano"), ostaje=sorted(deo("ostaje"), key=lambda z: (z["kod"] == "VA", z["ime"])), ukupno=len(Z),
+                plan_god=", ".join(sorted({z["datum"][:4] for z in j["zemlje"] if z["status"] == "planirano"})), van=[dict(ime=z[f"naziv_{x}"], grad=z[f"prvi_grad_{x}"], kad=kad(z["prvi_datum"])) for z in j["van_evrope"]],
+                sledece=[dict(drz=next(y[f"naziv_{x}"] for y in j["zemlje"] if y["kod"] == z["kod"]), ime=z[f"grad_{x}"], vec=z["vec"], kad=kad(z["datum"]), url=strana(z)) for z in plan if d(z["datum"]) >= danas])
 
 def adresa_puta(p, en):
     if not en: return p
@@ -581,8 +600,9 @@ def napravi(danas=None, pregled=None):
         DEST = [] if pregled else destinacije(trke, vodici, en)
         env.globals["ima_dest"] = bool(DEST)
         if DEST: dodaj("destinacije/", "destinacije.html", f"{_('Destinacije i šta obići')} | {naz}", _("Ne trčiš? Izaberi grad i vidi šta da obiđeš, kakvo je vreme, gde da spavaš i gde da jedeš."), gradovi=DEST, delovi_sveta=drzave.DELOVI)
-        dodaj("", "kalendar.html", f"{'Running calendar' if en else 'Kalendar trka'} {god} | {naz}", cfg["opis_en"] if en else cfg["opis"], destinacije=DEST, putovanja=P, objave=[dict(x, kad=datum_tekst(d(x["datum"]), d(x["datum"]), en)) for x in mreze], grupe=grupisi(trke, en), istaknute=istaknute, nova_prica=nova_prica, serijal=serijal, trke=trke, delovi_sveta=drzave.DELOVI, zemlje=zemlje, tekstovi=T, ocekuju=[dict(naziv=en and o.get("naziv_en") or o["naziv"], grad=en and js_grad(o["grad"]) or o["grad"], mesec=o["mesec_en"] if en else o["mesec"], deo=drzave.deo_sveta((drzave.IMENA | DRZAVE_PRIJAVA).get(o.get("drzava") or gradovi.get(o["grad"], {}).get("kod"), ""))) for o in ocekuju])
-        RT = {x["trka"]: x for x in yml("podaci/rista.yml")["trcao"]}; sled_r = yml("podaci/moje-trke.yml")["sledece"]
+        evr = None if pregled else evropa(trke, sve_trke, T["blog"], danas, en, _)
+        dodaj("", "kalendar.html", f"{'Running calendar' if en else 'Kalendar trka'} {god} | {naz}", cfg["opis_en"] if en else cfg["opis"], destinacije=DEST, putovanja=P, objave=[dict(x, kad=datum_tekst(d(x["datum"]), d(x["datum"]), en)) for x in mreze], evr=evr, grupe=grupisi(trke, en), istaknute=istaknute, nova_prica=nova_prica, serijal=serijal, trke=trke, delovi_sveta=drzave.DELOVI, zemlje=zemlje, tekstovi=T, ocekuju=[dict(naziv=en and o.get("naziv_en") or o["naziv"], grad=en and js_grad(o["grad"]) or o["grad"], mesec=o["mesec_en"] if en else o["mesec"], deo=drzave.deo_sveta((drzave.IMENA | DRZAVE_PRIJAVA).get(o.get("drzava") or gradovi.get(o["grad"], {}).get("kod"), ""))) for o in ocekuju])
+        RT = {x["trka"]: x for x in yml("podaci/rista.yml")["trcao"]}; sled_r = ristin_plan()
         for t in trke:
             ld = {"@context": "https://schema.org", "@type": "SportsEvent", "name": t["ime"], "startDate": str(t["datum"]), "endDate": str(t["kraj"]), "sport": "Running",
                   "location": {"@type": "Place", "name": t.get("start") or t["mesto"], "address": {"@type": "PostalAddress", "addressLocality": t["mesto"], "addressCountry": t["g"]["kod"].upper()}}, "url": t.get("link") or f"{cfg['adresa']}/{adresa_puta(t['url'], en)}"}
@@ -612,9 +632,9 @@ def napravi(danas=None, pregled=None):
         if not pregled:
             poruke = yml("podaci/story-poruke.yml"); por, _n = podeli.poruka_nedelje(poruke, danas); vik = trke_za_story(sve_trke, danas, en, _); story[en] = (poruke, vik)
             dodaj("podeli/", "podeli.html", f"{_('Podeli sajt')} | {naz}", _("Slike za Story i link za slanje, da i drugi nađu svoju sledeću trku."), poruka=dict(vrsta=por["vrsta"], naslov=por["en" if en else "sr"]), vikend=vik and vik[0], god=danas.year - (danas.month < 3), v=danas.isocalendar()[1])
-        if not pregled: dodaj("gde-sam-trcao/", "gde-sam-trcao.html", f"{_('Trka u svakoj zemlji Evrope')} | {naz}", _("Mapa i spisak: gde sam sve trčao i koje su zemlje na redu 2027."), slika_deljenja=f"/slike/deljenje-evropa{'-en' if en else ''}.jpg", **moje_trke(sve_trke, en, _))
-        if serijal and not pregled: dodaj("moja-prica/", "moja-prica.html", f"{_('Moja trkačka priča')} | {naz}", _("Rista MajPipl u devet kratkih snimaka: od 800 metara i „umirem“ do maratona u Atini."), niz=serijal, sledece=sorted((t for t in trke if t["deo_sveta"] == "srbija" and t["potvrdjeno"] and t["datum"] > danas), key=lambda t: t["datum"])[:3], broj_zemalja=len(yml("podaci/moje-trke.yml")["zemlje"]), slika_deljenja=f"/slike/deljenje-prica{'-en' if en else ''}.jpg")
-        dodaj("blog/", "blog.html", f"{_('Priče sa trka')} | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=[b for b in T["blog"] if not b["serijal"]], niz=serijal, broj_zemalja=len(yml("podaci/moje-trke.yml")["zemlje"]))
+        if not pregled: dodaj("gde-sam-trcao/", "gde-sam-trcao.html", f"{_('Trka u svakoj zemlji Evrope')} | {naz}", _("Jedna trka u svakoj zemlji Evrope: mapa, gde sam trčao, šta je sledeće i koje zemlje ostaju."), slika_deljenja=f"/slike/deljenje-evropa{'-en' if en else ''}.jpg", **evropa(trke, sve_trke, T["blog"], danas, en, _))
+        if serijal and not pregled: dodaj("moja-prica/", "moja-prica.html", f"{_('Moja trkačka priča')} | {naz}", _("Rista MajPipl u devet kratkih snimaka: od 800 metara i „umirem“ do maratona u Atini."), niz=serijal, sledece=sorted((t for t in trke if t["deo_sveta"] == "srbija" and t["potvrdjeno"] and t["datum"] > danas), key=lambda t: t["datum"])[:3], broj_zemalja=broj_istrcanih(), slika_deljenja=f"/slike/deljenje-prica{'-en' if en else ''}.jpg")
+        dodaj("blog/", "blog.html", f"{_('Priče sa trka')} | {naz}", _("Iskustva trkača: kakva je trka, gde odsesti i šta bi sledeći put uradili drugačije."), lista=[b for b in T["blog"] if not b["serijal"]], niz=serijal, broj_zemalja=broj_istrcanih())
         dodaj("podkast/", "podkast.html", f"{_('Podkast')} | {naz}", _("Razgovori sa trkačima o trkama, treninzima i putovanjima."), lista=T["podkast"])
         if P: dodaj("putovanja/", "putovanja.html", f"{_('Putovanja na trke')} | {naz}", _("Organizovana putovanja na trke: datumi, cene i link ka agenciji."), lista=P)
         dodaj("oprema/", "oprema.html", f"{_('Oprema i istraživanja')} | {naz}", _("Novi modeli, testovi i nauka o trčanju i ishrani."), lista=T["oprema"])
@@ -693,7 +713,7 @@ def napravi(danas=None, pregled=None):
     for en in (False, True):                             # slika kad se trka podeli, i slika za Story
         podeli.moja_prica(dist / "slike", en)
         podeli.nedeljne(dist / "slike/story/sajt", en, danas, *story[en])
-        podeli.za_link(dist / "slike", en, len(sve_trke), len({t["g"].get("kod") for t in sve_trke}), [(round(t["g"]["lat"], 2), round(t["g"]["lon"], 2)) for t in sve_trke if t["g"].get("lat")], len(yml("podaci/moje-trke.yml")["zemlje"]))
+        podeli.za_link(dist / "slike", en, len(sve_trke), len({t["g"].get("kod") for t in sve_trke}), [(round(t["g"]["lat"], 2), round(t["g"]["lon"], 2)) for t in sve_trke if t["g"].get("lat")], broj_istrcanih())
         podeli.napravi(dist / "slike/story/sajt", en, len(sve_trke), len({t["g"].get("kod") for t in sve_trke}), [(round(t["g"]["lat"], 2), round(t["g"]["lon"], 2)) for t in sve_trke if t["g"].get("lat")])
         for t in [na_jeziku(t, cfg, en, danas) for t in sve_trke]:
             kartice.napravi(t, dist / "slike" / ("race" if en else "trka") / f"{t['slug']}.jpg")

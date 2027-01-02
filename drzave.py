@@ -22,6 +22,7 @@ EVROPA = {
     "dk": ("Danska", "Denmark", "u Danskoj"), "no": ("Norveška", "Norway", "u Norveškoj"), "se": ("Švedska", "Sweden", "u Švedskoj"), "fi": ("Finska", "Finland", "u Finskoj"), "is": ("Island", "Iceland", "na Islandu"), "ie": ("Irska", "Ireland", "u Irskoj"),
     "nl": ("Holandija", "Netherlands", "u Holandiji"), "be": ("Belgija", "Belgium", "u Belgiji"), "ee": ("Estonija", "Estonia", "u Estoniji"), "lv": ("Letonija", "Latvia", "u Letoniji"), "lt": ("Litvanija", "Lithuania", "u Litvaniji"), "mt": ("Malta", "Malta", "na Malti"),
     "am": ("Jermenija", "Armenia", "u Jermeniji"), "cy": ("Kipar", "Cyprus", "na Kipru"), "md": ("Moldavija", "Moldova", "u Moldaviji"), "ru": ("Rusija", "Russia", "u Rusiji"), "fo": ("Farska Ostrva", "Faroe Islands", "na Farskim Ostrvima"),
+    "ad": ("Andora", "Andorra", "u Andori"), "az": ("Azerbejdžan", "Azerbaijan", "u Azerbejdžanu"), "by": ("Belorusija", "Belarus", "u Belorusiji"), "ge": ("Gruzija", "Georgia", "u Gruziji"), "li": ("Lihtenštajn", "Liechtenstein", "u Lihtenštajnu"), "lu": ("Luksemburg", "Luxembourg", "u Luksemburgu"), "mc": ("Monako", "Monaco", "u Monaku"), "sm": ("San Marino", "San Marino", "u San Marinu"), "ua": ("Ukrajina", "Ukraine", "u Ukrajini"), "va": ("Vatikan", "Vatican City", "u Vatikanu"),
 }
 SVE = SVET | EVROPA
 IMENA = {k: v[0] for k, v in SVE.items()}

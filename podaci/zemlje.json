@@ -1,0 +1,663 @@
+{
+ "azurirano": "2027-01-02",
+ "van_evrope": [
+  {
+   "kod": "MA",
+   "naziv_sr": "Maroko",
+   "naziv_en": "Morocco",
+   "prvi_grad_sr": "Marakeš",
+   "prvi_grad_en": "Marrakech",
+   "prvi_datum": "2025-01-26"
+  }
+ ],
+ "ponovo": [
+  {
+   "kod": "IT",
+   "grad_sr": "Milano",
+   "grad_en": "Milan",
+   "datum": "2027-03-21",
+   "distanca": "polumaraton"
+  }
+ ],
+ "zemlje": [
+  {
+   "kod": "RS",
+   "naziv_sr": "Srbija",
+   "naziv_en": "Serbia",
+   "status": "istrcano",
+   "prvi_grad_sr": "Beograd",
+   "prvi_grad_en": "Belgrade",
+   "prvi_datum": "2019-04-14",
+   "broj_trka": 76
+  },
+  {
+   "kod": "BA",
+   "naziv_sr": "Bosna i Hercegovina",
+   "naziv_en": "Bosnia and Herzegovina",
+   "status": "istrcano",
+   "prvi_grad_sr": "Tuzla",
+   "prvi_grad_en": "Tuzla",
+   "prvi_datum": "2019-07-20",
+   "trke": [
+    {
+     "naziv": "Tuzla polumaraton",
+     "datum": "2019-07-20",
+     "km": 21.1
+    }
+   ]
+  },
+  {
+   "kod": "HR",
+   "naziv_sr": "Hrvatska",
+   "naziv_en": "Croatia",
+   "status": "istrcano",
+   "prvi_grad_sr": "Zagreb",
+   "prvi_grad_en": "Zagreb",
+   "prvi_datum": "2019-10-13",
+   "trke": [
+    {
+     "naziv": "Zagreb polumaraton",
+     "datum": "2019-10-13",
+     "km": 21.1
+    },
+    {
+     "naziv": "Split Polumaraton",
+     "datum": "2022-02-27",
+     "km": 21.3
+    },
+    {
+     "naziv": "Dubrovnik Polumaraton",
+     "datum": "2022-05-01",
+     "km": 21.5
+    },
+    {
+     "naziv": "Pula - 10km",
+     "datum": "2023-09-23",
+     "km": 10.0
+    },
+    {
+     "naziv": "Dubrovnik Polumaraton",
+     "datum": "2024-04-28",
+     "km": 21.3
+    }
+   ]
+  },
+  {
+   "kod": "SI",
+   "naziv_sr": "Slovenija",
+   "naziv_en": "Slovenia",
+   "status": "istrcano",
+   "prvi_grad_sr": "Ljubljana",
+   "prvi_grad_en": "Ljubljana",
+   "prvi_datum": "2019-10-27",
+   "trke": [
+    {
+     "naziv": "Ljubljana polumaraton",
+     "datum": "2019-10-27",
+     "km": 21.1
+    }
+   ]
+  },
+  {
+   "kod": "ME",
+   "naziv_sr": "Crna Gora",
+   "naziv_en": "Montenegro",
+   "status": "istrcano",
+   "prvi_grad_sr": "Podgorica",
+   "prvi_grad_en": "Podgorica",
+   "prvi_datum": "2022-11-20",
+   "trke": [
+    {
+     "naziv": "Podgorica Polumaraton",
+     "datum": "2022-11-20",
+     "km": 21.2
+    },
+    {
+     "naziv": "Bokeški polumaraton",
+     "datum": "2022-12-11",
+     "km": 21.4
+    },
+    {
+     "naziv": "Podgorica 10km",
+     "datum": "2023-11-19",
+     "km": 9.9
+    },
+    {
+     "naziv": "Bokeški polumaraton",
+     "datum": "2023-12-17",
+     "km": 21.3
+    },
+    {
+     "naziv": "Bokeški polumaraton",
+     "datum": "2026-12-13",
+     "km": 21.3
+    }
+   ]
+  },
+  {
+   "kod": "MT",
+   "naziv_sr": "Malta",
+   "naziv_en": "Malta",
+   "status": "istrcano",
+   "prvi_grad_sr": "Malta",
+   "prvi_grad_en": "Malta",
+   "prvi_datum": "2023-02-26",
+   "trke": [
+    {
+     "naziv": "Malta Half Marathon",
+     "datum": "2023-02-26",
+     "km": 21.3
+    }
+   ]
+  },
+  {
+   "kod": "RO",
+   "naziv_sr": "Rumunija",
+   "naziv_en": "Romania",
+   "status": "istrcano",
+   "prvi_grad_sr": "Temišvar",
+   "prvi_grad_en": "Timisoara",
+   "prvi_datum": "2023-03-26",
+   "trke": [
+    {
+     "naziv": "Timisoara - 10k",
+     "datum": "2023-03-26",
+     "km": 10.6
+    },
+    {
+     "naziv": "Bucharest Half marathon",
+     "datum": "2023-05-14",
+     "km": 21.1
+    }
+   ]
+  },
+  {
+   "kod": "ES",
+   "naziv_sr": "Španija",
+   "naziv_en": "Spain",
+   "status": "istrcano",
+   "prvi_grad_sr": "Madrid",
+   "prvi_grad_en": "Madrid",
+   "prvi_datum": "2023-04-23",
+   "trke": [
+    {
+     "naziv": "Madrid Half Marathon",
+     "datum": "2023-04-23",
+     "km": 21.1
+    },
+    {
+     "naziv": "Marbella Half Marathon",
+     "datum": "2023-10-01",
+     "km": 21.1
+    },
+    {
+     "naziv": "Valencia Half Marathon (The First Superrace)",
+     "datum": "2023-10-22",
+     "km": 21.0
+    },
+    {
+     "naziv": "Seville Half Marathon",
+     "datum": "2024-01-28",
+     "km": 21.0
+    },
+    {
+     "naziv": "Barcelona Half Marathon",
+     "datum": "2024-02-11",
+     "km": 21.4
+    }
+   ]
+  },
+  {
+   "kod": "MK",
+   "naziv_sr": "Severna Makedonija",
+   "naziv_en": "North Macedonia",
+   "status": "istrcano",
+   "prvi_grad_sr": "Ohrid",
+   "prvi_grad_en": "Ohrid",
+   "prvi_datum": "2023-06-04",
+   "trke": [
+    {
+     "naziv": "Ohrid Polumaraton",
+     "datum": "2023-06-04",
+     "km": 20.9
+    },
+    {
+     "naziv": "Skopje Polumaraton",
+     "datum": "2024-10-06",
+     "km": 21.0
+    }
+   ]
+  },
+  {
+   "kod": "PT",
+   "naziv_sr": "Portugal",
+   "naziv_en": "Portugal",
+   "status": "istrcano",
+   "prvi_grad_sr": "Lisabon",
+   "prvi_grad_en": "Lisbon",
+   "prvi_datum": "2024-03-17",
+   "trke": [
+    {
+     "naziv": "Lisabon Half Marathon (The Second Superrace)",
+     "datum": "2024-03-17",
+     "km": 20.8
+    }
+   ]
+  },
+  {
+   "kod": "CZ",
+   "naziv_sr": "Češka",
+   "naziv_en": "Czechia",
+   "status": "istrcano",
+   "prvi_grad_sr": "Prag",
+   "prvi_grad_en": "Prague",
+   "prvi_datum": "2024-04-06",
+   "trke": [
+    {
+     "naziv": "Prague Half Marathon (The Third Superrace)",
+     "datum": "2024-04-06",
+     "km": 21.1
+    }
+   ]
+  },
+  {
+   "kod": "DK",
+   "naziv_sr": "Danska",
+   "naziv_en": "Denmark",
+   "status": "istrcano",
+   "prvi_grad_sr": "Kopenhagen",
+   "prvi_grad_en": "Copenhagen",
+   "prvi_datum": "2024-09-15",
+   "trke": [
+    {
+     "naziv": "Copenhagen Half Marathon (The Fourth Superrace)",
+     "datum": "2024-09-15",
+     "km": 21.1
+    }
+   ]
+  },
+  {
+   "kod": "IT",
+   "naziv_sr": "Italija",
+   "naziv_en": "Italy",
+   "status": "istrcano",
+   "prvi_grad_sr": "Monca",
+   "prvi_grad_en": "Monza",
+   "prvi_datum": "2025-03-09",
+   "trke": [
+    {
+     "naziv": "Monza Run for Life",
+     "datum": "2025-03-09",
+     "km": 10.1
+    }
+   ]
+  },
+  {
+   "kod": "DE",
+   "naziv_sr": "Nemačka",
+   "naziv_en": "Germany",
+   "status": "istrcano",
+   "prvi_grad_sr": "Berlin",
+   "prvi_grad_en": "Berlin",
+   "prvi_datum": "2025-04-06",
+   "trke": [
+    {
+     "naziv": "Berlin Half marathon (The Fifth Superrace)",
+     "datum": "2025-04-06",
+     "km": 21.3
+    }
+   ]
+  },
+  {
+   "kod": "HU",
+   "naziv_sr": "Mađarska",
+   "naziv_en": "Hungary",
+   "status": "istrcano",
+   "prvi_grad_sr": "Budimpešta",
+   "prvi_grad_en": "Budapest",
+   "prvi_datum": "2025-09-07",
+   "trke": [
+    {
+     "naziv": "Budapest Half Marathon",
+     "datum": "2025-09-07",
+     "km": 21.3
+    }
+   ]
+  },
+  {
+   "kod": "GB",
+   "naziv_sr": "Velika Britanija",
+   "naziv_en": "United Kingdom",
+   "status": "istrcano",
+   "prvi_grad_sr": "Kardif",
+   "prvi_grad_en": "Cardiff",
+   "prvi_datum": "2025-10-05",
+   "trke": [
+    {
+     "naziv": "Cardiff Half Marathon (The Last Superrace)",
+     "datum": "2025-10-05",
+     "km": 21.2
+    }
+   ]
+  },
+  {
+   "kod": "GR",
+   "naziv_sr": "Grčka",
+   "naziv_en": "Greece",
+   "status": "istrcano",
+   "prvi_grad_sr": "Atina",
+   "prvi_grad_en": "Athens",
+   "prvi_datum": "2025-11-09",
+   "trke": [
+    {
+     "naziv": "Athens Authentic Marathon",
+     "datum": "2025-11-09",
+     "km": 42.3
+    }
+   ]
+  },
+  {
+   "kod": "FR",
+   "naziv_sr": "Francuska",
+   "naziv_en": "France",
+   "status": "istrcano",
+   "prvi_grad_sr": "Kan",
+   "prvi_grad_en": "Cannes",
+   "prvi_datum": "2026-02-22",
+   "trke": [
+    {
+     "naziv": "Le Semi de Cannes (10km)",
+     "datum": "2026-02-22",
+     "km": 10.0
+    },
+    {
+     "naziv": "Semi de Paris",
+     "datum": "2026-03-08",
+     "km": 21.1
+    }
+   ]
+  },
+  {
+   "kod": "CY",
+   "naziv_sr": "Kipar",
+   "naziv_en": "Cyprus",
+   "status": "istrcano",
+   "prvi_grad_sr": "Limasol",
+   "prvi_grad_en": "Limassol",
+   "prvi_datum": "2026-03-22",
+   "trke": [
+    {
+     "naziv": "Limassol 10k",
+     "datum": "2026-03-22",
+     "km": 10.0
+    }
+   ]
+  },
+  {
+   "kod": "BG",
+   "naziv_sr": "Bugarska",
+   "naziv_en": "Bulgaria",
+   "status": "istrcano",
+   "prvi_grad_sr": "Sofija",
+   "prvi_grad_en": "Sofia",
+   "prvi_datum": "2026-04-05",
+   "trke": [
+    {
+     "naziv": "Sofia Half Marathon",
+     "datum": "2026-04-05",
+     "km": 21.2
+    }
+   ]
+  },
+  {
+   "kod": "SE",
+   "naziv_sr": "Švedska",
+   "naziv_en": "Sweden",
+   "status": "istrcano",
+   "prvi_grad_sr": "Stokholm",
+   "prvi_grad_en": "Stockholm",
+   "prvi_datum": "2026-08-29",
+   "trke": [
+    {
+     "naziv": "Stockholm Half Marathon",
+     "datum": "2026-08-29",
+     "km": 21.2
+    }
+   ]
+  },
+  {
+   "kod": "CH",
+   "naziv_sr": "Švajcarska",
+   "naziv_en": "Switzerland",
+   "status": "istrcano",
+   "prvi_grad_sr": "Lugano",
+   "prvi_grad_en": "Lugano",
+   "prvi_datum": "2026-09-26",
+   "trke": [
+    {
+     "naziv": "StraLugano 10km City Run",
+     "datum": "2026-09-26",
+     "km": 9.8
+    }
+   ]
+  },
+  {
+   "kod": "NL",
+   "naziv_sr": "Holandija",
+   "naziv_en": "Netherlands",
+   "status": "istrcano",
+   "prvi_grad_sr": "Amsterdam",
+   "prvi_grad_en": "Amsterdam",
+   "prvi_datum": "2026-10-18",
+   "trke": [
+    {
+     "naziv": "Amsterdam Half Marathon",
+     "datum": "2026-10-18",
+     "km": 21.2
+    }
+   ]
+  },
+  {
+   "kod": "TR",
+   "naziv_sr": "Turska",
+   "naziv_en": "Turkey",
+   "status": "istrcano",
+   "prvi_grad_sr": "Istanbul",
+   "prvi_grad_en": "Istanbul",
+   "prvi_datum": "2026-11-01",
+   "trke": [
+    {
+     "naziv": "Istanbul Run",
+     "datum": "2026-11-01",
+     "km": 15.5
+    }
+   ]
+  },
+  {
+   "kod": "PL",
+   "naziv_sr": "Poljska",
+   "naziv_en": "Poland",
+   "status": "planirano",
+   "grad_sr": "Varšava",
+   "grad_en": "Warsaw",
+   "datum": "2027-03-14",
+   "distanca": "polumaraton"
+  },
+  {
+   "kod": "SK",
+   "naziv_sr": "Slovačka",
+   "naziv_en": "Slovakia",
+   "status": "planirano",
+   "grad_sr": "Bratislava",
+   "grad_en": "Bratislava",
+   "datum": "2027-04-11",
+   "distanca": "polumaraton"
+  },
+  {
+   "kod": "AT",
+   "naziv_sr": "Austrija",
+   "naziv_en": "Austria",
+   "status": "planirano",
+   "grad_sr": "Beč",
+   "grad_en": "Vienna",
+   "datum": "2027-04-18",
+   "distanca": "polumaraton"
+  },
+  {
+   "kod": "LV",
+   "naziv_sr": "Letonija",
+   "naziv_en": "Latvia",
+   "status": "planirano",
+   "grad_sr": "Riga",
+   "grad_en": "Riga",
+   "datum": "2027-05-16",
+   "distanca": "polumaraton"
+  },
+  {
+   "kod": "LT",
+   "naziv_sr": "Litvanija",
+   "naziv_en": "Lithuania",
+   "status": "planirano",
+   "grad_sr": "Vilnjus",
+   "grad_en": "Vilnius",
+   "datum": "2027-05-22",
+   "distanca": "polumaraton"
+  },
+  {
+   "kod": "FI",
+   "naziv_sr": "Finska",
+   "naziv_en": "Finland",
+   "status": "planirano",
+   "grad_sr": "Helsinki",
+   "grad_en": "Helsinki",
+   "datum": "2027-06-12",
+   "distanca": "polumaraton"
+  },
+  {
+   "kod": "NO",
+   "naziv_sr": "Norveška",
+   "naziv_en": "Norway",
+   "status": "planirano",
+   "grad_sr": "Tromse",
+   "grad_en": "Tromsø",
+   "datum": "2027-06-19",
+   "distanca": "polumaraton"
+  },
+  {
+   "kod": "AL",
+   "naziv_sr": "Albanija",
+   "naziv_en": "Albania",
+   "status": "ostaje"
+  },
+  {
+   "kod": "AD",
+   "naziv_sr": "Andora",
+   "naziv_en": "Andorra",
+   "status": "ostaje"
+  },
+  {
+   "kod": "AM",
+   "naziv_sr": "Jermenija",
+   "naziv_en": "Armenia",
+   "status": "ostaje"
+  },
+  {
+   "kod": "AZ",
+   "naziv_sr": "Azerbejdžan",
+   "naziv_en": "Azerbaijan",
+   "status": "ostaje"
+  },
+  {
+   "kod": "BY",
+   "naziv_sr": "Belorusija",
+   "naziv_en": "Belarus",
+   "status": "ostaje"
+  },
+  {
+   "kod": "BE",
+   "naziv_sr": "Belgija",
+   "naziv_en": "Belgium",
+   "status": "ostaje"
+  },
+  {
+   "kod": "EE",
+   "naziv_sr": "Estonija",
+   "naziv_en": "Estonia",
+   "status": "ostaje"
+  },
+  {
+   "kod": "GE",
+   "naziv_sr": "Gruzija",
+   "naziv_en": "Georgia",
+   "status": "ostaje"
+  },
+  {
+   "kod": "IS",
+   "naziv_sr": "Island",
+   "naziv_en": "Iceland",
+   "status": "ostaje"
+  },
+  {
+   "kod": "IE",
+   "naziv_sr": "Irska",
+   "naziv_en": "Ireland",
+   "status": "ostaje"
+  },
+  {
+   "kod": "KZ",
+   "naziv_sr": "Kazahstan",
+   "naziv_en": "Kazakhstan",
+   "status": "ostaje"
+  },
+  {
+   "kod": "LI",
+   "naziv_sr": "Lihtenštajn",
+   "naziv_en": "Liechtenstein",
+   "status": "ostaje"
+  },
+  {
+   "kod": "LU",
+   "naziv_sr": "Luksemburg",
+   "naziv_en": "Luxembourg",
+   "status": "ostaje"
+  },
+  {
+   "kod": "MD",
+   "naziv_sr": "Moldavija",
+   "naziv_en": "Moldova",
+   "status": "ostaje"
+  },
+  {
+   "kod": "MC",
+   "naziv_sr": "Monako",
+   "naziv_en": "Monaco",
+   "status": "ostaje"
+  },
+  {
+   "kod": "RU",
+   "naziv_sr": "Rusija",
+   "naziv_en": "Russia",
+   "status": "ostaje"
+  },
+  {
+   "kod": "SM",
+   "naziv_sr": "San Marino",
+   "naziv_en": "San Marino",
+   "status": "ostaje"
+  },
+  {
+   "kod": "UA",
+   "naziv_sr": "Ukrajina",
+   "naziv_en": "Ukraine",
+   "status": "ostaje"
+  },
+  {
+   "kod": "VA",
+   "naziv_sr": "Vatikan",
+   "naziv_en": "Vatican City",
+   "status": "ostaje",
+   "napomena_sr": "Nema svoju trku. Još uvek.",
+   "napomena_en": "No race of its own. Yet."
+  }
+ ]
+}
