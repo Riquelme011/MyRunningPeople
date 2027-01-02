@@ -367,3 +367,10 @@ def test_wings_for_life():
     i = s["ideje/wings-for-life/"]
     assert i.index("World Run Beograd") < i.index("World Run Zadar") and "Trči odakle hoćeš" in i and "Run from anywhere" in s["en/ideas/wings-for-life/"]
     assert 'href="/ideje/wings-for-life/"' in s["trka/wings-for-life-world-run-beograd-2027/"]
+
+def test_trke_na_mejl_na_strani_trke():
+    """Svaka strana trke u sadržaju ima dugme za prijavu na mejl, na oba jezika."""
+    _, s = sajt.napravi(date(2027, 1, 2))
+    for deo, adresa in (("trka/", "/prijava/"), ("en/race/", "/en/newsletter/")):
+        strane = [h for p, h in s.items() if p.startswith(deo)]; assert strane
+        for h in strane: assert h.split("</main>")[0].count(f'<a class="dugme" href="{adresa}"') == 1
