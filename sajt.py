@@ -186,9 +186,13 @@ def razdaljina(a, b, c, e):
     a, b, c, e = map(math.radians, (a, b, c, e)); h = math.sin((c - a) / 2) ** 2 + math.cos(a) * math.cos(c) * math.sin((e - b) / 2) ** 2
     return round(12742 * math.asin(math.sqrt(h)))
 
+def put_dani(t):
+    """Dan pre i dan posle trke, osim kad je put duži (polja put_od i put_do)."""
+    return d(t["put_od"]) if t.get("put_od") else t["datum"] - timedelta(1), d(t["put_do"]) if t.get("put_do") else t["kraj"] + timedelta(1)
+
 def kako_do_trke(cfg, t, en):
     """Podaci za deo „Kako do trke“. Isto računa static/alati.js kad posetilac promeni grad polaska."""
-    g, od, do = t["g"], t["datum"] - timedelta(1), t["kraj"] + timedelta(1)
+    g, (od, do) = t["g"], put_dani(t)
     if not g.get("lat"): return None
     p = next(p for p in POLASCI if p[1] == cfg["polazak"])
     if razdaljina(p[3], p[4], g["lat"], g["lon"]) < 15: p = POLASCI[1]
@@ -209,7 +213,7 @@ GDE = {k: set(v) for k, v in yml("podaci/partneri.yml").items()}
 gde_radi = lambda cfg, vrsta, mesto: (cfg.get("partneri") or {}).get(vrsta) if mesto in GDE[vrsta] else None
 
 def linkovi(cfg, t, en=False):
-    od, do, g = t["datum"] - timedelta(1), t["kraj"] + timedelta(1), t["g"]
+    (od, do), g = put_dani(t), t["g"]
     grad = f"{g['en']}, {DRZAVE_EN.get(g['drzava'], g['drzava'])}"
     mesto = f"{t.get('start_en') or t['start']}, {g['en']}" if t.get("start") else grad
     b = lambda m: "https://www.booking.com/searchresults." + ("en-gb" if en else "sr") + ".html?" + urlencode(dict(ss=m, checkin=od, checkout=do, group_adults=2, no_rooms=1))
@@ -534,7 +538,7 @@ def napravi(danas=None, pregled=None):
         for t in trke:                                    # trail nema ravnomeran tempo, pa tu kalkulator ne pomaže
             km = [(x, float(x.split()[0].replace(",", "."))) for x in t["distance"]] if t["vrsta"] == "ulica" else []
             t["kalk"] = [(n, {21.1: 21.0975, 42.2: 42.195}.get(k, k)) for n, k in km if k >= 3][:4]
-        for t in trke: t["klima"] = vreme_trke(vreme, t, danas); t["vodic"] = t["vodic"] if t["grad"] in vodici else None
+        for t in trke: t["klima"] = None if t.get("bez_vremena") else vreme_trke(vreme, t, danas); t["vodic"] = t["vodic"] if t["grad"] in vodici else None
         po_gradu = {}
         for t in trke:                                    # četiri sledeće veće trke, svaka iz drugog grada, od toga bar dve iz Srbije
             if t["foto"] and t["potvrdjeno"] and ideje.nadohvat(t) and {"polu", "maraton"} & set(t["duz"]) and (t["datum"] - danas).days >= 10: po_gradu.setdefault(t["grad"], t)

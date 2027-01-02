@@ -45223,5 +45223,21 @@
     "izvor": "https://sr.wikipedia.org/wiki/Хаџићи"
    }
   }
+ },
+ "Kangerlusuak": {
+  "en": "Kangerlussuaq",
+  "drzava": "Grenland",
+  "kod": "gl",
+  "lat": 67.0086,
+  "lon": -50.6892,
+  "znamenitosti": []
+ },
+ "Punta Arenas": {
+  "en": "Punta Arenas",
+  "drzava": "Čile",
+  "kod": "cl",
+  "lat": -53.1638,
+  "lon": -70.9171,
+  "znamenitosti": []
  }
 }

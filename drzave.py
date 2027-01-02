@@ -2,7 +2,7 @@
 SVET = {
     "us": ("SAD", "USA", "u SAD", "severna"), "ca": ("Kanada", "Canada", "u Kanadi", "severna"), "mx": ("Meksiko", "Mexico", "u Meksiku", "severna"), "pa": ("Panama", "Panama", "u Panami", "severna"),
     "cr": ("Kostarika", "Costa Rica", "u Kostariki", "severna"), "jm": ("Jamajka", "Jamaica", "na Jamajci", "severna"), "cw": ("Kurasao", "Curaçao", "na Kurasau", "severna"), "aw": ("Aruba", "Aruba", "na Arubi", "severna"), "ky": ("Kajmanska Ostrva", "Cayman Islands", "na Kajmanskim Ostrvima", "severna"),
-    "cu": ("Kuba", "Cuba", "na Kubi", "severna"),
+    "cu": ("Kuba", "Cuba", "na Kubi", "severna"), "gl": ("Grenland", "Greenland", "na Grenlandu", "severna"),
     "br": ("Brazil", "Brazil", "u Brazilu", "juzna"), "ar": ("Argentina", "Argentina", "u Argentini", "juzna"), "cl": ("Čile", "Chile", "u Čileu", "juzna"), "pe": ("Peru", "Peru", "u Peruu", "juzna"), "co": ("Kolumbija", "Colombia", "u Kolumbiji", "juzna"),
     "ec": ("Ekvador", "Ecuador", "u Ekvadoru", "juzna"), "py": ("Paragvaj", "Paraguay", "u Paragvaju", "juzna"), "ve": ("Venecuela", "Venezuela", "u Venecueli", "juzna"),
     "au": ("Australija", "Australia", "u Australiji", "okeanija"), "nz": ("Novi Zeland", "New Zealand", "na Novom Zelandu", "okeanija"),
