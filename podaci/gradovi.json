@@ -44267,7 +44267,34 @@
   "kod": "in",
   "lat": 24.7,
   "lon": 84.99,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Mahabodhi Mahavihara",
+    "naziv_en": "Mahabodhi Temple Complex",
+    "osm": "way/120392586",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/bodgaja-mahabodhi-mahavihara.webp",
+     "autor": "Bpilgrim",
+     "licenca": "CC BY-SA 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mahabodhitemple.jpg"
+    }
+   },
+   {
+    "naziv": "Sujata Stupa",
+    "naziv_en": "Sujata Stupa",
+    "osm": "way/312568288",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/bodgaja-sujata-stupa.webp",
+     "autor": "Pavittar",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Sujata_Garh.JPG"
+    }
+   }
+  ],
   "visina": 123,
   "foto_provera": "2027-01-01",
   "foto": {
@@ -44285,7 +44312,8 @@
     "tekst": "Bodh Gayā is a religious town and global heritage site of pilgrimage associated with the Mahabodhi Temple complex, situated in Gaya in the Indian state of Bihar. It is famous for being the place where Gautama Buddha is said to have attained enlightenment under what became known as the Bodhi Tree. Since antiquity, Bodh Gayā has remained the object of pilgrimage and veneration for Buddhists.",
     "izvor": "https://en.wikipedia.org/wiki/Bodh_Gaya"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Durgapur": {
   "en": "Durgapur",
@@ -44505,7 +44533,58 @@
   "kod": "jp",
   "lat": 33.88,
   "lon": 130.88,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kita-Kyushu Manga Museum",
+    "naziv_en": "Kita-Kyushu Manga Museum",
+    "osm": "node/6117797047",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Kokura Castle",
+    "naziv_en": "Kokura Castle",
+    "osm": "way/153209407",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/kitakjusu-kokura-castle.webp",
+     "autor": "663highland",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:140721_Kokura_Castle_Kitakyushu_Japan01s3.jpg"
+    }
+   },
+   {
+    "naziv": "Nissin Peace Memorial Museum",
+    "naziv_en": "Nissin Peace Memorial Museum",
+    "osm": "way/552006984",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Kitakyushu Innovation Gallery and Studio",
+    "naziv_en": "Kitakyushu Innovation Gallery and Studio",
+    "osm": "way/557058532",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "TOTO Museum",
+    "naziv_en": "TOTO Museum",
+    "osm": "way/1043377596",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Kaikyo Yume Tower",
+    "naziv_en": "Kaikyo Yume Tower",
+    "osm": "node/2749353920",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/kitakjusu-kaikyo-yume-tower.webp",
+     "autor": "Li04ig27",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Yume_tower.jpg"
+    }
+   }
+  ],
   "visina": 7,
   "foto_provera": "2027-01-01",
   "opis_provera": "2027-01-01",
@@ -44518,7 +44597,8 @@
     "tekst": "Kitakjušu grad je u Japanu u prefekturi Fukuoka na severu ostrva Kjušu.",
     "izvor": "https://sr.wikipedia.org/wiki/Китакјушу"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Koks Bazar": {
   "en": "Cox's Bazar",
@@ -44648,7 +44728,44 @@
   "kod": "jp",
   "lat": 34.29,
   "lon": 133.8,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Marugame Castle",
+    "naziv_en": "Marugame Castle",
+    "osm": "node/1179835155",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Nakatsu Banshoen and Marugame Museum of Art",
+    "naziv_en": "Nakatsu Banshoen and Marugame Museum of Art",
+    "osm": "way/192657689",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Nakazu Banshoen",
+    "naziv_en": "Nakazu Banshoen",
+    "osm": "way/545623348",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Kotohira Shrine Museum",
+    "naziv_en": "Kotohira Shrine Museum",
+    "osm": "way/729750825",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Takahashi Yuichi Museum",
+    "naziv_en": "Takahashi Yuichi Museum",
+    "osm": "way/729750827",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Kotohira Marine Museum",
+    "naziv_en": "Kotohira Marine Museum",
+    "osm": "way/1160847109",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 8,
   "foto_provera": "2027-01-01",
   "foto": {
@@ -44670,7 +44787,8 @@
     "tekst": "Marugame grad je u Japanu u prefekturi Kagava.",
     "izvor": "https://sr.wikipedia.org/wiki/Маругаме"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Maui": {
   "en": "Maui",
@@ -44727,7 +44845,8 @@
     "tekst": "Nong Khai is a city in northeast Thailand. It is the capital of Nong Khai province. Nong Khai city is located in Mueang Nong Khai district. Nong Khai lies on the Mekong River, near the site of the First Thai–Lao Friendship Bridge, spanning the river to Laos. The bridge, a major tourist attraction, was largely funded as a gift to the Lao government from the Australian government.",
     "izvor": "https://en.wikipedia.org/wiki/Nong_Khai"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Oita": {
   "en": "Oita",
@@ -44735,10 +44854,44 @@
   "kod": "jp",
   "lat": 33.24,
   "lon": 131.61,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Oita Art Museum",
+    "naziv_en": "Oita Art Museum",
+    "osm": "node/1423865896",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/oita-oita-art-museum.webp",
+     "autor": "大分帰省中",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Oita_Municipal_Museum.jpg"
+    }
+   },
+   {
+    "naziv": "Oita Prefectural Art Museum",
+    "naziv_en": "Oita Prefectural Art Museum",
+    "osm": "way/413274220",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Beppu Tower",
+    "naziv_en": "Beppu Tower",
+    "osm": "way/1385316939",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/oita-beppu-tower.webp",
+     "autor": "Tabitan",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Beppu_Tower_20230212.jpg"
+    }
+   }
+  ],
   "visina": 8,
   "foto_provera": "2027-01-01",
-  "opis_provera": "2027-01-01"
+  "opis_provera": "2027-01-01",
+  "osm_provera": "2027-01-02"
  },
  "Pokara": {
   "en": "Pokhara",
@@ -44746,7 +44899,26 @@
   "kod": "np",
   "lat": 28.21,
   "lon": 83.99,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Sarangkot Viewpoint",
+    "naziv_en": "Sarangkot Viewpoint",
+    "osm": "node/520698757",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "International Mountain Museum",
+    "naziv_en": "International Mountain Museum",
+    "osm": "way/419608190",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Annapurna Butterfly Museum",
+    "naziv_en": "Annapurna Butterfly Museum",
+    "osm": "way/120747249",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 840,
   "foto_provera": "2027-01-01",
   "foto": {
@@ -44764,7 +44936,8 @@
     "tekst": "Pokhara is a metropolitan city located in central Nepal, which serves as the capital of Gandaki Province. Pokhara is located 200 kilometres west of the capital, Kathmandu, on the shore of Phewa Lake, and sits at an average elevation of approximately 822 m above sea level.",
     "izvor": "https://en.wikipedia.org/wiki/Pokhara"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Tajnan": {
   "en": "Tainan",
@@ -44880,7 +45053,14 @@
   "kod": "mx",
   "lat": 25.54,
   "lon": -103.42,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Museo del Ferrocarril",
+    "naziv_en": "Museo del Ferrocarril",
+    "osm": "way/1293130716",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 1124,
   "foto_provera": "2027-01-01",
   "opis_provera": "2027-01-01",
@@ -44893,7 +45073,8 @@
     "tekst": "Toreon je grad u Meksiku u saveznoj državi Koavila.",
     "izvor": "https://sr.wikipedia.org/wiki/Тореон"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Vadodara": {
   "en": "Vadodara",
@@ -44901,7 +45082,14 @@
   "kod": "in",
   "lat": 22.31,
   "lon": 73.18,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Lukshmi Villas Palace",
+    "naziv_en": "Lukshmi Villas Palace",
+    "osm": "relation/9976225",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 37,
   "foto_provera": "2027-01-01",
   "foto": {
@@ -44923,7 +45111,8 @@
     "tekst": "Vadodara ili Baroda je grad u indijskoj državi Gudžarat.",
     "izvor": "https://sr.wikipedia.org/wiki/Вадодара"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Čom Bung": {
   "en": "Chom Bueng",
@@ -44950,7 +45139,9 @@
   "kod": "ba",
   "lat": 43.2567,
   "lon": 17.8903,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "foto_provera": "2027-01-02",
+  "opis_provera": "2027-01-02"
  },
  "Lukavac": {
   "en": "Lukavac",
