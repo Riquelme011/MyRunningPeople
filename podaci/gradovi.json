@@ -18259,7 +18259,58 @@
   "kod": "in",
   "lat": 12.97,
   "lon": 77.59,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Vidhana Soudha",
+    "naziv_en": "Vidhana Soudha",
+    "osm": "relation/5284317",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/bangalor-vidhana-soudha.webp",
+     "autor": "Yashaswi.jayakumar",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lighting_of_Vidhana_Soudha.jpg"
+    }
+   },
+   {
+    "naziv": "Lalbagh Botanical Gardens",
+    "naziv_en": "Lalbagh Botanical Gardens",
+    "osm": "way/15802464",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Visvesvaraya Industrial and Technology Museum",
+    "naziv_en": "Visvesvaraya Industrial and Technological Museum",
+    "osm": "way/327551780",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/bangalor-visvesvaraya-industrial-and-technology-museum.webp",
+     "autor": "Gpkp",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Visvesvaraya_Industrial_and_Technological_Museum,_Bangalore_(2025)_02.jpg"
+    }
+   },
+   {
+    "naziv": "National Gallery of Modern Art",
+    "naziv_en": "National Gallery of Modern Art",
+    "osm": "way/121883110",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Bangalore Palace",
+    "naziv_en": "Bangalore Palace",
+    "osm": "way/143384387",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Tippu's Summer Palace",
+    "naziv_en": "Tippu's Summer Palace",
+    "osm": "way/38751028",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 903,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -18281,7 +18332,8 @@
     "tekst": "Bangalor je glavni grad indijske države Karnataka. Grad je lociran u južnoj Indiji na Dekanskom platou na nadmorskoj visini od preko 900 m, što je najviše među indijskim većim gradovima. Bangalor se smatra „Silikonskom dolinom Indije“ jer izvozi 35% indijskog izvoza softvera, koji iznosi 9 milijardi $ za celu Indiju.",
     "izvor": "https://sr.wikipedia.org/wiki/Бангалор"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Kišinjev": {
   "en": "Chișinău",
@@ -18289,7 +18341,58 @@
   "kod": "md",
   "lat": 47.01,
   "lon": 28.86,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Arcul de Triumf",
+    "naziv_en": "Triumphal Arch",
+    "osm": "relation/20340431",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Piatra Comemorativă a Victimelor Ocupației Sovietice și ale Regimului Totalitar Comunist",
+    "naziv_en": "Monument to the Victims of the Soviet Occupation",
+    "osm": "node/5137165229",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/kisinjev-piatra-comemorativa-a-victimelor-ocupatiei-sovietice-si-ale-r.webp",
+     "autor": "ru:user:Pericluss",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Stonememory_to_the_Victims_of_the_Soviet_Occupation.jpg"
+    }
+   },
+   {
+    "naziv": "Muzeul Național de Istorie a Moldovei",
+    "naziv_en": "National Museum of History of Moldova",
+    "osm": "relation/13800177",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/kisinjev-muzeul-national-de-istorie-a-moldovei.webp",
+     "autor": "Alexandru Panoiu from Bucharest, Romania",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Museum_of_History_(AP4L0086_1PS)_(28922487610).jpg"
+    }
+   },
+   {
+    "naziv": "Palatul Republicii",
+    "naziv_en": "Palace of the Republic",
+    "osm": "way/41434940",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Muzeul Național de Etnografie și Istorie Naturală",
+    "naziv_en": "National Museum of Ethnography and Natural History",
+    "osm": "way/206834774",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Turnul de Apă",
+    "naziv_en": "Water Tower",
+    "osm": "relation/12309864",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "kisinjev.webp",
@@ -18311,7 +18414,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Кишињев"
    }
   },
-  "visina": 68
+  "visina": 68,
+  "osm_provera": "2027-01-02"
  },
  "Katmandu": {
   "en": "Kathmandu",
@@ -18415,7 +18519,51 @@
   "kod": "ch",
   "lat": 46.0,
   "lon": 8.95,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Museo del Cioccolato Alprose",
+    "naziv_en": "Alprose Chocolate Museum",
+    "osm": "way/172595000",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Battistero di San Giovanni",
+    "naziv_en": "Baptistery of St. John",
+    "osm": "way/205846778",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Parco San Grato",
+    "naziv_en": "San Grato Botanical Park",
+    "osm": "way/376567966",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Castello di Morcote",
+    "naziv_en": "Castello di Morcote",
+    "osm": "node/430148697",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Museo Doganale Svizzero",
+    "naziv_en": "Swiss Customs Museum",
+    "osm": "way/68810349",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/lugano-museo-doganale-svizzero.webp",
+     "autor": "Chris j wood",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Swiss_Customs_Museum_01.jpg"
+    }
+   },
+   {
+    "naziv": "Cattedrale di San Lorenzo",
+    "naziv_en": "Cathedral of Saint Lawrence",
+    "osm": "way/156471728",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 272,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -18437,7 +18585,8 @@
     "tekst": "Lugano je deveti po veličini grad u Švajcarskoj. Lugano pripada jedinom italijanskom kantonu u državi, kantonu Tičino, gde je najveći grad i najvažnije privredno središte, ali ne i upravno sedište kantona. Lugano je danas središte italijanske zajednice u Švajcarskoj.",
     "izvor": "https://sr.wikipedia.org/wiki/Лугано"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Odense": {
   "en": "Odense",
@@ -18445,7 +18594,44 @@
   "kod": "dk",
   "lat": 55.4,
   "lon": 10.4,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Danmarks Jernbanemuseum",
+    "naziv_en": "The Danish Railway Museum",
+    "osm": "way/37135323",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "H. C. Andersens Hus",
+    "naziv_en": "H. C. Andersens Hus",
+    "osm": "way/912702695",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Carl Nielsens Barndomshjem",
+    "naziv_en": "Carl Nielsens Barndomshjem",
+    "osm": "way/158669139",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "H. C. Andersens Barndomshjem",
+    "naziv_en": "H. C. Andersens Barndomshjem",
+    "osm": "way/161173752",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Europæisk Automobilmuseum",
+    "naziv_en": "Europæisk Automobilmuseum",
+    "osm": "node/320034052",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Tidens Samling",
+    "naziv_en": "Tidens Samling",
+    "osm": "node/3628507938",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 11,
   "opis_provera": "2026-12-27",
   "opis": {
@@ -18472,7 +18658,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Odense_R%C3%A5dhus_01.jpg",
    "w": 1200,
    "h": 900
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Krems": {
   "en": "Krems",
@@ -18480,7 +18667,51 @@
   "kod": "at",
   "lat": 48.41,
   "lon": 15.61,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Pfarrkirche Weißenkirchen",
+    "naziv_en": "Pfarrkirche Weißenkirchen",
+    "osm": "way/172546313",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Burgruine Dürnstein",
+    "naziv_en": "Dürnstein Castle",
+    "osm": "way/25730418",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/krems-burgruine-durnstein.webp",
+     "autor": "QEDquid",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Ruine_D%C3%BCrnstein_40MP.jpg"
+    }
+   },
+   {
+    "naziv": "Schloss Walkersdorf am Kamp",
+    "naziv_en": "Schloss Walkersdorf am Kamp",
+    "osm": "way/164368500",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Motorrad-Museum",
+    "naziv_en": "Motorrad-Museum",
+    "osm": "node/3963940849",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Karikaturmuseum",
+    "naziv_en": "Karikaturmuseum",
+    "osm": "node/4273753525",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Kunsthalle Krems",
+    "naziv_en": "Kunsthalle Krems",
+    "osm": "node/4273753526",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 194,
   "opis_provera": "2026-12-27",
   "foto_clanci": [
@@ -18497,7 +18728,8 @@
    "izvor": "https://commons.wikimedia.org/wiki/File:Krems_an_der_Donau_-_Ortsansicht.jpg",
    "w": 1200,
    "h": 675
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Trento": {
   "en": "Trento",
@@ -18505,7 +18737,58 @@
   "kod": "it",
   "lat": 46.07,
   "lon": 11.12,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Fontana del Nettuno",
+    "naziv_en": "Fontana del Nettuno",
+    "osm": "way/24573531",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Cattedrale di San Vigilio",
+    "naziv_en": "Cattedrale di San Vigilio",
+    "osm": "way/30791982",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/trento-cattedrale-di-san-vigilio.webp",
+     "autor": "Jakub Hałun",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:20110727_Trento_Cathedral_6544.jpg"
+    }
+   },
+   {
+    "naziv": "Lago di Caldonazzo",
+    "naziv_en": "Caldonazzo lake",
+    "osm": "way/17667218",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/trento-lago-di-caldonazzo.webp",
+     "autor": "Raimondo Perrina",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lago_di_Caldonazzo_(TN)_-_panoramio.jpg"
+    }
+   },
+   {
+    "naziv": "Castel Pergine",
+    "naziv_en": "Castel Pergine",
+    "osm": "way/26773480",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Chiesa della Natività di Maria",
+    "naziv_en": "Chiesa della Natività di Maria",
+    "osm": "way/26789070",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Tagliata stradale superiore Civezzano",
+    "naziv_en": "Tagliata stradale superiore Civezzano",
+    "osm": "way/71536396",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "trento.webp",
@@ -18527,7 +18810,8 @@
     "tekst": "Trento grad je u severnoj Italiji, u podnožju Alpa, na reci Adiđe. Upravno je središte autonomne regije Trentino-Južni Tirol i Autonomne pokrajine Trento. Predstavlja jedno od glavnih administrativnih, privrednih, kulturnih i obrazovnih središta severoistočne Italije.",
     "izvor": "https://sr.wikipedia.org/wiki/Тренто"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Tartu": {
   "en": "Tartu",
@@ -18535,7 +18819,38 @@
   "kod": "ee",
   "lat": 58.38,
   "lon": 26.73,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tartu tähetorn",
+    "naziv_en": "Tartu Old Observatory",
+    "osm": "way/30234436",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Oskar Lutsu majamuuseum",
+    "naziv_en": "Oskar Luts Home Museum",
+    "osm": "node/687056971",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Miina Härma nimeline klass-muuseum",
+    "naziv_en": "Miina Härma class-museum",
+    "osm": "node/687057018",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Kaitseväe Akadeemia muuseum",
+    "naziv_en": "Museum of the Estonian Military Academy",
+    "osm": "node/687057027",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Karl Ernst von Baeri muuseum",
+    "naziv_en": "Karl Ernst von Baeri muuseum",
+    "osm": "node/9210849014",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "foto_provera": "2026-12-27",
   "foto": {
    "fajl": "tartu.webp",
@@ -18557,7 +18872,8 @@
     "tekst": "Tartu je drugi po veličini grad u Estoniji, posle glavnog grada Talina. Tartu je i sedište istoimenog okruga Tartu. Tartu je poznat kao kulturna i univerzitetska prestonica Estonije, čiji je univerzitet osnovan daleke 1632. godine.",
     "izvor": "https://sr.wikipedia.org/wiki/Тарту"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Keln": {
   "en": "Cologne",
@@ -18565,7 +18881,72 @@
   "kod": "de",
   "lat": 50.94,
   "lon": 6.96,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Kölner Dom",
+    "naziv_en": "Cologne Cathedral",
+    "osm": "way/4532022",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/keln-kolner-dom.webp",
+     "autor": "Raimond Spekking",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg"
+    }
+   },
+   {
+    "naziv": "Römisch-Germanisches Museum",
+    "naziv_en": "Romano-Germanic Museum",
+    "osm": "relation/965473",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/keln-romisch-germanisches-museum.webp",
+     "autor": "Raimond Spekking",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:R%C3%B6misch-Germanisches_Museum_K%C3%B6ln_(2514-16).jpg"
+    }
+   },
+   {
+    "naziv": "Schokoladenmuseum",
+    "naziv_en": "Chocolate Museum",
+    "osm": "way/334606061",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "St. Gereon",
+    "naziv_en": "St. Gereon's Basilica",
+    "osm": "way/38246033",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/keln-st-gereon.webp",
+     "autor": "Raimond Spekking",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:St._Gereon_K%C3%B6ln_-_Ostseite_(2520).jpg"
+    }
+   },
+   {
+    "naziv": "Museum Ludwig",
+    "naziv_en": "Museum Ludwig",
+    "osm": "node/633480736",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/keln-museum-ludwig.webp",
+     "autor": "Thomas Robbin",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Museum_Ludwig_002.jpg"
+    }
+   },
+   {
+    "naziv": "Domschatzkammer",
+    "naziv_en": "Cologne Cathedral Treasury",
+    "osm": "way/38578888",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 50,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -18587,7 +18968,8 @@
     "tekst": "Keln grad je u nemačkoj saveznoj državi Severna Rajna-Vestfalija. Poseduje regionalnu šifru 5315000, NUTS i LOCODE. Keln se nalazi na obali reke Rajne, dve strane grada spaja sedam mostova. Keln je oko 45 km jugoistočno od Dizeldorfa, prestonice Severne Rajne-Vestfalije, i 25 km severozapadno od Bona. On je najveći grad u oblastima srednjofrankonskih i ripuarskih dijalekata.",
     "izvor": "https://sr.wikipedia.org/wiki/Келн"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Košice": {
   "en": "Košice",
@@ -25594,10 +25976,36 @@
   "kod": "ro",
   "lat": 46.166,
   "lon": 21.408,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Cetatea Aradului",
+    "naziv_en": "Fortress of Arad",
+    "osm": "way/1306141035",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Palatul Neumann",
+    "naziv_en": "Palatul Neumann",
+    "osm": "way/221480684",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Turnul de apă",
+    "naziv_en": "Turnul de apă",
+    "osm": "node/252228927",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Muzeul de Istoria Calculatoarelor",
+    "naziv_en": "Muzeul de Istoria Calculatoarelor",
+    "osm": "node/9700377208",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 110,
   "foto_provera": "2026-12-30",
-  "opis_provera": "2026-12-30"
+  "opis_provera": "2026-12-30",
+  "osm_provera": "2027-01-02"
  },
  "Buzau": {
   "en": "Buzău",
@@ -25627,7 +26035,8 @@
     "tekst": "Buzau ili Buzeu grad je u rumunskoj istorijskoj pokrajini Vlaška i središte istoimenog okruga Buzau. Grad se nalazi u istočnoj polovini središnje Rumunije, na vezi Bukurešta sa rumunskim delom Moldavije.",
     "izvor": "https://sr.wikipedia.org/wiki/Бузау"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Baile Herkulane": {
   "en": "Băile Herculane",
@@ -33846,10 +34255,55 @@
   "kod": "be",
   "lat": 51.13,
   "lon": 2.751,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Koning Albert I-monument",
+    "naziv_en": "King Albert I Monument",
+    "osm": "way/42473667",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Dodengang",
+    "naziv_en": "Trench of Death",
+    "osm": "way/298214152",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/nivport-dodengang.webp",
+     "autor": "ViennaUK",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Dodengang_33.JPG"
+    }
+   },
+   {
+    "naziv": "Les Zéphyrs",
+    "naziv_en": "Les Zéphyrs",
+    "osm": "node/530191402",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Kusthistories",
+    "naziv_en": "Kusthistories",
+    "osm": "node/975861789",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Ten Duinen",
+    "naziv_en": "Ten Duinen",
+    "osm": "node/1448625227",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Delvaux museum",
+    "naziv_en": "Delvaux museum",
+    "osm": "node/2682261660",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 4,
   "foto_provera": "2026-12-31",
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2027-01-02"
  },
  "Briž": {
   "en": "Bruges",
@@ -34529,7 +34983,51 @@
   "kod": "no",
   "lat": 58.852,
   "lon": 5.735,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Jernaldergarden på Ullandhaug",
+    "naziv_en": "Jernaldergarden på Ullandhaug",
+    "osm": "node/6632754351",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Sverd i fjell",
+    "naziv_en": "Sverd i fjell",
+    "osm": "node/361685563",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Stavanger kunstmuseum",
+    "naziv_en": "Stavanger Art Museum",
+    "osm": "way/87989792",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/sandnes-stavanger-kunstmuseum.webp",
+     "autor": "Jarvin Jarle Vines",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Stavanger_Museum.JPG"
+    }
+   },
+   {
+    "naziv": "Rogaland Arboret",
+    "naziv_en": "Rogaland Arboret",
+    "osm": "node/588557818",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Fogdahuset",
+    "naziv_en": "Fogdahuset",
+    "osm": "node/2816853413",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Vitenfabrikken",
+    "naziv_en": "Vitenfabrikken",
+    "osm": "way/28062244",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 2,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -34551,7 +35049,8 @@
     "tekst": "Sandnes je po značajan grad u Norveškoj. Grad je u okviru pokrajine Zapadne Norveške i drugo je po veličini naselje okruga Rogaland.",
     "izvor": "https://sr.wikipedia.org/wiki/Санднес"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Aveiro": {
   "en": "Aveiro",
@@ -35905,7 +36404,65 @@
   "kod": "fi",
   "lat": 60.294,
   "lon": 25.04,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Malminkartanonhuippu",
+    "naziv_en": "Malminkartano Hill",
+    "osm": "node/245111465",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Annalan huvila",
+    "naziv_en": "Villa Annala",
+    "osm": "node/4822620924",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Tiedekeskus Heureka",
+    "naziv_en": "Science Center Heureka",
+    "osm": "way/25771099",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Suomen ilmailumuseo",
+    "naziv_en": "Finnish Aviation Museum",
+    "osm": "way/92543380",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/vanta-suomen-ilmailumuseo.webp",
+     "autor": "Thermos",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:FinnishAviationMuseumBuilding.jpg"
+    }
+   },
+   {
+    "naziv": "Haagan alppiruusupuisto",
+    "naziv_en": "Haaga Rhododendron Park",
+    "osm": "way/210393506",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/vanta-haagan-alppiruusupuisto.webp",
+     "autor": "Rutlandbaconsouthamptonshakespeare",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Haaga_Rhododendron_Park_2018-2.jpg"
+    }
+   },
+   {
+    "naziv": "Vuosaarenhuippu",
+    "naziv_en": "Vuosaarenhuippu",
+    "osm": "node/356340439",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/vanta-vuosaarenhuippu.webp",
+     "autor": "Tappinen",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Vuohuippu4.jpg"
+    }
+   }
+  ],
   "foto_provera": "2026-12-31",
   "opis_provera": "2026-12-31",
   "opis": {
@@ -35918,7 +36475,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Ванта"
    }
   },
-  "visina": 16
+  "visina": 16,
+  "osm_provera": "2027-01-02"
  },
  "Vendra": {
   "en": "Vändra",
@@ -36301,7 +36859,14 @@
   "kod": "lv",
   "lat": 56.816,
   "lon": 24.604,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Ogres vēstures un mākslas muzejs",
+    "naziv_en": "Ogre History and Art Museum",
+    "osm": "node/1419918947",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 22,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -36313,7 +36878,8 @@
    "w": 1005,
    "h": 702
   },
-  "opis_provera": "2026-12-31"
+  "opis_provera": "2026-12-31",
+  "osm_provera": "2027-01-02"
  },
  "Druskininkaj": {
   "en": "Druskininkai",
@@ -42620,7 +43186,44 @@
   "kod": "fr",
   "lat": 50.968,
   "lon": 2.432,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Château de Socx",
+    "naziv_en": "Château de Socx",
+    "osm": "node/4746984242",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "La Guilde",
+    "naziv_en": "La Guilde",
+    "osm": "node/5061557042",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "L'Entreprenant",
+    "naziv_en": "L'Entreprenant",
+    "osm": "node/13051006544",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Musée du Mont-de-Piété",
+    "naziv_en": "Musée du Mont-de-Piété",
+    "osm": "way/34518055",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Beffroi de Dunkerque",
+    "naziv_en": "Beffroi de Dunkerque",
+    "osm": "way/72578053",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "LAAC, Lieu d'art et d'action contemporaine",
+    "naziv_en": "LAAC, Lieu d'art et d'action contemporaine",
+    "osm": "way/76432154",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 1,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -42642,7 +43245,8 @@
     "tekst": "Berž naselje je i opština u severoistočnoj Francuskoj u regionu Sever-Pa d Kale, u departmanu Sever koja pripada prefekturi Denkerk. Opština se prostire na površini od 1,32 km². Nalazi se na srednjoj nadmorskoj visini od 6 metara.",
     "izvor": "https://sr.wikipedia.org/wiki/Берж"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Bajon": {
   "en": "Bayonne",
@@ -43316,7 +43920,51 @@
   "kod": "fr",
   "lat": 47.394,
   "lon": 0.685,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Château de Tours",
+    "naziv_en": "Château de Tours",
+    "osm": "way/44002577",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/tur-chateau-de-tours.webp",
+     "autor": "Eusebius",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tours_-_ch%C3%A2teau.JPG"
+    }
+   },
+   {
+    "naziv": "Cathédrale Saint-Gatien",
+    "naziv_en": "Cathédrale Saint-Gatien",
+    "osm": "relation/1145479",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Château de Choisille",
+    "naziv_en": "Château de Choisille",
+    "osm": "node/1344262127",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "La Grange de Meslay",
+    "naziv_en": "La Grange de Meslay",
+    "osm": "node/1730469551",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "La Grotte aux Fées",
+    "naziv_en": "La Grotte aux Fées",
+    "osm": "node/2460552458",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Château de Bel-Air",
+    "naziv_en": "Château de Bel-Air",
+    "osm": "node/4193146259",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 52,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -43338,7 +43986,8 @@
     "tekst": "Tur grad je u centralnoj Francuskoj u regionu Centar, u departmanu Endr i Loara. Centar je francuske istorijske regije Turena. Tur je najveći grad u regionu Centar, ali nije administrativno središte regiona, već je to drugi po veličini grad Orlean. Smešten je na donjem toku reke Loare, između Orleana i atlantske obale. Na jugu grada protiče reka Šer.",
     "izvor": "https://sr.wikipedia.org/wiki/Тур_(град)"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Kolmar": {
   "en": "Colmar",
