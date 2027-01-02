@@ -18319,7 +18319,72 @@
   "kod": "np",
   "lat": 27.72,
   "lon": 85.32,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Basantapur Durbar Square",
+    "naziv_en": "Basantapur Durbar Square",
+    "osm": "relation/21498033",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/katmandu-basantapur-durbar-square.webp",
+     "autor": "Artha at English Wikipedia",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Basantapurpalace.JPG"
+    }
+   },
+   {
+    "naziv": "Patan Durbar Square",
+    "naziv_en": "Patan Durbar Square",
+    "osm": "node/2230569085",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/katmandu-patan-durbar-square.webp",
+     "autor": "Zulufive",
+     "licenca": "CC0",
+     "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Patan_durbar_square.jpg"
+    }
+   },
+   {
+    "naziv": "Ghantaghar",
+    "naziv_en": "Trichandra Campus",
+    "osm": "way/194744621",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Maitighar Mandala",
+    "naziv_en": "Maitighar Mandala",
+    "osm": "way/120106732",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/katmandu-maitighar-mandala.webp",
+     "autor": "Ratopati.com",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Maitighar_Mandala.jpg"
+    }
+   },
+   {
+    "naziv": "Changu Narayan Temple",
+    "naziv_en": "Changu Narayan Temple",
+    "osm": "way/186264410",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/katmandu-changu-narayan-temple.webp",
+     "autor": "Dhilung Kirat from Santa Barbara, CA",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nepal_-_Changu_Narayan_(3566057331).jpg"
+    }
+   },
+   {
+    "naziv": "National History Museum",
+    "naziv_en": "Natural History Museum",
+    "osm": "way/208812198",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 1311,
   "foto_provera": "2026-12-27",
   "foto": {
@@ -18341,7 +18406,8 @@
     "tekst": "Katmandu je glavni grad i najveći grad Nepala. Katmandu je političko, privredno, turističko i kulturno središte Nepala, kao i važno hinduističko i budističko hodočasničko mesto. U starom delu grada ističe se kraljevska palata Hanuman Doka sa hramom Taledžu iz 16. veka. U gradu su sačuvani brojni tradicionalni zanati.",
     "izvor": "https://sr.wikipedia.org/wiki/Катманду"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Lugano": {
   "en": "Lugano",
@@ -29471,7 +29537,44 @@
   "kod": "at",
   "lat": 47.652,
   "lon": 12.318,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Burgruine Auerburg",
+    "naziv_en": "Burgruine Auerburg",
+    "osm": "node/612458212",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Grafenloch",
+    "naziv_en": "Grafenloch",
+    "osm": "node/765095324",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Heimatmuseum - Alte Schmiede",
+    "naziv_en": "Heimatmuseum - Alte Schmiede",
+    "osm": "node/4571078100",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Heimatmuseum Hausenhäusl",
+    "naziv_en": "Heimatmuseum Hausenhäusl",
+    "osm": "node/12388348561",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Schloss Urfahrn",
+    "naziv_en": "Schloss Urfahrn",
+    "osm": "way/43889893",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Altes Schloss Urfahrn",
+    "naziv_en": "Altes Schloss Urfahrn",
+    "osm": "way/110527876",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "valhze.webp",
@@ -29489,7 +29592,8 @@
     "izvor": "https://en.wikipedia.org/wiki/Walchsee"
    }
   },
-  "visina": 653
+  "visina": 653,
+  "osm_provera": "2027-01-02"
  },
  "Bil": {
   "en": "Biel/Bienne",
@@ -34206,7 +34310,65 @@
   "kod": "se",
   "lat": 59.363,
   "lon": 18.135,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Vasamuseet",
+    "naziv_en": "Vasa Museum",
+    "osm": "way/27288534",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/lidinge-vasamuseet.webp",
+     "autor": "Ad Meskens",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Stockholm_Vasa_Museum_and_Nordic_Museum_09.jpg"
+    }
+   },
+   {
+    "naziv": "Stockholms slott",
+    "naziv_en": "Royal Palace",
+    "osm": "relation/34394",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Nordiska museet",
+    "naziv_en": "Nordic Museum",
+    "osm": "way/348345482",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/lidinge-nordiska-museet.webp",
+     "autor": "Bengt Nyman from Vaxholm, Sweden",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nordiska_Museet_EM1B1476_(46926819655).jpg"
+    }
+   },
+   {
+    "naziv": "Nobelprismuseet",
+    "naziv_en": "Nobel Museum",
+    "osm": "node/304603727",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/lidinge-nobelprismuseet.webp",
+     "autor": "Ssu",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_Museum,_Stockholm_2024.jpg"
+    }
+   },
+   {
+    "naziv": "Storkyrkan",
+    "naziv_en": "Great Church",
+    "osm": "way/8049504",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Tyska kyrkan",
+    "naziv_en": "German Church",
+    "osm": "way/8049509",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 39,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -34228,7 +34390,8 @@
     "tekst": "Lidinge grad je u Švedskoj, u krajnje istočnom delu države. Grad je u okviru Stokholmskog okruga, je značajno predgrađe grada Stokholma. Lidinge je istovremeno i sedište istoimene opštine.",
     "izvor": "https://sr.wikipedia.org/wiki/Лидинге"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Gol": {
   "en": "Gol",
@@ -35733,7 +35896,8 @@
     "tekst": "Saariselkä is a fell area in Lapland, northern Finland. It is located in the Inari, Savukoski and Sodankylä municipalities. The highest point is 718 meters high Mt Sokosti. The range is mostly two-billion-year-old granulite. The last ice age ended 9500 years ago in Saariselkä.",
     "izvor": "https://en.wikipedia.org/wiki/Saariselkä"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Vanta": {
   "en": "Vantaa",
@@ -38121,7 +38285,14 @@
   "kod": "tr",
   "lat": 39.319,
   "lon": 26.695,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Şeytan Sofrası",
+    "naziv_en": "Demon Sofra",
+    "osm": "node/419853167",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 39,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -38143,7 +38314,8 @@
     "tekst": "Ajvalik je grad na zapadu Turske. Nalazi se na obali Egejskog mora, a sa suprotne strane je grčko ostrvo Lezbos. Ajvalik se nalazi u zalivu a oko njega se nalazi veći broj ostrva. Ajvalik je spojen sa nekoliko obližnjih ostrva putem i mostovima.Tako da se deo Ajvalika nalazi na ostrvu-poluostrvu Džunda.",
     "izvor": "https://sr.wikipedia.org/wiki/Ајвалик"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Irgip": {
   "en": "Ürgüp (Cappadocia)",
@@ -43526,7 +43698,46 @@
   "kod": "rs",
   "lat": 45.383,
   "lon": 20.39,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Narodni muzej Zrenjanin",
+    "naziv_en": "National Museum of Zrenjanin",
+    "osm": "node/7600197795",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/zrenjanin-narodni-muzej-zrenjanin.webp",
+     "autor": "Mister No",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Narodni_muzej_-_panoramio_(1).jpg"
+    }
+   },
+   {
+    "naziv": "Dvorac „Kaštel”",
+    "naziv_en": "Ečka Castle",
+    "osm": "way/502495376",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Most na suvom",
+    "naziv_en": "Dry Bridge",
+    "osm": "way/693740505",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/zrenjanin-most-na-suvom.webp",
+     "autor": "The original uploader was Alexzr88 at Serbian Wikipedia .",
+     "licenca": "CC BY 3.0 rs",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/rs/deed.en",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Most_na_Suvom.jpg"
+    }
+   },
+   {
+    "naziv": "Palata Dunđerski",
+    "naziv_en": "Palata Dundjerski",
+    "osm": "way/540621005",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 79,
   "foto_provera": "2026-12-31",
   "foto": {
@@ -43548,7 +43759,8 @@
     "tekst": "Zrenjanin je gradsko naselje i sedište istoimene teritorijalne jedinice u Srbiji. Značajan je industrijski i kulturni centar. Nalazi se na obali reke Begej i centar grada, kao mesto nekadašnje Bečkerečke tvrđave u blizini su četiri veštačka jezera koja su pre bila delovi toka Begeja. Ranije je grad bio sedište Torontalske županije.",
     "izvor": "https://sr.wikipedia.org/wiki/Зрењанин"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Tržič": {
   "en": "Tržič",
@@ -45501,7 +45713,81 @@
   "kod": "se",
   "lat": 65.5848,
   "lon": 22.1567,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Luleå domkyrka",
+    "naziv_en": "Luleå Cathedral",
+    "osm": "way/156117124",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/luleo-lulea-domkyrka.webp",
+     "autor": "Wikimedia Commons",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Lulea_Kirche,_modified.jpg"
+    }
+   },
+   {
+    "naziv": "Norrbottens Järnvägsmuseum",
+    "naziv_en": "Norrbottens Järnvägsmuseum",
+    "osm": "node/416951949",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Teknikens hus",
+    "naziv_en": "Teknikens hus",
+    "osm": "way/47785092",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Norrbottens museum",
+    "naziv_en": "Norrbottens museum",
+    "osm": "way/48167345",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/luleo-norrbottens-museum.webp",
+     "autor": "Axel Pettersson",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Norrbottens_museum,_2015-12-10.jpg"
+    }
+   },
+   {
+    "naziv": "Friluftsmuseet Hägnan",
+    "naziv_en": "Friluftsmuseet Hägnan",
+    "osm": "way/104789556",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Luleå Stadspark",
+    "naziv_en": "Luleå Stadspark",
+    "osm": "way/154417960",
+    "foto_provera": "2027-01-02"
+   }
+  ],
+  "osm_provera": "2027-01-02",
+  "visina": 0,
+  "foto_provera": "2027-01-02",
+  "foto": {
+   "fajl": "luleo.webp",
+   "autor": "Andreas Harnemo",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Lulea-city-festival-water.jpg",
+   "w": 1200,
+   "h": 797
+  },
+  "opis_provera": "2027-01-02",
+  "opis": {
+   "en": {
+    "tekst": "Luleå is a city on the coast of northern Sweden, and the capital of Norrbotten County, the northernmost county in Sweden. Luleå is considered as the world's largest brackish water archipelago with 1,312 islands, several rivers and vast forestland. Luleå has the seventh biggest harbour in Sweden for shipping goods. It has a large steel industry and is a centre for extensive research.",
+    "izvor": "https://en.wikipedia.org/wiki/Luleå"
+   },
+   "sr": {
+    "tekst": "Luleo grad je u Švedskoj, u severnom delu države. Grad je u okviru Severnobotnijskog okruga, čije je upravno sedište i najveći grad. Luleo je istovremeno i sedište istoimene opštine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Лулео"
+   }
+  }
  },
  "Ulan Bator": {
   "en": "Ulaanbaatar",
@@ -45509,6 +45795,94 @@
   "kod": "mn",
   "lat": 47.9184,
   "lon": 106.9177,
-  "znamenitosti": []
+  "znamenitosti": [
+   {
+    "naziv": "Natural History Museum",
+    "naziv_en": "Natural History Museum",
+    "osm": "node/2293321279",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "National Museum of Mongolia",
+    "naziv_en": "National Museum of Mongolia",
+    "osm": "way/155433850",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/ulan-bator-national-museum-of-mongolia.webp",
+     "autor": "xiquinhosilva",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Mongolia_in_May_2025.jpg"
+    }
+   },
+   {
+    "naziv": "Choijin Lama Temple Museum",
+    "naziv_en": "Choijin Lama Temple Museum",
+    "osm": "way/443874629",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/ulan-bator-choijin-lama-temple-museum.webp",
+     "autor": "Vadas Róbert ( Vadaro )",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:UB-Csojdzsin00.jpg"
+    }
+   },
+   {
+    "naziv": "mongolyn teatryn muzej",
+    "naziv_en": "Mongolian Theater Museum",
+    "osm": "node/2531717704",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Zanabazaryn muzej",
+    "naziv_en": "The Fine Arts Zanabazar Museum",
+    "osm": "way/219748545",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/ulan-bator-zanabazaryn-muzej.webp",
+     "autor": "Chongkian",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:The_Fine_Arts_Zanabazar_Museum.jpg"
+    }
+   },
+   {
+    "naziv": "Ojuun uhaany muzej",
+    "naziv_en": "International Intellectual Museum",
+    "osm": "way/220134428",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/ulan-bator-ojuun-uhaany-muzej.webp",
+     "autor": "Chongkian",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:International_Intellectual_Museum.jpg"
+    }
+   }
+  ],
+  "osm_provera": "2027-01-02",
+  "visina": 1292,
+  "foto_provera": "2027-01-02",
+  "foto": {
+   "fajl": "ulan-bator.webp",
+   "autor": "Zazaa Mongolia",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:UB_downtown.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2027-01-02",
+  "opis": {
+   "en": {
+    "tekst": "Ulaanbaatar is the capital and largest city of Mongolia. The municipality is located in north central Mongolia at an elevation of about 1,300 metres in a valley on the Tuul River.",
+    "izvor": "https://en.wikipedia.org/wiki/Ulaanbaatar"
+   },
+   "sr": {
+    "tekst": "Ulan Bator je glavni grad Mongolije. Nalazi se na nadmorskoj visini od 1350 m, na reci Tul. On je najhladnija prestonica na svetu u pobledu prosečne godišnje temperature. Grad je osnovan 1639. godine kao nomadski budistički monaški centar, menjajući lokaciju 28 puta, a trajno je naseljen na svojoj modernoj lokaciji 1778. godine.",
+    "izvor": "https://sr.wikipedia.org/wiki/Улан_Батор"
+   }
+  }
  }
 }
