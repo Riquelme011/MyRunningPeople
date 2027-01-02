@@ -184,6 +184,8 @@ Kad trka prođe, njena strana ostaje na istoj adresi godinu dana, sa pozivom da 
 ## Srpski naslovi u Opremi
 Vesti i naučni radovi stižu na engleskom. Srpski naslovi su u `podaci/prevodi-vesti.yml`, a šta još čeka prevod ispisuje `python3 alat/neprevedeno.py`. Na srpskoj strani se vidi samo ono što je prevedeno. Prevode svakog jutra dopunjava zakazani zadatak „MyRunningPeople: Oprema na srpskom“.
 
+Kad vest ispadne sa Opreme, prelazi na `/jos-vesti/`, podeljeno po temama. Patike, odeća, satovi, ishrana i trening tu ostaju godinu dana, a „Priče i trke“ 30 dana. Rokovi su u `osvezi.py` (`starije_vesti`).
+
 ## Slike za Story na strani Podeli sajt
 Dve se menjaju same svakog ponedeljka: poruka nedelje (`podaci/story-poruke.yml`, nova se dodaje na kraj spiska) i „Ovog vikenda se trči“ iz kalendara. Tri su stalne. Crta ih `podeli.py`.
 

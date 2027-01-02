@@ -57,7 +57,7 @@ def test_sajt():
 def test_oprema():
     x = """<?xml version="1.0" encoding="UTF-8"?><rss><channel><item><title>Shoe &amp;amp; Review</title><link>https://a.com/1</link><pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate><description>&lt;p&gt;Kratka najava ovog testa je duža od četrdeset znakova.&lt;/p&gt; The post X appeared first on Y.</description></item><item><title>Bike Saddle Bag</title><link>https://a.com/2</link></item><item><title>Zlo</title><link>javascript:1</link></item></channel></rss>"""
     assert osvezi.rss(x, "A", date(2026, 12, 26)) == [dict(naslov="Shoe & Review", link="https://a.com/1", datum="2026-12-24", izvor="A", tema="patike", opis="Kratka najava ovog testa je duža od četrdeset znakova.")]
-    assert [osvezi.tema(n) for n in ("Garmin Forerunner 975 review", "Best gels for marathon", "Injinji Toesocks Review", "How to pace a 10K", "Kipchoge wins")] == ["satovi", "ishrana", "odeca", "trening", "price"]
+    assert [osvezi.tema(n) for n in ("Garmin Forerunner 975 review", "Best gels for marathon", "Injinji Toesocks Review", "How to pace a 10K", "Kipchoge wins", "TYRFORCE Elite V2 Lifter Review", "2026 review: the best of the jumps")] == ["satovi", "ishrana", "odeca", "trening", "price", "patike", "price"]
     assert len(osvezi.kratko("reč " * 200)) <= 151
     r = osvezi.radovi({"uids": ["5"], "5": {"title": "Shoes &lt;i&gt;x&lt;/i&gt;.", "sortpubdate": "2026/12/01 00:00", "fulljournalname": "J"}})
     assert r == [dict(naslov="Shoes x", link="https://pubmed.ncbi.nlm.nih.gov/5/", datum="2026", izvor="J")]
@@ -303,6 +303,14 @@ def test_oprema_na_srpskom():
     _, s = sajt.napravi(date(2026, 12, 28)); v = sajt.js("podaci/oprema.json"); p = sajt.yml("podaci/prevodi-vesti.yml")
     for x in v["vesti"] + v["oprema"] + v["ishrana"] + v["povrede"]: assert (x["link"] in s["oprema/"]) == (x["link"] in p) and x["link"] in s["en/gear/"]
     a = s["oprema/"]; assert a.index("Naslovi i kratke najave") < a.index("<section class=\"uzak")
+
+def test_jos_vesti():
+    """Testiranja ostaju godinu dana, vesti sa trka 30 dana, a na srpskoj strani samo prevedeno."""
+    v = lambda l, dat, tema: dict(naslov=l, link=l, datum=dat, tema=tema, izvor="A"); pre = [v("a", "2026-12-20", "price"), v("b", "2026-11-20", "price"), v("c", "2026-03-01", "patike"), v("d", "2025-12-01", "patike"), v("e", "2027-01-01", "patike")]
+    assert [x["link"] for x in osvezi.starije_vesti(pre, [pre[4]], date(2027, 1, 2))] == ["a", "c"]
+    _, s = sajt.napravi(date(2027, 1, 2)); st = sajt.js("podaci/oprema.json")["starije"]; p = sajt.yml("podaci/prevodi-vesti.yml")
+    assert 'href="/jos-vesti/"' in s["oprema/"] and 'href="/en/more-news/"' in s["en/gear/"]
+    for x in st: assert (x["link"] in s["jos-vesti/"]) == (x["link"] in p) and x["link"] in s["en/more-news/"]
 
 def test_poruka_nedelje():
     """Svakog ponedeljka druga poruka, a sve su popunjene na oba jezika i staju na sliku."""

@@ -202,7 +202,7 @@ TEME = [   # prva tema koja se prepozna u naslovu ili oznakama
 def tema(naslov, oznake=""):
     for ime, uzorak in TEME:
         if re.search(uzorak, naslov, re.I): return ime
-    return "patike" if re.search(r"shoe|footwear", oznake, re.I) or re.search(r"\breview: \d+ comparisons|nimbus|kayano|daily trainer", naslov, re.I) else "price"
+    return "patike" if re.search(r"shoe|footwear", oznake, re.I) or re.search(r"\breview: \d+ comparisons|nimbus|kayano|daily trainer|^(?!.*\b(film|book|race|movie|(year|season|week) in review|\d{4} review)\b).*\breview(:|$)", naslov, re.I) else "price"
 
 def kratko(html, najvise=150):
     """Najava od najviše 150 znakova; ceo tekst se čita kod autora."""
@@ -247,8 +247,14 @@ def radovi(rez):
         out.append(dict(naslov=BeautifulSoup(unescape(x["title"]), "html.parser").get_text().rstrip("."), link=f"https://pubmed.ncbi.nlm.nih.gov/{i}/", datum=g[0] if g else "", izvor=x.get("fulljournalname") or "PubMed"))
     return out
 
+def starije_vesti(pre, sad, danas):
+    """Za stranu „Još vesti“: ono što je ispalo sa Opreme. Priče i trke ostaju 30 dana, a testiranja i saveti godinu dana."""
+    tu = {v["link"] for v in sad}; out = {v["link"]: v for v in reversed(pre) if v["link"] not in tu and not NIJE_OPREMA.search(v["naslov"])
+        and (danas - date.fromisoformat(v["datum"])).days <= (30 if v.get("tema", "price") == "price" else 365)}
+    return sorted(out.values(), key=lambda v: v["datum"], reverse=True)
+
 def osvezi_opremu(danas):
-    stanje = ucitaj("oprema.json"); vesti = []
+    stanje = ucitaj("oprema.json"); vesti = []; pre = stanje["vesti"] + (stanje.get("starije") or [])
     for iz in CFG["izvori"].get("vesti") or []:
         try:
             nove = rss(preuzmi(iz["url"]), iz["naziv"], danas)
@@ -259,6 +265,7 @@ def osvezi_opremu(danas):
             if not nove or max(v["datum"] for v in nove) < str(danas - timedelta(10)): upozorenja.append(f"Oprema, {iz['naziv']}: {e}. Nema novih naslova duže vreme.")
         vesti += nove
     stanje["vesti"] = sorted({v["link"]: v for v in vesti}.values(), key=lambda v: v["datum"], reverse=True)
+    stanje["starije"] = starije_vesti(pre, stanje["vesti"], danas)
     if CFG["izvori"].get("pubmed"):
         for k, upit in PUBMED.items():
             try: stanje[k] = pubmed(upit)

@@ -1,0 +1,4 @@
+{% extends osnova %}{% block glavno %}<section class="staza mala"><div><h1>{{ _('Još vesti') }}</h1><p>{{ _('Starija testiranja, saveti i vesti iz sveta trčanja, po temama.') }}</p><p>{{ _('Naslovi i kratke najave vode na sajt autora, gde čitaš ceo tekst na engleskom.') }}</p></div><svg class="crtez" aria-hidden="true"><use href="#s-patike"/></svg></section>
+<section class="uzak novosti"><h2>{{ _('Izaberi temu') }}</h2>
+<div class="teme" role="group" aria-label="{{ _('Tema') }}"><button type="button" data-t="" aria-pressed="true">{{ _('Sve') }}</button>{% for k, n in vesti.teme_starije %}<button type="button" data-t="{{ k }}" aria-pressed="false">{{ _(n) }}</button>{% endfor %}</div>
+<ul class="vesti">{% for v in vesti.starije %}{% include "vest.html" %}{% endfor %}</ul><p><button type="button" class="dugme jos" hidden>{{ _('Prikaži još') }}</button> <a class="dugme obris" href="{{ u('oprema/') }}">{{ _('Najnovije u Opremi') }}</a></p></section>{% endblock %}
