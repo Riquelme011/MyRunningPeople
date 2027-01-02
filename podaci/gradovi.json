@@ -26811,7 +26811,51 @@
   "kod": "hu",
   "lat": 46.885,
   "lon": 17.953,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Víztorony",
+    "naziv_en": "Water tower",
+    "osm": "way/165495973",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Santodpusta",
+    "naziv_en": "Szántódpuszta",
+    "osm": "node/1123296376",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Börevár (látványos földvár)",
+    "naziv_en": "Böre Castle",
+    "osm": "node/3441442847",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Strand Fesztivál",
+    "naziv_en": "Strand Festival",
+    "osm": "node/5741004534",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Balaton Sound",
+    "naziv_en": "Balaton Sound",
+    "osm": "node/2948543527",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/zamardi-balaton-sound.webp",
+     "autor": "Heizer Zoltán",
+     "licenca": "Public domain",
+     "licenca_url": "",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Balatonsound2009.jpg"
+    }
+   },
+   {
+    "naziv": "Jókai Mór Emlékház",
+    "naziv_en": "Jókai Mór Emlékház",
+    "osm": "way/281419920",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "zamardi.webp",
@@ -26833,7 +26877,8 @@
     "tekst": "Zamardi je grad u Mađarskoj. Zamardi je grad u okviru županije Šomođ.",
     "izvor": "https://sr.wikipedia.org/wiki/Замарди"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Nađmaroš": {
   "en": "Nagymaros",
@@ -29554,7 +29599,58 @@
   "kod": "ch",
   "lat": 47.347,
   "lon": 8.719,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tram-Museum Zürich",
+    "naziv_en": "Zürich Tram Museum",
+    "osm": "way/11943734",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/uster-tram-museum-zurich.webp",
+     "autor": "Roland zh",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tramdepot_(Tram-Museum)_Burgwies_in_Z%C3%BCrich-Burgwies_2013-06-13_14-02-54.JPG"
+    }
+   },
+   {
+    "naziv": "Nordamerika Native Museum NONAM",
+    "naziv_en": "North American Native Museum",
+    "osm": "way/88798224",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/uster-nordamerika-native-museum-nonam.webp",
+     "autor": "Raffaella Manferdini",
+     "licenca": "CC BY-SA 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:NONAM_Aussenansicht.jpg"
+    }
+   },
+   {
+    "naziv": "Aussichtsturm Pfannenstiel (Alter Bachtelturm)",
+    "naziv_en": "Aussichtsturm Pfannenstiel (Alter Bachtelturm)",
+    "osm": "node/60228773",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Forchdenkmal",
+    "naziv_en": "Forchdenkmal",
+    "osm": "node/216199023",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Schreibmaschinenmuseum Beck",
+    "naziv_en": "Schreibmaschinenmuseum Beck",
+    "osm": "node/306475059",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Fahrzeug-Museum",
+    "naziv_en": "Fahrzeug-Museum",
+    "osm": "node/354569588",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "foto_provera": "2026-12-31",
   "foto": {
    "fajl": "uster.webp",
@@ -29576,7 +29672,8 @@
     "izvor": "https://sr.wikipedia.org/wiki/Устер"
    }
   },
-  "visina": 470
+  "visina": 470,
+  "osm_provera": "2027-01-02"
  },
  "Bazel": {
   "en": "Basel",
@@ -44645,7 +44742,8 @@
    "w": 1200,
    "h": 628
   },
-  "opis_provera": "2027-01-01"
+  "opis_provera": "2027-01-01",
+  "osm_provera": "2027-01-02"
  },
  "Macujama": {
   "en": "Matsuyama",
@@ -45023,7 +45121,51 @@
   "kod": "jp",
   "lat": 34.07,
   "lon": 134.55,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Tokushima Castle Ruins",
+    "naziv_en": "Tokushima Castle Ruins",
+    "osm": "node/12285186670",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Tokushima Castle Museum",
+    "naziv_en": "Tokushima Castle Museum",
+    "osm": "way/1420335392",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/tokusima-tokushima-castle-museum.webp",
+     "autor": "663highland",
+     "licenca": "CC BY 2.5",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Tokushima_castle_museum02s3872.jpg"
+    }
+   },
+   {
+    "naziv": "Moraes Museum",
+    "naziv_en": "Moraes Museum",
+    "osm": "node/1423653755",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Tokushima City Archaeological Museum",
+    "naziv_en": "Tokushima City Archaeological Museum",
+    "osm": "node/1423658101",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Aizumi Town History Museum",
+    "naziv_en": "Aizumi Town History Museum",
+    "osm": "node/1423660885",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Tokushima Prefectural Museum of Literature and Calligraphy",
+    "naziv_en": "Tokushima Prefectural Museum of Literature and Calligraphy",
+    "osm": "way/311853815",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 5,
   "foto_provera": "2027-01-01",
   "foto": {
@@ -45045,7 +45187,8 @@
     "tekst": "Tokušima je prefektura u Japanu koja se nalazi na ostrvu Šikoku. Glavni grad je Tokušima.",
     "izvor": "https://sr.wikipedia.org/wiki/Префектура_Токушима"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Toreon": {
   "en": "Torreón",
@@ -45139,9 +45282,61 @@
   "kod": "ba",
   "lat": 43.2567,
   "lon": 17.8903,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Stari most",
+    "naziv_en": "Old bridge",
+    "osm": "way/444333266",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Milenijski križ",
+    "naziv_en": "Millennium cross",
+    "osm": "way/630755410",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Muzej Stari most",
+    "naziv_en": "Old bridge Museum",
+    "osm": "node/1350464721",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Vrelo Bune",
+    "naziv_en": "Vrelo Bune",
+    "osm": "node/2625909495",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/blagaj-vrelo-bune.webp",
+     "autor": "lasserbua",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Mostar_(16636279160).jpg"
+    }
+   },
+   {
+    "naziv": "Stari grad Blagaj",
+    "naziv_en": "Blagaj Fortress",
+    "osm": "relation/16134226",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/blagaj-stari-grad-blagaj.webp",
+     "autor": "Julian Nyča",
+     "licenca": "CC BY-SA 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Blagaj_%E2%80%93_Grad_1.jpg"
+    }
+   },
+   {
+    "naziv": "Koski Mehmed Pašina džamija",
+    "naziv_en": "Koski Mehmed Pasha Mosque",
+    "osm": "way/387178927",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "foto_provera": "2027-01-02",
-  "opis_provera": "2027-01-02"
+  "opis_provera": "2027-01-02",
+  "osm_provera": "2027-01-02"
  },
  "Lukavac": {
   "en": "Lukavac",
@@ -45171,7 +45366,8 @@
     "tekst": "Lukavac je gradsko naselje i sjedište istoimene opštine u srednjem toku rijeke Spreče.",
     "izvor": "https://sr.wikipedia.org/wiki/Лукавац"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Bugojno": {
   "en": "Bugojno",
@@ -45201,7 +45397,8 @@
     "tekst": "Bugojno je gradsko naselje i sjedište istoimene opštine u središnjem dijelu Federacije Bosne i Hercegovine, BiH, na putu sa sjeveroistoka ka jugozapadu i Jadranskom moru.",
     "izvor": "https://sr.wikipedia.org/wiki/Бугојно"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Hadžići": {
   "en": "Hadžići",
@@ -45209,7 +45406,33 @@
   "kod": "ba",
   "lat": 43.8223,
   "lon": 18.2031,
-  "znamenitosti": [],
+  "znamenitosti": [
+   {
+    "naziv": "Rimski most",
+    "naziv_en": "Rimski most",
+    "osm": "node/1405238265",
+    "foto_provera": "2027-01-02"
+   },
+   {
+    "naziv": "Vrelo Bosne",
+    "naziv_en": "Vrelo Bosne",
+    "osm": "way/28784587",
+    "foto_provera": "2027-01-02",
+    "foto": {
+     "fajl": "znam/hadzici-vrelo-bosne.webp",
+     "autor": "rejflinger from Vienna, Austria",
+     "licenca": "CC BY 2.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+     "izvor": "https://commons.wikimedia.org/wiki/File:Bridge_on_Vrelo_Bosne.jpg"
+    }
+   },
+   {
+    "naziv": "Igmanski marš",
+    "naziv_en": "Igmanski marš",
+    "osm": "node/12901643898",
+    "foto_provera": "2027-01-02"
+   }
+  ],
   "visina": 565,
   "foto_provera": "2027-01-01",
   "opis_provera": "2027-01-01",
@@ -45222,7 +45445,8 @@
     "tekst": "Hadžići su gradsko naselje i sjedište istoimene opštine u kantonu Sarajevo.",
     "izvor": "https://sr.wikipedia.org/wiki/Хаџићи"
    }
-  }
+  },
+  "osm_provera": "2027-01-02"
  },
  "Kangerlusuak": {
   "en": "Kangerlussuaq",
@@ -45230,7 +45454,25 @@
   "kod": "gl",
   "lat": 67.0086,
   "lon": -50.6892,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 0,
+  "foto_provera": "2027-01-02",
+  "foto": {
+   "fajl": "kangerlusuak.webp",
+   "autor": "Quintin Soloviev",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "izvor": "https://commons.wikimedia.org/wiki/File:Kangerlussuaq,_Greenland.jpg",
+   "w": 1200,
+   "h": 800
+  },
+  "opis_provera": "2027-01-02",
+  "opis": {
+   "en": {
+    "tekst": "Kangerlussuaq is a settlement in western Greenland in the Qeqqata municipality located at the head of the fjord of the same name.",
+    "izvor": "https://en.wikipedia.org/wiki/Kangerlussuaq"
+   }
+  }
  },
  "Punta Arenas": {
   "en": "Punta Arenas",
@@ -45238,6 +45480,19 @@
   "kod": "cl",
   "lat": -53.1638,
   "lon": -70.9171,
-  "znamenitosti": []
+  "znamenitosti": [],
+  "visina": 0,
+  "foto_provera": "2027-01-02",
+  "opis_provera": "2027-01-02",
+  "opis": {
+   "en": {
+    "tekst": "Punta Arenas is the capital city of Chile's southernmost region, Magallanes and Antarctica Chilena. Although the city officially was renamed Magallanes in 1927, its name was changed back to Punta Arenas in 1938. The city is the world's largest south of the 46th parallel south. Punta Arenas is one of the world's most southerly ports and serves as an Antarctic gateway city.",
+    "izvor": "https://en.wikipedia.org/wiki/Punta_Arenas"
+   },
+   "sr": {
+    "tekst": "Punta Arenas je opština u Čileu i sedište regije Magaljanes i Čileanskog Antarktika.",
+    "izvor": "https://sr.wikipedia.org/wiki/Пунта_Аренас"
+   }
+  }
  }
 }
