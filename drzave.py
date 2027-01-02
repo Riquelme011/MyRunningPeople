@@ -14,7 +14,7 @@ SVET = {
     "id": ("Indonezija", "Indonesia", "u Indoneziji", "azija"), "sg": ("Singapur", "Singapore", "u Singapuru", "azija"), "ph": ("Filipini", "Philippines", "na Filipinima", "azija"), "in": ("Indija", "India", "u Indiji", "azija"), "np": ("Nepal", "Nepal", "u Nepalu", "azija"),
     "lk": ("Šri Lanka", "Sri Lanka", "na Šri Lanki", "azija"), "bd": ("Bangladeš", "Bangladesh", "u Bangladešu", "azija"), "mv": ("Maldivi", "Maldives", "na Maldivima", "azija"), "ae": ("Ujedinjeni Arapski Emirati", "United Arab Emirates", "u Emiratima", "azija"),
     "qa": ("Katar", "Qatar", "u Kataru", "azija"), "sa": ("Saudijska Arabija", "Saudi Arabia", "u Saudijskoj Arabiji", "azija"), "om": ("Oman", "Oman", "u Omanu", "azija"), "jo": ("Jordan", "Jordan", "u Jordanu", "azija"), "lb": ("Liban", "Lebanon", "u Libanu", "azija"),
-    "kw": ("Kuvajt", "Kuwait", "u Kuvajtu", "azija"), "mo": ("Makao", "Macao", "u Makau", "azija"),
+    "kw": ("Kuvajt", "Kuwait", "u Kuvajtu", "azija"), "mn": ("Mongolija", "Mongolia", "u Mongoliji", "azija"), "mo": ("Makao", "Macao", "u Makau", "azija"),
     "il": ("Izrael", "Israel", "u Izraelu", "azija"), "kz": ("Kazahstan", "Kazakhstan", "u Kazahstanu", "azija"), "uz": ("Uzbekistan", "Uzbekistan", "u Uzbekistanu", "azija"), "tj": ("Tadžikistan", "Tajikistan", "u Tadžikistanu", "azija"),
 }
 # evropske zemlje koje nisu u spisku za prijavu trke

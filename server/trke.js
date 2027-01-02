@@ -2,7 +2,7 @@
 import { J, isti, telo, previse, sredi, brana } from './prijava.js';
 import { zakaziTrku } from './mejl.js';
 export const DRZAVE = ('rs hr si ba me mk al at bg ch cz de es fr gb gr hu it pl pt ro sk tr ' +      // isti spisak kao u sajt.py i drzave.py
-  'us ca mx pa cr jm cw aw ky cu gl br ar cl pe co ec py ve au nz za ma tn eg et ke tz rw bw zw mg ng sn mu ug jp kr cn hk tw th vn kh la my id sg ph in np lk bd mv ae qa sa om jo lb kw mo il kz uz tj dk no se fi is ie nl be ee lv lt mt am cy md ru fo').split(' ');
+  'us ca mx pa cr jm cw aw ky cu gl br ar cl pe co ec py ve au nz za ma tn eg et ke tz rw bw zw mg ng sn mu ug jp kr cn hk tw th vn kh la my id sg ph in np lk bd mv ae qa sa om jo lb kw mn mo il kz uz tj dk no se fi is ie nl be ee lv lt mt am cy md ru fo').split(' ');
 const NAJVISE = 200, DAN = 864e5;
 
 export function duzine(s) {

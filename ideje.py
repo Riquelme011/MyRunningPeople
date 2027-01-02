@@ -12,6 +12,7 @@ def prijatno(t):
     k = (t.get("klima") or {}).get("klima"); return k and 10 <= k["maks"] <= 19 and k["kisa"] <= 35
 
 # put, engleski put, naslov, engleski naslov, uvod, engleski uvod, savet, engleski savet, uslov
+LED = {"maraton-polarne-noci", "maraton-na-zaledjenom-moru-luleo", "mongol-100-preko-zaledjenog-jezera", "maraton-na-zaledjenom-jezeru", "arkticki-maraton-rovaniemi", "maraton-na-polarnom-krugu-grenland", "ledeni-maraton-na-antarktiku"}
 IDEJE = [
  ("beg-iz-beograda", "day-trips-from-belgrade", "Beg iz grada: trke blizu Beograda", "Getaways: races near Belgrade",
   "Ustaneš rano, istrčiš i još uveče spavaš u svom krevetu. Ovo su trke do 160 km od Beograda, vazdušnom linijom.",
@@ -30,6 +31,11 @@ IDEJE = [
   "Sunday 9 May 2027, at 11:00 UTC. There is no finish line: a car sets off half an hour after the start, and when it catches you, your race is over. All entry fees go to spinal cord injury research.",
   "Dobra je i za prvu trku. Ako prosečno trčiš 7:12 po kilometru, auto te stiže tek oko desetog kilometra, a za 15 km ti treba oko 6:07.",
   "It works as a first race too. At an average of 7:12 per km the car catches you at around 10 km, and for 15 km you need about 6:07.", lambda t: t["slug"].startswith("wings-for-life")),
+ ("trke-na-ledu", "ice-and-snow-races", "Trke na ledu i snegu", "Races on ice and snow",
+  "Zaleđeno more, jezero od 160 km, večni led i Antarktik. Ovo su trke zbog kojih se patike sa šiljcima uopšte kupuju.",
+  "A frozen sea, a lake 160 km long, the ice cap and Antarctica. These are the races people buy studded shoes for.",
+  "Na ledu zaboravi na lični rekord. Korak je kraći, a staza se svake godine prilagođava ledu, pa datum i dužinu proveri pre nego što kupiš kartu.",
+  "Forget about a personal best on ice. Your stride gets shorter and the course follows the ice each year, so check the date and distance before you buy a ticket.", lambda t: kljuc(t["slug"]) in LED),
  ("prva-trka", "first-race", "Prva trka: 5 ili 10 km blizu kuće", "Your first race: 5 or 10 km close to home",
   "Za prvu trku ti ne treba avion. Ovo su kraće ulične trke u regionu, do 300 km od Beograda.",
   "You do not need a plane for your first race. These are shorter road races in the region, within 300 km of Belgrade.",
@@ -71,9 +77,18 @@ IDEJE = [
   "Do startnine se stiže žrebom, normom, humanitarnom prijavom ili preko agencije. Preko agencije obično platiš ceo put, ali startninu dobijaš uz njega.",
   "You get in by ballot, qualifying time, charity entry or through an agency. With an agency you usually pay for the whole trip, but the entry comes with it.", lambda t: t["grad"] in MAJORI and "maraton" in t["duz"]),
 ]
+# ideje kod kojih uz svaku trku piše i njena napomena, jer je ona tu najvažnija
+SA_NAPOMENOM = {"trke-na-ledu"}
 WFL = "https://www.wingsforlifeworldrun.com/en/locations"
 # ideja -> delovi na kraju strane: (naslov, naslov na engleskom, tekst, tekst na engleskom); tekst je HTML koji pišemo samo mi
-DODATAK = {"wings-for-life": [
+DODATAK = {"trke-na-ledu": [
+ ("Koju da izabereš", "Which one to pick",
+  '<ul><li><strong>Prvi put na ledu:</strong> Luleo u Švedskoj. Ima i 5 i 10 km, a polumaraton je oko 50 evra.</li><li><strong>Produženi vikend:</strong> Gol u Norveškoj, oko 190 km od Osla. Polumaraton je oko 1.500 kruna.</li><li><strong>Sneg, a ne led:</strong> Rovaniemi u Laponiji ili polarna noć u Tromseu.</li><li><strong>Put koji se pamti:</strong> Grenland. Ide se u paketu preko Kopenhagena.</li><li><strong>Jednom u životu:</strong> Mongolija, 160 km za četiri dana, ili Antarktik, od 23.400 dolara.</li></ul>',
+  '<ul><li><strong>First time on ice:</strong> Luleå in Sweden. There is a 5 km and a 10 km too, and the half costs about €50.</li><li><strong>A long weekend:</strong> Gol in Norway, about 190 km from Oslo. The half costs about NOK 1,500.</li><li><strong>Snow rather than ice:</strong> Rovaniemi in Lapland, or the polar night in Tromsø.</li><li><strong>A trip to remember:</strong> Greenland. You go on a package through Copenhagen.</li><li><strong>Once in a lifetime:</strong> Mongolia, 160 km in four days, or Antarctica, from $23,400.</li></ul>'),
+ ("Šta obuti i obući", "What to wear",
+  '<p>Najvažnije su patike sa metalnim šiljcima, ili šiljci za trčanje koji se navlače preko tvojih patika. Teški nastavci za planinarenje klimaju se kad trčiš. Isprobaj ih pre puta, makar na utabanom snegu.</p><p>Obuci tri tanka sloja, a spoljni neka štiti od vetra. Pamuk ostavi kod kuće: kad se oznoji, hladi te. Ponesi kapu koja pokriva uši, rukavice, nešto za vrat i naočare za sunce.</p><p>Za Grenland, Mongoliju i Antarktik proveri obaveznu opremu i osiguranje kod organizatora, a pre prijave popričaj sa lekarom.</p>',
+  '<p>What matters most is shoes with metal studs, or running spikes that pull on over your own shoes. Heavy hiking crampons wobble when you run. Try them before the trip, at least on packed snow.</p><p>Wear three thin layers, with a windproof one on the outside. Leave cotton at home: once it is wet with sweat, it chills you. Bring a hat that covers your ears, gloves, something for your neck and sunglasses.</p><p>For Greenland, Mongolia and Antarctica, check the mandatory kit and insurance with the organiser, and talk to your doctor before you enter.</p>')],
+ "wings-for-life": [
  ("Nema je u tvom gradu? Trči odakle hoćeš", "Not in your city? Run from anywhere",
   f'<p>Možeš iz svog kraja, sa mora ili sa službenog puta. Prijaviš se, skineš zvaničnu aplikaciju i kreneš u 13 h, kad i svi ostali. Auto je tada virtuelan: aplikacija ti govori koliko je daleko i kad te je stigao.</p><p><a class="dugme" href="{WFL}/app" target="_blank" rel="noopener">Prijavi se za trčanje preko aplikacije</a></p>',
   f'<p>Run in your neighbourhood, by the sea or on a work trip. Sign up, install the official app and start at 11:00 UTC, together with everyone else. The car is then virtual: the app tells you how far away it is and when it has caught you.</p><p><a class="dugme" href="{WFL}/app" target="_blank" rel="noopener">Sign up for the App Run</a></p>'),
@@ -106,9 +121,9 @@ def napravi(trke, danas, en=False, najvise=12):
         l = [t for t in dalje if uslov(t)]
         if s == "wings-for-life": l.sort(key=lambda t: (t["km"] is None, t["km"] or 0))      # svi su istog dana, pa redom od najbližeg
         if len(l) < (2 if s == "svetski-majori" else 3): continue
-        out.append(dict(put=f"ideje/{s}/", put_en=f"en/ideas/{se}/", naslov=ne if en else n, uvod=ue if en else u, savet=save if en else sav, trke=l[:najvise], ukupno=len(l), parovi=None, dodatak=[(y if en else x, v if en else z) for x, y, z, v in DODATAK.get(s, [])]))
+        out.append(dict(put=f"ideje/{s}/", put_en=f"en/ideas/{se}/", naslov=ne if en else n, uvod=ue if en else u, savet=save if en else sav, trke=l[:najvise], ukupno=len(l), parovi=None, napomene=s in SA_NAPOMENOM, dodatak=[(y if en else x, v if en else z) for x, y, z, v in DODATAK.get(s, [])]))
     p = parovi(dalje, danas); s, se, n, ne, u, ue, sav, save = DVE
-    if len(p) >= 2: out.insert(2, dict(put=f"ideje/{s}/", put_en=f"en/ideas/{se}/", naslov=ne if en else n, uvod=ue if en else u, savet=save if en else sav, trke=[x["a"] for x in p], ukupno=len(p), parovi=p, dodatak=[]))
+    if len(p) >= 2: out.insert(2, dict(put=f"ideje/{s}/", put_en=f"en/ideas/{se}/", naslov=ne if en else n, uvod=ue if en else u, savet=save if en else sav, trke=[x["a"] for x in p], ukupno=len(p), parovi=p, napomene=False, dodatak=[]))
     zauzeto = set()
     for i in out:                                     # svaka ideja dobija drugu fotografiju
         t = next((t for t in i["trke"] if t["foto"] and t["grad"] not in zauzeto), None) or next((t for t in i["trke"] if t["foto"]), None)

@@ -374,3 +374,7 @@ def test_trke_na_mejl_na_strani_trke():
     for deo, adresa in (("trka/", "/prijava/"), ("en/race/", "/en/newsletter/")):
         strane = [h for p, h in s.items() if p.startswith(deo)]; assert strane
         for h in strane: assert h.split("</main>")[0].count(f'<a class="dugme" href="{adresa}"') == 1
+
+def test_trke_na_ledu():
+    s = sajt.napravi(date(2027, 1, 2))[1]; i = s["ideje/trke-na-ledu/"]
+    assert all(x in i for x in ("Mongol 100", "Luleo", "Grenland", "Antarktik", "Koju da izabereš", "Rovaniemi", "Huvsgul")) and "What to wear" in s["en/ideas/ice-and-snow-races/"]

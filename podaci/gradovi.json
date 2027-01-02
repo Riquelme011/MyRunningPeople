@@ -45494,5 +45494,21 @@
     "izvor": "https://sr.wikipedia.org/wiki/Пунта_Аренас"
    }
   }
+ },
+ "Luleo": {
+  "en": "Luleå",
+  "drzava": "Švedska",
+  "kod": "se",
+  "lat": 65.5848,
+  "lon": 22.1567,
+  "znamenitosti": []
+ },
+ "Ulan Bator": {
+  "en": "Ulaanbaatar",
+  "drzava": "Mongolija",
+  "kod": "mn",
+  "lat": 47.9184,
+  "lon": 106.9177,
+  "znamenitosti": []
  }
 }
