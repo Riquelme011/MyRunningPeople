@@ -293,7 +293,7 @@ def test_trka_u_svakoj_zemlji():
     assert f"<b>{n('istrcano')}<i> / 50</i></b>" in a and f"Još {n('ostaje')}</h2>" in a and f"{n('ostaje')} to go</h2>" in e
     for z in Z: assert f'class="z {z["status"]}" data-kod="{z["kod"]}"' in a or f'class="z mala {z["status"]}" data-kod="{z["kod"]}"' in a
     assert e.count("/en/race/") >= 8 and "strava.com/activities" not in a and "Nema svoju trku. Još uvek." in a and "Marakeš" in a
-    assert f">{n('istrcano')}<i>/50</i>" in s[""] and 'href="/gde-sam-trcao/">50 zemalja' in s[""] and 'href="/trka/polumaraton-u-varsavi-2027/"' in a
+    assert f">{n('istrcano')}<i>/50</i>" in s[""] and "<b>%d<i>/50</i></b>" % n("istrcano") in s["blog/"] and "gde-sam-trcao" not in s[""].split("</header>")[0] and 'href="/trka/polumaraton-u-varsavi-2027/"' in a
 
 def test_dodaj_trku_u_evropi():
     """Posle trke: planirana zemlja prelazi u istrčane, ista trka ne ulazi dvaput, a nova trka u staroj zemlji ne menja broj."""
